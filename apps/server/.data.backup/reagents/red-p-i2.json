@@ -1,0 +1,124 @@
+{
+  "reagentId": "red-p-i2",
+  "name": "Red Phosphorus & Iodine",
+  "formula": "Red P / I2",
+  "abbreviation": "Red P / I2",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "SN2 Iodination"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "CH3CH2OH",
+      "product": "Alkyl Iodide",
+      "productExample": "CH3CH2I",
+      "conditions": "Warm"
+    },
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "R2CHOH",
+      "product": "2° Alkyl Iodide (Inversion)",
+      "productExample": "R2CHI",
+      "conditions": "Warm"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous, warming"
+  ],
+  "mechanismSummary": "Red P + I2 generates unstable PI3 in situ, which converts –OH to –OPI2 followed by SN2 displacement by I⁻.",
+  "selectivity": {
+    "chemoselectivity": "Clean alcohol → alkyl iodide conversion.",
+    "regioselectivity": "Carbinol carbon.",
+    "stereoselectivity": "SN2 Inversion."
+  },
+  "exceptions": [
+    "Do NOT confuse Red P/I2 (alcohol → R–I) with Red P/HI at 150 °C (exhaustive reduction to alkane!)."
+  ],
+  "commonExamTraps": [
+    "Confusing Red P/I2 (makes R–I) with Red P/HI (makes R–H alkane)."
+  ],
+  "examples": [
+    {
+      "exampleId": "red-p-i2-ex-1",
+      "title": "Ethanol to Iodoethane",
+      "question": "Predict the product: CH3CH2OH + Red P / I2.",
+      "reactant": "Ethanol",
+      "reagent": "Red P / I2",
+      "conditions": "Warm",
+      "expectedProduct": "Iodoethane (CH3CH2I)",
+      "equation": "3 CH3CH2OH + PI3 ──▶ 3 CH3CH2I + H3PO3",
+      "stepByStepSolution": [
+        "PI3 formed in situ iodinates ethanol."
+      ],
+      "explanation": "NCERT Unit 10.",
+      "relevantConcept": "In-situ PI3",
+      "commonMistake": "Writing ethane.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "red-p-i2-ex-2",
+      "title": "Methanol to Iodomethane",
+      "question": "Predict the product: CH3OH + Red P / I2.",
+      "reactant": "Methanol",
+      "reagent": "Red P / I2",
+      "conditions": "Warm",
+      "expectedProduct": "Iodomethane (CH3I)",
+      "equation": "3 CH3OH + PI3 ──▶ 3 CH3I + H3PO3",
+      "stepByStepSolution": [
+        "SN2 displacement on methyl."
+      ],
+      "explanation": "Standard CH3I prep.",
+      "relevantConcept": "Methyl iodide synthesis",
+      "commonMistake": "Writing methane.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "red-p-i2-ex-3",
+      "title": "Red P/I2 vs Red P/HI",
+      "question": "Compare ethanol with (a) Red P/I2 and (b) Red P/HI (423 K).",
+      "reactant": "C2H5OH",
+      "reagent": "Red P / I2",
+      "conditions": "Mild vs 423 K",
+      "expectedProduct": "(a) C2H5I; (b) C2H6",
+      "equation": "EtOH ──(P/I2)──▶ EtI; EtOH ──(P/HI, Δ)──▶ C2H6",
+      "stepByStepSolution": [
+        "Excess HI at 423 K reduces EtI further to ethane."
+      ],
+      "explanation": "Important NCERT distinction.",
+      "relevantConcept": "Iodination vs exhaustive reduction",
+      "commonMistake": "Giving the same product.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 4,
+  "examTier": "NCERT_CORE"
+}

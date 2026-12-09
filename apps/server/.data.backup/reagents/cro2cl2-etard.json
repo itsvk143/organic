@@ -1,0 +1,124 @@
+{
+  "reagentId": "cro2cl2-etard",
+  "name": "Chromyl Chloride (Étard Reagent)",
+  "formula": "CrO2Cl2 / CS2, then H3O⁺",
+  "abbreviation": "CrO2Cl2 / CS2",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Étard Benzylic Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Methylbenzene (Toluene)",
+    "Alkylbenzene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Toluene",
+      "startingExample": "C6H5CH3",
+      "product": "Benzaldehyde",
+      "productExample": "C6H5CHO",
+      "conditions": "1. CrO2Cl2 / CS2, 2. H3O⁺"
+    },
+    {
+      "startingGroup": "o/p-Nitrotoluene",
+      "startingExample": "p-NO2C6H4CH3",
+      "product": "p-Nitrobenzaldehyde",
+      "productExample": "p-NO2C6H4CHO",
+      "conditions": "1. CrO2Cl2 / CS2, 2. H3O⁺"
+    }
+  ],
+  "reactionConditions": [
+    "CS2 or CCl4, followed by H3O⁺ hydrolysis"
+  ],
+  "mechanismSummary": "CrO2Cl2 reacts with benzylic methyl to form an insoluble brown chromium complex [PhCH(OCrOHCl2)2], preventing over-oxidation to benzoic acid; hydrolysis releases PhCHO.",
+  "selectivity": {
+    "chemoselectivity": "Stops cleanly at aldehyde stage.",
+    "regioselectivity": "Benzylic carbon.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Ethylbenzene gives acetophenone (and some phenylacetaldehyde)."
+  ],
+  "commonExamTraps": [
+    "Writing benzoic acid instead of benzaldehyde."
+  ],
+  "examples": [
+    {
+      "exampleId": "cro2cl2-etard-ex-1",
+      "title": "Toluene to Benzaldehyde",
+      "question": "Predict the product: C6H5CH3 + 1. CrO2Cl2/CS2, 2. H3O⁺.",
+      "reactant": "Toluene",
+      "reagent": "CrO2Cl2 / CS2",
+      "conditions": "CS2, then H3O⁺",
+      "expectedProduct": "Benzaldehyde",
+      "equation": "PhCH3 ──(1. CrO2Cl2/CS2, 2. H3O⁺)──▶ PhCHO",
+      "stepByStepSolution": [
+        "Precipitated chromium complex prevents over-oxidation."
+      ],
+      "explanation": "NCERT Unit 12 Étard reaction.",
+      "relevantConcept": "Étard reaction",
+      "commonMistake": "Writing benzoic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "cro2cl2-etard-ex-2",
+      "title": "Chromium Complex Formula",
+      "question": "Identify the brown complex precipitated in Étard reaction of toluene.",
+      "reactant": "PhCH3 + 2 CrO2Cl2",
+      "reagent": "CrO2Cl2 / CS2",
+      "conditions": "CS2",
+      "expectedProduct": "C6H5CH(OCrOHCl2)2",
+      "equation": "PhCH3 + 2 CrO2Cl2 ──▶ PhCH(OCrOHCl2)2↓",
+      "stepByStepSolution": [
+        "Two CrO2Cl2 molecules insert into two benzylic C–H bonds."
+      ],
+      "explanation": "Direct NCERT Unit 12 formula.",
+      "relevantConcept": "Étard intermediate",
+      "commonMistake": "Writing CrO3 complex.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "cro2cl2-etard-ex-3",
+      "title": "p-Xylene Mono-oxidation",
+      "question": "What is formed from p-xylene + 2 eq CrO2Cl2 / CS2, then H3O⁺?",
+      "reactant": "p-CH3C6H4CH3",
+      "reagent": "CrO2Cl2 / CS2",
+      "conditions": "CS2, H3O⁺",
+      "expectedProduct": "p-Tolualdehyde (4-methylbenzaldehyde)",
+      "equation": "p-MeC6H4Me ──(Étard)──▶ p-MeC6H4CHO",
+      "stepByStepSolution": [
+        "Electron-withdrawing –CHO deactivates the second methyl toward CrO2Cl2."
+      ],
+      "explanation": "Selective mono-formylation.",
+      "relevantConcept": "Mono-oxidation of xylene",
+      "commonMistake": "Oxidising both methyls.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 37,
+  "examTier": "NCERT_CORE"
+}

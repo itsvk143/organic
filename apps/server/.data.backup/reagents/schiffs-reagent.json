@@ -1,0 +1,126 @@
+{
+  "reagentId": "schiffs-reagent",
+  "name": "Schiff's Reagent",
+  "formula": "Rosaniline·HCl + SO2 (H2SO3)",
+  "abbreviation": "Schiff's Reagent",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Aldehyde Identification Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde (RCHO / ArCHO)",
+      "startingExample": "Aldehyde (RCHO / ArCHO)",
+      "product": "Pink/Magenta restoration",
+      "productExample": "Pink/Magenta restoration",
+      "conditions": "Schiff's reagent, cold/RT"
+    },
+    {
+      "startingGroup": "Ketone / Glucose",
+      "startingExample": "Ketone / Glucose",
+      "product": "No pink color (negative)",
+      "productExample": "No pink color (negative)",
+      "conditions": "Schiff's reagent, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Cold/Room temperature (do not heat!)"
+  ],
+  "mechanismSummary": "Magenta rosaniline hydrochloride dye decolorized by SO2 reacts with free aldehyde groups to restore the conjugated quinonoid pink/magenta chromophore.",
+  "selectivity": {
+    "chemoselectivity": "Positive for aliphatic and aromatic aldehydes; NEGATIVE for ketones and D-glucose (cyclic hemiacetal).",
+    "regioselectivity": "Reacts with free -CHO.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Heating Schiff’s reagent drives off SO2 and turns it pink falsely even without an aldehyde!"
+  ],
+  "commonExamTraps": [
+    "Thinking D-glucose gives a positive Schiff’s test—it does NOT!"
+  ],
+  "examples": [
+    {
+      "exampleId": "schiffs-reagent-ex-1",
+      "title": "Acetaldehyde vs Acetone",
+      "question": "Predict the outcome when CH3CHO vs CH3COCH3 is treated with Schiff's Reagent.",
+      "reactant": "CH3CHO vs CH3COCH3",
+      "reagent": "Schiff's Reagent",
+      "conditions": "Schiff's Reagent",
+      "expectedProduct": "CH3CHO restores pink color; Acetone stays colorless",
+      "equation": "CH3CHO vs CH3COCH3 --(Schiff's Reagent)--> CH3CHO restores pink color; Acetone stays colorless",
+      "stepByStepSolution": [
+        "Treat CH3CHO vs CH3COCH3 with Schiff's Reagent.",
+        "Observe CH3CHO restores pink color; Acetone stays colorless."
+      ],
+      "explanation": "Distinguishes aldehydes from ketones.",
+      "relevantConcept": "Acetaldehyde vs Acetone",
+      "commonMistake": "Misidentifying product or test observation for Schiff's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "schiffs-reagent-ex-2",
+      "title": "D-Glucose Negative Test",
+      "question": "Predict the outcome when D-Glucose is treated with Schiff's Reagent.",
+      "reactant": "D-Glucose",
+      "reagent": "Schiff's Reagent",
+      "conditions": "Schiff's Reagent",
+      "expectedProduct": "No magenta color",
+      "equation": "D-Glucose --(Schiff's Reagent)--> No magenta color",
+      "stepByStepSolution": [
+        "Treat D-Glucose with Schiff's Reagent.",
+        "Observe No magenta color."
+      ],
+      "explanation": "Cyclic hemiacetal lacks sufficient free -CHO.",
+      "relevantConcept": "D-Glucose Negative Test",
+      "commonMistake": "Misidentifying product or test observation for Schiff's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "schiffs-reagent-ex-3",
+      "title": "Benzaldehyde Test",
+      "question": "Predict the outcome when PhCHO is treated with Schiff's Reagent.",
+      "reactant": "PhCHO",
+      "reagent": "Schiff's Reagent",
+      "conditions": "Schiff's Reagent",
+      "expectedProduct": "Pink/magenta color",
+      "equation": "PhCHO --(Schiff's Reagent)--> Pink/magenta color",
+      "stepByStepSolution": [
+        "Treat PhCHO with Schiff's Reagent.",
+        "Observe Pink/magenta color."
+      ],
+      "explanation": "Aromatic aldehydes also test positive.",
+      "relevantConcept": "Benzaldehyde Test",
+      "commonMistake": "Misidentifying product or test observation for Schiff's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 100,
+  "examTier": "NCERT_CORE"
+}

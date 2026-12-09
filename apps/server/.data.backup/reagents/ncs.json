@@ -1,0 +1,124 @@
+{
+  "reagentId": "ncs",
+  "name": "N-Chlorosuccinimide",
+  "formula": "C4H4ClNO2",
+  "abbreviation": "NCS",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "α-Chlorination",
+    "Radical Chlorination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ketone (enolisable)",
+    "Sulfide",
+    "Benzylic C–H"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone",
+      "startingExample": "Cyclohexanone",
+      "product": "α-Chloroketone",
+      "productExample": "2-Chlorocyclohexanone",
+      "conditions": "H⁺ or proline, CH2Cl2"
+    },
+    {
+      "startingGroup": "Sulfide",
+      "startingExample": "R–S–CH3",
+      "product": "α-Chlorosulfide",
+      "productExample": "R–S–CH2Cl",
+      "conditions": "NCS / CCl4"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2 / H⁺ (ionic) or CCl4 / hν (radical)"
+  ],
+  "mechanismSummary": "Crystalline, easy-to-weigh source of electrophilic Cl⁺ (or radical Cl• under UV).",
+  "selectivity": {
+    "chemoselectivity": "Controlled monochlorination.",
+    "regioselectivity": "More substituted α-carbon under acid catalysis.",
+    "stereoselectivity": "Racemic unless chiral organocatalyst used."
+  },
+  "exceptions": [
+    "Less reactive than NBS in radical reactions."
+  ],
+  "commonExamTraps": [
+    "Assuming NCS is as fast as Cl2 gas."
+  ],
+  "examples": [
+    {
+      "exampleId": "ncs-ex-1",
+      "title": "Ketone α-Chlorination",
+      "question": "Predict the product: Cyclohexanone + NCS / H⁺.",
+      "reactant": "Cyclohexanone",
+      "reagent": "NCS",
+      "conditions": "AcOH/H⁺",
+      "expectedProduct": "2-Chlorocyclohexanone",
+      "equation": "Cyclohexanone + NCS ──▶ 2-Chlorocyclohexanone",
+      "stepByStepSolution": [
+        "Enol attacks Cl⁺ of NCS."
+      ],
+      "explanation": "Convenient Cl2 substitute.",
+      "relevantConcept": "α-Chlorination",
+      "commonMistake": "Expecting dichlorination with 1 eq.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ncs-ex-2",
+      "title": "Corey-Kim Oxidation",
+      "question": "What reagent system uses NCS + Me2S to oxidise alcohols?",
+      "reactant": "RCH2OH + NCS + Me2S",
+      "reagent": "NCS",
+      "conditions": "Et3N, -25 °C",
+      "expectedProduct": "RCHO (Corey-Kim oxidation)",
+      "equation": "ROH + NCS/Me2S ──(Et3N)──▶ RCHO",
+      "stepByStepSolution": [
+        "Forms chlorodimethylsulfonium ion like Swern!"
+      ],
+      "explanation": "Swern alternative.",
+      "relevantConcept": "Corey-Kim oxidation",
+      "commonMistake": "Writing RCl.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "ncs-ex-3",
+      "title": "Indole C-3 Chlorination",
+      "question": "Where does NCS chlorinate indole?",
+      "reactant": "Indole",
+      "reagent": "NCS",
+      "conditions": "THF, 0 °C",
+      "expectedProduct": "3-Chloroindole",
+      "equation": "Indole + NCS ──▶ 3-Chloroindole",
+      "stepByStepSolution": [
+        "Electrophilic substitution at electron-rich C-3."
+      ],
+      "explanation": "Heterocyclic EAS.",
+      "relevantConcept": "Indole EAS",
+      "commonMistake": "Chlorinating C-2.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 125,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,122 @@
+{
+  "reagentId": "fremys-salt",
+  "name": "Fremy's Salt",
+  "formula": "K2[ON(SO3)2]",
+  "abbreviation": "Fremy's Salt",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Phenol/Aniline to Quinone Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenol",
+    "Aniline"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenol (para free)",
+      "startingExample": "2,6-Dimethylphenol",
+      "product": "p-Benzoquinone",
+      "productExample": "2,6-Dimethyl-1,4-benzoquinone",
+      "conditions": "aq. KH2PO4, 25 °C"
+    },
+    {
+      "startingGroup": "Phenol (para blocked)",
+      "startingExample": "4-Methylphenol",
+      "product": "o-Benzoquinone",
+      "productExample": "4-Methyl-1,2-benzoquinone",
+      "conditions": "aq. KH2PO4"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous KH2PO4 buffer / MeOH, 25 °C"
+  ],
+  "mechanismSummary": "Persistent nitroxyl radical abstracts phenolic H• to give a phenoxy radical, which couples with a second Fremy radical at the para (or ortho) carbon and eliminates sulfamate to form a quinone.",
+  "selectivity": {
+    "chemoselectivity": "Cleanly oxidises phenols and anilines to quinones without over-oxidation.",
+    "regioselectivity": "Para-quinone major; ortho-quinone if para is blocked.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "2,4,6-Trisubstituted phenols give dimeric/radical products instead of simple quinones."
+  ],
+  "commonExamTraps": [
+    "Saying para-blocked phenols fail (they give ortho-quinones!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "fremys-salt-ex-1",
+      "title": "2,6-Dimethylphenol to Quinone",
+      "question": "Predict the product: 2,6-dimethylphenol + Fremy salt.",
+      "reactant": "2,6-Dimethylphenol",
+      "reagent": "Fremy's Salt",
+      "conditions": "KH2PO4, 25 °C",
+      "expectedProduct": "2,6-Dimethyl-1,4-benzoquinone",
+      "equation": "2,6-Me2C6H3OH ──(Fremy)──▶ 2,6-Dimethyl-1,4-benzoquinone",
+      "stepByStepSolution": [
+        "Para position is free → p-quinone."
+      ],
+      "explanation": "High-yield Teuber reaction.",
+      "relevantConcept": "Teuber quinone synthesis",
+      "commonMistake": "Writing ortho-quinone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fremys-salt-ex-2",
+      "title": "Para-Blocked Phenol",
+      "question": "Predict the product: p-cresol + Fremy salt.",
+      "reactant": "4-Methylphenol",
+      "reagent": "Fremy's Salt",
+      "conditions": "KH2PO4",
+      "expectedProduct": "4-Methyl-1,2-benzoquinone (ortho-quinone)",
+      "equation": "p-MeC6H4OH ──(Fremy)──▶ 4-Methyl-o-benzoquinone",
+      "stepByStepSolution": [
+        "Para is occupied by CH3, so oxidation occurs ortho."
+      ],
+      "explanation": "Ortho-quinone synthesis.",
+      "relevantConcept": "Ortho vs para quinone",
+      "commonMistake": "Displacing CH3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "fremys-salt-ex-3",
+      "title": "Aniline Oxidation",
+      "question": "What does Fremy salt do to aniline?",
+      "reactant": "C6H5NH2",
+      "reagent": "Fremy's Salt",
+      "conditions": "KH2PO4",
+      "expectedProduct": "p-Benzoquinone",
+      "equation": "PhNH2 ──(Fremy)──▶ p-Benzoquinone",
+      "stepByStepSolution": [
+        "Aromatic amine oxidises cleanly to quinone."
+      ],
+      "explanation": "Mild alternative to Na2Cr2O7/H2SO4.",
+      "relevantConcept": "Aniline to quinone",
+      "commonMistake": "Writing nitrobenzene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 240,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

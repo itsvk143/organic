@@ -1,0 +1,124 @@
+{
+  "reagentId": "nis",
+  "name": "N-Iodosuccinimide",
+  "formula": "C4H4INO2",
+  "abbreviation": "NIS",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Iodolactonisation",
+    "Electrophilic Iodination"
+  ],
+  "compatibleFunctionalGroups": [
+    "γ,δ-Unsaturated Acid",
+    "Vinylboronic Acid",
+    "Electron-Rich Arene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "γ,δ-Unsaturated Acid",
+      "startingExample": "Pent-4-enoic acid",
+      "product": "5-Iodomethyl-γ-lactone",
+      "productExample": "5-(Iodomethyl)dihydrofuran-2(3H)-one",
+      "conditions": "NIS / NaHCO3, MeCN"
+    },
+    {
+      "startingGroup": "Vinylboronic Acid",
+      "startingExample": "RCH=CHB(OH)2",
+      "product": "Vinyl Iodide",
+      "productExample": "RCH=CHI",
+      "conditions": "NIS, NaOH"
+    }
+  ],
+  "reactionConditions": [
+    "MeCN or CH2Cl2, NaHCO3, 0–25 °C"
+  ],
+  "mechanismSummary": "Delivers electrophilic I⁺ to alkenes to form a cyclic iodonium ion, which is trapped intramolecularly by a carboxylate (5-exo-trig iodolactonisation).",
+  "selectivity": {
+    "chemoselectivity": "Clean electrophilic I⁺ source.",
+    "regioselectivity": "5-exo cyclisation favoured over 6-endo.",
+    "stereoselectivity": "Anti-addition across C=C."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Forming 6-membered lactone instead of 5-membered γ-lactone from pent-4-enoic acid."
+  ],
+  "examples": [
+    {
+      "exampleId": "nis-ex-1",
+      "title": "Iodolactonisation",
+      "question": "Predict the product: Pent-4-enoic acid + NIS / NaHCO3.",
+      "reactant": "CH2=CHCH2CH2COOH",
+      "reagent": "NIS",
+      "conditions": "NaHCO3, MeCN",
+      "expectedProduct": "5-(Iodomethyl)-γ-butyrolactone",
+      "equation": "CH2=CH(CH2)2COOH ──(NIS/NaHCO3)──▶ 5-Iodomethyl-γ-lactone",
+      "stepByStepSolution": [
+        "Carboxylate attacks C-4 of iodonium ion via 5-exo-trig."
+      ],
+      "explanation": "Stereoselective lactone synthesis.",
+      "relevantConcept": "Iodolactonisation",
+      "commonMistake": "Forming δ-lactone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nis-ex-2",
+      "title": "Activated Arene Iodination",
+      "question": "Predict the product: Anisole + NIS / TFA.",
+      "reactant": "PhOCH3",
+      "reagent": "NIS",
+      "conditions": "TFA, 25 °C",
+      "expectedProduct": "4-Iodoanisole",
+      "equation": "PhOCH3 + NIS ──▶ p-IC6H4OCH3",
+      "stepByStepSolution": [
+        "EAS at para position."
+      ],
+      "explanation": "Mild aryl iodination.",
+      "relevantConcept": "Electrophilic iodination",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nis-ex-3",
+      "title": "Stereochemistry of Iodolactonisation",
+      "question": "In cyclohex-3-ene-1-carboxylic acid + NIS/NaHCO3, what is the stereochemistry of –I and lactone O?",
+      "reactant": "Cyclohex-3-ene-1-carboxylic acid",
+      "reagent": "NIS",
+      "conditions": "NIS / NaHCO3",
+      "expectedProduct": "trans (anti) relationship between –I and C–O",
+      "equation": "Iodonium opens anti by internal COO⁻",
+      "stepByStepSolution": [
+        "Intramolecular SN2 opening of iodonium ion."
+      ],
+      "explanation": "Anti-addition rule.",
+      "relevantConcept": "Anti-iodolactonisation",
+      "commonMistake": "Writing syn-addition.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 126,
+  "examTier": "JEE_MAIN_ADV"
+}

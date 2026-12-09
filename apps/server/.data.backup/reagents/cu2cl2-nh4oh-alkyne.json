@@ -1,0 +1,128 @@
+{
+  "reagentId": "cu2cl2-nh4oh-alkyne",
+  "name": "Ammoniacal Cuprous Chloride (Terminal Alkyne Test)",
+  "formula": "Cu2Cl2 + NH4OH",
+  "abbreviation": "Cu2Cl2 / NH4OH",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Terminal Alkyne Identification",
+    "Cuprous Acetylide Precipitation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Terminal alkyne (RC≡CH)",
+      "startingExample": "Terminal alkyne (RC≡CH)",
+      "product": "Red ppt of cuprous acetylide (RC≡CCu↓)",
+      "productExample": "Red ppt of cuprous acetylide (RC≡CCu↓)",
+      "conditions": "Cu2Cl2 + NH4OH, RT"
+    },
+    {
+      "startingGroup": "Internal alkyne",
+      "startingExample": "Internal alkyne",
+      "product": "No precipitate",
+      "productExample": "No precipitate",
+      "conditions": "Cu2Cl2 + NH4OH"
+    }
+  ],
+  "reactionConditions": [
+    "Ammoniacal Cu2Cl2",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Acidic terminal sp C–H reacts with [Cu(NH3)2]+ to precipitate brick-red cuprous acetylide (RC≡CCu or Cu2C2); internal alkynes and alkenes give no precipitate.",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes terminal alkynes from internal alkynes and alkenes.",
+    "regioselectivity": "Terminal sp C–H only.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Contrast with Cu2Cl2/NH4Cl (Nieuwland catalyst), which dimerizes acetylene to vinylacetylene."
+  ],
+  "commonExamTraps": [
+    "Confusing the colors: Ag+ gives WHITE ppt, Cu+ gives RED ppt!"
+  ],
+  "examples": [
+    {
+      "exampleId": "cu2cl2-nh4oh-alkyne-ex-1",
+      "title": "Propyne Identification",
+      "question": "Predict the outcome when CH3C≡CH is treated with Cu2Cl2 / NH4OH.",
+      "reactant": "CH3C≡CH",
+      "reagent": "Cu2Cl2 / NH4OH",
+      "conditions": "Cu2Cl2 / NH4OH",
+      "expectedProduct": "CH3C≡CCu↓ (red ppt)",
+      "equation": "CH3C≡CH --(Cu2Cl2 / NH4OH)--> CH3C≡CCu↓ (red ppt)",
+      "stepByStepSolution": [
+        "Treat CH3C≡CH with Cu2Cl2 / NH4OH.",
+        "Observe CH3C≡CCu↓ (red ppt)."
+      ],
+      "explanation": "Brick-red precipitate confirms terminal alkyne.",
+      "relevantConcept": "Propyne Identification",
+      "commonMistake": "Misidentifying product or test observation for Cu2Cl2 / NH4OH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "cu2cl2-nh4oh-alkyne-ex-2",
+      "title": "Ethene vs Acetylene",
+      "question": "Predict the outcome when CH2=CH2 vs HC≡CH is treated with Cu2Cl2 / NH4OH.",
+      "reactant": "CH2=CH2 vs HC≡CH",
+      "reagent": "Cu2Cl2 / NH4OH",
+      "conditions": "Cu2Cl2 / NH4OH",
+      "expectedProduct": "Acetylene gives red ppt; Ethene gives no reaction",
+      "equation": "CH2=CH2 vs HC≡CH --(Cu2Cl2 / NH4OH)--> Acetylene gives red ppt; Ethene gives no reaction",
+      "stepByStepSolution": [
+        "Treat CH2=CH2 vs HC≡CH with Cu2Cl2 / NH4OH.",
+        "Observe Acetylene gives red ppt; Ethene gives no reaction."
+      ],
+      "explanation": "Distinguishes alkynes from alkenes.",
+      "relevantConcept": "Ethene vs Acetylene",
+      "commonMistake": "Misidentifying product or test observation for Cu2Cl2 / NH4OH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "cu2cl2-nh4oh-alkyne-ex-3",
+      "title": "Purification of Alkene Gas",
+      "question": "Predict the outcome when Ethene contaminated with Acetylene is treated with Cu2Cl2 / NH4OH.",
+      "reactant": "Ethene contaminated with Acetylene",
+      "reagent": "Cu2Cl2 / NH4OH",
+      "conditions": "Cu2Cl2 / NH4OH",
+      "expectedProduct": "Pass through Cu2Cl2/NH4OH -> Pure Ethene",
+      "equation": "Ethene contaminated with Acetylene --(Cu2Cl2 / NH4OH)--> Pass through Cu2Cl2/NH4OH -> Pure Ethene",
+      "stepByStepSolution": [
+        "Treat Ethene contaminated with Acetylene with Cu2Cl2 / NH4OH.",
+        "Observe Pass through Cu2Cl2/NH4OH -> Pure Ethene."
+      ],
+      "explanation": "Traps acetylene as insoluble Cu2C2.",
+      "relevantConcept": "Purification of Alkene Gas",
+      "commonMistake": "Misidentifying product or test observation for Cu2Cl2 / NH4OH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 102,
+  "examTier": "NCERT_CORE"
+}

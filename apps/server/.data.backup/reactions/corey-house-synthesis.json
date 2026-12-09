@@ -1,0 +1,167 @@
+{
+  "reactionId": "corey-house-synthesis",
+  "name": "Corey–House Synthesis",
+  "aliases": [
+    "Gilman Reagent Alkane Coupling"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "Lithium dialkylcuprate (R2CuLi)",
+    "Alkyl/Vinyl/Aryl halide (R'-X)"
+  ],
+  "reagents": [
+    "R2CuLi (from 2 RLi + CuI)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Anhydrous Et2O or THF, -78 °C to 0 °C"
+  ],
+  "products": [
+    "Unsymmetrical hydrocarbon (R-R') + RCu + LiX"
+  ],
+  "equation": "(CH3)2CuLi + CH3CH2Br ──▶ CH3CH2CH3 + CH3Cu + LiBr",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Lithium dialkylcuprate (R2CuLi)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Lithium dialkylcuprate (R2Cu",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Unsymmetrical hydrocarbon (R-R') + RCu + LiX",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Unsymmetrical hydrocarbon (R",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Soft Gilman cuprate couples with 1° (and unhindered 2°/vinyl/aryl) halides via oxidative addition/reductive elimination at Cu to synthesize unsymmetrical alkanes cleanly without Wurtz scrambling.",
+    "electronMovement": "R2Cu⁻ + R'–X → [R2R'Cu(III)] → R–R' + RCu + X⁻.",
+    "intermediates": [
+      "Organocopper(III) intermediate"
+    ],
+    "stereochemistry": "Complete retention of E/Z geometry on vinyl halides.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Cuprate Preparation",
+        "description": "2 RLi + CuI → R2CuLi + LiI.",
+        "electronMovement": "R2Cu⁻ + R'–X → [R2R'Cu(III)] → R–R' + RCu + X⁻.",
+        "intermediate": "R2CuLi"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Cross-Coupling",
+        "description": "Transfers one R group to R'–X cleanly.",
+        "electronMovement": "R2Cu⁻ + R'–X → [R2R'Cu(III)] → R–R' + RCu + X⁻."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "corey-house-synthesis-ex-1",
+      "title": "Propane Synthesis",
+      "question": "Predict the major product when (CH3)2CuLi + CH3CH2Br undergoes Corey–House Synthesis with R2CuLi (from 2 RLi + CuI).",
+      "reactant": "(CH3)2CuLi + CH3CH2Br",
+      "reagent": "R2CuLi (from 2 RLi + CuI)",
+      "conditions": "Anhydrous Et2O or THF, -78 °C to 0 °C",
+      "expectedProduct": "Propane (CH3CH2CH3)",
+      "equation": "(CH3)2CuLi + CH3CH2Br --(R2CuLi (from 2 RLi + CuI))--> Propane (CH3CH2CH3)",
+      "stepByStepSolution": [
+        "Treat (CH3)2CuLi + CH3CH2Br with R2CuLi (from 2 RLi + CuI).",
+        "Major product: Propane (CH3CH2CH3)."
+      ],
+      "explanation": "Clean unsymmetrical alkane without ethane/butane.",
+      "relevantConcept": "Propane Synthesis",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Corey–House Synthesis.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "corey-house-synthesis-ex-2",
+      "title": "Vinyl Halide Coupling",
+      "question": "Predict the major product when Et2CuLi + (E)-1-iodobut-1-ene undergoes Corey–House Synthesis with R2CuLi (from 2 RLi + CuI).",
+      "reactant": "Et2CuLi + (E)-1-iodobut-1-ene",
+      "reagent": "R2CuLi (from 2 RLi + CuI)",
+      "conditions": "Anhydrous Et2O or THF, -78 °C to 0 °C",
+      "expectedProduct": "(E)-Hex-3-ene",
+      "equation": "Et2CuLi + (E)-1-iodobut-1-ene --(R2CuLi (from 2 RLi + CuI))--> (E)-Hex-3-ene",
+      "stepByStepSolution": [
+        "Treat Et2CuLi + (E)-1-iodobut-1-ene with R2CuLi (from 2 RLi + CuI).",
+        "Major product: (E)-Hex-3-ene."
+      ],
+      "explanation": "Retains E-double bond geometry.",
+      "relevantConcept": "Vinyl Halide Coupling",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Corey–House Synthesis.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "corey-house-synthesis-ex-3",
+      "title": "3° Halide Limitation",
+      "question": "Predict the major product when Me2CuLi + t-BuBr undergoes Corey–House Synthesis with R2CuLi (from 2 RLi + CuI).",
+      "reactant": "Me2CuLi + t-BuBr",
+      "reagent": "R2CuLi (from 2 RLi + CuI)",
+      "conditions": "Anhydrous Et2O or THF, -78 °C to 0 °C",
+      "expectedProduct": "Isobutylene (E2 elimination)",
+      "equation": "Me2CuLi + t-BuBr --(R2CuLi (from 2 RLi + CuI))--> Isobutylene (E2 elimination)",
+      "stepByStepSolution": [
+        "Treat Me2CuLi + t-BuBr with R2CuLi (from 2 RLi + CuI).",
+        "Major product: Isobutylene (E2 elimination)."
+      ],
+      "explanation": "3° halides undergo elimination instead of coupling.",
+      "relevantConcept": "3° Halide Limitation",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Corey–House Synthesis.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "3° alkyl halides undergo E2 elimination; only 1 of 2 R groups transfers."
+  ],
+  "exceptions": [
+    "Also performs 1,4-addition to enones and converts RCOCl -> RCOR'."
+  ],
+  "importantObservations": [
+    "Superior to Wurtz reaction for unsymmetrical alkanes (including odd-carbon alkanes)."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

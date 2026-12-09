@@ -1,0 +1,125 @@
+{
+  "reagentId": "sandmeyer-cux",
+  "name": "Cuprous Halide / HX (Sandmeyer)",
+  "formula": "Cu2Cl2 / HCl or Cu2Br2 / HBr",
+  "abbreviation": "Cu2X2 / HX (Sandmeyer)",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Sandmeyer Reaction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arenediazonium Salt"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Arenediazonium Salt (Cl)",
+      "startingExample": "ArN2⁺Cl⁻",
+      "product": "Aryl Chloride + N2↑",
+      "productExample": "ArCl",
+      "conditions": "Cu2Cl2 / HCl, warm"
+    },
+    {
+      "startingGroup": "Arenediazonium Salt (Br)",
+      "startingExample": "p-CH3C6H4N2⁺Cl⁻",
+      "product": "Aryl Bromide + N2↑",
+      "productExample": "p-CH3C6H4Br",
+      "conditions": "Cu2Br2 / HBr, warm"
+    }
+  ],
+  "reactionConditions": [
+    "0–5 °C diazotisation, then warm with Cu2X2/HX"
+  ],
+  "mechanismSummary": "Cu(I) performs SET to ArN2⁺ generating aryl radical Ar• + N2, followed by halogen transfer from Cu(II)X2.",
+  "selectivity": {
+    "chemoselectivity": "Works for Cl, Br, and CN (using CuCN/KCN); does NOT work for F or I.",
+    "regioselectivity": "Ipso carbon.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Use matching HX with CuX (e.g., CuBr/HBr) to avoid halide scrambling."
+  ],
+  "commonExamTraps": [
+    "Using CuBr/HCl (causes Cl/Br mixture!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "sandmeyer-cux-ex-1",
+      "title": "p-Toluidine to p-Bromotoluene",
+      "question": "Predict the product: p-CH3C6H4N2⁺Cl⁻ + Cu2Br2 / HBr.",
+      "reactant": "p-Toluenediazonium chloride",
+      "reagent": "Cu2X2 / HX (Sandmeyer)",
+      "conditions": "Warm",
+      "expectedProduct": "4-Bromotoluene + N2↑",
+      "equation": "p-MeC6H4N2⁺Cl⁻ ──(Cu2Br2/HBr)──▶ p-MeC6H4Br + N2↑",
+      "stepByStepSolution": [
+        "Sandmeyer bromination."
+      ],
+      "explanation": "NCERT Unit 10/13.",
+      "relevantConcept": "Sandmeyer reaction",
+      "commonMistake": "Writing bromobenzene.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sandmeyer-cux-ex-2",
+      "title": "Chlorobenzene Synthesis",
+      "question": "Convert aniline to chlorobenzene.",
+      "reactant": "C6H5NH2",
+      "reagent": "Cu2X2 / HX (Sandmeyer)",
+      "conditions": "1. NaNO2/HCl (0-5°C), 2. Cu2Cl2/HCl",
+      "expectedProduct": "Chlorobenzene",
+      "equation": "PhNH2 ──▶ PhN2⁺Cl⁻ ──(Cu2Cl2/HCl)──▶ PhCl + N2↑",
+      "stepByStepSolution": [
+        "Diazotisation + Sandmeyer."
+      ],
+      "explanation": "NCERT Unit 10.",
+      "relevantConcept": "Aniline to PhCl",
+      "commonMistake": "Using direct Cl2/FeCl3 on aniline.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sandmeyer-cux-ex-3",
+      "title": "Radical Intermediate",
+      "question": "What is the carbon intermediate in Sandmeyer reaction?",
+      "reactant": "ArN2⁺ + Cu(I)",
+      "reagent": "Cu2X2 / HX (Sandmeyer)",
+      "conditions": "HX",
+      "expectedProduct": "Aryl radical (Ar•)",
+      "equation": "ArN2⁺ + Cu⁺ ──▶ Ar• + N2 + Cu²⁺",
+      "stepByStepSolution": [
+        "SET from Cu(I)."
+      ],
+      "explanation": "SET mechanism.",
+      "relevantConcept": "Sandmeyer mechanism",
+      "commonMistake": "Writing aryl carbanion.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "sandmeyer-reaction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Units 10 & 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 11,
+  "examTier": "NCERT_CORE"
+}

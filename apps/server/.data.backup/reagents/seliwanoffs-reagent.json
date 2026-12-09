@@ -1,0 +1,127 @@
+{
+  "reagentId": "seliwanoffs-reagent",
+  "name": "Seliwanoff's Reagent",
+  "formula": "Resorcinol + Conc. HCl",
+  "abbreviation": "Seliwanoff's Reagent",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Ketose vs Aldose Identification Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ketose (e.g., Fructose, Sucrose)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketose (D-fructose)",
+      "startingExample": "Ketose (D-fructose)",
+      "product": "Deep cherry-red color within 2 min",
+      "productExample": "Deep cherry-red color within 2 min",
+      "conditions": "Seliwanoff's reagent, boil"
+    },
+    {
+      "startingGroup": "Aldose (D-glucose)",
+      "startingExample": "Aldose (D-glucose)",
+      "product": "No rapid color (faint pink only on prolonged boiling)",
+      "productExample": "No rapid color (faint pink only on prolonged boiling)",
+      "conditions": "Seliwanoff's reagent, boil"
+    }
+  ],
+  "reactionConditions": [
+    "Resorcinol in 3–6 M HCl",
+    "Boiling water bath (1–2 min)"
+  ],
+  "mechanismSummary": "Ketoses dehydrate much faster than aldoses in hot HCl to form 5-hydroxymethylfurfural (5-HMF), which condenses with resorcinol to give a deep cherry-red color.",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes ketoses (fructose) from aldoses (glucose); sucrose also tests positive because HCl hydrolyzes it to fructose + glucose!",
+    "regioselectivity": "Dehydration to 5-HMF.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Sucrose gives a positive Seliwanoff’s test because acid rapidly releases D-fructose."
+  ],
+  "commonExamTraps": [
+    "Thinking sucrose fails Seliwanoff’s test—HCl hydrolyzes sucrose to fructose, giving cherry-red color!"
+  ],
+  "examples": [
+    {
+      "exampleId": "seliwanoffs-reagent-ex-1",
+      "title": "Fructose vs Glucose",
+      "question": "Predict the outcome when D-Fructose vs D-Glucose is treated with Seliwanoff's Reagent.",
+      "reactant": "D-Fructose vs D-Glucose",
+      "reagent": "Seliwanoff's Reagent",
+      "conditions": "Seliwanoff's Reagent",
+      "expectedProduct": "Fructose gives cherry-red color rapidly; Glucose does not",
+      "equation": "D-Fructose vs D-Glucose --(Seliwanoff's Reagent)--> Fructose gives cherry-red color rapidly; Glucose does not",
+      "stepByStepSolution": [
+        "Treat D-Fructose vs D-Glucose with Seliwanoff's Reagent.",
+        "Observe Fructose gives cherry-red color rapidly; Glucose does not."
+      ],
+      "explanation": "Ketoses dehydrate faster to 5-HMF.",
+      "relevantConcept": "Fructose vs Glucose",
+      "commonMistake": "Misidentifying product or test observation for Seliwanoff's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "seliwanoffs-reagent-ex-2",
+      "title": "Sucrose Positive Test",
+      "question": "Predict the outcome when Sucrose is treated with Seliwanoff's Reagent.",
+      "reactant": "Sucrose",
+      "reagent": "Seliwanoff's Reagent",
+      "conditions": "Seliwanoff's Reagent",
+      "expectedProduct": "Cherry-red color",
+      "equation": "Sucrose --(Seliwanoff's Reagent)--> Cherry-red color",
+      "stepByStepSolution": [
+        "Treat Sucrose with Seliwanoff's Reagent.",
+        "Observe Cherry-red color."
+      ],
+      "explanation": "Acid hydrolysis liberates D-fructose.",
+      "relevantConcept": "Sucrose Positive Test",
+      "commonMistake": "Misidentifying product or test observation for Seliwanoff's Reagent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "seliwanoffs-reagent-ex-3",
+      "title": "Pentose Interference",
+      "question": "Predict the outcome when D-Ribose is treated with Seliwanoff's Reagent.",
+      "reactant": "D-Ribose",
+      "reagent": "Seliwanoff's Reagent",
+      "conditions": "Seliwanoff's Reagent",
+      "expectedProduct": "Blue/greenish on prolonged heating",
+      "equation": "D-Ribose --(Seliwanoff's Reagent)--> Blue/greenish on prolonged heating",
+      "stepByStepSolution": [
+        "Treat D-Ribose with Seliwanoff's Reagent.",
+        "Observe Blue/greenish on prolonged heating."
+      ],
+      "explanation": "Forms furfural rather than 5-HMF.",
+      "relevantConcept": "Pentose Interference",
+      "commonMistake": "Misidentifying product or test observation for Seliwanoff's Reagent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Biochemistry / Qualitative Organic Analysis"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 110,
+  "examTier": "NCERT_CORE"
+}

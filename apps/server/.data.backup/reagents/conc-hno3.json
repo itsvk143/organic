@@ -1,0 +1,125 @@
+{
+  "reagentId": "conc-hno3",
+  "name": "Concentrated Nitric Acid (Oxidation)",
+  "formula": "conc. HNO3",
+  "abbreviation": "conc. HNO3, Δ",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Strong Aldaric Acid Oxidation",
+    "Ring Cleavage"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldose / Aldonic Acid",
+    "Cyclic Alcohol / Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "D-Glucose",
+      "startingExample": "D-Glucose",
+      "product": "D-Glucaric (Saccharic) Acid",
+      "productExample": "HOOC(CHOH)4COOH",
+      "conditions": "conc. HNO3, Δ"
+    },
+    {
+      "startingGroup": "Cyclohexanol / Cyclohexanone",
+      "startingExample": "C6H11OH",
+      "product": "Adipic Acid",
+      "productExample": "HOOC(CH2)4COOH",
+      "conditions": "conc. HNO3, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Concentrated HNO3, warming"
+  ],
+  "mechanismSummary": "Strong oxidant converts both –CHO and terminal 1° –CH2OH of aldoses into –COOH (aldaric acids) while leaving 2° –OH intact.",
+  "selectivity": {
+    "chemoselectivity": "Oxidises 1° –OH and –CHO to –COOH in sugars.",
+    "regioselectivity": "Terminal C-1 and C-6 of hexoses.",
+    "stereoselectivity": "Preserves C-2..C-5 configurations."
+  },
+  "exceptions": [
+    "With conc. H2SO4 on arenes, HNO3 performs nitration instead."
+  ],
+  "commonExamTraps": [
+    "Confusing Br2/H2O (gluconic acid, mono-acid) with conc. HNO3 (glucaric acid, di-acid)."
+  ],
+  "examples": [
+    {
+      "exampleId": "conc-hno3-ex-1",
+      "title": "Glucose to Saccharic Acid",
+      "question": "Predict the product: D-Glucose + conc. HNO3.",
+      "reactant": "D-Glucose",
+      "reagent": "conc. HNO3, Δ",
+      "conditions": "Warm",
+      "expectedProduct": "Saccharic acid (D-Glucaric acid)",
+      "equation": "D-Glucose ──(conc. HNO3)──▶ D-Glucaric acid",
+      "stepByStepSolution": [
+        "Both C-1 (–CHO) and C-6 (–CH2OH) oxidise to –COOH."
+      ],
+      "explanation": "NCERT Unit 14 proof of 1° –OH in glucose.",
+      "relevantConcept": "Aldaric acid synthesis",
+      "commonMistake": "Writing gluconic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "conc-hno3-ex-2",
+      "title": "Gluconic Acid to Saccharic Acid",
+      "question": "What happens when D-gluconic acid is treated with conc. HNO3?",
+      "reactant": "D-Gluconic acid",
+      "reagent": "conc. HNO3, Δ",
+      "conditions": "Warm",
+      "expectedProduct": "D-Saccharic acid",
+      "equation": "D-Gluconic acid ──(conc. HNO3)──▶ D-Glucaric acid",
+      "stepByStepSolution": [
+        "Terminal –CH2OH oxidises to –COOH."
+      ],
+      "explanation": "NCERT Unit 14.",
+      "relevantConcept": "1° alcohol oxidation in sugars",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "conc-hno3-ex-3",
+      "title": "Cyclohexanol to Adipic Acid",
+      "question": "Predict the product: Cyclohexanol + hot conc. HNO3.",
+      "reactant": "Cyclohexanol",
+      "reagent": "conc. HNO3, Δ",
+      "conditions": "Heat",
+      "expectedProduct": "Hexane-1,6-dioic acid (Adipic acid)",
+      "equation": "C6H11OH ──(HNO3, Δ)──▶ HOOC(CH2)4COOH",
+      "stepByStepSolution": [
+        "Ring oxidises via cyclohexanone and cleaves to 6-C diacid."
+      ],
+      "explanation": "Nylon-6,6 monomer synthesis.",
+      "relevantConcept": "Oxidative ring cleavage",
+      "commonMistake": "Stopping at cyclohexanone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 14"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 36,
+  "examTier": "NCERT_CORE"
+}

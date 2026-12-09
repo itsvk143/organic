@@ -1,0 +1,129 @@
+{
+  "reagentId": "br2-h2o-phenol",
+  "name": "Bromine Water (Aromatic Tribromination)",
+  "formula": "Br2 / H2O",
+  "abbreviation": "Br2 / H2O (Phenol/Aniline)",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Electrophilic Aromatic Substitution",
+    "Identification Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenol",
+    "Aniline"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenol",
+      "startingExample": "Phenol",
+      "product": "2,4,6-Tribromophenol (white ppt)",
+      "productExample": "2,4,6-Tribromophenol (white ppt)",
+      "conditions": "Br2 / H2O, RT"
+    },
+    {
+      "startingGroup": "Aniline",
+      "startingExample": "Aniline",
+      "product": "2,4,6-Tribromoaniline (white ppt)",
+      "productExample": "2,4,6-Tribromoaniline (white ppt)",
+      "conditions": "Br2 / H2O, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous bromine water",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Polar water ionizes phenol to phenoxide and stabilizes Br+ / polarized Br2, driving rapid trisubstitution at all open ortho and para positions.",
+  "selectivity": {
+    "chemoselectivity": "Diagnostic white precipitate test for phenols and anilines; salicylic acid also decarboxylates to 2,4,6-tribromophenol.",
+    "regioselectivity": "Substitutes all 2, 4, and 6 positions simultaneously.",
+    "stereoselectivity": "Planar aromatic substitution."
+  },
+  "exceptions": [
+    "In non-polar CS2 at 273 K, phenol gives monobromination (p-bromophenol major)."
+  ],
+  "commonExamTraps": [
+    "Forgetting that salicylic acid and sulfanilic acid also give 2,4,6-tribromophenol/aniline via ipso-substitution of -COOH/-SO3H."
+  ],
+  "examples": [
+    {
+      "exampleId": "br2-h2o-phenol-ex-1",
+      "title": "Phenol Tribromination",
+      "question": "Predict the major product when Phenol is treated with Br2 / H2O.",
+      "reactant": "Phenol",
+      "reagent": "Br2 / H2O (Phenol/Aniline)",
+      "conditions": "Br2 / H2O",
+      "expectedProduct": "2,4,6-Tribromophenol (white ppt)",
+      "equation": "Phenol --(Br2 / H2O)--> 2,4,6-Tribromophenol (white ppt)",
+      "stepByStepSolution": [
+        "Apply Br2 / H2O under standard conditions to Phenol.",
+        "Obtain 2,4,6-Tribromophenol (white ppt)."
+      ],
+      "explanation": "Polar aqueous medium activates phenoxide for trisubstitution.",
+      "relevantConcept": "Phenol Tribromination",
+      "commonMistake": "Confusing selectivity or stoichiometry of Br2 / H2O.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-h2o-phenol-ex-2",
+      "title": "Aniline Tribromination",
+      "question": "Predict the major product when Aniline is treated with Br2 / H2O.",
+      "reactant": "Aniline",
+      "reagent": "Br2 / H2O (Phenol/Aniline)",
+      "conditions": "Br2 / H2O",
+      "expectedProduct": "2,4,6-Tribromoaniline (white ppt)",
+      "equation": "Aniline --(Br2 / H2O)--> 2,4,6-Tribromoaniline (white ppt)",
+      "stepByStepSolution": [
+        "Apply Br2 / H2O under standard conditions to Aniline.",
+        "Obtain 2,4,6-Tribromoaniline (white ppt)."
+      ],
+      "explanation": "Strongly activating -NH2 directs rapid 2,4,6-bromination.",
+      "relevantConcept": "Aniline Tribromination",
+      "commonMistake": "Confusing selectivity or stoichiometry of Br2 / H2O.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-h2o-phenol-ex-3",
+      "title": "Salicylic Acid Ipso-Bromination",
+      "question": "Predict the major product when Salicylic acid is treated with Br2 / H2O.",
+      "reactant": "Salicylic acid",
+      "reagent": "Br2 / H2O (Phenol/Aniline)",
+      "conditions": "Br2 / H2O",
+      "expectedProduct": "2,4,6-Tribromophenol + CO2",
+      "equation": "Salicylic acid --(Br2 / H2O)--> 2,4,6-Tribromophenol + CO2",
+      "stepByStepSolution": [
+        "Apply Br2 / H2O under standard conditions to Salicylic acid.",
+        "Obtain 2,4,6-Tribromophenol + CO2."
+      ],
+      "explanation": "-COOH is displaced as CO2 by Br+ in aqueous medium.",
+      "relevantConcept": "Salicylic Acid Ipso-Bromination",
+      "commonMistake": "Confusing selectivity or stoichiometry of Br2 / H2O.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 6,
+  "examTier": "NCERT_CORE"
+}

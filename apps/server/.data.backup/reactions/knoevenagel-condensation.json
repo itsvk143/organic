@@ -1,0 +1,167 @@
+{
+  "reactionId": "knoevenagel-condensation",
+  "name": "Knoevenagel Condensation",
+  "aliases": [
+    "Doebner Modification"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Aldehyde or Ketone",
+    "Active methylene compound (Z-CH2-Z')"
+  ],
+  "reagents": [
+    "Weak amine base (Piperidine or Pyridine)"
+  ],
+  "catalysts": [
+    "Piperidine / Pyridine"
+  ],
+  "conditions": [
+    "EtOH or pyridine, Δ"
+  ],
+  "products": [
+    "α,β-Unsaturated dicarbonyl or α,β-unsaturated acid (Doebner)"
+  ],
+  "equation": "C6H5CHO + CH2(COOH)2 ──(Pyridine, Δ)──▶ C6H5CH=CHCOOH + CO2 + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aldehyde or Ketone",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Aldehyde or Ketone",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "α,β-Unsaturated dicarbonyl or α,β-unsaturated acid (Doebner)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "α,β-Unsaturated dicarbonyl o",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Weak amine base forms an iminium ion or deprotonates the active methylene (pKa 9–13); addition and dehydration yield α,β-unsaturated products (with CO2 loss if malonic acid is used).",
+    "electronMovement": "Amine deprotonates Z–CH2–Z' → attacks C=O → E1cb dehydration.",
+    "intermediates": [
+      "Active methylene carbanion / Iminium ion"
+    ],
+    "stereochemistry": "Predominantly (E)-isomer in Doebner modification.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Nucleophilic Addition",
+        "description": "Active methylene adds to aldehyde/iminium.",
+        "electronMovement": "Amine deprotonates Z–CH2–Z' → attacks C=O → E1cb dehydration."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Dehydration (& Decarboxylation)",
+        "description": "Eliminates H2O (and CO2 for malonic acid).",
+        "electronMovement": "Amine deprotonates Z–CH2–Z' → attacks C=O → E1cb dehydration."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "knoevenagel-condensation-ex-1",
+      "title": "Doebner Synthesis of Cinnamic Acid",
+      "question": "Predict the major product when PhCHO + CH2(COOH)2 undergoes Knoevenagel Condensation with Weak amine base (Piperidine or Pyridine).",
+      "reactant": "PhCHO + CH2(COOH)2",
+      "reagent": "Weak amine base (Piperidine or Pyridine)",
+      "conditions": "EtOH or pyridine, Δ",
+      "expectedProduct": "(E)-PhCH=CHCOOH + CO2",
+      "equation": "PhCHO + CH2(COOH)2 --(Weak amine base (Piperidine or Pyridine))--> (E)-PhCH=CHCOOH + CO2",
+      "stepByStepSolution": [
+        "Treat PhCHO + CH2(COOH)2 with Weak amine base (Piperidine or Pyridine).",
+        "Major product: (E)-PhCH=CHCOOH + CO2."
+      ],
+      "explanation": "Malonic acid decarboxylates to cinnamic acid.",
+      "relevantConcept": "Doebner Synthesis of Cinnamic Acid",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Knoevenagel Condensation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "knoevenagel-condensation-ex-2",
+      "title": "Diethyl Malonate Condensation",
+      "question": "Predict the major product when PhCHO + CH2(COOEt)2 undergoes Knoevenagel Condensation with Weak amine base (Piperidine or Pyridine).",
+      "reactant": "PhCHO + CH2(COOEt)2",
+      "reagent": "Weak amine base (Piperidine or Pyridine)",
+      "conditions": "EtOH or pyridine, Δ",
+      "expectedProduct": "PhCH=C(COOEt)2",
+      "equation": "PhCHO + CH2(COOEt)2 --(Weak amine base (Piperidine or Pyridine))--> PhCH=C(COOEt)2",
+      "stepByStepSolution": [
+        "Treat PhCHO + CH2(COOEt)2 with Weak amine base (Piperidine or Pyridine).",
+        "Major product: PhCH=C(COOEt)2."
+      ],
+      "explanation": "Esters do not decarboxylate under Knoevenagel conditions.",
+      "relevantConcept": "Diethyl Malonate Condensation",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Knoevenagel Condensation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "knoevenagel-condensation-ex-3",
+      "title": "Malononitrile with Acetone",
+      "question": "Predict the major product when (CH3)2CO + CH2(CN)2 undergoes Knoevenagel Condensation with Weak amine base (Piperidine or Pyridine).",
+      "reactant": "(CH3)2CO + CH2(CN)2",
+      "reagent": "Weak amine base (Piperidine or Pyridine)",
+      "conditions": "EtOH or pyridine, Δ",
+      "expectedProduct": "(CH3)2C=C(CN)2",
+      "equation": "(CH3)2CO + CH2(CN)2 --(Weak amine base (Piperidine or Pyridine))--> (CH3)2C=C(CN)2",
+      "stepByStepSolution": [
+        "Treat (CH3)2CO + CH2(CN)2 with Weak amine base (Piperidine or Pyridine).",
+        "Major product: (CH3)2C=C(CN)2."
+      ],
+      "explanation": "Strongly acidic malononitrile condenses with ketones.",
+      "relevantConcept": "Malononitrile with Acetone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Knoevenagel Condensation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Unactivated ketones react slowly with weak active methylenes."
+  ],
+  "exceptions": [
+    "Malonic acid + pyridine/piperidine gives mono-acid; diethyl malonate keeps both esters."
+  ],
+  "importantObservations": [
+    "Milder alternative to Perkin condensation."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,129 @@
+{
+  "reagentId": "brady-2-4-dnp",
+  "name": "2,4-Dinitrophenylhydrazine (Brady's Reagent)",
+  "formula": "2,4-(NO2)2C6H3NHNH2",
+  "abbreviation": "2,4-DNP",
+  "category": "Special Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Carbonyl Identification Test",
+    "Hydrazone Formation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "Aldehyde / Ketone",
+      "product": "2,4-Dinitrophenylhydrazone (yellow/orange/red ppt)",
+      "productExample": "2,4-Dinitrophenylhydrazone (yellow/orange/red ppt)",
+      "conditions": "2,4-DNP, MeOH / trace H2SO4"
+    },
+    {
+      "startingGroup": "Ester / Carboxylic acid / Glucose",
+      "startingExample": "Ester / Carboxylic acid / Glucose",
+      "product": "No immediate 2,4-DNP precipitate",
+      "productExample": "No immediate 2,4-DNP precipitate",
+      "conditions": "2,4-DNP, RT"
+    }
+  ],
+  "reactionConditions": [
+    "2,4-DNP in MeOH/H2SO4",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Weakly acidic nucleophilic addition-elimination at C=O forms a brightly colored crystalline 2,4-dinitrophenylhydrazone precipitate (yellow for unconjugated, orange/red for conjugated carbonyls).",
+  "selectivity": {
+    "chemoselectivity": "Positive for aldehydes and ketones; NEGATIVE for carboxylic acids, esters, amides, and alcohols.",
+    "regioselectivity": "Condenses at C=O.",
+    "stereoselectivity": "Forms E/Z hydrazones."
+  },
+  "exceptions": [
+    "Glucose (cyclic hemiacetal, very low free -CHO) fails or reacts very slowly with 2,4-DNP!"
+  ],
+  "commonExamTraps": [
+    "Thinking glucose gives a positive 2,4-DNP test—glucose does NOT give 2,4-DNP or Schiff’s test due to its cyclic hemiacetal structure!"
+  ],
+  "examples": [
+    {
+      "exampleId": "brady-2-4-dnp-ex-1",
+      "title": "Aldehyde/Ketone Identification",
+      "question": "Predict the outcome when Acetone is treated with 2,4-DNP.",
+      "reactant": "Acetone",
+      "reagent": "2,4-DNP",
+      "conditions": "2,4-DNP",
+      "expectedProduct": "Orange-yellow 2,4-DNP hydrazone ppt",
+      "equation": "Acetone --(2,4-DNP)--> Orange-yellow 2,4-DNP hydrazone ppt",
+      "stepByStepSolution": [
+        "Treat Acetone with 2,4-DNP.",
+        "Observe Orange-yellow 2,4-DNP hydrazone ppt."
+      ],
+      "explanation": "Confirms presence of C=O (aldehyde or ketone).",
+      "relevantConcept": "Aldehyde/Ketone Identification",
+      "commonMistake": "Misidentifying product or test observation for 2,4-DNP.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "brady-2-4-dnp-ex-2",
+      "title": "Ester Differentiation",
+      "question": "Predict the outcome when Ethyl acetate is treated with 2,4-DNP.",
+      "reactant": "Ethyl acetate",
+      "reagent": "2,4-DNP",
+      "conditions": "2,4-DNP",
+      "expectedProduct": "No precipitate",
+      "equation": "Ethyl acetate --(2,4-DNP)--> No precipitate",
+      "stepByStepSolution": [
+        "Treat Ethyl acetate with 2,4-DNP.",
+        "Observe No precipitate."
+      ],
+      "explanation": "Esters do not form 2,4-DNP hydrazones.",
+      "relevantConcept": "Ester Differentiation",
+      "commonMistake": "Misidentifying product or test observation for 2,4-DNP.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "brady-2-4-dnp-ex-3",
+      "title": "Glucose Negative Test",
+      "question": "Predict the outcome when D-Glucose is treated with 2,4-DNP.",
+      "reactant": "D-Glucose",
+      "reagent": "2,4-DNP",
+      "conditions": "2,4-DNP",
+      "expectedProduct": "No immediate 2,4-DNP ppt",
+      "equation": "D-Glucose --(2,4-DNP)--> No immediate 2,4-DNP ppt",
+      "stepByStepSolution": [
+        "Treat D-Glucose with 2,4-DNP.",
+        "Observe No immediate 2,4-DNP ppt."
+      ],
+      "explanation": "Cyclic hemiacetal masks the aldehyde group.",
+      "relevantConcept": "Glucose Negative Test",
+      "commonMistake": "Misidentifying product or test observation for 2,4-DNP.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 98,
+  "examTier": "NCERT_CORE"
+}

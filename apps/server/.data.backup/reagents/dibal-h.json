@@ -1,0 +1,129 @@
+{
+  "reagentId": "dibal-h",
+  "name": "Diisobutylaluminium Hydride",
+  "formula": "((CH3)2CHCH2)2AlH",
+  "abbreviation": "DIBAL-H",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Partial Hydride Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Nitrile",
+    "Ester",
+    "Lactone",
+    "Acid Chloride"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Nitrile",
+      "startingExample": "R–CN",
+      "product": "Aldehyde",
+      "productExample": "R–CHO",
+      "conditions": "1. DIBAL-H (1 eq), -78 °C  2. H2O"
+    },
+    {
+      "startingGroup": "Ester",
+      "startingExample": "R–COOR′",
+      "product": "Aldehyde",
+      "productExample": "R–CHO + R′OH",
+      "conditions": "1. DIBAL-H (1 eq), -78 °C  2. H2O"
+    }
+  ],
+  "reactionConditions": [
+    "195 K (-78 °C) in toluene/hexane",
+    "Followed by H2O hydrolysis"
+  ],
+  "mechanismSummary": "At -78 °C, DIBAL-H adds one hydride to nitrile or ester to form a stable tetrahedral Al-chelated intermediate that does not collapse until aqueous workup, preventing over-reduction to alcohol.",
+  "selectivity": {
+    "chemoselectivity": "Stops cleanly at the aldehyde stage at -78 °C.",
+    "regioselectivity": "1,2-reduction of α,β-unsaturated esters to allylic alcohols at higher temp.",
+    "stereoselectivity": "Preserves double bond geometry."
+  },
+  "exceptions": [
+    "At room temperature or with excess DIBAL-H, esters reduce all the way to 1° alcohols."
+  ],
+  "commonExamTraps": [
+    "Forgetting that low temperature (-78 °C) is essential to stop at aldehyde."
+  ],
+  "examples": [
+    {
+      "exampleId": "dib-ex-1",
+      "title": "Nitrile to Aldehyde",
+      "question": "Convert CH3(CH2)3CN to pentanal using a single reagent sequence.",
+      "reactant": "Pentanenitrile",
+      "reagent": "1. DIBAL-H (-78 °C)  2. H2O",
+      "conditions": "-78 °C",
+      "expectedProduct": "Pentanal (CH3(CH2)3CHO)",
+      "equation": "CH3(CH2)3CN ──(1. DIBAL-H, 2. H2O)──▶ CH3(CH2)3CHO",
+      "stepByStepSolution": [
+        "DIBAL-H reduces C≡N to aldimine-Al complex, which hydrolyses to aldehyde."
+      ],
+      "explanation": "NCERT Unit 12 featured reagent.",
+      "relevantConcept": "Nitrile to aldehyde",
+      "commonMistake": "Writing pentan-1-amine (that is LiAlH4).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "dib-ex-2",
+      "title": "Ester to Aldehyde",
+      "question": "Predict the product: CH3–CH=CH–COOC2H5 + 1. DIBAL-H (-78 °C), 2. H2O.",
+      "reactant": "Ethyl but-2-enoate",
+      "reagent": "DIBAL-H, then H2O",
+      "conditions": "-78 °C",
+      "expectedProduct": "But-2-enal (CH3–CH=CH–CHO)",
+      "equation": "CH3CH=CHCOOEt ──(1. DIBAL-H/-78°C, 2. H2O)──▶ CH3CH=CHCHO",
+      "stepByStepSolution": [
+        "Ester reduces selectively to aldehyde; C=C is untouched."
+      ],
+      "explanation": "Direct NCERT example!",
+      "relevantConcept": "Ester to aldehyde without C=C reduction",
+      "commonMistake": "Writing but-2-en-1-ol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "dib-ex-3",
+      "title": "Temperature Dependence",
+      "question": "What happens if ethyl benzoate is treated with 2.5 eq DIBAL-H at 25 °C?",
+      "reactant": "C6H5COOC2H5",
+      "reagent": "Excess DIBAL-H (25 °C)",
+      "conditions": "Room temperature",
+      "expectedProduct": "Benzyl alcohol (C6H5CH2OH)",
+      "equation": "PhCOOEt ──(excess DIBAL-H, 25°C)──▶ PhCH2OH",
+      "stepByStepSolution": [
+        "At 25 °C the tetrahedral intermediate breaks down to benzaldehyde, which is immediately reduced further to benzyl alcohol."
+      ],
+      "explanation": "Low temperature (-78 °C) is critical for aldehyde synthesis.",
+      "relevantConcept": "Temperature control in DIBAL-H",
+      "commonMistake": "Assuming DIBAL-H always stops at aldehyde regardless of temperature/equivalents.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "rosenmund-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z",
+  "examSequence": 159,
+  "examTier": "JEE_MAIN_ADV"
+}

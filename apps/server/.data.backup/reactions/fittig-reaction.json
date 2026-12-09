@@ -1,0 +1,164 @@
+{
+  "reactionId": "fittig-reaction",
+  "name": "Fittig Reaction",
+  "aliases": [
+    "Aryl-Aryl Coupling"
+  ],
+  "chapter": "Organic Compounds Containing Halogens",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "2 equivalents Aryl halide (Ar-X)"
+  ],
+  "reagents": [
+    "Na metal in dry ether"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Strictly anhydrous diethyl ether"
+  ],
+  "products": [
+    "Biaryl (Ar-Ar, e.g. Biphenyl) + 2 NaX"
+  ],
+  "equation": "2 C6H5Cl + 2 Na ──(dry ether)──▶ C6H5-C6H5 + 2 NaCl",
+  "structures": {
+    "reactantDiagram": {
+      "title": "2 equivalents Aryl halide (Ar-X)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "2 equivalents Aryl halide (A",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Biaryl (Ar-Ar, e.g. Biphenyl) + 2 NaX",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Biaryl (Ar-Ar, e.g. Biphenyl",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Sodium metal couples two aryl halides via arylsodium/radical intermediates in dry ether to form symmetrical biaryls.",
+    "electronMovement": "2 Ar–X + 2 Na → Ar–Ar + 2 NaX.",
+    "intermediates": [
+      "Aryl radical (Ar•)",
+      "Arylsodium (ArNa)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Metalation",
+        "description": "Na transfers electrons to Ar–X.",
+        "electronMovement": "2 Ar–X + 2 Na → Ar–Ar + 2 NaX."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Biaryl Coupling",
+        "description": "Two aryl units join at ipso carbons to form Ar–Ar.",
+        "electronMovement": "2 Ar–X + 2 Na → Ar–Ar + 2 NaX."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "fittig-reaction-ex-1",
+      "title": "Biphenyl from Chlorobenzene",
+      "question": "Predict the major product when 2 C6H5Cl undergoes this reaction with Na / dry ether.",
+      "reactant": "2 C6H5Cl",
+      "reagent": "Na / dry ether",
+      "conditions": "Na / dry ether",
+      "expectedProduct": "Biphenyl + 2 NaCl",
+      "equation": "2 C6H5Cl --(Na / dry ether)--> Biphenyl + 2 NaCl",
+      "stepByStepSolution": [
+        "Treat 2 C6H5Cl with Na / dry ether.",
+        "Major product formed: Biphenyl + 2 NaCl."
+      ],
+      "explanation": "Standard NCERT Fittig reaction.",
+      "relevantConcept": "Biphenyl from Chlorobenzene",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / dry ether.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "fittig-reaction-ex-2",
+      "title": "4,4'-Dimethylbiphenyl",
+      "question": "Predict the major product when 2 p-Bromotoluene undergoes this reaction with Na / dry ether.",
+      "reactant": "2 p-Bromotoluene",
+      "reagent": "Na / dry ether",
+      "conditions": "Na / dry ether",
+      "expectedProduct": "4,4'-Dimethylbiphenyl",
+      "equation": "2 p-Bromotoluene --(Na / dry ether)--> 4,4'-Dimethylbiphenyl",
+      "stepByStepSolution": [
+        "Treat 2 p-Bromotoluene with Na / dry ether.",
+        "Major product formed: 4,4'-Dimethylbiphenyl."
+      ],
+      "explanation": "Symmetrical biaryl.",
+      "relevantConcept": "4,4'-Dimethylbiphenyl",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / dry ether.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "fittig-reaction-ex-3",
+      "title": "Contrast with Ullmann",
+      "question": "Predict the major product when 2 PhI + Cu / Δ vs 2 PhCl + Na / ether undergoes this reaction with Na / dry ether.",
+      "reactant": "2 PhI + Cu / Δ vs 2 PhCl + Na / ether",
+      "reagent": "Na / dry ether",
+      "conditions": "Na / dry ether",
+      "expectedProduct": "Both give Biphenyl",
+      "equation": "2 PhI + Cu / Δ vs 2 PhCl + Na / ether --(Na / dry ether)--> Both give Biphenyl",
+      "stepByStepSolution": [
+        "Treat 2 PhI + Cu / Δ vs 2 PhCl + Na / ether with Na / dry ether.",
+        "Major product formed: Both give Biphenyl."
+      ],
+      "explanation": "Fittig uses Na/ether; Ullmann uses Cu/heat.",
+      "relevantConcept": "Contrast with Ullmann",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / dry ether.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Only practical for symmetrical biaryls."
+  ],
+  "exceptions": [
+    "Protic impurities quench ArNa to ArH."
+  ],
+  "importantObservations": [
+    "Classic method for biphenyl in NCERT."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,130 @@
+{
+  "reagentId": "benzyne-nanh2-nh3",
+  "name": "Sodamide in Liquid Ammonia (Benzyne)",
+  "formula": "NaNH2 / liq. NH3",
+  "abbreviation": "NaNH2 / liq. NH3",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Elimination-Addition (Benzyne)",
+    "Nucleophilic Aromatic Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Unactivated Aryl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Chlorobenzene (PhCl)",
+      "startingExample": "Chlorobenzene (PhCl)",
+      "product": "Aniline (PhNH2)",
+      "productExample": "Aniline (PhNH2)",
+      "conditions": "NaNH2 / liq. NH3, -33 °C"
+    },
+    {
+      "startingGroup": "p-Chlorotoluene",
+      "startingExample": "p-Chlorotoluene",
+      "product": "m-Toluidine + p-Toluidine (~1:1)",
+      "productExample": "m-Toluidine + p-Toluidine (~1:1)",
+      "conditions": "NaNH2 / liq. NH3 (cine-substitution)"
+    }
+  ],
+  "reactionConditions": [
+    "NaNH2 or KNH2",
+    "Liquid NH3 (-33 °C)"
+  ],
+  "mechanismSummary": "Strong amide base abstracts an ortho-proton from an unactivated aryl halide (ArX) to eliminate HX and form a strained benzyne intermediate, which undergoes rapid nucleophilic addition of NH2- at either triple-bond carbon (producing cine-substitution alongside ipso-substitution).",
+  "selectivity": {
+    "chemoselectivity": "Requires at least one ortho-hydrogen to the leaving group; if both ortho positions are blocked (e.g., 2-bromo-1,3-dimethylbenzene), NO reaction occurs!",
+    "regioselectivity": "Unsymmetrical substituted benzynes (e.g., from o-chloroanisole) add NH2- to place the negative charge closer to the inductive electron-withdrawing -OCH3 group (giving m-anisidine exclusively!).",
+    "stereoselectivity": "Planar sp2 aryl amine formed."
+  },
+  "exceptions": [
+    "2,6-Dimethylchlorobenzene fails completely because it lacks an ortho-H.",
+    "o-Chloroanisole gives almost exclusively m-anisidine (100% cine-substitution)."
+  ],
+  "commonExamTraps": [
+    "Thinking p-chlorotoluene + NaNH2/NH3 gives ONLY p-toluidine—it gives a ~1:1 mixture of m-toluidine and p-toluidine via benzyne!",
+    "Assuming o-haloanisole gives o-anisidine—it gives m-anisidine exclusively by inductive carbanion stabilization."
+  ],
+  "examples": [
+    {
+      "exampleId": "benzyne-nanh2-nh3-ex-1",
+      "title": "Cine-Substitution of p-Chlorotoluene",
+      "question": "Predict the product(s) of p-chlorotoluene with NaNH2 in liquid NH3.",
+      "reactant": "p-CH3C6H4Cl",
+      "reagent": "NaNH2 / liq. NH3",
+      "conditions": "NaNH2 / liq. NH3, -33 °C",
+      "expectedProduct": "m-Toluidine + p-Toluidine (~1:1 mixture)",
+      "equation": "p-CH3C6H4Cl + NaNH2 -> m-CH3C6H4NH2 + p-CH3C6H4NH2",
+      "stepByStepSolution": [
+        "NH2- abstracts meta-H (ortho to Cl) to form 4-methylbenzyne.",
+        "NH2- attacks both C-3 and C-4 of the benzyne triple bond almost equally."
+      ],
+      "explanation": "Classic proof of the benzyne intermediate.",
+      "relevantConcept": "Benzyne cine-substitution.",
+      "commonMistake": "Predicting only p-toluidine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "benzyne-nanh2-nh3-ex-2",
+      "title": "o-Bromoanisole to m-Anisidine",
+      "question": "What is the single major product when o-bromoanisole reacts with NaNH2 in liquid NH3?",
+      "reactant": "o-CH3OC6H4Br",
+      "reagent": "NaNH2 / liq. NH3",
+      "conditions": "NaNH2 / liq. NH3",
+      "expectedProduct": "m-Anisidine (3-methoxyaniline)",
+      "equation": "o-CH3OC6H4Br + NaNH2 -> m-CH3OC6H4NH2",
+      "stepByStepSolution": [
+        "Forms 3-methoxybenzyne.",
+        "NH2- attacks meta to -OCH3 so the resulting carbanion sits ortho to the -I -OCH3 group."
+      ],
+      "explanation": "Inductive stabilization of the aryl carbanion controls regioselectivity.",
+      "relevantConcept": "Regioselectivity of substituted benzynes.",
+      "commonMistake": "Predicting a 1:1 mixture of ortho and meta.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "benzyne-nanh2-nh3-ex-3",
+      "title": "Blocked Ortho Positions (No Reaction)",
+      "question": "What happens when 2-chloro-1,3-dimethylbenzene is treated with NaNH2 in liquid NH3?",
+      "reactant": "2-Chloro-1,3-dimethylbenzene",
+      "reagent": "NaNH2 / liq. NH3",
+      "conditions": "NaNH2 / liq. NH3",
+      "expectedProduct": "No reaction",
+      "equation": "2-Cl-1,3-Me2C6H3 + NaNH2 -> No reaction",
+      "stepByStepSolution": [
+        "No ortho-hydrogen is available to eliminate HCl and form benzyne."
+      ],
+      "explanation": "Requirement of an ortho-H for benzyne formation.",
+      "relevantConcept": "Benzyne mechanistic requirement.",
+      "commonMistake": "Assuming direct SN2/SNAr occurs.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 190,
+  "examTier": "JEE_MAIN_ADV"
+}

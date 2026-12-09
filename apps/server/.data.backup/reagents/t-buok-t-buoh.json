@@ -1,0 +1,129 @@
+{
+  "reagentId": "t-buok-t-buoh",
+  "name": "Potassium tert-Butoxide",
+  "formula": "t-BuOK / t-BuOH",
+  "abbreviation": "t-BuOK",
+  "category": "Elimination Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Hofmann E2 Elimination",
+    "Sterically Hindered Base"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl Halide",
+    "Alkyl Tosylate"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2-Bromo-2-methylbutane",
+      "startingExample": "2-Bromo-2-methylbutane",
+      "product": "2-Methylbut-1-ene (Hofmann major)",
+      "productExample": "2-Methylbut-1-ene (Hofmann major)",
+      "conditions": "t-BuOK / t-BuOH, Δ"
+    },
+    {
+      "startingGroup": "1-Bromobutane",
+      "startingExample": "1-Bromobutane",
+      "product": "But-1-ene (clean E2 over SN2)",
+      "productExample": "But-1-ene (clean E2 over SN2)",
+      "conditions": "t-BuOK / DMSO"
+    }
+  ],
+  "reactionConditions": [
+    "t-BuOK in t-BuOH or DMSO",
+    "25–80 °C"
+  ],
+  "mechanismSummary": "Bulky tert-butoxide anion experiences severe steric hindrance approaching internal β-protons, selectively abstracting the less hindered terminal β-proton via E2 to yield the Hofmann (less substituted) alkene.",
+  "selectivity": {
+    "chemoselectivity": "Suppresses SN2 substitution even on 1° halides.",
+    "regioselectivity": "Favors the less substituted Hofmann alkene.",
+    "stereoselectivity": "Anti-periplanar E2."
+  },
+  "exceptions": [
+    "In polar aprotic DMSO, smaller effective solvation can slightly reduce Hofmann selectivity vs t-BuOH."
+  ],
+  "commonExamTraps": [
+    "Predicting Zaitsev alkene with t-BuOK—bulky base gives Hofmann product!"
+  ],
+  "examples": [
+    {
+      "exampleId": "t-buok-t-buoh-ex-1",
+      "title": "Hofmann Elimination of 3° Halide",
+      "question": "Predict the major product when 2-Bromo-2-methylbutane is treated with t-BuOK / t-BuOH.",
+      "reactant": "2-Bromo-2-methylbutane",
+      "reagent": "t-BuOK",
+      "conditions": "t-BuOK / t-BuOH",
+      "expectedProduct": "2-Methylbut-1-ene (major)",
+      "equation": "2-Bromo-2-methylbutane --(t-BuOK / t-BuOH)--> 2-Methylbut-1-ene (major)",
+      "stepByStepSolution": [
+        "Apply t-BuOK / t-BuOH under standard conditions to 2-Bromo-2-methylbutane.",
+        "Obtain 2-Methylbut-1-ene (major)."
+      ],
+      "explanation": "Sterically bulky base abstracts accessible 1° β-H.",
+      "relevantConcept": "Hofmann Elimination of 3° Halide",
+      "commonMistake": "Confusing selectivity or stoichiometry of t-BuOK / t-BuOH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "t-buok-t-buoh-ex-2",
+      "title": "1° Halide Elimination",
+      "question": "Predict the major product when 1-Bromooctane is treated with t-BuOK / t-BuOH.",
+      "reactant": "1-Bromooctane",
+      "reagent": "t-BuOK",
+      "conditions": "t-BuOK / t-BuOH",
+      "expectedProduct": "Oct-1-ene",
+      "equation": "1-Bromooctane --(t-BuOK / t-BuOH)--> Oct-1-ene",
+      "stepByStepSolution": [
+        "Apply t-BuOK / t-BuOH under standard conditions to 1-Bromooctane.",
+        "Obtain Oct-1-ene."
+      ],
+      "explanation": "Bulky base performs E2 instead of SN2.",
+      "relevantConcept": "1° Halide Elimination",
+      "commonMistake": "Confusing selectivity or stoichiometry of t-BuOK / t-BuOH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "t-buok-t-buoh-ex-3",
+      "title": "2-Bromobutane with t-BuOK",
+      "question": "Predict the major product when 2-Bromobutane is treated with t-BuOK / t-BuOH.",
+      "reactant": "2-Bromobutane",
+      "reagent": "t-BuOK",
+      "conditions": "t-BuOK / t-BuOH",
+      "expectedProduct": "But-1-ene (major)",
+      "equation": "2-Bromobutane --(t-BuOK / t-BuOH)--> But-1-ene (major)",
+      "stepByStepSolution": [
+        "Apply t-BuOK / t-BuOH under standard conditions to 2-Bromobutane.",
+        "Obtain But-1-ene (major)."
+      ],
+      "explanation": "Terminal methyl protons are more accessible.",
+      "relevantConcept": "2-Bromobutane with t-BuOK",
+      "commonMistake": "Confusing selectivity or stoichiometry of t-BuOK / t-BuOH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 197,
+  "examTier": "JEE_MAIN_ADV"
+}

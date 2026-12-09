@@ -1,0 +1,121 @@
+{
+  "reagentId": "staudinger-reagent",
+  "name": "Triphenylphosphine & Water (Staudinger)",
+  "formula": "PPh3 / H2O",
+  "abbreviation": "PPh3 / H2O",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Staudinger Azide Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Organic Azide (R–N3)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkyl / Aryl Azide",
+      "startingExample": "R–N3",
+      "product": "Primary Amine + N2 + Ph3P=O",
+      "productExample": "R–NH2",
+      "conditions": "1. PPh3 / THF, 2. H2O"
+    },
+    {
+      "startingGroup": "Azido-Ester / Azido-Ketone",
+      "startingExample": "N3–CH2COOR",
+      "product": "Amino-Ester (ester untouched)",
+      "productExample": "NH2–CH2COOR",
+      "conditions": "PPh3 / H2O, THF"
+    }
+  ],
+  "reactionConditions": [
+    "THF, 25 °C, followed by H2O"
+  ],
+  "mechanismSummary": "PPh3 attacks terminal N of R–N3, losing N2 to form an iminophosphorane (R–N=PPh3), which hydrolyses with H2O to R–NH2 and Ph3P=O.",
+  "selectivity": {
+    "chemoselectivity": "Ultra-mild; leaves esters, ketones, alkenes, and disulfide bonds untouched.",
+    "regioselectivity": "Azide group only.",
+    "stereoselectivity": "100% Retention of configuration at chiral C–N3."
+  },
+  "exceptions": [
+    "None for simple azides."
+  ],
+  "commonExamTraps": [
+    "Confusing Staudinger (R–N3 → R–NH2) with Wittig (Ph3P=CHR + R2C=O → alkene)."
+  ],
+  "examples": [
+    {
+      "exampleId": "staudinger-reagent-ex-1",
+      "title": "Azide to Primary Amine",
+      "question": "Predict the products: C6H5CH2N3 + 1. PPh3/THF, 2. H2O.",
+      "reactant": "Benzyl azide",
+      "reagent": "PPh3 / H2O",
+      "conditions": "THF, then H2O",
+      "expectedProduct": "Benzylamine + N2 + Ph3P=O",
+      "equation": "PhCH2N3 + PPh3 + H2O ──▶ PhCH2NH2 + N2↑ + Ph3P=O",
+      "stepByStepSolution": [
+        "Iminophosphorane PhCH2N=PPh3 hydrolyses cleanly."
+      ],
+      "explanation": "Neutral azide reduction.",
+      "relevantConcept": "Staudinger reduction",
+      "commonMistake": "Writing benzonitrile.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "staudinger-reagent-ex-2",
+      "title": "Chemoselective Azido-Ester",
+      "question": "How to reduce N3–CH2CH2COOCH3 to NH2–CH2CH2COOCH3 without touching the ester?",
+      "reactant": "Methyl 3-azidopropanoate",
+      "reagent": "PPh3 / H2O",
+      "conditions": "PPh3 / H2O, THF",
+      "expectedProduct": "Methyl 3-aminopropanoate",
+      "equation": "N3(CH2)2COOMe ──(PPh3/H2O)──▶ NH2(CH2)2COOMe",
+      "stepByStepSolution": [
+        "Avoids LiAlH4 which would also reduce the ester."
+      ],
+      "explanation": "Ideal for peptide/amino-acid synthesis.",
+      "relevantConcept": "Chemoselectivity",
+      "commonMistake": "Using LiAlH4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "staudinger-reagent-ex-3",
+      "title": "Chiral Azide Stereochemistry",
+      "question": "What is the configuration of the amine from (S)-2-azidobutane + PPh3/H2O?",
+      "reactant": "(S)-2-Azidobutane",
+      "reagent": "PPh3 / H2O",
+      "conditions": "THF/H2O",
+      "expectedProduct": "(S)-Butan-2-amine (Retention)",
+      "equation": "(S)-R–N3 ──(PPh3/H2O)──▶ (S)-R–NH2",
+      "stepByStepSolution": [
+        "C–N bond is never broken during Staudinger reduction."
+      ],
+      "explanation": "100% retention.",
+      "relevantConcept": "Stereochemical retention",
+      "commonMistake": "Predicting inversion.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 256,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

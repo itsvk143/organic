@@ -1,0 +1,172 @@
+{
+  "reagentId": "lialh4",
+  "name": "Lithium Aluminium Hydride",
+  "formula": "LiAlH4",
+  "abbreviation": "LAH / LiAlH4",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Hydride Reduction",
+    "Nucleophilic Addition/Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone",
+    "Carboxylic Acid",
+    "Ester",
+    "Acid Chloride",
+    "Amide",
+    "Nitrile",
+    "Epoxide",
+    "Alkyl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde",
+      "startingExample": "RCHO",
+      "product": "Primary alcohol",
+      "productExample": "RCH2OH",
+      "conditions": "1. Dry ether/THF, 2. H3O⁺"
+    },
+    {
+      "startingGroup": "Ketone",
+      "startingExample": "RCOR′",
+      "product": "Secondary alcohol",
+      "productExample": "RCH(OH)R′",
+      "conditions": "1. Dry ether/THF, 2. H3O⁺"
+    },
+    {
+      "startingGroup": "Carboxylic acid",
+      "startingExample": "RCOOH",
+      "product": "Primary alcohol",
+      "productExample": "RCH2OH",
+      "conditions": "1. Dry ether/THF, 2. H3O⁺"
+    },
+    {
+      "startingGroup": "Ester",
+      "startingExample": "RCOOR′",
+      "product": "Two alcohols (RCH2OH + R′OH)",
+      "productExample": "RCH2OH + R′OH",
+      "conditions": "1. Dry ether/THF, 2. H3O⁺"
+    },
+    {
+      "startingGroup": "Acid chloride",
+      "startingExample": "RCOCl",
+      "product": "Primary alcohol",
+      "productExample": "RCH2OH",
+      "conditions": "1. Dry ether/THF, 2. H3O⁺"
+    },
+    {
+      "startingGroup": "Amide",
+      "startingExample": "RCONH2",
+      "product": "Amine (C=O → CH2)",
+      "productExample": "RCH2NH2",
+      "conditions": "1. THF reflux, 2. H2O"
+    },
+    {
+      "startingGroup": "Nitrile",
+      "startingExample": "RCN",
+      "product": "Primary amine",
+      "productExample": "RCH2NH2",
+      "conditions": "1. Dry ether, 2. H2O"
+    }
+  ],
+  "reactionConditions": [
+    "Strictly anhydrous diethyl ether or THF",
+    "Followed by aqueous/acidic workup (H2O or H3O⁺)"
+  ],
+  "mechanismSummary": "AlH4⁻ acts as a powerful nucleophilic hydride (H⁻) donor, transferring hydride to polarised multiple bonds (C=O, C≡N) and displacing leaving groups.",
+  "selectivity": {
+    "chemoselectivity": "Reduces almost all polar carbonyls and nitriles; does NOT reduce isolated C=C or C≡C bonds.",
+    "regioselectivity": "Opens unsymmetrical epoxides at the LESS hindered carbon (SN2-like).",
+    "stereoselectivity": "Approaches unhindered face of cyclic ketones."
+  },
+  "exceptions": [
+    "Cinnamaldehyde (Ph–CH=CH–CHO) has its C=C bond ALSO reduced by excess LiAlH4 to Ph–CH2–CH2–CH2OH!"
+  ],
+  "commonExamTraps": [
+    "Forgetting that LiAlH4 reduces carboxylic acids and esters (unlike NaBH4).",
+    "Using protic solvents (H2O/EtOH) with LiAlH4 (causes violent H2 evolution)."
+  ],
+  "examples": [
+    {
+      "exampleId": "lah-ex-1",
+      "title": "Carboxylic Acid to Primary Alcohol",
+      "question": "Which reagent reduces ethanoic acid directly to ethanol?",
+      "reactant": "CH3COOH",
+      "reagent": "1. LiAlH4 / dry ether  2. H3O⁺",
+      "conditions": "Anhydrous, then workup",
+      "expectedProduct": "Ethanol (CH3CH2OH)",
+      "equation": "CH3COOH ──(1. LiAlH4/ether, 2. H3O⁺)──▶ CH3CH2OH",
+      "stepByStepSolution": [
+        "NaBH4 cannot reduce –COOH; LiAlH4 reduces –COOH cleanly to –CH2OH."
+      ],
+      "explanation": "NCERT standard method for RCOOH → RCH2OH.",
+      "relevantConcept": "Strength of LiAlH4 vs NaBH4",
+      "commonMistake": "Using NaBH4.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "lah-ex-2",
+      "title": "Amide Reduction (No C–N Cleavage)",
+      "question": "What is the product when N-methylacetamide (CH3CONHCH3) is reduced with LiAlH4?",
+      "reactant": "CH3CONHCH3",
+      "reagent": "1. LiAlH4 / THF  2. H2O",
+      "conditions": "Reflux",
+      "expectedProduct": "N-Methylethanamine (CH3CH2NHCH3)",
+      "equation": "CH3CONHCH3 ──(LiAlH4)──▶ CH3CH2NHCH3",
+      "stepByStepSolution": [
+        "C=O is reduced to CH2 while keeping the C–N bond intact."
+      ],
+      "explanation": "Unlike esters (which cleave C–O), amides retain their C–N bond.",
+      "relevantConcept": "Amide reduction to amines",
+      "commonMistake": "Cleaving the amide into ethanol + methylamine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "lah-ex-3",
+      "title": "Cinnamaldehyde Exception",
+      "question": "What is the product when Ph–CH=CH–CHO is treated with excess LiAlH4 in ether followed by H3O⁺?",
+      "reactant": "C6H5–CH=CH–CHO",
+      "reagent": "Excess LiAlH4 / ether, then H3O⁺",
+      "conditions": "Room temp",
+      "expectedProduct": "3-Phenylpropan-1-ol (Ph–CH2–CH2–CH2OH)",
+      "equation": "PhCH=CHCHO ──(LiAlH4, H3O⁺)──▶ PhCH2CH2CH2OH",
+      "stepByStepSolution": [
+        "Because C=C is conjugated to both phenyl and –CHO, LiAlH4 reduces BOTH C=C and –CHO.",
+        "To reduce only –CHO, use NaBH4."
+      ],
+      "explanation": "Famous JEE exception for α,β-unsaturated aryl aldehydes.",
+      "relevantConcept": "Conjugated C=C reduction by LiAlH4",
+      "commonMistake": "Leaving C=C unreduced with LiAlH4.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "clemmensen-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Units 11 & 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z",
+  "examSequence": 45,
+  "examTier": "NCERT_CORE"
+}

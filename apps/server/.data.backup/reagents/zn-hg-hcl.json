@@ -1,0 +1,126 @@
+{
+  "reagentId": "zn-hg-hcl",
+  "name": "Zinc Amalgam in Conc. HCl (Clemmensen)",
+  "formula": "Zn-Hg / conc. HCl",
+  "abbreviation": "Zn-Hg / HCl",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Clemmensen Deoxygenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone (especially Aryl-Alkyl Ketones)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aryl Ketone",
+      "startingExample": "PhCOCH2CH3",
+      "product": "Alkylbenzene",
+      "productExample": "PhCH2CH2CH3",
+      "conditions": "conc. HCl, reflux"
+    },
+    {
+      "startingGroup": "Aliphatic Ketone",
+      "startingExample": "R2C=O",
+      "product": "Alkane",
+      "productExample": "R2CH2",
+      "conditions": "conc. HCl, reflux"
+    }
+  ],
+  "reactionConditions": [
+    "Concentrated HCl, reflux"
+  ],
+  "mechanismSummary": "Surface-mediated electron transfer on amalgamated zinc reduces protonated C=O to –CH2–.",
+  "selectivity": {
+    "chemoselectivity": "Preserves base-sensitive esters/halides; destroys acid-sensitive –OH and acetals.",
+    "regioselectivity": "Carbonyl oxygen removed.",
+    "stereoselectivity": "Racemises adjacent enolisable chiral centres."
+  },
+  "exceptions": [
+    "Do NOT use on 3° alcohols or alkenes that protonate in conc. HCl."
+  ],
+  "commonExamTraps": [
+    "Using Clemmensen on acid-sensitive substrates instead of Wolff-Kishner."
+  ],
+  "examples": [
+    {
+      "exampleId": "zn-hg-hcl-ex-1",
+      "title": "Propiophenone to Propylbenzene",
+      "question": "Predict the product: PhCOCH2CH3 + Zn-Hg / conc. HCl, Δ.",
+      "reactant": "Propiophenone",
+      "reagent": "Zn-Hg / HCl",
+      "conditions": "Reflux",
+      "expectedProduct": "n-Propylbenzene",
+      "equation": "PhCOCH2CH3 ──(Zn-Hg / HCl)──▶ PhCH2CH2CH3",
+      "stepByStepSolution": [
+        "C=O reduced to CH2."
+      ],
+      "explanation": "Follows Friedel-Crafts acylation.",
+      "relevantConcept": "Clemmensen reduction",
+      "commonMistake": "Stopping at alcohol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "zn-hg-hcl-ex-2",
+      "title": "Hydroxy-Ketone Trap",
+      "question": "What happens to 4-hydroxyacetophenone (or 4-hydroxy-4-methylpentan-2-one) with Zn-Hg/HCl?",
+      "reactant": "HO-C(CH3)2CH2COCH3",
+      "reagent": "Zn-Hg / HCl",
+      "conditions": "conc. HCl",
+      "expectedProduct": "Dehydration/substitution of 3° –OH",
+      "equation": "3° R–OH + conc. HCl ──▶ R–Cl / Alkene",
+      "stepByStepSolution": [
+        "Conc. HCl reacts with 3° alcohol; use Wolff-Kishner instead."
+      ],
+      "explanation": "Acid sensitivity.",
+      "relevantConcept": "Clemmensen vs Wolff-Kishner",
+      "commonMistake": "Keeping 3° –OH intact.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "zn-hg-hcl-ex-3",
+      "title": "β-Keto Ester",
+      "question": "Which reduces C=O in a keto-ester without saponification?",
+      "reactant": "Keto-ester",
+      "reagent": "Zn-Hg / HCl",
+      "conditions": "Zn-Hg / HCl (anhyd.)",
+      "expectedProduct": "Ester preserved, ketone → CH2",
+      "equation": "CH3COCH2CH2COOR ──(Zn-Hg/HCl)──▶ CH3(CH2)3COOR",
+      "stepByStepSolution": [
+        "Avoids KOH saponification."
+      ],
+      "explanation": "Base-sensitive substrate.",
+      "relevantConcept": "Clemmensen selectivity",
+      "commonMistake": "Using NH2NH2/KOH.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "clemmensen-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 53,
+  "examTier": "NCERT_CORE"
+}

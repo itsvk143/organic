@@ -1,0 +1,168 @@
+{
+  "reactionId": "schmidt-reaction",
+  "name": "Schmidt Reaction",
+  "aliases": [
+    "Hydrazoic Acid Step-Down Amination"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Carboxylic acid (RCOOH) or Ketone"
+  ],
+  "reagents": [
+    "HN3 (hydrazoic acid) / conc. H2SO4"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "25–60 °C"
+  ],
+  "products": [
+    "1° Amine (RNH2, 1 C less) + CO2 + N2 (from RCOOH)",
+    "Amide (from ketone)"
+  ],
+  "equation": "CH3COOH + HN3 ──(conc. H2SO4)──▶ CH3NH2 + CO2↑ + N2↑",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Carboxylic acid (RCOOH) or Ketone",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Carboxylic acid (RCOOH) or K",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "1° Amine (RNH2, 1 C less) + CO2 + N2 (from RCOOH)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "1° Amine (RNH2, 1 C less) + ",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Acid-catalyzed addition of HN3 to RCOOH followed by N2 loss and 1,2-migration of R onto nitrogen forms an isocyanate, which hydrolyzes to a 1° amine with one carbon less.",
+    "electronMovement": "RCOOH + HN3 (H⁺) → RCON3H⁺ → RN=C=O + N2 → H2O → RNH2 + CO2.",
+    "intermediates": [
+      "Protonated acyl azide",
+      "Isocyanate (RN=C=O)"
+    ],
+    "stereochemistry": "Complete retention of configuration at migrating chiral carbon.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Azide Addition & Migration",
+        "description": "HN3 adds to protonated RCOOH; N2 loss triggers 1,2-shift to isocyanate.",
+        "electronMovement": "RCOOH + HN3 (H⁺) → RCON3H⁺ → RN=C=O + N2 → H2O → RNH2 + CO2.",
+        "intermediate": "RN=C=O"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydrolysis",
+        "description": "Isocyanate hydrolyzes to 1° amine + CO2.",
+        "electronMovement": "RCOOH + HN3 (H⁺) → RCON3H⁺ → RN=C=O + N2 → H2O → RNH2 + CO2."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "schmidt-reaction-ex-1",
+      "title": "Acetic Acid to Methylamine",
+      "question": "Predict the major product when CH3COOH undergoes this reaction with HN3 / conc. H2SO4.",
+      "reactant": "CH3COOH",
+      "reagent": "HN3 / conc. H2SO4",
+      "conditions": "HN3 / conc. H2SO4",
+      "expectedProduct": "CH3NH2 + CO2 + N2",
+      "equation": "CH3COOH --(HN3 / conc. H2SO4)--> CH3NH2 + CO2 + N2",
+      "stepByStepSolution": [
+        "Treat CH3COOH with HN3 / conc. H2SO4.",
+        "Major product formed: CH3NH2 + CO2 + N2."
+      ],
+      "explanation": "Step-down by 1 carbon.",
+      "relevantConcept": "Acetic Acid to Methylamine",
+      "commonMistake": "Misidentifying product or stereochemistry for HN3 / conc. H2SO4.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "schmidt-reaction-ex-2",
+      "title": "Benzoic Acid to Aniline",
+      "question": "Predict the major product when PhCOOH undergoes this reaction with HN3 / conc. H2SO4.",
+      "reactant": "PhCOOH",
+      "reagent": "HN3 / conc. H2SO4",
+      "conditions": "HN3 / conc. H2SO4",
+      "expectedProduct": "PhNH2 + CO2 + N2",
+      "equation": "PhCOOH --(HN3 / conc. H2SO4)--> PhNH2 + CO2 + N2",
+      "stepByStepSolution": [
+        "Treat PhCOOH with HN3 / conc. H2SO4.",
+        "Major product formed: PhNH2 + CO2 + N2."
+      ],
+      "explanation": "Direct conversion without forming amide first.",
+      "relevantConcept": "Benzoic Acid to Aniline",
+      "commonMistake": "Misidentifying product or stereochemistry for HN3 / conc. H2SO4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "schmidt-reaction-ex-3",
+      "title": "Cyclohexanone to ε-Caprolactam",
+      "question": "Predict the major product when Cyclohexanone undergoes this reaction with HN3 / conc. H2SO4.",
+      "reactant": "Cyclohexanone",
+      "reagent": "HN3 / conc. H2SO4",
+      "conditions": "HN3 / conc. H2SO4",
+      "expectedProduct": "ε-Caprolactam",
+      "equation": "Cyclohexanone --(HN3 / conc. H2SO4)--> ε-Caprolactam",
+      "stepByStepSolution": [
+        "Treat Cyclohexanone with HN3 / conc. H2SO4.",
+        "Major product formed: ε-Caprolactam."
+      ],
+      "explanation": "Ketones give ring-expanded amides/lactams.",
+      "relevantConcept": "Cyclohexanone to ε-Caprolactam",
+      "commonMistake": "Misidentifying product or stereochemistry for HN3 / conc. H2SO4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "HN3 is toxic and explosive; generated in situ from NaN3 + H2SO4."
+  ],
+  "exceptions": [
+    "Ketones give amides rather than amines."
+  ],
+  "importantObservations": [
+    "Same step-down outcome as Hofmann bromamide and Curtius rearrangements."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "NCERT Exemplar"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,130 @@
+{
+  "reagentId": "hofmann-ag2o-delta",
+  "name": "Moist Silver Oxide (Hofmann Elimination)",
+  "formula": "Ag2O / H2O, Δ",
+  "abbreviation": "Moist Ag2O / Δ",
+  "category": "Elimination Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Hofmann Elimination",
+    "Exhaustive Methylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Quaternary Ammonium Salt"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Quaternary ammonium iodide (R4N+I-)",
+      "startingExample": "Quaternary ammonium iodide (R4N+I-)",
+      "product": "Hofmann (less substituted) alkene + R3N",
+      "productExample": "Hofmann (less substituted) alkene + R3N",
+      "conditions": "1. Moist Ag2O, 2. Δ"
+    },
+    {
+      "startingGroup": "Butan-2-amine (via MeI)",
+      "startingExample": "Butan-2-amine (via MeI)",
+      "product": "But-1-ene (major) + Me3N",
+      "productExample": "But-1-ene (major) + Me3N",
+      "conditions": "1. Excess MeI, 2. Moist Ag2O, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "1. Excess MeI",
+    "2. Moist Ag2O (AgOH) -> R4N+OH-",
+    "3. Pyrolysis (Δ)"
+  ],
+  "mechanismSummary": "Moist Ag2O exchanges I- for OH- (precipitating AgI). Heating drives an E1cb-like E2 transition state where the poor -NR3+ leaving group builds carbanion character at the less substituted (more acidic) β-carbon, yielding the Hofmann alkene.",
+  "selectivity": {
+    "chemoselectivity": "Converts amines into alkenes cleanly.",
+    "regioselectivity": "Strictly Hofmann (least substituted alkene) because 1° carbanion character is more stable than 2°/3°.",
+    "stereoselectivity": "Anti-periplanar E2."
+  },
+  "exceptions": [
+    "If a phenyl group is at the β-carbon, conjugation overrides Hofmann to give styrene."
+  ],
+  "commonExamTraps": [
+    "Predicting Zaitsev but-2-ene from sec-butyltrimethylammonium hydroxide—Hofmann gives but-1-ene!"
+  ],
+  "examples": [
+    {
+      "exampleId": "hofmann-ag2o-delta-ex-1",
+      "title": "sec-Butylamine Hofmann Elimination",
+      "question": "Predict the major product when sec-Butyltrimethylammonium iodide is treated with Moist Ag2O / Δ.",
+      "reactant": "sec-Butyltrimethylammonium iodide",
+      "reagent": "Moist Ag2O / Δ",
+      "conditions": "Moist Ag2O / Δ",
+      "expectedProduct": "But-1-ene (major) + Me3N",
+      "equation": "sec-Butyltrimethylammonium iodide --(Moist Ag2O / Δ)--> But-1-ene (major) + Me3N",
+      "stepByStepSolution": [
+        "Apply Moist Ag2O / Δ under standard conditions to sec-Butyltrimethylammonium iodide.",
+        "Obtain But-1-ene (major) + Me3N."
+      ],
+      "explanation": "E1cb-like TS favors less substituted 1° β-H.",
+      "relevantConcept": "sec-Butylamine Hofmann Elimination",
+      "commonMistake": "Confusing selectivity or stoichiometry of Moist Ag2O / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hofmann-ag2o-delta-ex-2",
+      "title": "Cyclic Amine Ring Opening",
+      "question": "Predict the major product when N,N-Dimethylpiperidinium iodide is treated with Moist Ag2O / Δ.",
+      "reactant": "N,N-Dimethylpiperidinium iodide",
+      "reagent": "Moist Ag2O / Δ",
+      "conditions": "Moist Ag2O / Δ",
+      "expectedProduct": "Penta-1,4-diene (after 2nd cycle)",
+      "equation": "N,N-Dimethylpiperidinium iodide --(Moist Ag2O / Δ)--> Penta-1,4-diene (after 2nd cycle)",
+      "stepByStepSolution": [
+        "Apply Moist Ag2O / Δ under standard conditions to N,N-Dimethylpiperidinium iodide.",
+        "Obtain Penta-1,4-diene (after 2nd cycle)."
+      ],
+      "explanation": "Two cycles of exhaustive methylation cleave the ring.",
+      "relevantConcept": "Cyclic Amine Ring Opening",
+      "commonMistake": "Confusing selectivity or stoichiometry of Moist Ag2O / Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "hofmann-ag2o-delta-ex-3",
+      "title": "Phenyl-Conjugated Exception",
+      "question": "Predict the major product when 1-Phenylpropan-2-amine (exhaustively methylated) is treated with Moist Ag2O / Δ.",
+      "reactant": "1-Phenylpropan-2-amine (exhaustively methylated)",
+      "reagent": "Moist Ag2O / Δ",
+      "conditions": "Moist Ag2O / Δ",
+      "expectedProduct": "1-Phenylpropene (major)",
+      "equation": "1-Phenylpropan-2-amine (exhaustively methylated) --(Moist Ag2O / Δ)--> 1-Phenylpropene (major)",
+      "stepByStepSolution": [
+        "Apply Moist Ag2O / Δ under standard conditions to 1-Phenylpropan-2-amine (exhaustively methylated).",
+        "Obtain 1-Phenylpropene (major)."
+      ],
+      "explanation": "Benzylic conjugation stabilizes E1cb carbanion.",
+      "relevantConcept": "Phenyl-Conjugated Exception",
+      "commonMistake": "Confusing selectivity or stoichiometry of Moist Ag2O / Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 203,
+  "examTier": "JEE_MAIN_ADV"
+}

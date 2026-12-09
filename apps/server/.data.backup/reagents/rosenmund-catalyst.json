@@ -1,0 +1,125 @@
+{
+  "reagentId": "rosenmund-catalyst",
+  "name": "Rosenmund Catalyst",
+  "formula": "H2 / Pd-BaSO4, S or Quinoline",
+  "abbreviation": "H2 / Pd-BaSO4, S",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Rosenmund Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Acyl Chloride"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Acyl Chloride",
+      "startingExample": "PhCOCl",
+      "product": "Aldehyde",
+      "productExample": "PhCHO",
+      "conditions": "H2, Pd-BaSO4, S/quinoline, boiling xylene"
+    },
+    {
+      "startingGroup": "Formyl Chloride (HCOCl)",
+      "startingExample": "HCOCl",
+      "product": "Not Possible (unstable)",
+      "productExample": "CO + HCl",
+      "conditions": "Decomposes"
+    }
+  ],
+  "reactionConditions": [
+    "Boiling xylene, sulfur/quinoline poison"
+  ],
+  "mechanismSummary": "Poisoned Pd catalyst cleaves the reactive C–Cl bond of acyl chlorides with H2 to form aldehydes without further reduction to alcohols.",
+  "selectivity": {
+    "chemoselectivity": "Reduces –COCl to –CHO; stops at aldehyde.",
+    "regioselectivity": "Acyl chloride carbon.",
+    "stereoselectivity": "N/A (planar carbonyl)."
+  },
+  "exceptions": [
+    "Formaldehyde cannot be prepared because HCOCl is unstable."
+  ],
+  "commonExamTraps": [
+    "Writing benzyl alcohol as product."
+  ],
+  "examples": [
+    {
+      "exampleId": "rosenmund-catalyst-ex-1",
+      "title": "Benzoyl Chloride to Benzaldehyde",
+      "question": "Predict the product: PhCOCl + H2 / Pd-BaSO4, S.",
+      "reactant": "PhCOCl",
+      "reagent": "H2 / Pd-BaSO4, S",
+      "conditions": "Boiling xylene",
+      "expectedProduct": "Benzaldehyde (PhCHO)",
+      "equation": "PhCOCl + H2 ──(Pd-BaSO4, S)──▶ PhCHO + HCl",
+      "stepByStepSolution": [
+        "Poisoned Pd stops at aldehyde."
+      ],
+      "explanation": "NCERT Unit 12 named reduction.",
+      "relevantConcept": "Rosenmund reduction",
+      "commonMistake": "Writing benzyl alcohol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "rosenmund-catalyst-ex-2",
+      "title": "Acetyl Chloride to Ethanal",
+      "question": "Convert CH3COCl to CH3CHO.",
+      "reactant": "CH3COCl",
+      "reagent": "H2 / Pd-BaSO4, S",
+      "conditions": "H2, Pd-BaSO4, S",
+      "expectedProduct": "Ethanal (CH3CHO)",
+      "equation": "CH3COCl + H2 ──(Pd-BaSO4, S)──▶ CH3CHO + HCl",
+      "stepByStepSolution": [
+        "Hydrogenolysis of C–Cl."
+      ],
+      "explanation": "Standard aliphatic aldehyde prep.",
+      "relevantConcept": "Acyl chloride reduction",
+      "commonMistake": "Using LiAlH4 (gives ethanol).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "rosenmund-catalyst-ex-3",
+      "title": "Terephthaloyl Chloride",
+      "question": "What is formed from benzene-1,4-dicarbonyl dichloride + 2 H2 / Pd-BaSO4, S?",
+      "reactant": "p-C6H4(COCl)2",
+      "reagent": "H2 / Pd-BaSO4, S",
+      "conditions": "Boiling xylene",
+      "expectedProduct": "Terephthalaldehyde (p-C6H4(CHO)2)",
+      "equation": "p-C6H4(COCl)2 + 2 H2 ──(Pd-BaSO4, S)──▶ p-C6H4(CHO)2",
+      "stepByStepSolution": [
+        "Both –COCl groups reduce to –CHO."
+      ],
+      "explanation": "Dialdehyde synthesis.",
+      "relevantConcept": "Bis-Rosenmund reduction",
+      "commonMistake": "Stopping at mono-aldehyde with 2 eq H2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "rosenmund-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 51,
+  "examTier": "NCERT_CORE"
+}

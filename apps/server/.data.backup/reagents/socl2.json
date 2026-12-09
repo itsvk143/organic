@@ -1,0 +1,128 @@
+{
+  "reagentId": "socl2",
+  "name": "Thionyl Chloride",
+  "formula": "SOCl2",
+  "abbreviation": "SOCl2",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Nucleophilic Substitution (SNi / SN2)",
+    "Acyl Chloride Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alcohol",
+    "Carboxylic Acid"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alcohol",
+      "startingExample": "R–OH",
+      "product": "Alkyl chloride (gaseous byproducts SO2 + HCl)",
+      "productExample": "R–Cl + SO2↑ + HCl↑",
+      "conditions": "Neat or Pyridine"
+    },
+    {
+      "startingGroup": "Carboxylic acid",
+      "startingExample": "R–COOH",
+      "product": "Acyl chloride",
+      "productExample": "R–COCl + SO2↑ + HCl↑",
+      "conditions": "Reflux"
+    }
+  ],
+  "reactionConditions": [
+    "Neat (SNi → Retention) or with Pyridine (SN2 → Inversion)"
+  ],
+  "mechanismSummary": "Forms alkyl chlorosulfite (R–O–SOCl). Without pyridine, intramolecular front-side attack (SNi) gives retention. With pyridine, HCl is trapped and Cl⁻ attacks from the backside (SN2) giving inversion.",
+  "selectivity": {
+    "chemoselectivity": "Converts –OH to –Cl cleanly because byproducts SO2 and HCl are gases.",
+    "regioselectivity": "No carbocation rearrangement in 1°/2° alcohols (unlike HCl/ZnCl2).",
+    "stereoselectivity": "Neat = Retention (SNi); Pyridine = Inversion (SN2)."
+  },
+  "exceptions": [
+    "Allylic alcohols can undergo SNi′ rearrangement."
+  ],
+  "commonExamTraps": [
+    "Forgetting the stereochemical flip between neat SOCl2 (retention) and SOCl2 + pyridine (inversion)."
+  ],
+  "examples": [
+    {
+      "exampleId": "socl-ex-1",
+      "title": "Preferred Method for R–Cl from R–OH",
+      "question": "Why is SOCl2 preferred over PCl5 or PCl3 for converting alcohols to alkyl chlorides?",
+      "reactant": "R–OH",
+      "reagent": "SOCl2",
+      "conditions": "Warm",
+      "expectedProduct": "R–Cl + SO2↑ + HCl↑ (pure product, gaseous byproducts escape)",
+      "equation": "R–OH + SOCl2 ──▶ R–Cl + SO2↑ + HCl↑",
+      "stepByStepSolution": [
+        "Both byproducts (SO2 and HCl) are gases and escape, leaving pure R–Cl."
+      ],
+      "explanation": "Direct NCERT question in Unit 10.",
+      "relevantConcept": "Darzens / SOCl2 chlorination",
+      "commonMistake": "Saying SOCl2 is faster without mentioning gaseous byproducts.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "socl-ex-2",
+      "title": "SNi Retention vs SN2 Inversion",
+      "question": "Predict the configuration of 2-chlorobutane from (R)-butan-2-ol with (a) SOCl2 alone and (b) SOCl2 + pyridine.",
+      "reactant": "(R)-Butan-2-ol",
+      "reagent": "SOCl2 vs SOCl2/pyridine",
+      "conditions": "Anhydrous",
+      "expectedProduct": "(a) (R)-2-chlorobutane (Retention); (b) (S)-2-chlorobutane (Inversion)",
+      "equation": "(R)-RCH(OH)R′ ──(SOCl2)──▶ (R)-RCH(Cl)R′; ──(SOCl2/Py)──▶ (S)-RCH(Cl)R′",
+      "stepByStepSolution": [
+        "Neat SOCl2 proceeds via SNi (front-side ion-pair collapse → retention).",
+        "Pyridine forms pyridinium chloride, liberating free Cl⁻ for backside SN2 → inversion."
+      ],
+      "explanation": "Classic JEE stereochemistry question.",
+      "relevantConcept": "SNi vs SN2 stereochemistry",
+      "commonMistake": "Predicting inversion for both.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "socl-ex-3",
+      "title": "Carboxylic Acid to Acid Chloride",
+      "question": "Convert benzoic acid to benzoyl chloride.",
+      "reactant": "C6H5COOH",
+      "reagent": "SOCl2",
+      "conditions": "Reflux",
+      "expectedProduct": "Benzoyl chloride (C6H5COCl)",
+      "equation": "C6H5COOH + SOCl2 ──▶ C6H5COCl + SO2↑ + HCl↑",
+      "stepByStepSolution": [
+        "–OH of –COOH is replaced by –Cl."
+      ],
+      "explanation": "Standard preparation of acyl chlorides.",
+      "relevantConcept": "Acyl chloride synthesis",
+      "commonMistake": "Writing chlorobenzene.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [
+    "rosenmund-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 10"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z",
+  "examSequence": 1,
+  "examTier": "NCERT_CORE"
+}

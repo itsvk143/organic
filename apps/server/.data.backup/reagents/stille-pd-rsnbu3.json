@@ -1,0 +1,132 @@
+{
+  "reagentId": "stille-pd-rsnbu3",
+  "name": "Stille Coupling System",
+  "formula": "Pd(PPh3)4 + RSnBu3",
+  "abbreviation": "Pd(0) + RSnBu3",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Cross-Coupling",
+    "Stille Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aryl Halide",
+    "Vinyl Halide",
+    "Acid Chloride",
+    "Organostannane"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Acid chloride + Vinylstannane",
+      "startingExample": "Acid chloride + Vinylstannane",
+      "product": "α,β-Unsaturated ketone",
+      "productExample": "α,β-Unsaturated ketone",
+      "conditions": "Pd(PPh3)4, THF (no base needed)"
+    },
+    {
+      "startingGroup": "Vinyl/Aryl halide + RSnBu3",
+      "startingExample": "Vinyl/Aryl halide + RSnBu3",
+      "product": "Coupled product (stereoretentive)",
+      "productExample": "Coupled product (stereoretentive)",
+      "conditions": "Pd(PPh3)4, DMF or THF"
+    }
+  ],
+  "reactionConditions": [
+    "Pd(PPh3)4 (cat.)",
+    "Neutral THF, dioxane, or DMF",
+    "No base required"
+  ],
+  "mechanismSummary": "Neutral Pd(0)-catalyzed cross-coupling of organostannanes (RSnBu3) with aryl/vinyl halides or acid chlorides. Because the C–Sn bond is sufficiently reactive for transmetallation without base activation, it is ideal for base-sensitive substrates.",
+  "selectivity": {
+    "chemoselectivity": "Transfers unsaturated groups (alkynyl > vinyl > aryl >> alkyl) selectively over the three butyl spectator ligands on Sn; tolerates acid chlorides, aldehydes, and base-sensitive esters.",
+    "regioselectivity": "Couples strictly at C–X and the unsaturated C–Sn bond.",
+    "stereoselectivity": "Complete retention of E/Z alkene geometry."
+  },
+  "exceptions": [
+    "Bu3SnCl byproduct is toxic and requires careful removal (often using KF wash)."
+  ],
+  "commonExamTraps": [
+    "Thinking the butyl groups on RSnBu3 transfer—sp2/sp groups transfer much faster than sp3 butyl groups."
+  ],
+  "examples": [
+    {
+      "exampleId": "stille-pd-rsnbu3-ex-1",
+      "title": "Acid Chloride + Vinylstannane to Enone",
+      "question": "Predict the product of PhCOCl + CH2=CHSnBu3 with Pd(PPh3)4.",
+      "reactant": "PhCOCl + CH2=CHSnBu3",
+      "reagent": "Pd(0) + RSnBu3",
+      "conditions": "Pd(PPh3)4, THF",
+      "expectedProduct": "Phenyl vinyl ketone (PhCOCH=CH2) + Bu3SnCl",
+      "equation": "PhCOCl + CH2=CHSnBu3 -> PhCOCH=CH2 + Bu3SnCl",
+      "stepByStepSolution": [
+        "Pd(0) inserts into PhCO-Cl.",
+        "Vinyl group transfers from Sn to Pd.",
+        "Reductive elimination gives the enone under neutral conditions."
+      ],
+      "explanation": "Neutral conditions prevent Michael addition or hydrolysis of PhCOCl.",
+      "relevantConcept": "Stille coupling with acyl chlorides.",
+      "commonMistake": "Transferring a butyl group instead of the vinyl group.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "stille-pd-rsnbu3-ex-2",
+      "title": "Base-Sensitive Substrate Coupling",
+      "question": "Why choose Stille over Suzuki when coupling a base-sensitive chiral α-halo ester?",
+      "reactant": "Base-sensitive substrate + Vinyl-SnBu3",
+      "reagent": "Pd(0) + RSnBu3",
+      "conditions": "Pd(PPh3)4, THF",
+      "expectedProduct": "Coupled product without epimerization",
+      "equation": "R-Br + CH2=CHSnBu3 -> R-CH=CH2",
+      "stepByStepSolution": [
+        "Stille requires no external base, avoiding racemization or ester saponification."
+      ],
+      "explanation": "Neutrality is Stille coupling’s main synthetic advantage.",
+      "relevantConcept": "Stille vs Suzuki chemoselectivity.",
+      "commonMistake": "Assuming Stille also requires NaOH/K2CO3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "stille-pd-rsnbu3-ex-3",
+      "title": "Heteroaryl Stille Coupling",
+      "question": "Predict the product of 2-bromothiophene + 2-(tributylstannyl)furan with Pd(PPh3)4.",
+      "reactant": "2-Bromothiophene + 2-(Bu3Sn)furan",
+      "reagent": "Pd(0) + RSnBu3",
+      "conditions": "Pd(PPh3)4, DMF, 80 °C",
+      "expectedProduct": "2-(Furan-2-yl)thiophene",
+      "equation": "2-Br-Thiophene + 2-Bu3Sn-Furan -> 2-(Furan-2-yl)thiophene",
+      "stepByStepSolution": [
+        "2-Furyl group transfers selectively over Bu ligands."
+      ],
+      "explanation": "Heteroaryl stannanes are stable and couple cleanly.",
+      "relevantConcept": "Heteroaryl cross-coupling.",
+      "commonMistake": "Expecting ring opening.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 267,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

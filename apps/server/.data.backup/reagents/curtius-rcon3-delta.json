@@ -1,0 +1,128 @@
+{
+  "reagentId": "curtius-rcon3-delta",
+  "name": "Acyl Azide Thermolysis (Curtius)",
+  "formula": "RCON3 / Δ",
+  "abbreviation": "RCON3 / Δ (Curtius)",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Curtius Rearrangement"
+  ],
+  "compatibleFunctionalGroups": [
+    "Acyl Azide",
+    "Acid Chloride + NaN3"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Acyl azide (RCON3)",
+      "startingExample": "Acyl azide (RCON3)",
+      "product": "Isocyanate (RN=C=O) + N2↑",
+      "productExample": "Isocyanate (RN=C=O) + N2↑",
+      "conditions": "Toluene or benzene, 80 °C"
+    },
+    {
+      "startingGroup": "RCON3 + H2O (or R'OH)",
+      "startingExample": "RCON3 + H2O (or R'OH)",
+      "product": "1° Amine (RNH2) or Carbamate (RNHCOOR')",
+      "productExample": "1° Amine (RNH2) or Carbamate (RNHCOOR')",
+      "conditions": "Δ, then H2O or R'OH"
+    }
+  ],
+  "reactionConditions": [
+    "Generated from RCOCl + NaN3",
+    "Toluene/THF, 60–80 °C"
+  ],
+  "mechanismSummary": "Thermal loss of N2 from an acyl azide accompanied by concerted 1,2-migration of R onto nitrogen to form an isocyanate (RN=C=O); trapping with H2O gives RNH2 + CO2, and trapping with R'OH gives Boc/Cbz-protected carbamates.",
+  "selectivity": {
+    "chemoselectivity": "Runs under completely neutral conditions (unlike Hofmann bromamide which uses strong KOH/Br2).",
+    "regioselectivity": "Replaces -COCl/-COOH with -NH2.",
+    "stereoselectivity": "100% retention of configuration at the migrating chiral carbon."
+  },
+  "exceptions": [
+    "Keep acyl azides in solution; dry low-MW acyl azides can be explosive."
+  ],
+  "commonExamTraps": [
+    "Thinking Curtius stops at an amide—it forms an isocyanate, which hydrolyzes to a 1° amine with 1 fewer carbon!"
+  ],
+  "examples": [
+    {
+      "exampleId": "curtius-rcon3-delta-ex-1",
+      "title": "Chiral Acid to Chiral Amine",
+      "question": "Predict the major product when (S)-2-Methylbutanoic acid -> (S)-Acyl azide is treated with RCON3 / Δ.",
+      "reactant": "(S)-2-Methylbutanoic acid -> (S)-Acyl azide",
+      "reagent": "RCON3 / Δ (Curtius)",
+      "conditions": "RCON3 / Δ",
+      "expectedProduct": "(S)-Butan-2-amine (retention)",
+      "equation": "(S)-2-Methylbutanoic acid -> (S)-Acyl azide --(RCON3 / Δ)--> (S)-Butan-2-amine (retention)",
+      "stepByStepSolution": [
+        "Apply RCON3 / Δ under standard conditions to (S)-2-Methylbutanoic acid -> (S)-Acyl azide.",
+        "Obtain (S)-Butan-2-amine (retention)."
+      ],
+      "explanation": "Neutral conditions preserve stereocenter.",
+      "relevantConcept": "Chiral Acid to Chiral Amine",
+      "commonMistake": "Confusing selectivity or stoichiometry of RCON3 / Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "curtius-rcon3-delta-ex-2",
+      "title": "One-Pot Boc-Amine Synthesis",
+      "question": "Predict the major product when RCOCl + NaN3 + t-BuOH, Δ is treated with RCON3 / Δ.",
+      "reactant": "RCOCl + NaN3 + t-BuOH, Δ",
+      "reagent": "RCON3 / Δ (Curtius)",
+      "conditions": "RCON3 / Δ",
+      "expectedProduct": "R-NH-Boc",
+      "equation": "RCOCl + NaN3 + t-BuOH, Δ --(RCON3 / Δ)--> R-NH-Boc",
+      "stepByStepSolution": [
+        "Apply RCON3 / Δ under standard conditions to RCOCl + NaN3 + t-BuOH, Δ.",
+        "Obtain R-NH-Boc."
+      ],
+      "explanation": "tert-Butanol traps isocyanate directly as Boc carbamate.",
+      "relevantConcept": "One-Pot Boc-Amine Synthesis",
+      "commonMistake": "Confusing selectivity or stoichiometry of RCON3 / Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "curtius-rcon3-delta-ex-3",
+      "title": "Isocyanate Isolation",
+      "question": "Predict the major product when PhCON3 in dry toluene, Δ is treated with RCON3 / Δ.",
+      "reactant": "PhCON3 in dry toluene, Δ",
+      "reagent": "RCON3 / Δ (Curtius)",
+      "conditions": "RCON3 / Δ",
+      "expectedProduct": "Phenyl isocyanate (PhNCO) + N2↑",
+      "equation": "PhCON3 in dry toluene, Δ --(RCON3 / Δ)--> Phenyl isocyanate (PhNCO) + N2↑",
+      "stepByStepSolution": [
+        "Apply RCON3 / Δ under standard conditions to PhCON3 in dry toluene, Δ.",
+        "Obtain Phenyl isocyanate (PhNCO) + N2↑."
+      ],
+      "explanation": "In absence of nucleophile, isocyanate is isolated.",
+      "relevantConcept": "Isocyanate Isolation",
+      "commonMistake": "Confusing selectivity or stoichiometry of RCON3 / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 287,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

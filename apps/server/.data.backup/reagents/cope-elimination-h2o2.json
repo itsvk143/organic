@@ -1,0 +1,128 @@
+{
+  "reagentId": "cope-elimination-h2o2",
+  "name": "Hydrogen Peroxide + Heat (Cope Elimination)",
+  "formula": "H2O2 then Δ",
+  "abbreviation": "H2O2 then Δ (Cope)",
+  "category": "Elimination Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Cope Elimination",
+    "Syn-Elimination"
+  ],
+  "compatibleFunctionalGroups": [
+    "3° Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "3° Amine with β-H",
+      "startingExample": "3° Amine with β-H",
+      "product": "Hofmann alkene + R2NOH",
+      "productExample": "Hofmann alkene + R2NOH",
+      "conditions": "1. H2O2, 2. Δ (100–150 °C)"
+    },
+    {
+      "startingGroup": "N,N-Dimethylcyclohexylamine",
+      "startingExample": "N,N-Dimethylcyclohexylamine",
+      "product": "Cyclohexene + Me2NOH",
+      "productExample": "Cyclohexene + Me2NOH",
+      "conditions": "1. H2O2, 2. Δ"
+    }
+  ],
+  "reactionConditions": [
+    "30% H2O2 (forms amine oxide)",
+    "Heat 100–150 °C"
+  ],
+  "mechanismSummary": "H2O2 oxidizes a 3° amine to a tertiary amine N-oxide (R3N+-O-). Heating triggers an intramolecular 5-membered cyclic Ei syn-elimination to give the less substituted Hofmann alkene and N,N-dialkylhydroxylamine.",
+  "selectivity": {
+    "chemoselectivity": "Specific to 3° amines bearing at least one β-hydrogen.",
+    "regioselectivity": "Hofmann (less substituted) alkene if multiple syn-β-H exist.",
+    "stereoselectivity": "100% intramolecular syn-elimination (only cis-β-H to N-oxide can be abstracted)."
+  },
+  "exceptions": [
+    "If no syn-β-H is accessible geometrically, Cope elimination fails."
+  ],
+  "commonExamTraps": [
+    "Confusing Cope elimination (syn-Ei of amine oxides) with Hofmann elimination (anti-E2 of R4N+OH-)."
+  ],
+  "examples": [
+    {
+      "exampleId": "cope-elimination-h2o2-ex-1",
+      "title": "Syn-Elimination of Amine Oxide",
+      "question": "Predict the major product when (1R,2S)-N,N-Dimethyl-2-phenylcyclohexylamine is treated with H2O2 then Δ (Cope).",
+      "reactant": "(1R,2S)-N,N-Dimethyl-2-phenylcyclohexylamine",
+      "reagent": "H2O2 then Δ (Cope)",
+      "conditions": "H2O2 then Δ (Cope)",
+      "expectedProduct": "3-Phenylcyclohexene (vs 1-phenylcyclohexene)",
+      "equation": "(1R,2S)-N,N-Dimethyl-2-phenylcyclohexylamine --(H2O2 then Δ (Cope))--> 3-Phenylcyclohexene (vs 1-phenylcyclohexene)",
+      "stepByStepSolution": [
+        "Apply H2O2 then Δ (Cope) under standard conditions to (1R,2S)-N,N-Dimethyl-2-phenylcyclohexylamine.",
+        "Obtain 3-Phenylcyclohexene (vs 1-phenylcyclohexene)."
+      ],
+      "explanation": "Requires syn-coplanar β-H.",
+      "relevantConcept": "Syn-Elimination of Amine Oxide",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2O2 then Δ (Cope).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cope-elimination-h2o2-ex-2",
+      "title": "Acyclic 3° Amine Cope Elimination",
+      "question": "Predict the major product when N,N-Dimethylbutan-2-amine is treated with H2O2 then Δ (Cope).",
+      "reactant": "N,N-Dimethylbutan-2-amine",
+      "reagent": "H2O2 then Δ (Cope)",
+      "conditions": "H2O2 then Δ (Cope)",
+      "expectedProduct": "But-1-ene (major) + Me2NOH",
+      "equation": "N,N-Dimethylbutan-2-amine --(H2O2 then Δ (Cope))--> But-1-ene (major) + Me2NOH",
+      "stepByStepSolution": [
+        "Apply H2O2 then Δ (Cope) under standard conditions to N,N-Dimethylbutan-2-amine.",
+        "Obtain But-1-ene (major) + Me2NOH."
+      ],
+      "explanation": "Statistical/steric preference gives Hofmann alkene.",
+      "relevantConcept": "Acyclic 3° Amine Cope Elimination",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2O2 then Δ (Cope).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cope-elimination-h2o2-ex-3",
+      "title": "Byproduct Identification",
+      "question": "Predict the major product when EtNMe2 + H2O2, Δ is treated with H2O2 then Δ (Cope).",
+      "reactant": "EtNMe2 + H2O2, Δ",
+      "reagent": "H2O2 then Δ (Cope)",
+      "conditions": "H2O2 then Δ (Cope)",
+      "expectedProduct": "CH2=CH2 + Me2NOH",
+      "equation": "EtNMe2 + H2O2, Δ --(H2O2 then Δ (Cope))--> CH2=CH2 + Me2NOH",
+      "stepByStepSolution": [
+        "Apply H2O2 then Δ (Cope) under standard conditions to EtNMe2 + H2O2, Δ.",
+        "Obtain CH2=CH2 + Me2NOH."
+      ],
+      "explanation": "Hydroxylamine is the nitrogen byproduct.",
+      "relevantConcept": "Byproduct Identification",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2O2 then Δ (Cope).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 279,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

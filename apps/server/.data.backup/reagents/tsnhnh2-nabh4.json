@@ -1,0 +1,123 @@
+{
+  "reagentId": "tsnhnh2-nabh4",
+  "name": "Tosylhydrazine + NaBH4 (Caglioti)",
+  "formula": "TsNHNH2, then NaBH4",
+  "abbreviation": "TsNHNH2 / NaBH4",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Neutral Carbonyl Deoxygenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "R2C=O",
+      "product": "Alkane (neutral conditions)",
+      "productExample": "R2CH2",
+      "conditions": "1. TsNHNH2, 2. NaBH4 / MeOH"
+    },
+    {
+      "startingGroup": "α,β-Unsaturated Ketone",
+      "startingExample": "Enone",
+      "product": "Allylic Alkene (with migration)",
+      "productExample": "Alkene",
+      "conditions": "TsNHNH2 / NaBH3CN"
+    }
+  ],
+  "reactionConditions": [
+    "MeOH or THF, mild reflux"
+  ],
+  "mechanismSummary": "Forms tosylhydrazone, which undergoes hydride addition by NaBH4 followed by elimination of p-toluenesulfinate (Ts⁻) and N2 gas under near-neutral conditions.",
+  "selectivity": {
+    "chemoselectivity": "Tolerates BOTH acid-sensitive and base-sensitive groups (esters, acetals, halides).",
+    "regioselectivity": "Carbonyl carbon.",
+    "stereoselectivity": "Mild conditions preserve distant stereocentres."
+  },
+  "exceptions": [
+    "With strong base (n-BuLi) instead of NaBH4, tosylhydrazones give alkenes (Shapiro reaction)."
+  ],
+  "commonExamTraps": [
+    "Confusing Caglioti (TsNHNH2 + NaBH4 → alkane) with Shapiro (TsNHNH2 + 2 n-BuLi → alkene)."
+  ],
+  "examples": [
+    {
+      "exampleId": "tsnhnh2-nabh4-ex-1",
+      "title": "Acid & Base Sensitive Keto-Ester",
+      "question": "How to reduce C=O → CH2 in a molecule containing both an acetal and an ester?",
+      "reactant": "Keto-acetal-ester",
+      "reagent": "TsNHNH2 / NaBH4",
+      "conditions": "1. TsNHNH2, 2. NaBH4/MeOH",
+      "expectedProduct": "Deoxygenated acetal-ester",
+      "equation": "R2C=O ──(TsNHNH2, NaBH4)──▶ R2CH2",
+      "stepByStepSolution": [
+        "Neither conc. HCl nor hot KOH is used."
+      ],
+      "explanation": "Mildest C=O → CH2 method.",
+      "relevantConcept": "Caglioti reduction",
+      "commonMistake": "Using Clemmensen or Wolff-Kishner.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "tsnhnh2-nabh4-ex-2",
+      "title": "Caglioti vs Shapiro",
+      "question": "Compare products of cyclohexanone tosylhydrazone with (a) NaBH4 and (b) 2 eq n-BuLi.",
+      "reactant": "Cyclohexanone tosylhydrazone",
+      "reagent": "TsNHNH2 / NaBH4",
+      "conditions": "NaBH4 vs n-BuLi",
+      "expectedProduct": "(a) Cyclohexane; (b) Cyclohexene",
+      "equation": "Tosylhydrazone ──(NaBH4)──▶ Cyclohexane; ──(n-BuLi)──▶ Cyclohexene",
+      "stepByStepSolution": [
+        "NaBH4 delivers hydride; n-BuLi deprotonates to give Shapiro alkene."
+      ],
+      "explanation": "Important JEE Advanced distinction.",
+      "relevantConcept": "Tosylhydrazone reactivity",
+      "commonMistake": "Writing cyclohexane for both.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "tsnhnh2-nabh4-ex-3",
+      "title": "Leaving Group in Caglioti",
+      "question": "Identify the two leaving species in Caglioti reduction.",
+      "reactant": "R2CH–NH–NH–Ts",
+      "reagent": "TsNHNH2 / NaBH4",
+      "conditions": "MeOH",
+      "expectedProduct": "N2 + Ts⁻",
+      "equation": "R2CH–NH–NH–Ts ──▶ R2CH2 + N2↑ + TsH",
+      "stepByStepSolution": [
+        "Elimination of Ts⁻ and N2."
+      ],
+      "explanation": "Thermodynamically favourable.",
+      "relevantConcept": "Mechanism of Caglioti",
+      "commonMistake": "Forgetting Ts⁻.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 245,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

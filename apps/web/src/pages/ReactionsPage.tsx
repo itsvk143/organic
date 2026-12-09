@@ -1,0 +1,533 @@
+import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import type { NamedReaction } from '@organic/shared-types';
+import { webApi, type ReactionSummaryItem } from '../services/api';
+import { StereochemistryRuleBox } from '../components/StereochemistryRuleBox';
+import { ResponsiveReactionDiagram } from '../components/ResponsiveReactionDiagram';
+import { ExamRelevanceBadges } from '../components/ExamRelevanceBadges';
+import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe';
+import { formatChem } from '../utils/formatChem';
+
+type CategoryFilter = 'all' | 'syn_addition' | 'anti_addition';
+type ExamFilter = 'ALL' | 'NEET' | 'JEE_MAIN' | 'JEE_ADVANCED';
+
+function parseCategoryFilter(raw: string | null): CategoryFilter {
+  if (raw === 'syn_addition' || raw === 'anti_addition') return raw;
+  return 'all';
+}
+
+const CATEGORY_ORDER: CategoryFilter[] = ['all', 'syn_addition', 'anti_addition'];
+
+export default function ReactionsPage({ presetCategory }: { presetCategory?: CategoryFilter }) {
+  const { id } = useParams();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+  const categoryFilter = presetCategory ?? parseCategoryFilter(searchParams.get('category'));
+  const detailCategory =
+    ((location.state as { fromCategory?: CategoryFilter } | null)?.fromCategory) ?? 'all';
+
+  const [reactions, setReactions] = useState<ReactionSummaryItem[]>(
+    () => webApi.getCachedReactions()?.items ?? []
+  );
+  const [selected, setSelected] = useState<NamedReaction | null>(() =>
+    id ? webApi.getCachedReactionById(id) ?? null : null
+  );
+  const [search, setSearch] = useState('');
+  const [examFilter, setExamFilter] = useState<ExamFilter>('ALL');
+  const deferredSearch = useDeferredValue(search);
+  const [loading, setLoading] = useState(() =>
+    id ? !webApi.getCachedReactionById(id) : !webApi.getCachedReactions()
+  );
+
+  useEffect(() => {
+    let active = true;
+    const cachedList = webApi.getCachedReactions();
+    if (cachedList) setReactions(cachedList.items);
+
+    const listPromise = cachedList
+      ? Promise.resolve()
+      : webApi.getReactions().then((d) => {
+          if (active) setReactions(d.items);
+        });
+
+    if (id) {
+      const cachedDetail = webApi.getCachedReactionById(id);
+      if (cachedDetail) {
+        setSelected(cachedDetail);
+        setLoading(false);
+        void listPromise;
+      } else {
+        setLoading(true);
+        Promise.all([
+          listPromise,
+          webApi.getReactionById(id).then((r) => active && setSelected(r)),
+        ]).finally(() => active && setLoading(false));
+      }
+    } else {
+      setSelected(null);
+      if (cachedList) {
+        setLoading(false);
+      } else {
+        setLoading(true);
+        listPromise.finally(() => active && setLoading(false));
+      }
+    }
+    return () => {
+      active = false;
+    };
+  }, [id]);
+
+  const counts = useMemo(() => {
+    const syn = reactions.filter((r) => r.category === 'Syn-Addition Reagents').length;
+    const anti = reactions.filter((r) => r.category === 'Anti-Addition Reagents').length;
+    return { all: reactions.length, syn, anti };
+  }, [reactions]);
+
+  const filteredReactions = useMemo(() => {
+    const q = deferredSearch.trim().toLowerCase();
+    return reactions.filter((r) => {
+      if (categoryFilter === 'syn_addition' && r.category !== 'Syn-Addition Reagents') return false;
+      if (categoryFilter === 'anti_addition' && r.category !== 'Anti-Addition Reagents') return false;
+      if (examFilter === 'NEET' && !r.syllabusMapping?.neet) return false;
+      if (examFilter === 'JEE_MAIN' && !r.syllabusMapping?.jeeMain) return false;
+      if (examFilter === 'JEE_ADVANCED' && !r.syllabusMapping?.jeeAdvanced) return false;
+      if (!q) return true;
+      return (
+        r.name.toLowerCase().includes(q) ||
+        r.category.toLowerCase().includes(q) ||
+        r.reagents.some((rg) => rg.toLowerCase().includes(q)) ||
+        r.equation.toLowerCase().includes(q)
+      );
+    });
+  }, [reactions, categoryFilter, examFilter, deferredSearch]);
+
+  const detailSequence = useMemo(() => {
+    if (detailCategory === 'syn_addition') {
+      return reactions.filter((r) => r.category === 'Syn-Addition Reagents');
+    }
+    if (detailCategory === 'anti_addition') {
+      return reactions.filter((r) => r.category === 'Anti-Addition Reagents');
+    }
+    return reactions;
+  }, [reactions, detailCategory]);
+
+  const currentIndex = useMemo(() => {
+    if (!selected) return -1;
+    return detailSequence.findIndex((r) => r.reactionId === selected.reactionId);
+  }, [detailSequence, selected]);
+
+  const prevReaction = currentIndex > 0 ? detailSequence[currentIndex - 1] : null;
+  const nextReaction =
+    currentIndex >= 0 && currentIndex < detailSequence.length - 1
+      ? detailSequence[currentIndex + 1]
+      : null;
+
+  useEffect(() => {
+    if (prevReaction) webApi.prefetchReactionById(prevReaction.reactionId);
+    if (nextReaction) webApi.prefetchReactionById(nextReaction.reactionId);
+  }, [prevReaction, nextReaction]);
+
+  const goToDetail = useCallback(
+    (target: ReactionSummaryItem | null) => {
+      if (!target) return;
+      navigate(`/reactions/${target.reactionId}`, {
+        state: { fromCategory: detailCategory },
+      });
+    },
+    [navigate, detailCategory]
+  );
+
+  const detailSwipeHandlers = useHorizontalSwipe({
+    enabled: Boolean(id && selected),
+    onSwipeLeft: () => goToDetail(nextReaction),
+    onSwipeRight: () => goToDetail(prevReaction),
+  });
+
+  const setCategory = useCallback(
+    (next: CategoryFilter) => {
+      if (next === 'syn_addition') {
+        navigate('/reactions/syn-addition');
+      } else if (next === 'anti_addition') {
+        navigate('/reactions/anti-addition');
+      } else {
+        navigate('/reactions');
+      }
+    },
+    [navigate]
+  );
+
+  const listSwipeHandlers = useHorizontalSwipe({
+    enabled: !id,
+    onSwipeLeft: () => {
+      const idx = CATEGORY_ORDER.indexOf(categoryFilter);
+      if (idx >= 0 && idx < CATEGORY_ORDER.length - 1) {
+        setCategory(CATEGORY_ORDER[idx + 1]);
+      }
+    },
+    onSwipeRight: () => {
+      const idx = CATEGORY_ORDER.indexOf(categoryFilter);
+      if (idx > 0) {
+        setCategory(CATEGORY_ORDER[idx - 1]);
+      }
+    },
+  });
+
+  if (loading) {
+    return <div className="h-48 animate-pulse rounded-xl bg-slate-200" />;
+  }
+
+  if (id && selected) {
+    const backUrl =
+      detailCategory === 'syn_addition' || selected.category === 'Syn-Addition Reagents'
+        ? '/reactions/syn-addition'
+        : detailCategory === 'anti_addition' || selected.category === 'Anti-Addition Reagents'
+          ? '/reactions/anti-addition'
+          : '/reactions';
+    const backLabel =
+      backUrl === '/reactions/syn-addition'
+        ? '← Back to Syn-Addition Reactions'
+        : backUrl === '/reactions/anti-addition'
+          ? '← Back to Anti-Addition Reactions'
+          : '← Back to Named Reactions';
+
+    return (
+      <div
+        data-testid="reaction-detail-card"
+        {...detailSwipeHandlers}
+        className="touch-pan-y space-y-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <Link to={backUrl} className="text-xs font-semibold text-blue-600 hover:underline">
+            {backLabel}
+          </Link>
+          {detailSequence.length > 0 && currentIndex >= 0 && (
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                disabled={!prevReaction}
+                onClick={() => goToDetail(prevReaction)}
+                aria-label="Previous reaction"
+                className="min-h-[36px] rounded-lg border border-slate-300 px-2.5 py-1 text-xs font-semibold text-[#0F2557] transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40"
+              >
+                ← Prev
+              </button>
+              <span className="text-xs font-medium text-slate-500">
+                {currentIndex + 1} / {detailSequence.length}
+              </span>
+              <button
+                type="button"
+                disabled={!nextReaction}
+                onClick={() => goToDetail(nextReaction)}
+                aria-label="Next reaction"
+                className="min-h-[36px] rounded-lg border border-slate-300 px-2.5 py-1 text-xs font-semibold text-[#0F2557] transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40"
+              >
+                Next →
+              </button>
+            </div>
+          )}
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="rounded bg-blue-100 px-2.5 py-0.5 text-xs font-bold text-blue-800">
+            {selected.category}
+          </span>
+          <span className="rounded bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
+            {selected.difficulty}
+          </span>
+          <ExamRelevanceBadges syllabusMapping={selected.syllabusMapping} />
+        </div>
+        <h1 className="text-2xl font-extrabold text-[#0F2557]">{selected.name}</h1>
+        <ResponsiveReactionDiagram
+          structures={selected.structures}
+          reagents={selected.reagents}
+          conditions={selected.conditions}
+          equationFallback={selected.equation}
+        />
+        <div className="overflow-x-auto rounded-xl bg-[#0F2557] p-4 font-mono text-sm text-white">
+          {formatChem(selected.equation)}
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-xs">
+            <p className="font-bold uppercase tracking-wide text-[#0F2557]">Reagents &amp; Conditions</p>
+            <p className="mt-1 text-slate-700">{formatChem(selected.reagents.join(' • '))}</p>
+            <p className="mt-0.5 text-slate-500">{formatChem(selected.conditions.join(' • '))}</p>
+          </div>
+          {selected.mechanism.stereochemistry && (
+            <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-xs">
+              <p className="font-bold uppercase tracking-wide text-emerald-900">Stereochemistry</p>
+              <p className="mt-1 text-emerald-800">{selected.mechanism.stereochemistry}</p>
+            </div>
+          )}
+        </div>
+        <details
+          key={`mechanism-${selected.reactionId}`}
+          className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-xs text-slate-900"
+        >
+          <summary
+            aria-controls="mechanism-panel"
+            className="cursor-pointer font-bold uppercase tracking-wide text-[#0F2557]"
+          >
+            Mechanism
+          </summary>
+          <div id="mechanism-panel" className="mt-3 space-y-3">
+            <p className="text-sm leading-relaxed text-slate-700">
+              {formatChem(selected.mechanism.summary)}
+            </p>
+            {selected.mechanism.electronMovement && (
+              <p className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-700">
+                <strong className="text-[#0F2557]">Electron Movement:</strong>{' '}
+                {formatChem(selected.mechanism.electronMovement)}
+              </p>
+            )}
+            {selected.mechanism.rateDeterminingStep && (
+              <p className="rounded-lg border border-amber-200 bg-amber-50/70 px-3 py-2 text-xs text-amber-950">
+                <strong>Rate-Determining Step:</strong>{' '}
+                {formatChem(selected.mechanism.rateDeterminingStep)}
+              </p>
+            )}
+            {selected.mechanism.intermediates.length > 0 && (
+              <p className="text-xs text-slate-600">
+                <strong className="text-[#0F2557]">Key Intermediates:</strong>{' '}
+                {formatChem(selected.mechanism.intermediates.join(' • '))}
+              </p>
+            )}
+            {selected.mechanism.steps.length > 0 && (
+              <ol className="space-y-2">
+                {selected.mechanism.steps.map((step) => (
+                  <li
+                    key={step.stepNumber}
+                    className="rounded-lg border border-slate-200 bg-white p-3"
+                  >
+                    <p className="font-semibold text-[#0F2557]">
+                      Step {step.stepNumber}: {step.title}
+                    </p>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-700">
+                      {formatChem(step.description)}
+                    </p>
+                    {step.electronMovement && (
+                      <p className="mt-1 font-mono text-[11px] text-blue-700">
+                        {formatChem(step.electronMovement)}
+                      </p>
+                    )}
+                    {step.intermediate && (
+                      <p className="mt-1 text-[11px] font-semibold text-emerald-700">
+                        Intermediate: {formatChem(step.intermediate)}
+                      </p>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            )}
+          </div>
+        </details>
+        {selected.importantObservations.length > 0 && (
+          <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs text-amber-950">
+            <p className="font-bold uppercase tracking-wide">Key Examination Notes</p>
+            <ul className="mt-1 list-disc space-y-1 pl-4">
+              {selected.importantObservations.map((obs, idx) => (
+                <li key={idx}>{formatChem(obs)}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {(selected.exceptions.length > 0 || selected.limitations.length > 0) && (
+          <details className="rounded-xl border border-rose-200 bg-rose-50/70 p-4 text-xs text-rose-950">
+            <summary className="cursor-pointer font-bold uppercase tracking-wide">
+              Exceptions &amp; Limitations ({selected.exceptions.length + selected.limitations.length})
+            </summary>
+            <ul className="mt-2 list-disc space-y-1 pl-4">
+              {selected.exceptions.map((exc, idx) => (
+                <li key={`exc-${idx}`}>
+                  <strong>Exception:</strong> {formatChem(exc)}
+                </li>
+              ))}
+              {selected.limitations.map((lim, idx) => (
+                <li key={`lim-${idx}`}>
+                  <strong>Limitation:</strong> {formatChem(lim)}
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
+        {selected.examples.length > 0 && (
+          <details
+            key={`examples-${selected.reactionId}`}
+            className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-xs text-slate-900"
+          >
+            <summary
+              aria-controls="solved-examples-panel"
+              className="cursor-pointer font-bold uppercase tracking-wide text-[#0F2557]"
+            >
+              Solved Examples ({selected.examples.length})
+            </summary>
+            <div id="solved-examples-panel" className="mt-3 space-y-3">
+              {selected.examples.map((ex) => (
+                <div key={ex.exampleId} className="rounded-lg border border-slate-200 bg-white p-4">
+                  <p className="text-sm font-semibold text-slate-900">
+                    {ex.title} ({ex.examType})
+                  </p>
+                  <p className="mt-1 text-sm text-slate-600">{formatChem(ex.question)}</p>
+                  <p className="mt-1 font-mono text-xs text-blue-700">{formatChem(ex.equation)}</p>
+                  <p className="mt-1 text-xs font-semibold text-emerald-700">
+                    Product: {formatChem(ex.expectedProduct)}
+                  </p>
+                  {ex.explanation && (
+                    <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                      {formatChem(ex.explanation)}
+                    </p>
+                  )}
+                </div>
+              ))}
+            </div>
+          </details>
+        )}
+      </div>
+    );
+  }
+
+  const pageHeading =
+    categoryFilter === 'syn_addition'
+      ? `Syn-Addition Reactions (${filteredReactions.length})`
+      : categoryFilter === 'anti_addition'
+        ? `Anti-Addition Reactions (${filteredReactions.length})`
+        : `Named Organic Reactions (${filteredReactions.length})`;
+
+  return (
+    <div data-testid="reactions-list-view" {...listSwipeHandlers} className="touch-pan-y space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 className="text-2xl font-extrabold text-[#0F2557]">{pageHeading}</h1>
+          {categoryFilter !== 'all' && (
+            <p className="mt-0.5 text-sm text-slate-600">
+              {categoryFilter === 'syn_addition'
+                ? 'Concerted or surface-mediated additions delivering both groups to the same face of a π-bond.'
+                : 'Stereospecific additions delivering groups to opposite faces of a π-bond (including bridged halonium/epoxide openings).'}
+            </p>
+          )}
+        </div>
+        <input
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+          placeholder="Filter reactions or reagents..."
+          aria-label="Filter reactions or reagents"
+          className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm sm:w-64"
+        />
+      </div>
+
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label="Reaction categories">
+          {(
+            [
+              ['all', `All Reactions (${counts.all})`],
+              ['syn_addition', `Syn-Addition (${counts.syn})`],
+              ['anti_addition', `Anti-Addition (${counts.anti})`],
+            ] as const
+          ).map(([key, label]) => (
+            <button
+              key={key}
+              type="button"
+              role="tab"
+              aria-selected={categoryFilter === key}
+              onClick={() => setCategory(key)}
+              className={`min-h-[40px] rounded-lg px-3.5 py-1.5 text-xs font-semibold transition ${
+                categoryFilter === key
+                  ? 'bg-[#0F2557] text-white shadow-sm'
+                  : 'border border-slate-300 bg-white text-slate-700 hover:border-blue-400'
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+
+        <div className="flex flex-wrap items-center gap-1.5" aria-label="Filter by exam">
+          {(
+            [
+              ['ALL', 'All Exams'],
+              ['NEET', 'NEET UG'],
+              ['JEE_MAIN', 'JEE Main'],
+              ['JEE_ADVANCED', 'JEE Adv'],
+            ] as const
+          ).map(([key, label]) => (
+            <button
+              key={key}
+              type="button"
+              onClick={() => setExamFilter(key)}
+              className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition ${
+                examFilter === key
+                  ? 'bg-blue-600 text-white'
+                  : 'border border-slate-200 bg-white text-slate-600 hover:border-blue-400'
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="grid gap-4 md:grid-cols-2">
+        {filteredReactions.map((r) => (
+          <Link
+            key={r.reactionId}
+            to={`/reactions/${r.reactionId}`}
+            state={{ fromCategory: categoryFilter }}
+            onMouseEnter={() => webApi.prefetchReactionById(r.reactionId)}
+            className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition [content-visibility:auto] [contain-intrinsic-size:260px] hover:border-blue-400 hover:shadow"
+          >
+            <div>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span
+                  className={`rounded px-2 py-0.5 text-[10px] font-bold ${
+                    r.category === 'Syn-Addition Reagents'
+                      ? 'bg-sky-100 text-sky-800'
+                      : r.category === 'Anti-Addition Reagents'
+                        ? 'bg-amber-100 text-amber-900'
+                        : 'bg-blue-100 text-blue-800'
+                  }`}
+                >
+                  {r.category}
+                </span>
+                <ExamRelevanceBadges syllabusMapping={r.syllabusMapping} compact />
+              </div>
+
+              <h2 className="mt-2 text-lg font-bold text-[#0F2557]">{r.name}</h2>
+
+              <p className="mt-1.5 text-xs text-slate-600">
+                <strong className="text-slate-800">Reagents:</strong>{' '}
+                {formatChem(r.reagents.join(', '))}
+                {r.conditions.length > 0 ? ` (${formatChem(r.conditions[0])})` : ''}
+              </p>
+
+              <div className="mt-2 overflow-x-auto rounded-lg bg-slate-50 px-3 py-2 font-mono text-xs text-[#0F2557]">
+                {formatChem(r.equation)}
+              </div>
+
+              <ResponsiveReactionDiagram
+                structures={r.structures}
+                reagents={r.reagents}
+                conditions={r.conditions}
+                equationFallback={r.equation}
+                compact
+              />
+
+              {r.mechanismSummary && (
+                <p className="mt-2.5 line-clamp-2 text-xs text-slate-700">
+                  <strong className="text-slate-900">Mechanism:</strong>{' '}
+                  {formatChem(r.mechanismSummary)}
+                </p>
+              )}
+            </div>
+
+            {r.stereochemistry && (
+              <p className="mt-2 border-t border-slate-100 pt-2 text-[11px] font-medium text-emerald-700">
+                {formatChem(r.stereochemistry)}
+              </p>
+            )}
+          </Link>
+        ))}
+      </div>
+
+      {categoryFilter !== 'all' && <StereochemistryRuleBox mode={categoryFilter} />}
+    </div>
+  );
+}

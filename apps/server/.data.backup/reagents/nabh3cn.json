@@ -1,0 +1,125 @@
+{
+  "reagentId": "nabh3cn",
+  "name": "Sodium Cyanoborohydride",
+  "formula": "NaBH3CN",
+  "abbreviation": "NaBH3CN",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Reductive Amination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Iminium Ion (C=N+HR)",
+    "Aldehyde/Ketone + Amine at pH 4-5"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Iminium Ion (R2C=N+HR′)",
+      "startingExample": "R2C=O + R′NH2 (pH 4.5)",
+      "product": "Amine (R2CH–NHR′)",
+      "productExample": "R2CH–NHR′",
+      "conditions": "MeOH, pH 4–5 (AcOH)"
+    },
+    {
+      "startingGroup": "Aldehyde / Ketone (alone at pH 7)",
+      "startingExample": "R2C=O",
+      "product": "No Reaction (ignores C=O)",
+      "productExample": "No Reaction",
+      "conditions": "Neutral pH"
+    }
+  ],
+  "reactionConditions": [
+    "MeOH, pH 4–5 (buffered with AcOH)"
+  ],
+  "mechanismSummary": "Electron-withdrawing –CN weakens the B–H bond hydride donor power so it cannot reduce neutral C=O, but selectively reduces protonated iminium ions (C=N+HR) formed in situ.",
+  "selectivity": {
+    "chemoselectivity": "Selectively reduces iminium ions over aldehydes and ketones.",
+    "regioselectivity": "Attacks iminium carbon exclusively.",
+    "stereoselectivity": "Approaches less hindered face of cyclic iminium ions."
+  },
+  "exceptions": [
+    "At very low pH (< 3), protonated carbonyls can also be slowly reduced."
+  ],
+  "commonExamTraps": [
+    "Thinking NaBH3CN reduces ketones directly like NaBH4."
+  ],
+  "examples": [
+    {
+      "exampleId": "nabh3cn-ex-1",
+      "title": "One-Pot Reductive Amination",
+      "question": "Predict the product: Acetone + Methylamine + NaBH3CN at pH 4.5.",
+      "reactant": "CH3COCH3 + CH3NH2",
+      "reagent": "NaBH3CN",
+      "conditions": "MeOH, pH 4.5",
+      "expectedProduct": "N-Methylpropan-2-amine ((CH3)2CH–NHCH3)",
+      "equation": "(CH3)2C=O + CH3NH2 ──(NaBH3CN, pH 4.5)──▶ (CH3)2CHNHCH3",
+      "stepByStepSolution": [
+        "Amine + ketone forms iminium ion at pH 4.5.",
+        "NaBH3CN reduces iminium ion selectively."
+      ],
+      "explanation": "Avoids over-alkylation seen in R–X + NH3.",
+      "relevantConcept": "Reductive amination",
+      "commonMistake": "Writing propan-2-ol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nabh3cn-ex-2",
+      "title": "pH Control",
+      "question": "Why is pH 4–5 optimal for NaBH3CN reductive amination?",
+      "reactant": "Aldehyde + Amine",
+      "reagent": "NaBH3CN",
+      "conditions": "pH 4–5",
+      "expectedProduct": "Optimal iminium formation without protonating all amine",
+      "equation": "R2C=O + R′NH2 + H⁺ ⇌ R2C=N⁺HR′ + H2O",
+      "stepByStepSolution": [
+        "Acid catalyses iminium formation and activates it for weak hydride.",
+        "Too acidic protonates all amine, halting condensation."
+      ],
+      "explanation": "Bell-shaped pH profile.",
+      "relevantConcept": "Iminium catalysis",
+      "commonMistake": "Running at pH 1.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nabh3cn-ex-3",
+      "title": "Borch Reduction of Enamines",
+      "question": "What does NaBH3CN / AcOH do to an enamine?",
+      "reactant": "Cyclohexanone pyrrolidine enamine",
+      "reagent": "NaBH3CN",
+      "conditions": "NaBH3CN, AcOH",
+      "expectedProduct": "N-Cyclohexylpyrrolidine",
+      "equation": "Enamine + H⁺ ──▶ Iminium ──(NaBH3CN)──▶ Tertiary Amine",
+      "stepByStepSolution": [
+        "Protonation at β-carbon gives iminium ion, which is reduced."
+      ],
+      "explanation": "Clean tertiary amine synthesis.",
+      "relevantConcept": "Enamine protonation",
+      "commonMistake": "No reaction prediction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 167,
+  "examTier": "JEE_MAIN_ADV"
+}

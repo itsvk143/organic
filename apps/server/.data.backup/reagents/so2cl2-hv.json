@@ -1,0 +1,122 @@
+{
+  "reagentId": "so2cl2-hv",
+  "name": "Sulfuryl Chloride (Free Radical)",
+  "formula": "SO2Cl2 / hν or Peroxide",
+  "abbreviation": "SO2Cl2 / hν",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Free-Radical Chlorination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Benzylic C–H",
+    "Alkane C–H"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Toluene",
+      "startingExample": "PhCH3",
+      "product": "Benzyl Chloride + SO2↑ + HCl↑",
+      "productExample": "PhCH2Cl",
+      "conditions": "Peroxide, Δ"
+    },
+    {
+      "startingGroup": "Cyclohexane",
+      "startingExample": "C6H12",
+      "product": "Chlorocyclohexane",
+      "productExample": "C6H11Cl",
+      "conditions": "SO2Cl2, hν"
+    }
+  ],
+  "reactionConditions": [
+    "Peroxide or UV light, 60–80 °C"
+  ],
+  "mechanismSummary": "Initiates radical chain via •SO2Cl / Cl•, abstracting benzylic/alkane H• cleanly with gaseous SO2 and HCl byproducts.",
+  "selectivity": {
+    "chemoselectivity": "Cleaner lab handling than Cl2 gas.",
+    "regioselectivity": "Benzylic > 3° > 2° > 1°.",
+    "stereoselectivity": "Racemises chiral centres."
+  },
+  "exceptions": [
+    "Do NOT confuse SO2Cl2 (sulfuryl chloride, radical chlorination) with SOCl2 (thionyl chloride, ROH → RCl)."
+  ],
+  "commonExamTraps": [
+    "Confusing SO2Cl2 with SOCl2!"
+  ],
+  "examples": [
+    {
+      "exampleId": "so2cl2-hv-ex-1",
+      "title": "Toluene to Benzyl Chloride",
+      "question": "Predict the products: PhCH3 + SO2Cl2 (peroxide, Δ).",
+      "reactant": "Toluene",
+      "reagent": "SO2Cl2 / hν",
+      "conditions": "Peroxide, Δ",
+      "expectedProduct": "Benzyl chloride + SO2↑ + HCl↑",
+      "equation": "PhCH3 + SO2Cl2 ──(peroxide)──▶ PhCH2Cl + SO2↑ + HCl↑",
+      "stepByStepSolution": [
+        "Radical benzylic H-abstraction."
+      ],
+      "explanation": "Clean gaseous byproducts.",
+      "relevantConcept": "Radical chlorination",
+      "commonMistake": "Ring chlorination.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "so2cl2-hv-ex-2",
+      "title": "SO2Cl2 vs SOCl2",
+      "question": "Compare ethanol with (a) SOCl2 and (b) toluene with SO2Cl2/hν.",
+      "reactant": "EtOH vs PhCH3",
+      "reagent": "SO2Cl2 / hν",
+      "conditions": "SOCl2 vs SO2Cl2",
+      "expectedProduct": "(a) EtCl; (b) PhCH2Cl",
+      "equation": "SOCl2 = R-OH → R-Cl; SO2Cl2/hν = R-H → R-Cl",
+      "stepByStepSolution": [
+        "Different oxidation states of S (+4 vs +6) and mechanisms."
+      ],
+      "explanation": "Crucial reagent distinction.",
+      "relevantConcept": "Thionyl vs Sulfuryl chloride",
+      "commonMistake": "Swapping the two.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "so2cl2-hv-ex-3",
+      "title": "1,3-Dicarbonyl Chlorination",
+      "question": "What does SO2Cl2 do to ethyl acetoacetate without UV light?",
+      "reactant": "CH3COCH2COOC2H5",
+      "reagent": "SO2Cl2 / hν",
+      "conditions": "CH2Cl2, 0 °C",
+      "expectedProduct": "Ethyl 2-chloro-3-oxobutanoate",
+      "equation": "CH3COCH2COOEt + SO2Cl2 ──▶ CH3COCH(Cl)COOEt",
+      "stepByStepSolution": [
+        "Enol attacks electrophilic Cl of SO2Cl2."
+      ],
+      "explanation": "Active methylene chlorination.",
+      "relevantConcept": "Ionic α-chlorination",
+      "commonMistake": "Chlorinating the terminal CH3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 127,
+  "examTier": "JEE_MAIN_ADV"
+}

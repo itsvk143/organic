@@ -1,0 +1,164 @@
+{
+  "reactionId": "gattermann-reaction",
+  "name": "Gattermann Reaction",
+  "aliases": [
+    "Copper-Powder Diazonium Halogenation"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Arenediazonium salt (ArN2+X-)"
+  ],
+  "reagents": [
+    "Cu powder / HCl or HBr"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Warming"
+  ],
+  "products": [
+    "Aryl chloride (ArCl) or Aryl bromide (ArBr) + N2"
+  ],
+  "equation": "C6H5N2+Cl- ──(Cu / HBr)──▶ C6H5Br + N2↑ + CuCl",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Arenediazonium salt (ArN2+X-)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Arenediazonium salt (ArN2+X-",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Aryl chloride (ArCl) or Aryl bromide (ArBr) + N2",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Aryl chloride (ArCl) or Aryl",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Modification of Sandmeyer reaction using freshly precipitated copper powder instead of Cu2X2 to replace -N2+ with -Cl or -Br via radical reduction.",
+    "electronMovement": "Cu(0) transfers an electron to ArN2⁺ → Ar• + N2 → traps X•/CuX.",
+    "intermediates": [
+      "Aryl radical (Ar•)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Single-Electron Reduction",
+        "description": "Cu reduces ArN2⁺ to Ar• + N2.",
+        "electronMovement": "Cu(0) transfers an electron to ArN2⁺ → Ar• + N2 → traps X•/CuX.",
+        "intermediate": "Ar•"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Halogen Capture",
+        "description": "Ar• captures Cl/Br to form ArX.",
+        "electronMovement": "Cu(0) transfers an electron to ArN2⁺ → Ar• + N2 → traps X•/CuX."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "gattermann-reaction-ex-1",
+      "title": "Bromobenzene via Gattermann",
+      "question": "Predict the major product when PhN2+Cl- undergoes this reaction with Cu / HBr.",
+      "reactant": "PhN2+Cl-",
+      "reagent": "Cu / HBr",
+      "conditions": "Cu / HBr",
+      "expectedProduct": "PhBr + N2↑",
+      "equation": "PhN2+Cl- --(Cu / HBr)--> PhBr + N2↑",
+      "stepByStepSolution": [
+        "Treat PhN2+Cl- with Cu / HBr.",
+        "Major product formed: PhBr + N2↑."
+      ],
+      "explanation": "Uses Cu powder + HBr.",
+      "relevantConcept": "Bromobenzene via Gattermann",
+      "commonMistake": "Misidentifying product or stereochemistry for Cu / HBr.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "gattermann-reaction-ex-2",
+      "title": "Chlorobenzene via Gattermann",
+      "question": "Predict the major product when PhN2+Cl- + Cu / HCl undergoes this reaction with Cu / HBr.",
+      "reactant": "PhN2+Cl- + Cu / HCl",
+      "reagent": "Cu / HBr",
+      "conditions": "Cu / HBr",
+      "expectedProduct": "PhCl + N2↑",
+      "equation": "PhN2+Cl- + Cu / HCl --(Cu / HBr)--> PhCl + N2↑",
+      "stepByStepSolution": [
+        "Treat PhN2+Cl- + Cu / HCl with Cu / HBr.",
+        "Major product formed: PhCl + N2↑."
+      ],
+      "explanation": "Lower yield than Sandmeyer.",
+      "relevantConcept": "Chlorobenzene via Gattermann",
+      "commonMistake": "Misidentifying product or stereochemistry for Cu / HBr.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "gattermann-reaction-ex-3",
+      "title": "p-Chlorotoluene",
+      "question": "Predict the major product when p-CH3C6H4N2+Cl- + Cu / HCl undergoes this reaction with Cu / HBr.",
+      "reactant": "p-CH3C6H4N2+Cl- + Cu / HCl",
+      "reagent": "Cu / HBr",
+      "conditions": "Cu / HBr",
+      "expectedProduct": "p-Chlorotoluene + N2↑",
+      "equation": "p-CH3C6H4N2+Cl- + Cu / HCl --(Cu / HBr)--> p-Chlorotoluene + N2↑",
+      "stepByStepSolution": [
+        "Treat p-CH3C6H4N2+Cl- + Cu / HCl with Cu / HBr.",
+        "Major product formed: p-Chlorotoluene + N2↑."
+      ],
+      "explanation": "Ipso-substitution.",
+      "relevantConcept": "p-Chlorotoluene",
+      "commonMistake": "Misidentifying product or stereochemistry for Cu / HBr.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Lower yield than Sandmeyer reaction; does not work for ArI (use KI) or ArF (use HBF4)."
+  ],
+  "exceptions": [
+    "Do not confuse with Gattermann aldehyde synthesis (HCN + HCl / AlCl3)."
+  ],
+  "importantObservations": [
+    "Vigorous evolution of N2 gas."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

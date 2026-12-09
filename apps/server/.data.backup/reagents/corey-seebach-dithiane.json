@@ -1,0 +1,133 @@
+{
+  "reagentId": "corey-seebach-dithiane",
+  "name": "1,3-Propanedithiol + n-BuLi (Corey-Seebach)",
+  "formula": "HS(CH2)3SH / BF3 then n-BuLi",
+  "abbreviation": "1,3-Dithiane / n-BuLi",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Corey-Seebach Umpolung",
+    "Ketone Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "1° Alkyl Halide",
+    "Epoxide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde + 1. HS(CH2)3SH/BF3, 2. n-BuLi, 3. RX, 4. HgCl2/H2O",
+      "startingExample": "Aldehyde + 1. HS(CH2)3SH/BF3, 2. n-BuLi, 3. RX, 4. HgCl2/H2O",
+      "product": "Unsymmetrical ketone (RCOR')",
+      "productExample": "Unsymmetrical ketone (RCOR')",
+      "conditions": "THF, -30 °C, then HgCl2/H2O"
+    },
+    {
+      "startingGroup": "2-Alkyl-1,3-dithiane + 1. n-BuLi, 2. Epoxide, 3. HgCl2/H2O",
+      "startingExample": "2-Alkyl-1,3-dithiane + 1. n-BuLi, 2. Epoxide, 3. HgCl2/H2O",
+      "product": "γ-Hydroxy ketone",
+      "productExample": "γ-Hydroxy ketone",
+      "conditions": "THF, -30 °C, then HgCl2/H2O"
+    }
+  ],
+  "reactionConditions": [
+    "1. HS(CH2)3SH, BF3·OEt2",
+    "2. n-BuLi / THF, -30 °C",
+    "3. R'X",
+    "4. HgCl2 / H2O / CaCO3"
+  ],
+  "mechanismSummary": "Condenses an aldehyde with 1,3-propanedithiol to form a cyclic 1,3-dithiane. Deprotonation with n-BuLi creates a nucleophilic acyl anion equivalent (umpolung—inverting the normally electrophilic aldehyde carbon), which attacks RX or epoxides and hydrolyzes (HgCl2/H2O) to unsymmetrical ketones.",
+  "selectivity": {
+    "chemoselectivity": "Mercury(II)-assisted hydrolysis is mild and selective for thioacetals.",
+    "regioselectivity": "Opens unsymmetrical epoxides at the less hindered carbon to give β-hydroxy ketones.",
+    "stereoselectivity": "Thioacetalization and hydrolysis proceed cleanly without epimerizing remote stereocenters."
+  },
+  "exceptions": [
+    "Dithianes are resistant to standard H3O+ hydrolysis—thiophilic Hg2+ (HgCl2/CdCO3) or oxidative cleavage (NBS/I2) is required."
+  ],
+  "commonExamTraps": [
+    "Attempting to hydrolyze a 1,3-dithiane with simple aq. HCl like an oxygen acetal—it requires HgCl2/H2O!"
+  ],
+  "examples": [
+    {
+      "exampleId": "corey-seebach-dithiane-ex-1",
+      "title": "Benzaldehyde to Acetophenone via Umpolung",
+      "question": "Predict the final product of PhCHO treated with (1) HS(CH2)3SH/BF3, (2) n-BuLi, (3) CH3I, (4) HgCl2/H2O.",
+      "reactant": "PhCHO",
+      "reagent": "1,3-Dithiane / n-BuLi",
+      "conditions": "1. Dithiol/BF3, 2. BuLi, 3. MeI, 4. HgCl2/H2O",
+      "expectedProduct": "Acetophenone (PhCOCH3)",
+      "equation": "PhCHO -> PhCH(S2C3H6) -> PhC(Me)(S2C3H6) -> PhCOCH3",
+      "stepByStepSolution": [
+        "Dithiane protects PhCHO and acidifies the C-2 H.",
+        "n-BuLi + MeI installs methyl.",
+        "HgCl2/H2O unmasks the ketone."
+      ],
+      "explanation": "Classic Corey-Seebach acyl anion equivalent.",
+      "relevantConcept": "Umpolung polarity reversal.",
+      "commonMistake": "Trying to hydrolyze dithiane with dil. HCl.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "corey-seebach-dithiane-ex-2",
+      "title": "1,3-Dithiane Double Alkylation to Ketone",
+      "question": "Convert formaldehyde-derived 1,3-dithiane into 1-phenylbutan-2-one.",
+      "reactant": "1,3-Dithiane",
+      "reagent": "1,3-Dithiane / n-BuLi",
+      "conditions": "1. n-BuLi, 2. PhCH2Br, 3. n-BuLi, 4. EtBr, 5. HgCl2/H2O",
+      "expectedProduct": "1-Phenylbutan-2-one (PhCH2COCH2CH3)",
+      "equation": "1,3-Dithiane -> PhCH2-CO-Et",
+      "stepByStepSolution": [
+        "Sequential deprotonation and SN2 alkylation installs both groups before unmasking C=O."
+      ],
+      "explanation": "Formaldehyde dithiane acts as a carbonyl dianion equivalent.",
+      "relevantConcept": "Sequential dithiane alkylation.",
+      "commonMistake": "Using t-BuBr (undergoes E2).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "corey-seebach-dithiane-ex-3",
+      "title": "Epoxide Opening with Lithiated Dithiane",
+      "question": "What product forms from 2-methyl-1,3-dithiane + n-BuLi + ethylene oxide, followed by HgCl2/H2O?",
+      "reactant": "2-Methyl-1,3-dithiane + Ethylene oxide",
+      "reagent": "1,3-Dithiane / n-BuLi",
+      "conditions": "1. n-BuLi, 2. Oxirane, 3. HgCl2/H2O",
+      "expectedProduct": "4-Hydroxybutan-2-one",
+      "equation": "MeCH(S2C3H6) + Oxirane -> CH3COCH2CH2OH",
+      "stepByStepSolution": [
+        "Lithiated dithiane opens oxirane.",
+        "HgCl2 hydrolysis gives γ-hydroxy ketone."
+      ],
+      "explanation": "1,4-difunctionalization via umpolung.",
+      "relevantConcept": "Dithiane epoxide opening.",
+      "commonMistake": "Expecting α-hydroxy ketone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 271,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

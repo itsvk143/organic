@@ -1,0 +1,131 @@
+{
+  "reagentId": "lda-thf",
+  "name": "Lithium Diisopropylamide",
+  "formula": "LiN(i-Pr)2",
+  "abbreviation": "LDA",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Kinetic Enolate Formation",
+    "Deprotonation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ketone",
+    "Ester",
+    "Amide",
+    "Nitrile"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Unsymmetrical ketone (2-methylcyclohexanone)",
+      "startingExample": "Unsymmetrical ketone (2-methylcyclohexanone)",
+      "product": "Kinetic (less substituted) enolate",
+      "productExample": "Kinetic (less substituted) enolate",
+      "conditions": "LDA, THF, -78 °C"
+    },
+    {
+      "startingGroup": "Ester (RCH2COOR')",
+      "startingExample": "Ester (RCH2COOR')",
+      "product": "Lithium ester enolate (for alkylation/aldol)",
+      "productExample": "Lithium ester enolate (for alkylation/aldol)",
+      "conditions": "LDA, THF, -78 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF",
+    "-78 °C (kinetic control)"
+  ],
+  "mechanismSummary": "Very strong (pKa i-Pr2NH ≈ 36), sterically bulky, non-nucleophilic base. At -78 °C in THF, it irreversibly abstracts the less sterically hindered α-proton to form the kinetic enolate.",
+  "selectivity": {
+    "chemoselectivity": "Quantitatively deprotonates ketones and esters without attacking the carbonyl carbon.",
+    "regioselectivity": "Selectively forms the less substituted (kinetic) enolate on unsymmetrical ketones.",
+    "stereoselectivity": "Forms Z- or E-enolates predictably via Ireland model (THF vs THF/HMPA)."
+  },
+  "exceptions": [
+    "At higher temperature with excess ketone, enolates equilibrate to the thermodynamic (more substituted) enolate."
+  ],
+  "commonExamTraps": [
+    "Confusing LDA (-78 °C -> kinetic less substituted enolate) with NaH or NaOEt (thermodynamic more substituted enolate)."
+  ],
+  "examples": [
+    {
+      "exampleId": "lda-thf-ex-1",
+      "title": "Kinetic Enolate of 2-Methylcyclohexanone",
+      "question": "Predict the major product when 2-Methylcyclohexanone + 1. LDA, 2. MeI is treated with LDA / THF (-78 °C).",
+      "reactant": "2-Methylcyclohexanone + 1. LDA, 2. MeI",
+      "reagent": "LDA",
+      "conditions": "LDA / THF (-78 °C)",
+      "expectedProduct": "2,6-Dimethylcyclohexanone",
+      "equation": "2-Methylcyclohexanone + 1. LDA, 2. MeI --(LDA / THF (-78 °C))--> 2,6-Dimethylcyclohexanone",
+      "stepByStepSolution": [
+        "Apply LDA / THF (-78 °C) under standard conditions to 2-Methylcyclohexanone + 1. LDA, 2. MeI.",
+        "Obtain 2,6-Dimethylcyclohexanone."
+      ],
+      "explanation": "LDA removes less hindered C-6 proton.",
+      "relevantConcept": "Kinetic Enolate of 2-Methylcyclohexanone",
+      "commonMistake": "Confusing selectivity or stoichiometry of LDA / THF (-78 °C).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lda-thf-ex-2",
+      "title": "Ester Enolate Alkylation",
+      "question": "Predict the major product when Ethyl propanoate + 1. LDA, 2. PhCH2Br is treated with LDA / THF (-78 °C).",
+      "reactant": "Ethyl propanoate + 1. LDA, 2. PhCH2Br",
+      "reagent": "LDA",
+      "conditions": "LDA / THF (-78 °C)",
+      "expectedProduct": "Ethyl 2-methyl-3-phenylpropanoate",
+      "equation": "Ethyl propanoate + 1. LDA, 2. PhCH2Br --(LDA / THF (-78 °C))--> Ethyl 2-methyl-3-phenylpropanoate",
+      "stepByStepSolution": [
+        "Apply LDA / THF (-78 °C) under standard conditions to Ethyl propanoate + 1. LDA, 2. PhCH2Br.",
+        "Obtain Ethyl 2-methyl-3-phenylpropanoate."
+      ],
+      "explanation": "LDA forms ester enolate cleanly without Claisen self-condensation.",
+      "relevantConcept": "Ester Enolate Alkylation",
+      "commonMistake": "Confusing selectivity or stoichiometry of LDA / THF (-78 °C).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lda-thf-ex-3",
+      "title": "Kinetic Aldol Regioselectivity",
+      "question": "Predict the major product when 2-Methylpentan-3-one + 1. LDA, 2. PhCHO is treated with LDA / THF (-78 °C).",
+      "reactant": "2-Methylpentan-3-one + 1. LDA, 2. PhCHO",
+      "reagent": "LDA",
+      "conditions": "LDA / THF (-78 °C)",
+      "expectedProduct": "5-Hydroxy-2-methyl-5-phenylpentan-3-one (at methyl)",
+      "equation": "2-Methylpentan-3-one + 1. LDA, 2. PhCHO --(LDA / THF (-78 °C))--> 5-Hydroxy-2-methyl-5-phenylpentan-3-one (at methyl)",
+      "stepByStepSolution": [
+        "Apply LDA / THF (-78 °C) under standard conditions to 2-Methylpentan-3-one + 1. LDA, 2. PhCHO.",
+        "Obtain 5-Hydroxy-2-methyl-5-phenylpentan-3-one (at methyl)."
+      ],
+      "explanation": "Less hindered α-methyl is deprotonated.",
+      "relevantConcept": "Kinetic Aldol Regioselectivity",
+      "commonMistake": "Confusing selectivity or stoichiometry of LDA / THF (-78 °C).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 198,
+  "examTier": "JEE_MAIN_ADV"
+}

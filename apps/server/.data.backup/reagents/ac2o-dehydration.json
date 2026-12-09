@@ -1,0 +1,132 @@
+{
+  "reagentId": "ac2o-dehydration",
+  "name": "Acetic Anhydride (Dehydration / Acetylation)",
+  "formula": "(CH3CO)2O / Δ",
+  "abbreviation": "Ac2O / Δ",
+  "category": "Dehydrating Agents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Oxime Dehydration",
+    "Cyclic Anhydride Formation",
+    "Acetylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldoxime",
+    "1,4-Diacid",
+    "1,5-Diacid",
+    "Phenol",
+    "Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldoxime (RCH=NOH)",
+      "startingExample": "Aldoxime (RCH=NOH)",
+      "product": "Nitrile (RCN) + 2 AcOH",
+      "productExample": "Nitrile (RCN) + 2 AcOH",
+      "conditions": "Ac2O, Δ"
+    },
+    {
+      "startingGroup": "Succinic / Glutaric / Phthalic acid",
+      "startingExample": "Succinic / Glutaric / Phthalic acid",
+      "product": "Cyclic anhydride",
+      "productExample": "Cyclic anhydride",
+      "conditions": "Ac2O, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Acetic anhydride, reflux"
+  ],
+  "mechanismSummary": "Acetylates -OH of aldoximes (making -OAc a leaving group for E2 elimination to nitriles) and promotes cyclodehydration of 1,4- and 1,5-dicarboxylic acids to 5- and 6-membered cyclic anhydrides.",
+  "selectivity": {
+    "chemoselectivity": "Also acetylates -OH and -NH2 groups cleanly.",
+    "regioselectivity": "Dehydrates aldoximes (ketoximes cannot eliminate to nitriles).",
+    "stereoselectivity": "Retains stereochemistry in cyclic anhydride formation."
+  },
+  "exceptions": [
+    "1,6-diacids (adipic acid) give cyclopentanone + CO2 on pyrolysis rather than 7-membered anhydride."
+  ],
+  "commonExamTraps": [
+    "Thinking ketoximes + Ac2O give nitriles—only aldoximes dehydrate to nitriles."
+  ],
+  "examples": [
+    {
+      "exampleId": "ac2o-dehydration-ex-1",
+      "title": "Aldoxime to Nitrile",
+      "question": "Predict the major product when Benzaldoxime (PhCH=NOH) is treated with Ac2O / Δ.",
+      "reactant": "Benzaldoxime (PhCH=NOH)",
+      "reagent": "Ac2O / Δ",
+      "conditions": "Ac2O / Δ",
+      "expectedProduct": "Benzonitrile (PhCN)",
+      "equation": "Benzaldoxime (PhCH=NOH) --(Ac2O / Δ)--> Benzonitrile (PhCN)",
+      "stepByStepSolution": [
+        "Apply Ac2O / Δ under standard conditions to Benzaldoxime (PhCH=NOH).",
+        "Obtain Benzonitrile (PhCN)."
+      ],
+      "explanation": "Acetylation of oxime -OH triggers elimination.",
+      "relevantConcept": "Aldoxime to Nitrile",
+      "commonMistake": "Confusing selectivity or stoichiometry of Ac2O / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ac2o-dehydration-ex-2",
+      "title": "Succinic Acid to Succinic Anhydride",
+      "question": "Predict the major product when HOOCCH2CH2COOH is treated with Ac2O / Δ.",
+      "reactant": "HOOCCH2CH2COOH",
+      "reagent": "Ac2O / Δ",
+      "conditions": "Ac2O / Δ",
+      "expectedProduct": "Succinic anhydride",
+      "equation": "HOOCCH2CH2COOH --(Ac2O / Δ)--> Succinic anhydride",
+      "stepByStepSolution": [
+        "Apply Ac2O / Δ under standard conditions to HOOCCH2CH2COOH.",
+        "Obtain Succinic anhydride."
+      ],
+      "explanation": "5-membered cyclic anhydride forms readily.",
+      "relevantConcept": "Succinic Acid to Succinic Anhydride",
+      "commonMistake": "Confusing selectivity or stoichiometry of Ac2O / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ac2o-dehydration-ex-3",
+      "title": "Salicylic Acid to Aspirin",
+      "question": "Predict the major product when Salicylic acid is treated with Ac2O / Δ.",
+      "reactant": "Salicylic acid",
+      "reagent": "Ac2O / Δ",
+      "conditions": "Ac2O / Δ",
+      "expectedProduct": "Aspirin (with cat. H+)",
+      "equation": "Salicylic acid --(Ac2O / Δ)--> Aspirin (with cat. H+)",
+      "stepByStepSolution": [
+        "Apply Ac2O / Δ under standard conditions to Salicylic acid.",
+        "Obtain Aspirin (with cat. H+)."
+      ],
+      "explanation": "Selective O-acetylation of phenolic -OH.",
+      "relevantConcept": "Salicylic Acid to Aspirin",
+      "commonMistake": "Confusing selectivity or stoichiometry of Ac2O / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 88,
+  "examTier": "NCERT_CORE"
+}

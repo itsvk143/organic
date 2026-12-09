@@ -1,0 +1,165 @@
+{
+  "reactionId": "etard-reaction",
+  "name": "Étard Reaction",
+  "aliases": [
+    "Chromyl Chloride Oxidation of Toluene"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "Toluene or Alkylbenzene (with benzylic H)"
+  ],
+  "reagents": [
+    "CrO2Cl2 in CS2",
+    "H3O+"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Anhydrous CS2/CCl4, then aqueous acid hydrolysis"
+  ],
+  "products": [
+    "Benzaldehyde (ArCHO)"
+  ],
+  "equation": "C6H5CH3 ──(1. CrO2Cl2 / CS2 2. H3O+)──▶ C6H5CHO",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Toluene or Alkylbenzene (with benzylic H)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Toluene or Alkylbenzene (wit",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Benzaldehyde (ArCHO)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Benzaldehyde (ArCHO)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Chromyl chloride forms a brown insoluble chromium complex [C6H5CH(OCrOHCl2)2] that precipitates out of CS2, preventing over-oxidation to benzoic acid; hydrolysis yields benzaldehyde.",
+    "electronMovement": "Benzylic C–H insertion by CrO2Cl2 → Brown chromium complex → Hydrolysis to -CHO.",
+    "intermediates": [
+      "Étard chromium complex C6H5CH(OCrOHCl2)2"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Complex Precipitation",
+        "description": "Two equiv CrO2Cl2 form insoluble brown Étard complex.",
+        "electronMovement": "Benzylic C–H insertion by CrO2Cl2 → Brown chromium complex → Hydrolysis to -CHO.",
+        "intermediate": "C6H5CH(OCrOHCl2)2"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydrolysis",
+        "description": "H3O+ cleaves the complex cleanly to benzaldehyde.",
+        "electronMovement": "Benzylic C–H insertion by CrO2Cl2 → Brown chromium complex → Hydrolysis to -CHO."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "etard-reaction-ex-1",
+      "title": "Toluene to Benzaldehyde",
+      "question": "Predict the major product when C6H5CH3 undergoes this reaction with 1. CrO2Cl2 / CS2, 2. H3O+.",
+      "reactant": "C6H5CH3",
+      "reagent": "1. CrO2Cl2 / CS2, 2. H3O+",
+      "conditions": "1. CrO2Cl2 / CS2, 2. H3O+",
+      "expectedProduct": "C6H5CHO",
+      "equation": "C6H5CH3 --(1. CrO2Cl2 / CS2, 2. H3O+)--> C6H5CHO",
+      "stepByStepSolution": [
+        "Treat C6H5CH3 with 1. CrO2Cl2 / CS2, 2. H3O+.",
+        "Major product formed: C6H5CHO."
+      ],
+      "explanation": "Standard NCERT synthesis.",
+      "relevantConcept": "Toluene to Benzaldehyde",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. CrO2Cl2 / CS2, 2. H3O+.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "etard-reaction-ex-2",
+      "title": "p-Xylene Oxidation",
+      "question": "Predict the major product when 1,4-Dimethylbenzene undergoes this reaction with 1. CrO2Cl2 / CS2, 2. H3O+.",
+      "reactant": "1,4-Dimethylbenzene",
+      "reagent": "1. CrO2Cl2 / CS2, 2. H3O+",
+      "conditions": "1. CrO2Cl2 / CS2, 2. H3O+",
+      "expectedProduct": "p-Tolualdehyde",
+      "equation": "1,4-Dimethylbenzene --(1. CrO2Cl2 / CS2, 2. H3O+)--> p-Tolualdehyde",
+      "stepByStepSolution": [
+        "Treat 1,4-Dimethylbenzene with 1. CrO2Cl2 / CS2, 2. H3O+.",
+        "Major product formed: p-Tolualdehyde."
+      ],
+      "explanation": "Stops cleanly at monoaldehyde.",
+      "relevantConcept": "p-Xylene Oxidation",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. CrO2Cl2 / CS2, 2. H3O+.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "etard-reaction-ex-3",
+      "title": "Ethylbenzene Étard",
+      "question": "Predict the major product when C6H5CH2CH3 undergoes this reaction with 1. CrO2Cl2 / CS2, 2. H3O+.",
+      "reactant": "C6H5CH2CH3",
+      "reagent": "1. CrO2Cl2 / CS2, 2. H3O+",
+      "conditions": "1. CrO2Cl2 / CS2, 2. H3O+",
+      "expectedProduct": "Acetophenone (PhCOCH3)",
+      "equation": "C6H5CH2CH3 --(1. CrO2Cl2 / CS2, 2. H3O+)--> Acetophenone (PhCOCH3)",
+      "stepByStepSolution": [
+        "Treat C6H5CH2CH3 with 1. CrO2Cl2 / CS2, 2. H3O+.",
+        "Major product formed: Acetophenone (PhCOCH3)."
+      ],
+      "explanation": "Oxidizes benzylic CH2 to ketone.",
+      "relevantConcept": "Ethylbenzene Étard",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. CrO2Cl2 / CS2, 2. H3O+.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Side-chain oxidation of longer alkyl chains can give mixtures."
+  ],
+  "exceptions": [
+    "CrO3 / Ac2O is an alternative NCERT method via benzylidene diacetate."
+  ],
+  "importantObservations": [
+    "Precipitation of the brown complex prevents over-oxidation to PhCOOH."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

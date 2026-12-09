@@ -1,0 +1,268 @@
+{
+  "reactionId": "aldol-condensation",
+  "name": "Aldol Condensation",
+  "aliases": [
+    "Base-Catalysed Aldol Reaction"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Aldehyde or Ketone containing α-hydrogen (e.g., CH3CHO)"
+  ],
+  "reagents": [
+    "Dilute NaOH or KOH"
+  ],
+  "catalysts": [
+    "OH⁻ (dilute alkali)"
+  ],
+  "conditions": [
+    "293 K (Aldol formation)",
+    "Heat / Δ (Condensation to α,β-unsaturated carbonyl)"
+  ],
+  "products": [
+    "β-Hydroxy aldehyde (Aldol) or β-Hydroxy ketone (Ketol)",
+    "α,β-Unsaturated aldehyde/ketone on heating"
+  ],
+  "equation": "2 CH3CHO  ──(dil. NaOH)──▶  CH3CH(OH)CH2CHO  ──(Δ, -H2O)──▶  CH3CH=CHCHO + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Acetaldehyde (α-H donor & acceptor)",
+      "width": 280,
+      "height": 110,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 40,
+          "y": 60
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 110,
+          "y": 60
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 110,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 165,
+          "y": 60
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        }
+      ],
+      "annotations": [
+        {
+          "x": 40,
+          "y": 90,
+          "text": "α-carbon (has α-H)",
+          "color": "#1D4ED8"
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "But-2-enal (Crotonaldehyde)",
+      "width": 280,
+      "height": 110,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 30,
+          "y": 60
+        },
+        {
+          "id": "c2",
+          "label": "CH",
+          "x": 95,
+          "y": 60
+        },
+        {
+          "id": "c3",
+          "label": "CH",
+          "x": 160,
+          "y": 60
+        },
+        {
+          "id": "c4",
+          "label": "CHO",
+          "x": 230,
+          "y": 60
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Deprotonation at the α-carbon forms a resonance-stabilised enolate ion, which attacks the electrophilic carbonyl carbon of a second molecule, followed by protonation and E1cb dehydration upon heating.",
+    "electronMovement": "OH⁻ abstracts α-H → Enolate C⁻ attacks C=O carbon → π-electrons shift to O⁻ → Protonation from H2O → E1cb loss of OH⁻ on heating.",
+    "intermediates": [
+      "Resonance-stabilised Enolate Ion",
+      "Alkoxide Ion",
+      "β-Hydroxy Carbonyl (Aldol)"
+    ],
+    "rateDeterminingStep": "Nucleophilic attack of enolate on second carbonyl (in dilute base for aldehydes)",
+    "stereochemistry": "E-isomer (trans) is major in α,β-unsaturated product due to lower steric hindrance.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Enolate Formation",
+        "description": "Hydroxide ion abstracts an acidic α-hydrogen from CH3CHO to generate a resonance-stabilised enolate ion.",
+        "electronMovement": "HO⁻ → α-H; C–H bond electrons → α-carbon",
+        "intermediate": "⁻CH2–CHO ↔ CH2=CH–O⁻"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Nucleophilic Attack",
+        "description": "The nucleophilic α-carbon of the enolate attacks the electrophilic carbonyl carbon of another acetaldehyde molecule.",
+        "electronMovement": "Enolate α-C⁻ → C=O carbon; C=O π bond → O⁻",
+        "intermediate": "CH3–CH(O⁻)–CH2–CHO"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Protonation & Dehydration",
+        "description": "Protonation by water gives 3-hydroxybutanal (aldol). Heating causes E1cb dehydration to yield but-2-enal.",
+        "electronMovement": "O⁻ → H–OH; on Δ: α-H loss + OH⁻ departure",
+        "intermediate": "CH3–CH(OH)–CH2–CHO → CH3–CH=CH–CHO"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "aldol-ex-1",
+      "title": "Self-Aldol of Propanal",
+      "question": "Predict the major α,β-unsaturated product when propanal is treated with dilute NaOH followed by heating.",
+      "reactant": "CH3CH2CHO (Propanal)",
+      "reagent": "dil. NaOH",
+      "conditions": "293 K, then Δ",
+      "expectedProduct": "2-Methylpent-2-enal",
+      "equation": "2 CH3CH2CHO ──(dil. NaOH, Δ)──▶ CH3CH2CH=C(CH3)CHO + H2O",
+      "stepByStepSolution": [
+        "Propanal has two α-hydrogens on C-2: CH3–CH2–CHO.",
+        "Enolate forms at C-2: CH3–CH⁻–CHO.",
+        "Enolate attacks another propanal molecule to form 3-hydroxy-2-methylpentanal.",
+        "Dehydration removes -OH from C-3 and -H from C-2 to give 2-methylpent-2-enal."
+      ],
+      "explanation": "The α-carbon (C-2) of the enolate always forms the new C–C bond with the carbonyl carbon of the second molecule, producing a branched α,β-unsaturated aldehyde.",
+      "relevantConcept": "α-Carbon nucleophilic attack in Aldol condensation",
+      "commonMistake": "Attaching the β-carbon (C-3) instead of the α-carbon (C-2) to form a linear hex-2-enal.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "aldol-ex-2",
+      "title": "Intramolecular Aldol of Hexane-2,5-dione",
+      "question": "What is the major product when hexane-2,5-dione is heated with aqueous NaOH?",
+      "reactant": "CH3–CO–CH2–CH2–CO–CH3",
+      "reagent": "aq. NaOH",
+      "conditions": "Δ (reflux)",
+      "expectedProduct": "3-Methylcyclopent-2-en-1-one",
+      "equation": "Hexane-2,5-dione ──(aq. NaOH, Δ)──▶ 3-Methylcyclopent-2-en-1-one + H2O",
+      "stepByStepSolution": [
+        "Two types of α-H exist: at C-1/C-6 (methyl) and C-3/C-4 (methylene).",
+        "Enolate at C-1 attacks C-5 carbonyl to form a 5-membered ring (thermodynamically favoured over strained 3-membered ring from C-3 enolate).",
+        "Dehydration yields 3-methylcyclopent-2-en-1-one."
+      ],
+      "explanation": "Intramolecular aldol favours 5- and 6-membered rings over 3-, 4-, or 7-membered rings.",
+      "relevantConcept": "Intramolecular Aldol cyclisation & ring-size stability",
+      "commonMistake": "Forming a 3-membered ring from the internal methylene enolate.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "aldol-ex-3",
+      "title": "Ketone Aldol Condensation (Acetone)",
+      "question": "What is the final dehydration product when acetone is treated with Ba(OH)2 and heated?",
+      "reactant": "CH3COCH3 (Propanone)",
+      "reagent": "Ba(OH)2",
+      "conditions": "Δ",
+      "expectedProduct": "4-Methylpent-3-en-2-one (Mesityl oxide)",
+      "equation": "2 CH3COCH3 ──(Ba(OH)2, Δ)──▶ (CH3)2C=CHCOCH3 + H2O",
+      "stepByStepSolution": [
+        "Acetone forms enolate CH3COCH2⁻.",
+        "Attack on second acetone gives diacetone alcohol: (CH3)2C(OH)CH2COCH3.",
+        "Heating dehydrates it to 4-methylpent-3-en-2-one (mesityl oxide)."
+      ],
+      "explanation": "Ketone aldol equilibrium lies toward reactants at room temperature, so continuous removal or heating with Ba(OH)2 drives dehydration to mesityl oxide.",
+      "relevantConcept": "Ketone aldol & mesityl oxide formation",
+      "commonMistake": "Stopping at diacetone alcohol when heat is explicitly specified.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Requires at least one α-hydrogen on the carbonyl compound.",
+    "Cross-aldol between two different aldehydes with α-H gives a mixture of 4 products."
+  ],
+  "exceptions": [
+    "2-Methylpropanal forms aldol slowly and dehydrates with difficulty unless forced, and with strong conc. base can undergo Cannizzaro-like side reactions at high T."
+  ],
+  "importantObservations": [
+    "Aldehydes/ketones without α-H (HCHO, PhCHO, (CH3)3CCHO) do NOT undergo self-aldol.",
+    "Dehydration occurs readily even in base because the resulting C=C is conjugated with C=O."
+  ],
+  "relatedReactions": [
+    "cross-aldol-condensation",
+    "cannizzaro-reaction",
+    "claisen-condensation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12",
+    "Morrison & Boyd Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

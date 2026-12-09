@@ -1,0 +1,124 @@
+{
+  "reagentId": "super-hydride",
+  "name": "Super-Hydride",
+  "formula": "LiEt3BH",
+  "abbreviation": "LiEt3BH",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "SN2 Halide Reduction",
+    "Epoxide Opening"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl Halide",
+    "Tosylate",
+    "Epoxide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° / 2° Alkyl Halide or Tosylate",
+      "startingExample": "1-Bromooctane",
+      "product": "Alkane (with SN2 inversion)",
+      "productExample": "Octane",
+      "conditions": "THF, 25 °C"
+    },
+    {
+      "startingGroup": "Unsymmetrical Epoxide",
+      "startingExample": "2-Methyloxirane",
+      "product": "2° Alcohol (hydride at less hindered C)",
+      "productExample": "Propan-2-ol",
+      "conditions": "THF, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF, 0–25 °C"
+  ],
+  "mechanismSummary": "Lithium triethylborohydride is the strongest nucleophilic hydride donor for SN2 displacement of halides and tosylates.",
+  "selectivity": {
+    "chemoselectivity": "Reduces hindered 2° halides/tosylates cleanly via SN2 without E2 elimination.",
+    "regioselectivity": "Less hindered carbon of epoxides.",
+    "stereoselectivity": "100% SN2 inversion with deuteride (LiEt3BD)."
+  },
+  "exceptions": [
+    "3° halides undergo elimination instead of SN2."
+  ],
+  "commonExamTraps": [
+    "Confusing Super-Hydride (SN2 at less hindered epoxide C) with LiAlH4/AlCl3 (more hindered C)."
+  ],
+  "examples": [
+    {
+      "exampleId": "super-hydride-ex-1",
+      "title": "Alkyl Bromide to Alkane",
+      "question": "Predict the product: 1-bromooctane + LiEt3BH / THF.",
+      "reactant": "1-Bromooctane",
+      "reagent": "LiEt3BH",
+      "conditions": "THF, 25 °C",
+      "expectedProduct": "Octane",
+      "equation": "C8H17Br + LiEt3BH ──▶ C8H18 + LiBr + Et3B",
+      "stepByStepSolution": [
+        "Rapid SN2 displacement of Br⁻ by hydride."
+      ],
+      "explanation": "Far faster than LiAlH4 for halides.",
+      "relevantConcept": "SN2 hydride displacement",
+      "commonMistake": "Predicting elimination.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "super-hydride-ex-2",
+      "title": "Stereochemical Inversion with LiEt3BD",
+      "question": "Predict configuration when (R)-2-bromobutane reacts with LiEt3BD.",
+      "reactant": "(R)-2-Bromobutane",
+      "reagent": "LiEt3BH",
+      "conditions": "THF",
+      "expectedProduct": "(S)-2-Deuteriobutane",
+      "equation": "(R)-CH3CH(Br)Et + LiEt3BD ──▶ (S)-CH3CH(D)Et",
+      "stepByStepSolution": [
+        "Concerted SN2 backside attack by D⁻."
+      ],
+      "explanation": "100% inversion.",
+      "relevantConcept": "SN2 stereochemistry",
+      "commonMistake": "Predicting racemisation.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "super-hydride-ex-3",
+      "title": "Epoxide Opening",
+      "question": "Predict the product: 1-methylcyclohexene oxide + LiEt3BH.",
+      "reactant": "1-Methylcyclohexene oxide",
+      "reagent": "LiEt3BH",
+      "conditions": "THF, 25 °C",
+      "expectedProduct": "1-Methylcyclohexanol",
+      "equation": "1-Me-cyclohexene oxide ──(LiEt3BH)──▶ 1-Me-cyclohexanol",
+      "stepByStepSolution": [
+        "Hydride attacks less hindered C-2, leaving –OH at C-1."
+      ],
+      "explanation": "Avoids rearrangement.",
+      "relevantConcept": "SN2 epoxide opening",
+      "commonMistake": "Attacking C-1.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 254,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

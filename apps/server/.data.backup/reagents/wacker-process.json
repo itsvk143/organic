@@ -1,0 +1,123 @@
+{
+  "reagentId": "wacker-process",
+  "name": "Wacker Catalyst (O2 / PdCl2, CuCl2)",
+  "formula": "O2 / PdCl2, CuCl2, H2O",
+  "abbreviation": "Wacker (PdCl2/CuCl2)",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Wacker Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Terminal Alkene",
+    "Ethylene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Terminal Alkene",
+      "startingExample": "CH3CH2CH=CH2",
+      "product": "Methyl Ketone (Markovnikov)",
+      "productExample": "CH3CH2COCH3",
+      "conditions": "O2, PdCl2, CuCl2, H2O/DMF"
+    },
+    {
+      "startingGroup": "Ethylene",
+      "startingExample": "CH2=CH2",
+      "product": "Acetaldehyde",
+      "productExample": "CH3CHO",
+      "conditions": "O2, PdCl2, CuCl2, H2O"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous DMF, O2, catalytic PdCl2 + CuCl2"
+  ],
+  "mechanismSummary": "Pd(II) coordinates alkene; H2O attacks the MORE substituted carbon (Markovnikov) followed by β-hydride elimination to give a methyl ketone; CuCl2 and O2 reoxidise Pd(0) → Pd(II).",
+  "selectivity": {
+    "chemoselectivity": "Selective for terminal alkenes over internal alkenes.",
+    "regioselectivity": "Markovnikov (C=O forms at C-2, giving methyl ketone).",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Internal alkenes react slowly; ethylene is the only alkene giving an aldehyde."
+  ],
+  "commonExamTraps": [
+    "Writing an aldehyde (RCH2CHO) instead of a methyl ketone (RCOCH3) for RCH=CH2."
+  ],
+  "examples": [
+    {
+      "exampleId": "wacker-process-ex-1",
+      "title": "But-1-ene to Butan-2-one",
+      "question": "Predict the product: CH3CH2CH=CH2 + O2 / PdCl2, CuCl2, H2O.",
+      "reactant": "But-1-ene",
+      "reagent": "Wacker (PdCl2/CuCl2)",
+      "conditions": "H2O/DMF",
+      "expectedProduct": "Butan-2-one",
+      "equation": "CH3CH2CH=CH2 + ½ O2 ──(PdCl2/CuCl2)──▶ CH3CH2COCH3",
+      "stepByStepSolution": [
+        "Water attacks C-2 (Markovnikov)."
+      ],
+      "explanation": "Industrial & synthetic methyl ketone route.",
+      "relevantConcept": "Wacker oxidation",
+      "commonMistake": "Writing butanal.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "wacker-process-ex-2",
+      "title": "Ethylene to Ethanal",
+      "question": "How is acetaldehyde manufactured industrially from ethene?",
+      "reactant": "CH2=CH2",
+      "reagent": "Wacker (PdCl2/CuCl2)",
+      "conditions": "O2, PdCl2/CuCl2, H2O",
+      "expectedProduct": "Acetaldehyde (CH3CHO)",
+      "equation": "CH2=CH2 + ½ O2 ──(PdCl2/CuCl2)──▶ CH3CHO",
+      "stepByStepSolution": [
+        "Wacker process on ethene."
+      ],
+      "explanation": "Classic industrial chemistry.",
+      "relevantConcept": "Wacker ethene oxidation",
+      "commonMistake": "Writing ethylene oxide (uses Ag/O2).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "wacker-process-ex-3",
+      "title": "Role of CuCl2 and O2",
+      "question": "What is the role of CuCl2 in the Wacker process?",
+      "reactant": "Pd(0) + 2 CuCl2",
+      "reagent": "Wacker (PdCl2/CuCl2)",
+      "conditions": "H2O/O2",
+      "expectedProduct": "Reoxidises Pd(0) back to Pd(II)",
+      "equation": "Pd(0) + 2 Cu²⁺ ──▶ Pd²⁺ + 2 Cu⁺; 2 Cu⁺ + ½ O2 + 2 H⁺ ──▶ 2 Cu²⁺ + H2O",
+      "stepByStepSolution": [
+        "Coupled redox cycle."
+      ],
+      "explanation": "Keeps Pd catalytic.",
+      "relevantConcept": "Wacker redox cycle",
+      "commonMistake": "Saying CuCl2 attacks the alkene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 156,
+  "examTier": "JEE_MAIN_ADV"
+}

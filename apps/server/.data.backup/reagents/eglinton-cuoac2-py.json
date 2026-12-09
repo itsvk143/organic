@@ -1,0 +1,128 @@
+{
+  "reagentId": "eglinton-cuoac2-py",
+  "name": "Eglinton Coupling Reagent",
+  "formula": "Cu(OAc)2 / Pyridine",
+  "abbreviation": "Cu(OAc)2 / Py",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Oxidative Alkyne Coupling",
+    "Homocoupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Terminal alkyne (2 RC≡CH)",
+      "startingExample": "Terminal alkyne (2 RC≡CH)",
+      "product": "Symmetrical 1,3-diyne (RC≡C-C≡CR)",
+      "productExample": "Symmetrical 1,3-diyne (RC≡C-C≡CR)",
+      "conditions": "Cu(OAc)2 (stoichiometric), Pyridine/MeOH, Δ"
+    },
+    {
+      "startingGroup": "Terminal α,ω-diyne",
+      "startingExample": "Terminal α,ω-diyne",
+      "product": "Macrocyclic 1,3-diyne",
+      "productExample": "Macrocyclic 1,3-diyne",
+      "conditions": "Cu(OAc)2 / Pyridine (high dilution)"
+    }
+  ],
+  "reactionConditions": [
+    "Stoichiometric Cu(OAc)2",
+    "Pyridine / MeOH",
+    "40–60 °C"
+  ],
+  "mechanismSummary": "Stoichiometric Cu(II)-mediated oxidative homocoupling of terminal alkynes in pyridine/methanol. Pyridine deprotonates the copper-coordinated alkyne, and two Cu(II) ions oxidize two alkynyl units to construct a symmetrical conjugated 1,3-diyne.",
+  "selectivity": {
+    "chemoselectivity": "Specific for terminal alkynes (sp C–H); tolerates esters, ethers, and internal alkenes.",
+    "regioselectivity": "Couples exclusively at the terminal sp carbons.",
+    "stereoselectivity": "Preserves stereocenters elsewhere in the molecule; ideal for macrocyclization of α,ω-diynes."
+  },
+  "exceptions": [
+    "Requires stoichiometric Cu(II) (2 equiv per diyne formed), unlike catalytic Glaser-Hay coupling."
+  ],
+  "commonExamTraps": [
+    "Thinking Eglinton coupling joins two different alkynes selectively without statistical scrambling (unsymmetrical diyne synthesis uses Cadiot-Chodkiewicz coupling)."
+  ],
+  "examples": [
+    {
+      "exampleId": "eglinton-cuoac2-py-ex-1",
+      "title": "Phenylacetylene Homocoupling",
+      "question": "Predict the product of PhC≡CH heated with Cu(OAc)2 in pyridine.",
+      "reactant": "PhC≡CH",
+      "reagent": "Cu(OAc)2 / Py",
+      "conditions": "Cu(OAc)2 / Pyridine, MeOH",
+      "expectedProduct": "1,4-Diphenylbuta-1,3-diyne (Ph-C≡C-C≡C-Ph)",
+      "equation": "2 PhC≡CH + 2 Cu(OAc)2 -> Ph-C≡C-C≡C-Ph + 2 CuOAc + 2 AcOH",
+      "stepByStepSolution": [
+        "Pyridine promotes copper(I/II) acetylide formation.",
+        "Reductive coupling forms the central sp-sp C-C bond."
+      ],
+      "explanation": "Classic Eglinton oxidative coupling.",
+      "relevantConcept": "1,3-Diyne synthesis.",
+      "commonMistake": "Writing diphenylacetylene (tolane).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "eglinton-cuoac2-py-ex-2",
+      "title": "Macrocyclic Diyne Ring Closure",
+      "question": "What happens when nona-1,8-diyne is treated with high-dilution Cu(OAc)2 in pyridine?",
+      "reactant": "HC≡C-(CH2)5-C≡CH",
+      "reagent": "Cu(OAc)2 / Py",
+      "conditions": "Cu(OAc)2 / Pyridine (high dilution)",
+      "expectedProduct": "Cyclonona-1,3-diyne",
+      "equation": "HC≡C(CH2)5C≡CH -> Cyclonona-1,3-diyne",
+      "stepByStepSolution": [
+        "Intramolecular oxidative coupling of both terminal alkynes closes the ring."
+      ],
+      "explanation": "Eglinton conditions are famous for macrocyclization.",
+      "relevantConcept": "Intramolecular Eglinton coupling.",
+      "commonMistake": "Expecting polymerization under high dilution.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "eglinton-cuoac2-py-ex-3",
+      "title": "Internal Alkyne Inertness",
+      "question": "Does but-2-yne react under Eglinton coupling conditions?",
+      "reactant": "CH3C≡CCH3",
+      "reagent": "Cu(OAc)2 / Py",
+      "conditions": "Cu(OAc)2 / Pyridine",
+      "expectedProduct": "No reaction",
+      "equation": "CH3C≡CCH3 + Cu(OAc)2/Py -> No reaction",
+      "stepByStepSolution": [
+        "Lacks a terminal sp C-H proton to form copper acetylide."
+      ],
+      "explanation": "Only terminal alkynes undergo Eglinton coupling.",
+      "relevantConcept": "Requirement of terminal sp C-H.",
+      "commonMistake": "Trying to couple internal alkynes.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 262,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

@@ -1,0 +1,121 @@
+{
+  "reagentId": "mitsunobu-pph3-dead",
+  "name": "Mitsunobu Reagent (PPh3 + DEAD)",
+  "formula": "PPh3 + EtO2C–N=N–CO2Et",
+  "abbreviation": "PPh3 / DEAD",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Mitsunobu Dehydrative Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "1°/2° Alcohol + Acidic NuH (pKa < 11)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Chiral 2° Alcohol + Carboxylic Acid",
+      "startingExample": "(R)-ROH + PhCOOH",
+      "product": "Inverted Ester ((S)-R-OCOPh)",
+      "productExample": "(S)-R-OCOPh",
+      "conditions": "THF, 0–25 °C"
+    },
+    {
+      "startingGroup": "Alcohol + Phthalimide",
+      "startingExample": "ROH + Phthalimide",
+      "product": "N-Alkylphthalimide (Inversion)",
+      "productExample": "R-Phthalimide",
+      "conditions": "PPh3, DEAD, THF"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF, 0–25 °C"
+  ],
+  "mechanismSummary": "PPh3 + DEAD forms a betaine, which deprotonates NuH (must have pKa < 11) and activates ROH as an alkoxyphosphonium ion [RO–P⁺Ph3], followed by SN2 inversion by Nu⁻.",
+  "selectivity": {
+    "chemoselectivity": "Requires NuH with pKa < 11 (RCOOH, ArOH, imides, HN3); simple alcohols (pKa 16) do NOT work as NuH.",
+    "regioselectivity": "Carbinol carbon.",
+    "stereoselectivity": "100% SN2 Inversion (classic way to invert a chiral alcohol via benzoate esterification + hydrolysis!)."
+  },
+  "exceptions": [
+    "3° alcohols fail Mitsunobu coupling."
+  ],
+  "commonExamTraps": [
+    "Predicting retention in Mitsunobu esterification (unlike Fischer esterification which retains, Mitsunobu INVERTS the alcohol stereocentre!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "mitsunobu-pph3-dead-ex-1",
+      "title": "Chiral Alcohol Inversion",
+      "question": "Predict configuration: (R)-butan-2-ol + PhCOOH + PPh3 + DEAD.",
+      "reactant": "(R)-Butan-2-ol",
+      "reagent": "PPh3 / DEAD",
+      "conditions": "THF, 25 °C",
+      "expectedProduct": "(S)-Butan-2-yl benzoate (Inversion)",
+      "equation": "(R)-ROH + PhCOOH ──(PPh3/DEAD)──▶ (S)-RO–COPh",
+      "stepByStepSolution": [
+        "PhCOO⁻ attacks alkoxyphosphonium carbon via SN2."
+      ],
+      "explanation": "Hydrolysing (S)-ester with NaOH gives (S)-butan-2-ol (net alcohol inversion!).",
+      "relevantConcept": "Mitsunobu inversion",
+      "commonMistake": "Predicting (R)-ester.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mitsunobu-pph3-dead-ex-2",
+      "title": "pKa Requirement",
+      "question": "Why does phenol (pKa 10) work as NuH in Mitsunobu, whereas ethanol (pKa 16) does not?",
+      "reactant": "DEAD betaine + NuH",
+      "reagent": "PPh3 / DEAD",
+      "conditions": "THF",
+      "expectedProduct": "DEAD betaine (pKaH ~11) can only deprotonate NuH with pKa < 11",
+      "equation": "NuH pKa must be < 11",
+      "stepByStepSolution": [
+        "Protonation of betaine is essential to avoid competing reaction."
+      ],
+      "explanation": "Acid-base threshold.",
+      "relevantConcept": "Mitsunobu pKa rule",
+      "commonMistake": "Using EtOH as nucleophile.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mitsunobu-pph3-dead-ex-3",
+      "title": "Byproducts",
+      "question": "What are the two byproducts of Mitsunobu reaction?",
+      "reactant": "PPh3 + DEAD",
+      "reagent": "PPh3 / DEAD",
+      "conditions": "THF",
+      "expectedProduct": "Ph3P=O + DEAD-H2 (diethyl hydrazinedicarboxylate)",
+      "equation": "PPh3 + DEAD + H2O ──▶ Ph3P=O + DEAD-H2",
+      "stepByStepSolution": [
+        "Redox coupling of P(III)→P(V) and azo→hydrazo."
+      ],
+      "explanation": "Thermodynamic driving force.",
+      "relevantConcept": "Mitsunobu redox",
+      "commonMistake": "Forgetting DEAD-H2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 226,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

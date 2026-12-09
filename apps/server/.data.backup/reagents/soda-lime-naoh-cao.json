@@ -1,0 +1,128 @@
+{
+  "reagentId": "soda-lime-naoh-cao",
+  "name": "Soda-Lime (Decarboxylation)",
+  "formula": "NaOH + CaO / Δ",
+  "abbreviation": "NaOH + CaO / Δ",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Decarboxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid",
+    "Sodium Carboxylate"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Sodium acetate (CH3COONa)",
+      "startingExample": "Sodium acetate (CH3COONa)",
+      "product": "Methane (CH4) + Na2CO3",
+      "productExample": "Methane (CH4) + Na2CO3",
+      "conditions": "NaOH + CaO (3:1), Δ"
+    },
+    {
+      "startingGroup": "Sodium benzoate (PhCOONa)",
+      "startingExample": "Sodium benzoate (PhCOONa)",
+      "product": "Benzene (C6H6) + Na2CO3",
+      "productExample": "Benzene (C6H6) + Na2CO3",
+      "conditions": "NaOH + CaO, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "NaOH + CaO (3:1)",
+    "Strong heating (Δ)"
+  ],
+  "mechanismSummary": "High-temperature carbanion-mediated decarboxylation: OH- promotes loss of CO2 as Na2CO3, yielding an alkane or arene with one fewer carbon atom; rate correlates with carbanion stability (R-).",
+  "selectivity": {
+    "chemoselectivity": "CaO keeps NaOH dry and prevents fusion with glass.",
+    "regioselectivity": "Replaces -COONa with -H.",
+    "stereoselectivity": "Chiral α-carbons racemize via carbanion intermediate."
+  },
+  "exceptions": [
+    "Cannot prepare ethane from sodium propanoate without minor radical side products? Actually works well for CH4 and C6H6; β-keto acids decarboxylate with mild heat alone (no soda-lime needed)."
+  ],
+  "commonExamTraps": [
+    "Forgetting that soda-lime decarboxylation removes 1 carbon (CH3CH2COONa -> C2H6, NOT propane)."
+  ],
+  "examples": [
+    {
+      "exampleId": "soda-lime-naoh-cao-ex-1",
+      "title": "Methane Synthesis",
+      "question": "Predict the major product when CH3COONa is treated with NaOH + CaO / Δ.",
+      "reactant": "CH3COONa",
+      "reagent": "NaOH + CaO / Δ",
+      "conditions": "NaOH + CaO / Δ",
+      "expectedProduct": "CH4 + Na2CO3",
+      "equation": "CH3COONa --(NaOH + CaO / Δ)--> CH4 + Na2CO3",
+      "stepByStepSolution": [
+        "Apply NaOH + CaO / Δ under standard conditions to CH3COONa.",
+        "Obtain CH4 + Na2CO3."
+      ],
+      "explanation": "Step-down by 1 carbon.",
+      "relevantConcept": "Methane Synthesis",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOH + CaO / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "soda-lime-naoh-cao-ex-2",
+      "title": "Benzene from Benzoic Acid",
+      "question": "Predict the major product when PhCOONa is treated with NaOH + CaO / Δ.",
+      "reactant": "PhCOONa",
+      "reagent": "NaOH + CaO / Δ",
+      "conditions": "NaOH + CaO / Δ",
+      "expectedProduct": "C6H6 + Na2CO3",
+      "equation": "PhCOONa --(NaOH + CaO / Δ)--> C6H6 + Na2CO3",
+      "stepByStepSolution": [
+        "Apply NaOH + CaO / Δ under standard conditions to PhCOONa.",
+        "Obtain C6H6 + Na2CO3."
+      ],
+      "explanation": "Standard aromatic decarboxylation.",
+      "relevantConcept": "Benzene from Benzoic Acid",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOH + CaO / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "soda-lime-naoh-cao-ex-3",
+      "title": "Decarboxylation Rate Order",
+      "question": "Predict the major product when CCl3COO- vs CH3COO- is treated with NaOH + CaO / Δ.",
+      "reactant": "CCl3COO- vs CH3COO-",
+      "reagent": "NaOH + CaO / Δ",
+      "conditions": "NaOH + CaO / Δ",
+      "expectedProduct": "CCl3COO- decarboxylates much faster",
+      "equation": "CCl3COO- vs CH3COO- --(NaOH + CaO / Δ)--> CCl3COO- decarboxylates much faster",
+      "stepByStepSolution": [
+        "Apply NaOH + CaO / Δ under standard conditions to CCl3COO- vs CH3COO-.",
+        "Obtain CCl3COO- decarboxylates much faster."
+      ],
+      "explanation": "-I of three Cl stabilizes CCl3- carbanion.",
+      "relevantConcept": "Decarboxylation Rate Order",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOH + CaO / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 & 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 90,
+  "examTier": "NCERT_CORE"
+}

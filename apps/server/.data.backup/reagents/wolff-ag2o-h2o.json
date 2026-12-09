@@ -1,0 +1,127 @@
+{
+  "reagentId": "wolff-ag2o-h2o",
+  "name": "Silver Oxide / Water (Wolff Rearrangement)",
+  "formula": "Ag2O / H2O (or hν / Δ)",
+  "abbreviation": "Ag2O / H2O (Wolff)",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Wolff Rearrangement"
+  ],
+  "compatibleFunctionalGroups": [
+    "α-Diazoketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α-Diazoketone (RCOCHN2)",
+      "startingExample": "α-Diazoketone (RCOCHN2)",
+      "product": "Homologated carboxylic acid (RCH2COOH)",
+      "productExample": "Homologated carboxylic acid (RCH2COOH)",
+      "conditions": "Ag2O / H2O, Δ"
+    },
+    {
+      "startingGroup": "Cyclic α-diazoketone",
+      "startingExample": "Cyclic α-diazoketone",
+      "product": "Ring-contracted carboxylic acid (in H2O)",
+      "productExample": "Ring-contracted carboxylic acid (in H2O)",
+      "conditions": "hν, H2O/THF"
+    }
+  ],
+  "reactionConditions": [
+    "Ag2O / Na2S2O3 / H2O or UV light (hν)",
+    "25–80 °C"
+  ],
+  "mechanismSummary": "Loss of N2 from an α-diazoketone with concerted 1,2-migration of R forms a reactive ketene (RCH=C=O), which is trapped by H2O (acid), ROH (ester), or R'NH2 (amide).",
+  "selectivity": {
+    "chemoselectivity": "Mild ring contraction for strained 4- and 5-membered rings.",
+    "regioselectivity": "Inserts C=O adjacent to migrated group.",
+    "stereoselectivity": "100% retention of configuration at migrating chiral carbon."
+  },
+  "exceptions": [
+    "In absence of nucleophiles, ketenes can dimerize."
+  ],
+  "commonExamTraps": [
+    "Forgetting that cyclic α-diazoketones undergo RING CONTRACTION (6 -> 5, 5 -> 4) in Wolff rearrangement!"
+  ],
+  "examples": [
+    {
+      "exampleId": "wolff-ag2o-h2o-ex-1",
+      "title": "Acyclic Wolff Rearrangement",
+      "question": "Predict the major product when PhCOCHN2 is treated with Ag2O / H2O (Wolff).",
+      "reactant": "PhCOCHN2",
+      "reagent": "Ag2O / H2O (Wolff)",
+      "conditions": "Ag2O / H2O (Wolff)",
+      "expectedProduct": "PhCH2COOH + N2↑",
+      "equation": "PhCOCHN2 --(Ag2O / H2O (Wolff))--> PhCH2COOH + N2↑",
+      "stepByStepSolution": [
+        "Apply Ag2O / H2O (Wolff) under standard conditions to PhCOCHN2.",
+        "Obtain PhCH2COOH + N2↑."
+      ],
+      "explanation": "Ketene intermediate trapped by H2O.",
+      "relevantConcept": "Acyclic Wolff Rearrangement",
+      "commonMistake": "Confusing selectivity or stoichiometry of Ag2O / H2O (Wolff).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "wolff-ag2o-h2o-ex-2",
+      "title": "Cyclic Ring Contraction",
+      "question": "Predict the major product when 2-Diazocyclohexanone is treated with Ag2O / H2O (Wolff).",
+      "reactant": "2-Diazocyclohexanone",
+      "reagent": "Ag2O / H2O (Wolff)",
+      "conditions": "Ag2O / H2O (Wolff)",
+      "expectedProduct": "Cyclopentanecarboxylic acid",
+      "equation": "2-Diazocyclohexanone --(Ag2O / H2O (Wolff))--> Cyclopentanecarboxylic acid",
+      "stepByStepSolution": [
+        "Apply Ag2O / H2O (Wolff) under standard conditions to 2-Diazocyclohexanone.",
+        "Obtain Cyclopentanecarboxylic acid."
+      ],
+      "explanation": "6-membered ring contracts to 5-membered acid.",
+      "relevantConcept": "Cyclic Ring Contraction",
+      "commonMistake": "Confusing selectivity or stoichiometry of Ag2O / H2O (Wolff).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "wolff-ag2o-h2o-ex-3",
+      "title": "Retention of Configuration",
+      "question": "Predict the major product when (R)-R*COCHN2 is treated with Ag2O / H2O (Wolff).",
+      "reactant": "(R)-R*COCHN2",
+      "reagent": "Ag2O / H2O (Wolff)",
+      "conditions": "Ag2O / H2O (Wolff)",
+      "expectedProduct": "(R)-R*CH2COOH",
+      "equation": "(R)-R*COCHN2 --(Ag2O / H2O (Wolff))--> (R)-R*CH2COOH",
+      "stepByStepSolution": [
+        "Apply Ag2O / H2O (Wolff) under standard conditions to (R)-R*COCHN2.",
+        "Obtain (R)-R*CH2COOH."
+      ],
+      "explanation": "Concerted 1,2-shift retains stereochemistry.",
+      "relevantConcept": "Retention of Configuration",
+      "commonMistake": "Confusing selectivity or stoichiometry of Ag2O / H2O (Wolff).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 290,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

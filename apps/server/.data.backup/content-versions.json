@@ -1,0 +1,32 @@
+[
+  {
+    "collection": "reactions",
+    "version": 1,
+    "lastUpdatedAt": "2026-12-08T15:50:32.339Z",
+    "recordCount": 86
+  },
+  {
+    "collection": "reagents",
+    "version": 1,
+    "lastUpdatedAt": "2026-12-08T15:50:32.339Z",
+    "recordCount": 300
+  },
+  {
+    "collection": "mechanisms",
+    "version": 1,
+    "lastUpdatedAt": "2026-12-08T15:50:32.339Z",
+    "recordCount": 5
+  },
+  {
+    "collection": "conversions",
+    "version": 1,
+    "lastUpdatedAt": "2026-12-08T15:50:32.339Z",
+    "recordCount": 5
+  },
+  {
+    "collection": "questions",
+    "version": 1,
+    "lastUpdatedAt": "2026-12-08T15:50:32.339Z",
+    "recordCount": 10
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "reagentId": "br2-ccl4",
+  "name": "Bromine in Carbon Tetrachloride",
+  "formula": "Br2 / CCl4",
+  "abbreviation": "Br2 / CCl4",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Anti-Addition",
+    "Unsaturation Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "trans-But-2-ene",
+      "startingExample": "trans-CH3CH=CHCH3",
+      "product": "meso-2,3-Dibromobutane",
+      "productExample": "meso-2,3-Dibromobutane",
+      "conditions": "CCl4, dark, 25 °C"
+    },
+    {
+      "startingGroup": "cis-But-2-ene",
+      "startingExample": "cis-CH3CH=CHCH3",
+      "product": "(±)-2,3-Dibromobutane (Racemic)",
+      "productExample": "(±)-2,3-Dibromobutane",
+      "conditions": "CCl4, dark, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous CCl4, dark, 25 °C"
+  ],
+  "mechanismSummary": "Electrophilic addition via a cyclic bromonium ion intermediate; Br⁻ attacks from the opposite face (100% anti-addition). Reddish-brown colour disappears.",
+  "selectivity": {
+    "chemoselectivity": "Diagnostic test for C=C / C≡C; does NOT react with benzene without a Lewis acid.",
+    "regioselectivity": "Both carbons of C=C.",
+    "stereoselectivity": "100% Anti-addition (CAR-TAR: cis + anti = racemic; trans + anti = meso)."
+  },
+  "exceptions": [
+    "Resonance-stabilised alkenes (like stilbene/styrene) can form open benzylic carbocations, lowering anti-stereospecificity."
+  ],
+  "commonExamTraps": [
+    "Predicting meso from cis-but-2-ene (cis + anti = racemic!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "br2-ccl4-ex-1",
+      "title": "trans-But-2-ene Bromination",
+      "question": "Predict the stereoisomer: trans-but-2-ene + Br2 / CCl4.",
+      "reactant": "trans-But-2-ene",
+      "reagent": "Br2 / CCl4",
+      "conditions": "CCl4, dark",
+      "expectedProduct": "meso-2,3-Dibromobutane",
+      "equation": "trans-But-2-ene + Br2 ──(CCl4)──▶ meso-2,3-Dibromobutane",
+      "stepByStepSolution": [
+        "trans + anti = meso."
+      ],
+      "explanation": "Stereospecific anti-addition.",
+      "relevantConcept": "CAR-TAR stereochemistry",
+      "commonMistake": "Writing racemic.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "br2-ccl4-ex-2",
+      "title": "cis-But-2-ene Bromination",
+      "question": "Predict the stereoisomer: cis-but-2-ene + Br2 / CCl4.",
+      "reactant": "cis-But-2-ene",
+      "reagent": "Br2 / CCl4",
+      "conditions": "CCl4",
+      "expectedProduct": "Racemic (±)-2,3-dibromobutane",
+      "equation": "cis-But-2-ene + Br2 ──(CCl4)──▶ (±)-2,3-Dibromobutane",
+      "stepByStepSolution": [
+        "cis + anti = racemic mixture."
+      ],
+      "explanation": "Equal attack at both carbons of bromonium ion.",
+      "relevantConcept": "Bromonium ring opening",
+      "commonMistake": "Writing meso.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "br2-ccl4-ex-3",
+      "title": "Unsaturation Test",
+      "question": "What happens when ethene is bubbled through Br2/CCl4?",
+      "reactant": "CH2=CH2",
+      "reagent": "Br2 / CCl4",
+      "conditions": "CCl4",
+      "expectedProduct": "1,2-Dibromoethane (red-brown colour disappears)",
+      "equation": "CH2=CH2 + Br2 ──(CCl4)──▶ BrCH2CH2Br",
+      "stepByStepSolution": [
+        "Colourless vic-dibromide forms."
+      ],
+      "explanation": "NCERT Unit 13 unsaturation test.",
+      "relevantConcept": "Bromine water/CCl4 test",
+      "commonMistake": "Writing bromoethene.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 11 Unit 13",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 5,
+  "examTier": "NCERT_CORE"
+}

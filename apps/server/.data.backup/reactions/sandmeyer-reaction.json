@@ -1,0 +1,144 @@
+{
+  "reactionId": "sandmeyer-reaction",
+  "name": "Sandmeyer Reaction",
+  "aliases": [
+    "Diazonium Halide/Cyanide Substitution"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Arenediazonium salt (ArN2⁺X⁻)"
+  ],
+  "reagents": [
+    "CuCl/HCl",
+    "CuBr/HBr",
+    "CuCN/KCN"
+  ],
+  "catalysts": [
+    "Cu(I) salt"
+  ],
+  "conditions": [
+    "273–278 K (diazotisation), then warming with Cu(I)"
+  ],
+  "products": [
+    "Aryl chloride (ArCl)",
+    "Aryl bromide (ArBr)",
+    "Aryl cyanide (ArCN) + N2↑"
+  ],
+  "equation": "ArN2⁺Cl⁻ + CuCl / HCl  ──▶  ArCl + N2↑",
+  "structures": {},
+  "mechanism": {
+    "summary": "Single-electron transfer (SET) from Cu(I) to the diazonium ion generates an aryl radical (Ar•) and N2 gas, followed by ligand transfer from Cu(II)X2 to yield ArX and regenerate Cu(I).",
+    "electronMovement": "Cu⁺ → ArN2⁺ → Ar• + N2 + Cu²⁺ → Ar• abstracts X• from CuX2.",
+    "intermediates": [
+      "Aryl radical (Ar•)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Single Electron Transfer",
+        "description": "Cu(I) reduces ArN2⁺ to an aryl radical with loss of N2.",
+        "electronMovement": "Cu(I) → ArN2⁺; C–N bond cleaves"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Halide/Cyanide Transfer",
+        "description": "Ar• abstracts Cl/Br/CN from Cu(II)X2, regenerating Cu(I).",
+        "electronMovement": "Ar• + Cu(II)X → Ar–X + Cu(I)"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "sand-ex-1",
+      "title": "Aniline to Bromobenzene",
+      "question": "Convert aniline to bromobenzene in two steps.",
+      "reactant": "C6H5NH2",
+      "reagent": "1. NaNO2 + HCl (273–278 K)  2. CuBr / HBr",
+      "conditions": "0–5 °C, then warm",
+      "expectedProduct": "C6H5Br (Bromobenzene)",
+      "equation": "C6H5NH2 ──(NaNO2/HCl, 0-5°C)──▶ C6H5N2⁺Cl⁻ ──(CuBr/HBr)──▶ C6H5Br + N2↑",
+      "stepByStepSolution": [
+        "Diazotisation gives benzenediazonium chloride.",
+        "Sandmeyer with CuBr/HBr replaces –N2⁺ with –Br."
+      ],
+      "explanation": "Sandmeyer is the most reliable route to aryl halides and nitriles from anilines.",
+      "relevantConcept": "Diazotisation + Sandmeyer sequence",
+      "commonMistake": "Using Br2/H2O instead (gives 2,4,6-tribromoaniline).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sand-ex-2",
+      "title": "Synthesis of Benzoic Acid from Aniline",
+      "question": "How is aniline converted to benzoic acid?",
+      "reactant": "C6H5NH2",
+      "reagent": "1. NaNO2/HCl  2. CuCN/KCN  3. H3O⁺ / Δ",
+      "conditions": "0–5 °C, then hydrolysis",
+      "expectedProduct": "Benzoic acid (C6H5COOH)",
+      "equation": "C6H5N2⁺Cl⁻ ──(CuCN/KCN)──▶ C6H5CN ──(H3O⁺, Δ)──▶ C6H5COOH",
+      "stepByStepSolution": [
+        "Sandmeyer with CuCN introduces –CN.",
+        "Complete acidic hydrolysis converts –CN to –COOH."
+      ],
+      "explanation": "Introduces a carbon onto the aromatic ring without Friedel-Crafts.",
+      "relevantConcept": "Sandmeyer cyanation + hydrolysis",
+      "commonMistake": "Trying to react C6H5Cl with KCN (aryl halides do not undergo SN2).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "sand-ex-3",
+      "title": "Sandmeyer vs Gattermann vs Balz-Schiemann",
+      "question": "Which reagent converts benzenediazonium chloride to fluorobenzene?",
+      "reactant": "C6H5N2⁺Cl⁻",
+      "reagent": "HBF4, then Δ",
+      "conditions": "Heat",
+      "expectedProduct": "Fluorobenzene (C6H5F)",
+      "equation": "C6H5N2⁺Cl⁻ + HBF4 ──▶ C6H5N2⁺BF4⁻ ──(Δ)──▶ C6H5F + BF3 + N2↑",
+      "stepByStepSolution": [
+        "Sandmeyer does NOT work for fluorine.",
+        "Balz-Schiemann reaction uses HBF4 and heat."
+      ],
+      "explanation": "ArF requires Balz-Schiemann; ArI requires simple KI without Cu(I).",
+      "relevantConcept": "Halide-specific diazonium reactions",
+      "commonMistake": "Writing CuF / HF for fluorobenzene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Does not work for ArF (use Balz-Schiemann) or ArI (use KI directly)."
+  ],
+  "exceptions": [
+    "Gattermann reaction uses Cu powder + HCl/HBr with slightly lower yield."
+  ],
+  "importantObservations": [
+    "Evolution of N2 gas drives the reaction forward irreversibly."
+  ],
+  "relatedReactions": [
+    "diazotisation",
+    "gattermann-reaction",
+    "balz-schiemann-reaction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

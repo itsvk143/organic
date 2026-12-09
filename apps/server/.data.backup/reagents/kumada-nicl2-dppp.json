@@ -1,0 +1,130 @@
+{
+  "reagentId": "kumada-nicl2-dppp",
+  "name": "Kumada-Corriu Coupling System",
+  "formula": "NiCl2(dppp) + RMgX",
+  "abbreviation": "NiCl2(dppp) + RMgX",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Cross-Coupling",
+    "Kumada Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aryl Halide",
+    "Vinyl Halide",
+    "Grignard Reagent"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "ArX or Vinyl-X + RMgX",
+      "startingExample": "ArX or Vinyl-X + RMgX",
+      "product": "Ar-R or Alkene (C(sp2)-C coupling)",
+      "productExample": "Ar-R or Alkene (C(sp2)-C coupling)",
+      "conditions": "NiCl2(dppp) (cat.), Et2O/THF, 0 °C to RT"
+    },
+    {
+      "startingGroup": "Aryl chloride (ArCl) + Ar'MgX",
+      "startingExample": "Aryl chloride (ArCl) + Ar'MgX",
+      "product": "Biaryl (Ar-Ar')",
+      "productExample": "Biaryl (Ar-Ar')",
+      "conditions": "NiCl2(dppp), THF, RT"
+    }
+  ],
+  "reactionConditions": [
+    "NiCl2(dppp) or Pd(PPh3)4 catalyst",
+    "Anhydrous Et2O or THF",
+    "0 °C to RT"
+  ],
+  "mechanismSummary": "Nickel- or palladium-catalyzed direct cross-coupling of Grignard reagents (RMgX) with aryl or vinyl halides (including less reactive ArCl!) at low temperatures to form biaryls or substituted alkenes.",
+  "selectivity": {
+    "chemoselectivity": "Incompatible with unprotected ketones, esters, or protic groups because RMgX is strongly nucleophilic/basic.",
+    "regioselectivity": "Forms C–C bond strictly at the halide carbon.",
+    "stereoselectivity": "Retains E/Z geometry of vinyl halides."
+  },
+  "exceptions": [
+    "Grignard reagents with β-hydrogens can cause β-hydride reduction unless bidentate diphosphine (dppp) is used."
+  ],
+  "commonExamTraps": [
+    "Forgetting that unlike Suzuki/Stille, Kumada cannot tolerate aldehydes, ketones, or esters due to the reactive Grignard partner."
+  ],
+  "examples": [
+    {
+      "exampleId": "kumada-nicl2-dppp-ex-1",
+      "title": "Bromobenzene + Methylmagnesium Bromide",
+      "question": "Predict the product of PhBr + CH3MgBr in the presence of NiCl2(dppp).",
+      "reactant": "PhBr + CH3MgBr",
+      "reagent": "NiCl2(dppp) + RMgX",
+      "conditions": "NiCl2(dppp), Et2O",
+      "expectedProduct": "Toluene (PhCH3) + MgBr2",
+      "equation": "PhBr + CH3MgBr -> PhCH3 + MgBr2",
+      "stepByStepSolution": [
+        "Ni(0) inserts into Ph-Br.",
+        "Transmetallation with CH3MgBr and reductive elimination yields toluene."
+      ],
+      "explanation": "Direct sp2-sp3 coupling with Grignards.",
+      "relevantConcept": "Kumada-Corriu coupling.",
+      "commonMistake": "Predicting no reaction (uncatalyzed PhBr does not react with MeMgBr).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "kumada-nicl2-dppp-ex-2",
+      "title": "Aryl Chloride Coupling with Nickel",
+      "question": "Why is NiCl2(dppp) effective even for chlorobenzene + PhMgBr?",
+      "reactant": "PhCl + PhMgBr",
+      "reagent": "NiCl2(dppp) + RMgX",
+      "conditions": "NiCl2(dppp), THF",
+      "expectedProduct": "Biphenyl (Ph-Ph)",
+      "equation": "PhCl + PhMgBr -> Ph-Ph + MgClBr",
+      "stepByStepSolution": [
+        "Electron-rich Ni(0) undergoes oxidative addition into strong C-Cl bonds more readily than Pd(PPh3)4."
+      ],
+      "explanation": "Nickel catalysts excel at activating aryl chlorides.",
+      "relevantConcept": "Ni vs Pd oxidative addition.",
+      "commonMistake": "Assuming ArCl is always inert.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "kumada-nicl2-dppp-ex-3",
+      "title": "Vinyl Bromide + Aryl Grignard",
+      "question": "Predict the product of (E)-1-bromoprop-1-ene + PhMgBr with NiCl2(dppp).",
+      "reactant": "(E)-CH3CH=CHBr + PhMgBr",
+      "reagent": "NiCl2(dppp) + RMgX",
+      "conditions": "NiCl2(dppp), Et2O",
+      "expectedProduct": "(E)-1-Phenylprop-1-ene",
+      "equation": "(E)-CH3CH=CHBr + PhMgBr -> (E)-CH3CH=CHPh",
+      "stepByStepSolution": [
+        "Stereoretentive cross-coupling at the vinylic carbon."
+      ],
+      "explanation": "Retains E-configuration.",
+      "relevantConcept": "Stereoretentive Kumada coupling.",
+      "commonMistake": "Expecting SN2 inversion at sp2 carbon.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 268,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

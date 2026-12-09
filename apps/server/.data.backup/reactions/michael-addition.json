@@ -1,0 +1,164 @@
+{
+  "reactionId": "michael-addition",
+  "name": "Michael Addition",
+  "aliases": [
+    "1,4-Conjugate Addition of Enolates"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "α,β-Unsaturated carbonyl (Michael acceptor)",
+    "Stabilized carbanion (Michael donor, e.g. malonate)"
+  ],
+  "reagents": [
+    "NaOEt / EtOH (catalytic or stoichiometric)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "EtOH or THF, 25–60 °C"
+  ],
+  "products": [
+    "1,5-Dicarbonyl adduct"
+  ],
+  "equation": "CH2=CH-COCH3 + CH2(COOEt)2 ──(NaOEt)──▶ (EtOOC)2CH-CH2CH2COCH3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "α,β-Unsaturated carbonyl (Michael acceptor)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "α,β-Unsaturated carbonyl (Mi",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "1,5-Dicarbonyl adduct",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "1,5-Dicarbonyl adduct",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Soft resonance-stabilized carbanion (malonate, acetoacetate, enamine, or Gilman cuprate) attacks the soft β-carbon of an α,β-unsaturated acceptor (1,4-addition) to form a 1,5-dicarbonyl.",
+    "electronMovement": "Donor C⁻ attacks β-carbon → π-electrons shift to α-enolate → Protonation.",
+    "intermediates": [
+      "Resonance-stabilized enolate"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "1,4-Conjugate Attack",
+        "description": "Soft donor attacks electrophilic β-carbon.",
+        "electronMovement": "Donor C⁻ attacks β-carbon → π-electrons shift to α-enolate → Protonation."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Enolate Protonation",
+        "description": "Protonation at α-carbon yields 1,5-dicarbonyl.",
+        "electronMovement": "Donor C⁻ attacks β-carbon → π-electrons shift to α-enolate → Protonation."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "michael-addition-ex-1",
+      "title": "MVK + Diethyl Malonate",
+      "question": "Predict the major product when CH2=CHCOCH3 + CH2(COOEt)2 undergoes Michael Addition with NaOEt / EtOH (catalytic or stoichiometric).",
+      "reactant": "CH2=CHCOCH3 + CH2(COOEt)2",
+      "reagent": "NaOEt / EtOH (catalytic or stoichiometric)",
+      "conditions": "EtOH or THF, 25–60 °C",
+      "expectedProduct": "(EtOOC)2CHCH2CH2COCH3",
+      "equation": "CH2=CHCOCH3 + CH2(COOEt)2 --(NaOEt / EtOH (catalytic or stoichiometric))--> (EtOOC)2CHCH2CH2COCH3",
+      "stepByStepSolution": [
+        "Treat CH2=CHCOCH3 + CH2(COOEt)2 with NaOEt / EtOH (catalytic or stoichiometric).",
+        "Major product: (EtOOC)2CHCH2CH2COCH3."
+      ],
+      "explanation": "Classic 1,4-conjugate addition.",
+      "relevantConcept": "MVK + Diethyl Malonate",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Michael Addition.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "michael-addition-ex-2",
+      "title": "Ethyl Acrylate + Ethyl Acetoacetate",
+      "question": "Predict the major product when CH2=CHCOOEt + CH3COCH2COOEt undergoes Michael Addition with NaOEt / EtOH (catalytic or stoichiometric).",
+      "reactant": "CH2=CHCOOEt + CH3COCH2COOEt",
+      "reagent": "NaOEt / EtOH (catalytic or stoichiometric)",
+      "conditions": "EtOH or THF, 25–60 °C",
+      "expectedProduct": "1,5-Dicarbonyl ketodiester",
+      "equation": "CH2=CHCOOEt + CH3COCH2COOEt --(NaOEt / EtOH (catalytic or stoichiometric))--> 1,5-Dicarbonyl ketodiester",
+      "stepByStepSolution": [
+        "Treat CH2=CHCOOEt + CH3COCH2COOEt with NaOEt / EtOH (catalytic or stoichiometric).",
+        "Major product: 1,5-Dicarbonyl ketodiester."
+      ],
+      "explanation": "Soft enolate prefers 1,4-attack.",
+      "relevantConcept": "Ethyl Acrylate + Ethyl Acetoacetate",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Michael Addition.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "michael-addition-ex-3",
+      "title": "Nitroalkane Michael Donor",
+      "question": "Predict the major product when CH3NO2 + CH2=CHCN undergoes Michael Addition with NaOEt / EtOH (catalytic or stoichiometric).",
+      "reactant": "CH3NO2 + CH2=CHCN",
+      "reagent": "NaOEt / EtOH (catalytic or stoichiometric)",
+      "conditions": "EtOH or THF, 25–60 °C",
+      "expectedProduct": "O2NCH2CH2CH2CN",
+      "equation": "CH3NO2 + CH2=CHCN --(NaOEt / EtOH (catalytic or stoichiometric))--> O2NCH2CH2CH2CN",
+      "stepByStepSolution": [
+        "Treat CH3NO2 + CH2=CHCN with NaOEt / EtOH (catalytic or stoichiometric).",
+        "Major product: O2NCH2CH2CH2CN."
+      ],
+      "explanation": "Nitronate is an excellent Michael donor.",
+      "relevantConcept": "Nitroalkane Michael Donor",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Michael Addition.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Hard nucleophiles (RLi, RMgX) give 1,2-addition instead."
+  ],
+  "exceptions": [
+    "Bulky β-substituents slow down 1,4-addition."
+  ],
+  "importantObservations": [
+    "Always produces a 1,5-relationship between the two carbonyls."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

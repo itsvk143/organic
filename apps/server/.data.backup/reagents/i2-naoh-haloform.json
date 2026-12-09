@@ -1,0 +1,128 @@
+{
+  "reagentId": "i2-naoh-haloform",
+  "name": "Iodine & NaOH (Haloform / Iodoform)",
+  "formula": "I2 / NaOH",
+  "abbreviation": "I2 / NaOH",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Haloform Oxidative Cleavage"
+  ],
+  "compatibleFunctionalGroups": [
+    "Methyl Ketone (RCOCH3)",
+    "CH3CH(OH)– Alcohol",
+    "Ethanal",
+    "Ethanol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Methyl Ketone",
+      "startingExample": "PhCOCH3",
+      "product": "Carboxylate + CHI3↓ (yellow)",
+      "productExample": "PhCOO⁻ + CHI3↓",
+      "conditions": "Warm, aq. NaOH"
+    },
+    {
+      "startingGroup": "CH3CH(OH)– Alcohol",
+      "startingExample": "CH3CH(OH)CH3",
+      "product": "CH3COO⁻ + CHI3↓",
+      "productExample": "CH3COO⁻ + CHI3↓",
+      "conditions": "Warm, aq. NaOH"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous NaOH, warming"
+  ],
+  "mechanismSummary": "Exhaustive α-iodination of methyl group forms R–CO–CI3, followed by OH⁻ attack and expulsion of CI3⁻, giving RCOO⁻ and yellow CHI3 precipitate.",
+  "selectivity": {
+    "chemoselectivity": "Diagnostic test for CH3CO– and CH3CH(OH)– groups; leaves C=C untouched.",
+    "regioselectivity": "Cleaves C–C bond next to carbonyl.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Esters (CH3COOR), amides, and active methylene compounds (CH3COCH2COOR) do NOT give iodoform!"
+  ],
+  "commonExamTraps": [
+    "Saying pentan-3-ol gives iodoform (it lacks CH3CH(OH)–)."
+  ],
+  "examples": [
+    {
+      "exampleId": "i2-naoh-haloform-ex-1",
+      "title": "Acetophenone Iodoform",
+      "question": "Predict the products: PhCOCH3 + I2 / NaOH, then H3O⁺.",
+      "reactant": "Acetophenone",
+      "reagent": "I2 / NaOH",
+      "conditions": "Warm",
+      "expectedProduct": "Benzoic acid + CHI3 (yellow ppt)",
+      "equation": "PhCOCH3 + 3 I2 + 4 NaOH ──▶ PhCOONa + CHI3↓ + 3 NaI + 3 H2O",
+      "stepByStepSolution": [
+        "Methyl group cleaves as yellow CHI3."
+      ],
+      "explanation": "NCERT Unit 12.",
+      "relevantConcept": "Iodoform reaction",
+      "commonMistake": "Writing phenylacetic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "i2-naoh-haloform-ex-2",
+      "title": "Alcohol Comparison",
+      "question": "Which gives yellow ppt with I2/NaOH: Methanol or Ethanol?",
+      "reactant": "CH3OH vs CH3CH2OH",
+      "reagent": "I2 / NaOH",
+      "conditions": "Warm",
+      "expectedProduct": "Ethanol only",
+      "equation": "CH3CH2OH ──▶ CH3CHO ──▶ CHI3↓ + HCOONa",
+      "stepByStepSolution": [
+        "Ethanol is the ONLY 1° alcohol giving iodoform."
+      ],
+      "explanation": "NCERT Unit 11/12.",
+      "relevantConcept": "Ethanol uniqueness",
+      "commonMistake": "Saying methanol also reacts.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "i2-naoh-haloform-ex-3",
+      "title": "Rate-Determining Step",
+      "question": "Why is the rate of haloform reaction identical for Cl2, Br2, and I2?",
+      "reactant": "Acetone + X2/OH⁻",
+      "reagent": "I2 / NaOH",
+      "conditions": "Base",
+      "expectedProduct": "Enolisation (α-H abstraction) is RDS",
+      "equation": "Rate = k[Ketone][OH⁻]",
+      "stepByStepSolution": [
+        "X2 enters after the slow enolisation step."
+      ],
+      "explanation": "Zero-order in [X2].",
+      "relevantConcept": "Haloform kinetics",
+      "commonMistake": "Saying Cl2 is fastest.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "haloform-reaction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 34,
+  "examTier": "NCERT_CORE"
+}

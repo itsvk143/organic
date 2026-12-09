@@ -1,0 +1,165 @@
+{
+  "reactionId": "tishchenko-reaction",
+  "name": "Tishchenko Reaction",
+  "aliases": [
+    "Aldehyde Disproportionation to Ester"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "2 equivalents Aldehyde (with or without α-H)"
+  ],
+  "reagents": [
+    "Aluminium ethoxide Al(OEt)3"
+  ],
+  "catalysts": [
+    "Al(OEt)3 or Al(O-i-Pr)3"
+  ],
+  "conditions": [
+    "Anhydrous, 0–25 °C"
+  ],
+  "products": [
+    "Ester (RCOOCH2R)"
+  ],
+  "equation": "2 CH3CHO ──(Al(OEt)3)──▶ CH3COOCH2CH3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "2 equivalents Aldehyde (with or without α-H)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "2 equivalents Aldehyde (with",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Ester (RCOOCH2R)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Ester (RCOOCH2R)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Lewis-acidic Al(OEt)3 coordinates two aldehydes and promotes intermolecular hydride transfer, coupling them directly into an ester without aldol side reactions.",
+    "electronMovement": "Al-coordinated aldehyde transfers hydride to 2nd aldehyde → Ester.",
+    "intermediates": [
+      "Al-hemiacetal alkoxide complex"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Coordination",
+        "description": "Al(OEt)3 binds two aldehyde molecules.",
+        "electronMovement": "Al-coordinated aldehyde transfers hydride to 2nd aldehyde → Ester."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydride Transfer",
+        "description": "Forms the ester RCOOCH2R directly.",
+        "electronMovement": "Al-coordinated aldehyde transfers hydride to 2nd aldehyde → Ester."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "tishchenko-reaction-ex-1",
+      "title": "Acetaldehyde to Ethyl Acetate",
+      "question": "Predict the major product when 2 CH3CHO undergoes this reaction with Al(OEt)3.",
+      "reactant": "2 CH3CHO",
+      "reagent": "Al(OEt)3",
+      "conditions": "Al(OEt)3",
+      "expectedProduct": "CH3COOCH2CH3",
+      "equation": "2 CH3CHO --(Al(OEt)3)--> CH3COOCH2CH3",
+      "stepByStepSolution": [
+        "Treat 2 CH3CHO with Al(OEt)3.",
+        "Major product formed: CH3COOCH2CH3."
+      ],
+      "explanation": "Works even with α-H aldehydes!",
+      "relevantConcept": "Acetaldehyde to Ethyl Acetate",
+      "commonMistake": "Misidentifying product or stereochemistry for Al(OEt)3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "tishchenko-reaction-ex-2",
+      "title": "Benzaldehyde to Benzyl Benzoate",
+      "question": "Predict the major product when 2 PhCHO undergoes this reaction with Al(OEt)3.",
+      "reactant": "2 PhCHO",
+      "reagent": "Al(OEt)3",
+      "conditions": "Al(OEt)3",
+      "expectedProduct": "PhCOOCH2Ph",
+      "equation": "2 PhCHO --(Al(OEt)3)--> PhCOOCH2Ph",
+      "stepByStepSolution": [
+        "Treat 2 PhCHO with Al(OEt)3.",
+        "Major product formed: PhCOOCH2Ph."
+      ],
+      "explanation": "Ester synthesis.",
+      "relevantConcept": "Benzaldehyde to Benzyl Benzoate",
+      "commonMistake": "Misidentifying product or stereochemistry for Al(OEt)3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "tishchenko-reaction-ex-3",
+      "title": "Propanal Tishchenko",
+      "question": "Predict the major product when 2 CH3CH2CHO undergoes this reaction with Al(OEt)3.",
+      "reactant": "2 CH3CH2CHO",
+      "reagent": "Al(OEt)3",
+      "conditions": "Al(OEt)3",
+      "expectedProduct": "CH3CH2COOCH2CH2CH3",
+      "equation": "2 CH3CH2CHO --(Al(OEt)3)--> CH3CH2COOCH2CH2CH3",
+      "stepByStepSolution": [
+        "Treat 2 CH3CH2CHO with Al(OEt)3.",
+        "Major product formed: CH3CH2COOCH2CH2CH3."
+      ],
+      "explanation": "No aldol condensation occurs.",
+      "relevantConcept": "Propanal Tishchenko",
+      "commonMistake": "Misidentifying product or stereochemistry for Al(OEt)3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires strictly anhydrous conditions."
+  ],
+  "exceptions": [
+    "Unlike Cannizzaro, Tishchenko works on aldehydes WITH α-H."
+  ],
+  "importantObservations": [
+    "Industrial route to ethyl acetate from acetaldehyde."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

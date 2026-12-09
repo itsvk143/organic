@@ -1,0 +1,137 @@
+{
+  "reagentId": "hinsberg-phso2cl",
+  "name": "Benzenesulfonyl Chloride (Hinsberg Reagent)",
+  "formula": "C6H5SO2Cl / aq. KOH",
+  "abbreviation": "PhSO2Cl / KOH",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Hinsberg Test",
+    "Amine Differentiation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Amine",
+    "2° Amine",
+    "3° Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Amine (RNH2)",
+      "startingExample": "1° Amine (RNH2)",
+      "product": "N-Alkylbenzenesulfonamide (soluble in KOH; precipitates on H+)",
+      "productExample": "N-Alkylbenzenesulfonamide (soluble in KOH; precipitates on H+)",
+      "conditions": "PhSO2Cl, aq. KOH"
+    },
+    {
+      "startingGroup": "2° Amine (R2NH)",
+      "startingExample": "2° Amine (R2NH)",
+      "product": "N,N-Dialkylbenzenesulfonamide (insoluble in KOH)",
+      "productExample": "N,N-Dialkylbenzenesulfonamide (insoluble in KOH)",
+      "conditions": "PhSO2Cl, aq. KOH"
+    },
+    {
+      "startingGroup": "3° Amine (R3N)",
+      "startingExample": "3° Amine (R3N)",
+      "product": "No reaction (stays insoluble; dissolves in HCl)",
+      "productExample": "No reaction (stays insoluble; dissolves in HCl)",
+      "conditions": "PhSO2Cl, aq. KOH"
+    }
+  ],
+  "reactionConditions": [
+    "PhSO2Cl (or p-TsCl in modern labs)",
+    "Excess aq. KOH"
+  ],
+  "mechanismSummary": "1° amine forms RNHSO2Ph which still has an acidic N–H proton (acidified by -SO2-) and dissolves in KOH; 2° amine forms R2NSO2Ph with no N–H (insoluble in KOH); 3° amine does not form a stable sulfonamide.",
+  "selectivity": {
+    "chemoselectivity": "Standard NCERT test to distinguish and separate 1°, 2°, and 3° amines.",
+    "regioselectivity": "Acylates/sulfonylates amine nitrogen.",
+    "stereoselectivity": "Retains chiral centers."
+  },
+  "exceptions": [
+    "Modern Hinsberg uses p-toluenesulfonyl chloride (TsCl) instead of PhSO2Cl."
+  ],
+  "commonExamTraps": [
+    "Reversing 1° and 2° solubility in KOH—1° sulfonamide is SOLUBLE in KOH (has acidic N-H); 2° sulfonamide is INSOLUBLE!"
+  ],
+  "examples": [
+    {
+      "exampleId": "hinsberg-phso2cl-ex-1",
+      "title": "1° Amine Solubility",
+      "question": "Predict the major product when CH3CH2NH2 is treated with PhSO2Cl / KOH.",
+      "reactant": "CH3CH2NH2",
+      "reagent": "PhSO2Cl / KOH",
+      "conditions": "PhSO2Cl / KOH",
+      "expectedProduct": "CH3CH2N-SO2Ph K+ (clear solution in KOH)",
+      "equation": "CH3CH2NH2 --(PhSO2Cl / KOH)--> CH3CH2N-SO2Ph K+ (clear solution in KOH)",
+      "stepByStepSolution": [
+        "Apply PhSO2Cl / KOH under standard conditions to CH3CH2NH2.",
+        "Obtain CH3CH2N-SO2Ph K+ (clear solution in KOH)."
+      ],
+      "explanation": "Acidic N-H dissolves in alkali.",
+      "relevantConcept": "1° Amine Solubility",
+      "commonMistake": "Confusing selectivity or stoichiometry of PhSO2Cl / KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hinsberg-phso2cl-ex-2",
+      "title": "2° Amine Precipitate",
+      "question": "Predict the major product when (CH3CH2)2NH is treated with PhSO2Cl / KOH.",
+      "reactant": "(CH3CH2)2NH",
+      "reagent": "PhSO2Cl / KOH",
+      "conditions": "PhSO2Cl / KOH",
+      "expectedProduct": "Et2NSO2Ph (insoluble solid in KOH)",
+      "equation": "(CH3CH2)2NH --(PhSO2Cl / KOH)--> Et2NSO2Ph (insoluble solid in KOH)",
+      "stepByStepSolution": [
+        "Apply PhSO2Cl / KOH under standard conditions to (CH3CH2)2NH.",
+        "Obtain Et2NSO2Ph (insoluble solid in KOH)."
+      ],
+      "explanation": "No acidic N-H remains.",
+      "relevantConcept": "2° Amine Precipitate",
+      "commonMistake": "Confusing selectivity or stoichiometry of PhSO2Cl / KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hinsberg-phso2cl-ex-3",
+      "title": "3° Amine Inertness",
+      "question": "Predict the major product when (CH3CH2)3N is treated with PhSO2Cl / KOH.",
+      "reactant": "(CH3CH2)3N",
+      "reagent": "PhSO2Cl / KOH",
+      "conditions": "PhSO2Cl / KOH",
+      "expectedProduct": "No sulfonamide formed",
+      "equation": "(CH3CH2)3N --(PhSO2Cl / KOH)--> No sulfonamide formed",
+      "stepByStepSolution": [
+        "Apply PhSO2Cl / KOH under standard conditions to (CH3CH2)3N.",
+        "Obtain No sulfonamide formed."
+      ],
+      "explanation": "Lacks replaceable N-H.",
+      "relevantConcept": "3° Amine Inertness",
+      "commonMistake": "Confusing selectivity or stoichiometry of PhSO2Cl / KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 105,
+  "examTier": "NCERT_CORE"
+}

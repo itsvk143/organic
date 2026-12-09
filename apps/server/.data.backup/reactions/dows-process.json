@@ -1,0 +1,165 @@
+{
+  "reactionId": "dows-process",
+  "name": "Dow's Process",
+  "aliases": [
+    "Chlorobenzene to Phenol"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "Chlorobenzene (C6H5Cl)"
+  ],
+  "reagents": [
+    "Aq. NaOH",
+    "Acid (HCl / H+)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "623 K (350 °C), 300 atm, then H+"
+  ],
+  "products": [
+    "Phenol (C6H5OH)"
+  ],
+  "equation": "C6H5Cl ──(1. NaOH, 623 K, 300 atm 2. H+)──▶ C6H5OH",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Chlorobenzene (C6H5Cl)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Chlorobenzene (C6H5Cl)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Phenol (C6H5OH)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Phenol (C6H5OH)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "High temperature and pressure drive elimination-addition via a benzyne intermediate to sodium phenoxide, which is acidified to phenol.",
+    "electronMovement": "OH⁻ abstracts ortho-H → Benzyne + Cl⁻ → OH⁻ adds to benzyne → H⁺ yields PhOH.",
+    "intermediates": [
+      "Benzyne (C6H4)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Benzyne Formation & Addition",
+        "description": "Harsh NaOH converts PhCl via benzyne to PhONa.",
+        "electronMovement": "OH⁻ abstracts ortho-H → Benzyne + Cl⁻ → OH⁻ adds to benzyne → H⁺ yields PhOH.",
+        "intermediate": "Benzyne"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Acidification",
+        "description": "HCl protonates sodium phenoxide to phenol.",
+        "electronMovement": "OH⁻ abstracts ortho-H → Benzyne + Cl⁻ → OH⁻ adds to benzyne → H⁺ yields PhOH."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "dows-process-ex-1",
+      "title": "Chlorobenzene to Phenol",
+      "question": "Predict the major product when C6H5Cl undergoes this reaction with NaOH, 623 K, 300 atm then H+.",
+      "reactant": "C6H5Cl",
+      "reagent": "NaOH, 623 K, 300 atm then H+",
+      "conditions": "NaOH, 623 K, 300 atm then H+",
+      "expectedProduct": "C6H5OH",
+      "equation": "C6H5Cl --(NaOH, 623 K, 300 atm then H+)--> C6H5OH",
+      "stepByStepSolution": [
+        "Treat C6H5Cl with NaOH, 623 K, 300 atm then H+.",
+        "Major product formed: C6H5OH."
+      ],
+      "explanation": "Industrial NCERT phenol synthesis.",
+      "relevantConcept": "Chlorobenzene to Phenol",
+      "commonMistake": "Misidentifying product or stereochemistry for NaOH, 623 K, 300 atm then H+.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "dows-process-ex-2",
+      "title": "p-Chlorotoluene (Benzyne Proof)",
+      "question": "Predict the major product when p-CH3C6H4Cl undergoes this reaction with NaOH, 623 K, 300 atm then H+.",
+      "reactant": "p-CH3C6H4Cl",
+      "reagent": "NaOH, 623 K, 300 atm then H+",
+      "conditions": "NaOH, 623 K, 300 atm then H+",
+      "expectedProduct": "m-Cresol + p-Cresol (~1:1)",
+      "equation": "p-CH3C6H4Cl --(NaOH, 623 K, 300 atm then H+)--> m-Cresol + p-Cresol (~1:1)",
+      "stepByStepSolution": [
+        "Treat p-CH3C6H4Cl with NaOH, 623 K, 300 atm then H+.",
+        "Major product formed: m-Cresol + p-Cresol (~1:1)."
+      ],
+      "explanation": "Cine-substitution confirms benzyne.",
+      "relevantConcept": "p-Chlorotoluene (Benzyne Proof)",
+      "commonMistake": "Misidentifying product or stereochemistry for NaOH, 623 K, 300 atm then H+.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "dows-process-ex-3",
+      "title": "2,4-Dinitrochlorobenzene",
+      "question": "Predict the major product when 2,4-(NO2)2C6H3Cl undergoes this reaction with NaOH, 623 K, 300 atm then H+.",
+      "reactant": "2,4-(NO2)2C6H3Cl",
+      "reagent": "NaOH, 623 K, 300 atm then H+",
+      "conditions": "NaOH, 623 K, 300 atm then H+",
+      "expectedProduct": "2,4-Dinitrophenol (at 368 K)",
+      "equation": "2,4-(NO2)2C6H3Cl --(NaOH, 623 K, 300 atm then H+)--> 2,4-Dinitrophenol (at 368 K)",
+      "stepByStepSolution": [
+        "Treat 2,4-(NO2)2C6H3Cl with NaOH, 623 K, 300 atm then H+.",
+        "Major product formed: 2,4-Dinitrophenol (at 368 K)."
+      ],
+      "explanation": "EWG -NO2 lowers required T & P via SNAr.",
+      "relevantConcept": "2,4-Dinitrochlorobenzene",
+      "commonMistake": "Misidentifying product or stereochemistry for NaOH, 623 K, 300 atm then H+.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Requires extreme T & P for unactivated haloarenes."
+  ],
+  "exceptions": [
+    "2,4,6-Trinitrochlorobenzene hydrolyzes in warm water alone."
+  ],
+  "importantObservations": [
+    "Key industrial NCERT method for phenol."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

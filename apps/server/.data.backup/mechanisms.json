@@ -1,0 +1,611 @@
+[
+  {
+    "mechanismId": "sn2-mechanism",
+    "name": "SN2 (Bimolecular Nucleophilic Substitution)",
+    "category": "Nucleophilic Substitution",
+    "summary": "Single-step concerted mechanism where the nucleophile attacks the electrophilic carbon 180° opposite to the leaving group, proceeding through a pentacoordinate transition state with complete Walden inversion.",
+    "kinetics": "Second-order: Rate = k[R–X][Nu⁻]. Reactivity order: CH3X > 1° > 2° >> 3° (unreactive).",
+    "stereochemistry": "100% Walden Inversion (umbrella flip) at the stereocentre.",
+    "solventEffect": "Favoured by polar APROTIC solvents (DMSO, DMF, Acetone, CH3CN) which do not solvate the nucleophile.",
+    "rearrangementPossible": false,
+    "electronMovement": "Nu⁻ lone pair → C (180° backside) while C–X bond pair → X⁻ simultaneously.",
+    "intermediates": [
+      "None (single pentacoordinate trigonal-bipyramidal transition state)"
+    ],
+    "finalProduct": "Inverted substitution product (Nu–R) + X⁻",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Backside Approach of Nucleophile",
+        "description": "The nucleophile (e.g., OH⁻) approaches the carbon bearing the leaving group (e.g., Br⁻) from the 180° opposite face to minimise steric and electronic repulsion.",
+        "electronMovement": "HO⁻ → C(sp³) backside; C–Br σ-bond weakens",
+        "diagram": {
+          "title": "Step 1: Backside Nucleophilic Attack",
+          "width": 300,
+          "height": 120,
+          "nodes": [
+            {
+              "id": "nu",
+              "label": "HO⁻",
+              "x": 35,
+              "y": 60,
+              "charge": "-"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "x": 145,
+              "y": 60
+            },
+            {
+              "id": "lg",
+              "label": "Br",
+              "x": 235,
+              "y": 60
+            }
+          ],
+          "bonds": [
+            {
+              "from": "c",
+              "to": "lg",
+              "order": 1
+            }
+          ],
+          "curvedArrows": [
+            {
+              "fromX": 52,
+              "fromY": 55,
+              "toX": 132,
+              "toY": 55,
+              "ctrlX": 92,
+              "ctrlY": 22,
+              "type": "full"
+            },
+            {
+              "fromX": 190,
+              "fromY": 55,
+              "toX": 228,
+              "toY": 45,
+              "ctrlX": 210,
+              "ctrlY": 25,
+              "type": "full"
+            }
+          ],
+          "annotations": [
+            {
+              "x": 110,
+              "y": 100,
+              "text": "180° Backside Attack",
+              "color": "#1D4ED8"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 2,
+        "title": "Pentacoordinate Transition State",
+        "description": "Carbon is sp² hybridised in the planar transition state with partial bonds to both Nu and Br, and three remaining groups planar.",
+        "electronMovement": "Partial C–Nu bond forming; partial C–Br bond breaking",
+        "intermediate": "[HO···CH3···Br]‡",
+        "diagram": {
+          "title": "Step 2: Planar Transition State",
+          "width": 300,
+          "height": 120,
+          "nodes": [
+            {
+              "id": "nu",
+              "label": "δ⁻HO",
+              "x": 45,
+              "y": 60
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "x": 145,
+              "y": 60
+            },
+            {
+              "id": "lg",
+              "label": "Br δ⁻",
+              "x": 245,
+              "y": 60
+            }
+          ],
+          "bonds": [
+            {
+              "from": "nu",
+              "to": "c",
+              "order": "dashed"
+            },
+            {
+              "from": "c",
+              "to": "lg",
+              "order": "dashed"
+            }
+          ],
+          "annotations": [
+            {
+              "x": 105,
+              "y": 100,
+              "text": "sp² Planar TS (‡)",
+              "color": "#D97706"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 3,
+        "title": "Leaving Group Departure & Inversion",
+        "description": "Br⁻ departs completely and the three substituents flip like an umbrella in wind, giving 100% inverted product.",
+        "electronMovement": "C–Br bond breaks completely; HO–C bond complete",
+        "diagram": {
+          "title": "Step 3: Inverted Product",
+          "width": 300,
+          "height": 120,
+          "nodes": [
+            {
+              "id": "nu",
+              "label": "HO",
+              "x": 60,
+              "y": 60
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "x": 140,
+              "y": 60
+            },
+            {
+              "id": "lg",
+              "label": "Br⁻",
+              "x": 245,
+              "y": 60,
+              "charge": "-"
+            }
+          ],
+          "bonds": [
+            {
+              "from": "nu",
+              "to": "c",
+              "order": 1
+            }
+          ],
+          "annotations": [
+            {
+              "x": 75,
+              "y": 100,
+              "text": "Walden Inversion Complete",
+              "color": "#059669"
+            }
+          ]
+        }
+      }
+    ],
+    "examples": [
+      {
+        "exampleId": "sn2-ex-1",
+        "title": "Inversion of (R)-2-Bromooctane",
+        "question": "What is the stereochemical outcome when (R)-2-bromooctane reacts with NaOH in DMSO?",
+        "reactant": "(R)-2-Bromooctane",
+        "reagent": "NaOH / DMSO",
+        "conditions": "Polar aprotic",
+        "expectedProduct": "(S)-Octan-2-ol (100% inversion)",
+        "equation": "(R)-C6H13CH(Br)CH3 + OH⁻ ──(DMSO)──▶ (S)-C6H13CH(OH)CH3 + Br⁻",
+        "stepByStepSolution": [
+          "DMSO favours SN2.",
+          "Backside attack of OH⁻ inverts (R) to (S)."
+        ],
+        "explanation": "Complete Walden inversion.",
+        "relevantConcept": "SN2 stereochemistry",
+        "commonMistake": "Predicting racemic mixture.",
+        "difficulty": "Easy",
+        "examType": "NEET"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "12",
+      "ncertChapter": "Haloalkanes and Haloarenes"
+    },
+    "difficulty": "Easy",
+    "sourceReferences": [
+      "NCERT Class 12 Chemistry Part II, Unit 10"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "mechanismId": "sn1-mechanism",
+    "name": "SN1 (Unimolecular Nucleophilic Substitution)",
+    "category": "Nucleophilic Substitution",
+    "summary": "Two-step mechanism: slow rate-determining ionisation forms a planar carbocation intermediate (allowing rearrangement), followed by fast nucleophilic attack from either face.",
+    "kinetics": "First-order: Rate = k[R–X], independent of [Nu⁻]. Reactivity: 3° > 2° > 1° > CH3X; Allylic/Benzylic fast.",
+    "stereochemistry": "Racemisation (with slight excess of inversion due to ion-pair shielding).",
+    "solventEffect": "Favoured by polar PROTIC solvents (H2O, EtOH, HCOOH) which stabilise both carbocation and leaving anion.",
+    "rearrangementPossible": true,
+    "electronMovement": "C–X bond heterolytically cleaves to R⁺ + X⁻ (slow), then Nu: attacks planar R⁺ (fast).",
+    "intermediates": [
+      "Planar sp² Carbocation (R⁺)"
+    ],
+    "finalProduct": "Racemic substitution product (d/l mixture)",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Slow Ionisation (RDS)",
+        "description": "C–X bond breaks heterolytically to form a planar sp² carbocation and X⁻.",
+        "electronMovement": "C–Br σ-bond → Br⁻",
+        "intermediate": "R3C⁺ (Planar sp²)",
+        "diagram": {
+          "title": "Step 1: Carbocation Formation (RDS)",
+          "width": 300,
+          "height": 120,
+          "nodes": [
+            {
+              "id": "c",
+              "label": "(CH3)3C",
+              "x": 95,
+              "y": 60
+            },
+            {
+              "id": "br",
+              "label": "Br",
+              "x": 195,
+              "y": 60
+            }
+          ],
+          "bonds": [
+            {
+              "from": "c",
+              "to": "br",
+              "order": 1
+            }
+          ],
+          "curvedArrows": [
+            {
+              "fromX": 145,
+              "fromY": 55,
+              "toX": 185,
+              "toY": 45,
+              "ctrlX": 165,
+              "ctrlY": 25,
+              "type": "full"
+            }
+          ],
+          "annotations": [
+            {
+              "x": 85,
+              "y": 100,
+              "text": "Rate = k[R–Br]",
+              "color": "#1D4ED8"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 2,
+        "title": "Carbocation Rearrangement (if possible)",
+        "description": "If a 1,2-hydride or 1,2-methyl shift produces a more stable carbocation, rearrangement occurs before nucleophilic attack.",
+        "electronMovement": "1,2-H⁻ or 1,2-CH3⁻ shift to adjacent C⁺",
+        "intermediate": "More stable Carbocation"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Fast Nucleophilic Attack (Both Faces)",
+        "description": "Nucleophile attacks the empty p-orbital of the planar carbocation from either top or bottom face, giving racemisation.",
+        "electronMovement": "H2O lone pair → C⁺"
+      }
+    ],
+    "examples": [
+      {
+        "exampleId": "sn1-ex-1",
+        "title": "Solvolysis of tert-Butyl Bromide",
+        "question": "Why does tert-butyl bromide hydrolyse faster in aqueous ethanol than 1-bromobutane via SN1?",
+        "reactant": "(CH3)3CBr",
+        "reagent": "H2O / EtOH",
+        "conditions": "Polar protic",
+        "expectedProduct": "(CH3)3COH (via stable 3° carbocation)",
+        "equation": "(CH3)3CBr + H2O ──▶ (CH3)3COH + HBr",
+        "stepByStepSolution": [
+          "3° carbocation is stabilised by +I and 9 hyperconjugable α-Hs."
+        ],
+        "explanation": "Carbocation stability controls SN1 rate.",
+        "relevantConcept": "Carbocation stability in SN1",
+        "commonMistake": "Applying steric hindrance order (SN2) to SN1.",
+        "difficulty": "Easy",
+        "examType": "NEET"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "12",
+      "ncertChapter": "Haloalkanes and Haloarenes"
+    },
+    "difficulty": "Easy",
+    "sourceReferences": [
+      "NCERT Class 12 Chemistry Part II, Unit 10"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "mechanismId": "e2-mechanism",
+    "name": "E2 (Bimolecular Elimination)",
+    "category": "Elimination",
+    "summary": "Single-step concerted β-elimination requiring anti-periplanar geometry (180° dihedral angle) between the leaving group and β-hydrogen. Follows Zaitsev rule with unhindered bases and Hofmann rule with bulky bases.",
+    "kinetics": "Second-order: Rate = k[R–X][Base].",
+    "stereochemistry": "Anti-periplanar elimination (stereospecific).",
+    "solventEffect": "Favoured by strong base + heating (e.g., alc. KOH / Δ, t-BuOK).",
+    "rearrangementPossible": false,
+    "electronMovement": "Base → β-H; C(β)–H → C=C π-bond; C(α)–X → X⁻ simultaneously.",
+    "intermediates": [
+      "None (single concerted transition state)"
+    ],
+    "finalProduct": "Alkene (Zaitsev major with small base; Hofmann major with bulky base)",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Concerted Anti-Periplanar Elimination",
+        "description": "Base abstracts β-H anti (180°) to the leaving group X while C=C forms and X⁻ departs.",
+        "electronMovement": "B⁻ → H–C(β); C(β)–H → C=C; C(α)–X → X⁻",
+        "diagram": {
+          "title": "Concerted E2 Anti-Periplanar TS",
+          "width": 300,
+          "height": 120,
+          "nodes": [
+            {
+              "id": "b",
+              "label": "RO⁻",
+              "x": 30,
+              "y": 25
+            },
+            {
+              "id": "h",
+              "label": "H",
+              "x": 95,
+              "y": 25
+            },
+            {
+              "id": "c2",
+              "label": "Cβ",
+              "x": 115,
+              "y": 65
+            },
+            {
+              "id": "c1",
+              "label": "Cα",
+              "x": 195,
+              "y": 65
+            },
+            {
+              "id": "x",
+              "label": "X",
+              "x": 225,
+              "y": 100
+            }
+          ],
+          "bonds": [
+            {
+              "from": "h",
+              "to": "c2",
+              "order": 1
+            },
+            {
+              "from": "c2",
+              "to": "c1",
+              "order": 1
+            },
+            {
+              "from": "c1",
+              "to": "x",
+              "order": 1
+            }
+          ],
+          "curvedArrows": [
+            {
+              "fromX": 48,
+              "fromY": 25,
+              "toX": 85,
+              "toY": 25,
+              "ctrlX": 66,
+              "ctrlY": 10,
+              "type": "full"
+            },
+            {
+              "fromX": 105,
+              "fromY": 42,
+              "toX": 155,
+              "toY": 60,
+              "ctrlX": 130,
+              "ctrlY": 45,
+              "type": "full"
+            }
+          ]
+        }
+      }
+    ],
+    "examples": [
+      {
+        "exampleId": "e2-ex-1",
+        "title": "Zaitsev vs Hofmann Product",
+        "question": "Predict the major alkene from 2-bromobutane with (a) EtONa/EtOH and (b) t-BuOK/t-BuOH.",
+        "reactant": "CH3CH(Br)CH2CH3",
+        "reagent": "EtONa vs t-BuOK",
+        "conditions": "Δ",
+        "expectedProduct": "(a) But-2-ene (Zaitsev); (b) But-1-ene (Hofmann)",
+        "equation": "2-Bromobutane ──(EtONa)──▶ But-2-ene; ──(t-BuOK)──▶ But-1-ene",
+        "stepByStepSolution": [
+          "Small EtO⁻ gives more substituted, stable trans-but-2-ene.",
+          "Bulky t-BuO⁻ abstracts more accessible terminal β-H to give but-1-ene."
+        ],
+        "explanation": "Steric bulk of the base shifts selectivity from Zaitsev to Hofmann.",
+        "relevantConcept": "Zaitsev vs Hofmann elimination",
+        "commonMistake": "Always picking Zaitsev even with t-BuOK.",
+        "difficulty": "Moderate",
+        "examType": "JEE_MAIN"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "11",
+      "ncertChapter": "Hydrocarbons"
+    },
+    "difficulty": "Moderate",
+    "sourceReferences": [
+      "NCERT Class 11 & 12 Chemistry"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "mechanismId": "eas-mechanism",
+    "name": "Electrophilic Aromatic Substitution (EAS)",
+    "category": "Aromatic Substitution",
+    "summary": "Two-step mechanism: the aromatic π-system attacks an electrophile (E⁺) in the slow step to form a resonance-stabilised arenium (Wheland) σ-complex, followed by fast deprotonation to restore aromaticity.",
+    "kinetics": "Second-order: Rate = k[ArH][E⁺]. No primary kinetic isotope effect (C–H cleavage is fast, except sulfonation).",
+    "stereochemistry": "Planar sp² aromaticity is restored.",
+    "solventEffect": "Lewis acids or strong acids generate E⁺.",
+    "rearrangementPossible": false,
+    "electronMovement": "Benzene π → E⁺ (slow) → Arenium σ-complex → Base removes H⁺ → Aromatic ring restored (fast).",
+    "intermediates": [
+      "Arenium ion (Wheland σ-complex)"
+    ],
+    "finalProduct": "Substituted arene (Ar–E) + H⁺",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Electrophilic Attack (RDS)",
+        "description": "π-electrons of benzene attack E⁺, temporarily disrupting aromaticity to form a resonance-stabilised carbocation (arenium ion).",
+        "electronMovement": "Arene π → E⁺",
+        "intermediate": "Arenium ion (σ-complex)"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Fast Deprotonation",
+        "description": "Weak base abstracts H⁺ from the sp³ carbon, restoring the stable 6π aromatic sextet.",
+        "electronMovement": "B: → H–C; C–H bond → ring π"
+      }
+    ],
+    "examples": [
+      {
+        "exampleId": "eas-ex-1",
+        "title": "Nitration of Benzene",
+        "question": "Identify the active electrophile in nitration of benzene using conc. HNO3 + conc. H2SO4.",
+        "reactant": "C6H6",
+        "reagent": "conc. HNO3 + conc. H2SO4",
+        "conditions": "323–333 K",
+        "expectedProduct": "Nitrobenzene (via NO2⁺ nitronium ion)",
+        "equation": "C6H6 + HNO3 ──(H2SO4)──▶ C6H5NO2 + H2O",
+        "stepByStepSolution": [
+          "H2SO4 protonates HNO3, which loses H2O to generate linear NO2⁺."
+        ],
+        "explanation": "NO2⁺ is the active electrophile.",
+        "relevantConcept": "Nitronium ion generation",
+        "commonMistake": "Writing NO3⁻ or NO2 radical.",
+        "difficulty": "Easy",
+        "examType": "NEET"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "11",
+      "ncertChapter": "Hydrocarbons"
+    },
+    "difficulty": "Easy",
+    "sourceReferences": [
+      "NCERT Class 11 Chemistry Part II, Unit 13"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "mechanismId": "electrophilic-addition",
+    "name": "Electrophilic Addition to Alkenes",
+    "category": "Addition",
+    "summary": "Alkene π-bond attacks an electrophile (H⁺ or X2) to form a carbocation (Markovnikov, rearrangement possible) or cyclic halonium ion (anti-addition, no rearrangement).",
+    "kinetics": "Second-order: Rate = k[Alkene][E⁺].",
+    "stereochemistry": "HX addition gives racemic/non-stereospecific; Br2/CCl4 gives 100% ANTI addition.",
+    "rearrangementPossible": true,
+    "electronMovement": "C=C π-bond → E⁺ → Carbocation / Halonium → Nu⁻ attacks.",
+    "intermediates": [
+      "Carbocation (for HX) or Cyclic Bromonium Ion (for Br2)"
+    ],
+    "finalProduct": "Addition product (Markovnikov / Anti-dihalide)",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "π-Attack on Electrophile (RDS)",
+        "description": "C=C π-electrons attack H⁺ to form the more stable carbocation (Markovnikov rule).",
+        "electronMovement": "C=C π → H–X",
+        "intermediate": "More substituted carbocation"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Nucleophilic Capture",
+        "description": "X⁻ attacks the carbocation to give the alkyl halide.",
+        "electronMovement": "X⁻ → C⁺"
+      }
+    ],
+    "examples": [
+      {
+        "exampleId": "ea-ex-1",
+        "title": "Br2 / CCl4 Anti-Addition to cis-But-2-ene",
+        "question": "What stereoisomer is formed when cis-but-2-ene reacts with Br2 in CCl4?",
+        "reactant": "cis-But-2-ene",
+        "reagent": "Br2 / CCl4",
+        "conditions": "Room temp, dark",
+        "expectedProduct": "Racemic (±)-2,3-dibromobutane",
+        "equation": "cis-But-2-ene + Br2 ──(CCl4)──▶ (±)-2,3-dibromobutane",
+        "stepByStepSolution": [
+          "Cyclic bromonium ion opens by anti-attack.",
+          "cis + anti → racemic (threo) mixture; trans + anti → meso!"
+        ],
+        "explanation": "Classic CAR-TAR mnemonic (cis + anti = racemic; trans + anti = meso).",
+        "relevantConcept": "Stereospecific anti-addition of Br2",
+        "commonMistake": "Writing meso-2,3-dibromobutane for cis-but-2-ene.",
+        "difficulty": "Difficult",
+        "examType": "JEE_ADVANCED"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "11",
+      "ncertChapter": "Hydrocarbons"
+    },
+    "difficulty": "Moderate",
+    "sourceReferences": [
+      "NCERT Class 11 Chemistry Part II, Unit 13"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  }
+]

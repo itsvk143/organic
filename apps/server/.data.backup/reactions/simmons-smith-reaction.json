@@ -1,0 +1,309 @@
+{
+  "reactionId": "simmons-smith-reaction",
+  "name": "Simmons–Smith Reaction",
+  "aliases": [
+    "Carbenoid Cyclopropanation"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Alkene"
+  ],
+  "reagents": [
+    "CH2I2",
+    "Zn-Cu couple"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Anhydrous Et2O, reflux"
+  ],
+  "products": [
+    "Cyclopropane + ZnI2"
+  ],
+  "equation": "cis-But-2-ene + CH2I2 ──(Zn-Cu)──▶ cis-1,2-Dimethylcyclopropane",
+  "structures": {
+    "reactantDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Carbenoid ICH2ZnI",
+      "width": 140,
+      "height": 70,
+      "nodes": [
+        {
+          "id": "i",
+          "label": "I",
+          "x": 24,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "CH2",
+          "x": 64,
+          "y": 36
+        },
+        {
+          "id": "zn",
+          "label": "ZnI",
+          "x": 110,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "i",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "zn",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "cis-1,2-Dimethylcyclopropane",
+      "width": 145,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 50,
+          "y": 54
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 96,
+          "y": 54
+        },
+        {
+          "id": "c3",
+          "label": "CH2",
+          "x": 73,
+          "y": 18
+        },
+        {
+          "id": "m1",
+          "label": "CH3",
+          "x": 22,
+          "y": 68
+        },
+        {
+          "id": "m2",
+          "label": "CH3",
+          "x": 124,
+          "y": 68
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "m1",
+          "order": "wedge"
+        },
+        {
+          "from": "c2",
+          "to": "m2",
+          "order": "wedge"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Generates electrophilic iodomethylzinc iodide carbenoid (ICH2ZnI) without free :CH2; transfers -CH2- in a concerted butterfly transition state (100% stereospecific syn-addition).",
+    "electronMovement": "Concerted butterfly TS transfers -CH2- from ICH2ZnI to alkene π-bond.",
+    "intermediates": [
+      "Iodomethylzinc iodide (ICH2ZnI) carbenoid"
+    ],
+    "stereochemistry": "100% stereospecific syn-addition (cis -> cis; trans -> trans); allylic -OH directs syn facial attack.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Carbenoid Generation",
+        "description": "Zn-Cu inserts into CH2I2 to form ICH2ZnI.",
+        "electronMovement": "Concerted butterfly TS transfers -CH2- from ICH2ZnI to alkene π-bond.",
+        "intermediate": "ICH2ZnI"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Concerted Cyclopropanation",
+        "description": "Transfers -CH2- stereospecifically across C=C.",
+        "electronMovement": "Concerted butterfly TS transfers -CH2- from ICH2ZnI to alkene π-bond."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "simmons-smith-reaction-ex-1",
+      "title": "cis-But-2-ene Cyclopropanation",
+      "question": "Predict the major product when cis-But-2-ene undergoes Simmons–Smith Reaction with CH2I2, Zn-Cu couple.",
+      "reactant": "cis-But-2-ene",
+      "reagent": "CH2I2, Zn-Cu couple",
+      "conditions": "Anhydrous Et2O, reflux",
+      "expectedProduct": "cis-1,2-Dimethylcyclopropane",
+      "equation": "cis-But-2-ene --(CH2I2, Zn-Cu couple)--> cis-1,2-Dimethylcyclopropane",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene with CH2I2, Zn-Cu couple.",
+        "Major product: cis-1,2-Dimethylcyclopropane."
+      ],
+      "explanation": "Preserves cis stereochemistry.",
+      "relevantConcept": "cis-But-2-ene Cyclopropanation",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Simmons–Smith Reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "simmons-smith-reaction-ex-2",
+      "title": "trans-But-2-ene Cyclopropanation",
+      "question": "Predict the major product when trans-But-2-ene undergoes Simmons–Smith Reaction with CH2I2, Zn-Cu couple.",
+      "reactant": "trans-But-2-ene",
+      "reagent": "CH2I2, Zn-Cu couple",
+      "conditions": "Anhydrous Et2O, reflux",
+      "expectedProduct": "trans-1,2-Dimethylcyclopropane",
+      "equation": "trans-But-2-ene --(CH2I2, Zn-Cu couple)--> trans-1,2-Dimethylcyclopropane",
+      "stepByStepSolution": [
+        "Treat trans-But-2-ene with CH2I2, Zn-Cu couple.",
+        "Major product: trans-1,2-Dimethylcyclopropane."
+      ],
+      "explanation": "Preserves trans stereochemistry.",
+      "relevantConcept": "trans-But-2-ene Cyclopropanation",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Simmons–Smith Reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "simmons-smith-reaction-ex-3",
+      "title": "Allylic Alcohol Chelation",
+      "question": "Predict the major product when Cyclohex-2-en-1-ol undergoes Simmons–Smith Reaction with CH2I2, Zn-Cu couple.",
+      "reactant": "Cyclohex-2-en-1-ol",
+      "reagent": "CH2I2, Zn-Cu couple",
+      "conditions": "Anhydrous Et2O, reflux",
+      "expectedProduct": "syn-Bicyclo[4.1.0]heptan-2-ol",
+      "equation": "Cyclohex-2-en-1-ol --(CH2I2, Zn-Cu couple)--> syn-Bicyclo[4.1.0]heptan-2-ol",
+      "stepByStepSolution": [
+        "Treat Cyclohex-2-en-1-ol with CH2I2, Zn-Cu couple.",
+        "Major product: syn-Bicyclo[4.1.0]heptan-2-ol."
+      ],
+      "explanation": "-OH directs Zn carbenoid to the same face.",
+      "relevantConcept": "Allylic Alcohol Chelation",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Simmons–Smith Reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Electron-poor alkenes (e.g., α,β-unsaturated ketones) react poorly."
+  ],
+  "exceptions": [
+    "Does not give C–H insertion byproducts like free :CH2."
+  ],
+  "importantObservations": [
+    "Cleanest laboratory method for cyclopropanes."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

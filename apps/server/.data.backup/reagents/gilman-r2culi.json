@@ -1,0 +1,145 @@
+{
+  "reagentId": "gilman-r2culi",
+  "name": "Lithium Dialkylcuprate (Gilman Reagent)",
+  "formula": "R2CuLi",
+  "abbreviation": "R2CuLi",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "1,4-Conjugate Addition",
+    "Corey-House Coupling",
+    "Acyl Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alpha,Beta-Unsaturated Carbonyl",
+    "Acid Chloride",
+    "Alkyl Halide",
+    "Vinyl Halide",
+    "Aryl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α,β-Unsaturated ketone",
+      "startingExample": "α,β-Unsaturated ketone",
+      "product": "β-Alkylated ketone (1,4-Michael addition)",
+      "productExample": "β-Alkylated ketone (1,4-Michael addition)",
+      "conditions": "1. R2CuLi / Et2O, -78 °C, 2. H3O+"
+    },
+    {
+      "startingGroup": "Acid chloride (R'COCl)",
+      "startingExample": "Acid chloride (R'COCl)",
+      "product": "Ketone (R'COR)",
+      "productExample": "Ketone (R'COR)",
+      "conditions": "R2CuLi / Et2O, -78 °C"
+    },
+    {
+      "startingGroup": "Alkyl/Vinyl/Aryl halide (R'X)",
+      "startingExample": "Alkyl/Vinyl/Aryl halide (R'X)",
+      "product": "Coupled hydrocarbon (R-R')",
+      "productExample": "Coupled hydrocarbon (R-R')",
+      "conditions": "R2CuLi / THF (Corey-House)"
+    }
+  ],
+  "reactionConditions": [
+    "Generated from 2 RLi + CuI",
+    "Anhydrous Et2O or THF",
+    "-78 °C to 0 °C"
+  ],
+  "mechanismSummary": "Soft organometallic nucleophile. Undergoes exclusive 1,4-conjugate addition to α,β-unsaturated carbonyls, converts acid chlorides cleanly to ketones without over-addition, and couples with 1° alkyl, vinyl, and aryl halides (Corey-House synthesis) with retention of alkene geometry.",
+  "selectivity": {
+    "chemoselectivity": "Does not react with esters, ketones, or carboxylic acids; selectively attacks acid chlorides and enones.",
+    "regioselectivity": "Exclusive 1,4-addition (soft-soft) to α,β-unsaturated ketones/aldehydes; opens epoxides at the less hindered carbon.",
+    "stereoselectivity": "Retains E/Z geometry of vinyl halides and vinylcuprates; 1,4-addition occurs anti to bulky ring substituents."
+  },
+  "exceptions": [
+    "Only 1 of the 2 R groups in R2CuLi is transferred; the other remains as RCu."
+  ],
+  "commonExamTraps": [
+    "Confusing RMgX/RLi (1,2-addition to enones) with R2CuLi (1,4-addition to enones).",
+    "Trying Corey-House coupling on 3° alkyl halides—they undergo elimination."
+  ],
+  "examples": [
+    {
+      "exampleId": "gilman-r2culi-ex-1",
+      "title": "1,4-Conjugate Addition to Cyclohex-2-en-1-one",
+      "question": "Predict the product of cyclohex-2-en-1-one with (CH3)2CuLi followed by H3O+.",
+      "reactant": "Cyclohex-2-en-1-one",
+      "reagent": "R2CuLi",
+      "conditions": "1. (CH3)2CuLi / Et2O, 2. H3O+",
+      "expectedProduct": "3-Methylcyclohexanone",
+      "equation": "Cyclohex-2-en-1-one + (CH3)2CuLi -> 3-Methylcyclohexanone",
+      "stepByStepSolution": [
+        "Soft cuprate attacks the soft β-carbon (C-3).",
+        "Generates lithium enolate intermediate.",
+        "H3O+ protonates at C-2 to give 3-methylcyclohexanone."
+      ],
+      "explanation": "Gilman reagents are classic soft nucleophiles for Michael-type 1,4-addition.",
+      "relevantConcept": "1,4-Conjugate addition vs 1,2-addition.",
+      "commonMistake": "Drawing 1-methylcyclohex-2-en-1-ol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "gilman-r2culi-ex-2",
+      "title": "Acid Chloride to Ketone",
+      "question": "Convert benzoyl chloride to acetophenone without forming a 3° alcohol.",
+      "reactant": "PhCOCl",
+      "reagent": "R2CuLi",
+      "conditions": "(CH3)2CuLi / Et2O, -78 °C",
+      "expectedProduct": "Acetophenone (PhCOCH3)",
+      "equation": "PhCOCl + (CH3)2CuLi -> PhCOCH3 + CH3Cu + LiCl",
+      "stepByStepSolution": [
+        "Cuprate attacks acyl chloride carbonyl.",
+        "Chloride leaves to form PhCOCH3.",
+        "Ketone is unreactive toward R2CuLi at -78 °C."
+      ],
+      "explanation": "Selective stopping at the ketone stage.",
+      "relevantConcept": "Chemoselective acyl substitution.",
+      "commonMistake": "Using MeMgBr (which gives 2-phenylpropan-2-ol).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "gilman-r2culi-ex-3",
+      "title": "Corey-House Alkane Synthesis",
+      "question": "What is the product of (CH3CH2)2CuLi + (E)-1-iodobut-1-ene?",
+      "reactant": "(E)-1-Iodobut-1-ene",
+      "reagent": "R2CuLi",
+      "conditions": "THF, -20 °C",
+      "expectedProduct": "(E)-Hex-3-ene",
+      "equation": "(E)-CH3CH2CH=CHI + Et2CuLi -> (E)-CH3CH2CH=CHCH2CH3",
+      "stepByStepSolution": [
+        "Oxidative addition/reductive elimination at Cu couples Et with vinyl carbon.",
+        "Double bond E-geometry is preserved."
+      ],
+      "explanation": "Corey-House coupling works cleanly on sp2 halides with stereoretention.",
+      "relevantConcept": "Corey-House synthesis.",
+      "commonMistake": "Isomerizing the alkene to Z.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 171,
+  "examTier": "JEE_MAIN_ADV"
+}

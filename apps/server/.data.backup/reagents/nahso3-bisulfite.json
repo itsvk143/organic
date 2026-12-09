@@ -1,0 +1,130 @@
+{
+  "reagentId": "nahso3-bisulfite",
+  "name": "Saturated Sodium Bisulfite",
+  "formula": "NaHSO3 (sat. aq.)",
+  "abbreviation": "Sat. NaHSO3",
+  "category": "Addition Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Bisulfite Adduct Formation",
+    "Carbonyl Purification"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Methyl Ketone",
+    "Cyclic Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Methyl ketone",
+      "startingExample": "Aldehyde / Methyl ketone",
+      "product": "White crystalline bisulfite adduct (RCH(OH)SO3Na)",
+      "productExample": "White crystalline bisulfite adduct (RCH(OH)SO3Na)",
+      "conditions": "Sat. aq. NaHSO3, RT"
+    },
+    {
+      "startingGroup": "Bisulfite adduct",
+      "startingExample": "Bisulfite adduct",
+      "product": "Pure regenerated aldehyde/ketone",
+      "productExample": "Pure regenerated aldehyde/ketone",
+      "conditions": "Dil. HCl or Na2CO3"
+    }
+  ],
+  "reactionConditions": [
+    "Saturated aqueous NaHSO3",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Reversible nucleophilic addition of sulfite/bisulfite (via S-attack!) to sterically unhindered carbonyls forms a water-insoluble crystalline salt, used to separate and purify aldehydes/methyl ketones from non-carbonyls or hindered ketones.",
+  "selectivity": {
+    "chemoselectivity": "Positive for ALL aldehydes, aliphatic methyl ketones (RCOCH3), and cyclic ketones (cyclohexanone); NEGATIVE for bulky ketones (PhCOCH3, Ph2CO, Et2CO).",
+    "regioselectivity": "Sulfur atom (not oxygen) bonds to the carbonyl carbon.",
+    "stereoselectivity": "Racemic adduct."
+  },
+  "exceptions": [
+    "Acetophenone (PhCOCH3) and benzophenone (Ph2CO) are too hindered/conjugated to form bisulfite adducts!"
+  ],
+  "commonExamTraps": [
+    "Thinking acetophenone (PhCOCH3) gives a bisulfite adduct just because it is a methyl ketone—PhCOCH3 FAILS the NaHSO3 test!"
+  ],
+  "examples": [
+    {
+      "exampleId": "nahso3-bisulfite-ex-1",
+      "title": "Aldehyde Purification",
+      "question": "Predict the outcome when Benzaldehyde is treated with Sat. NaHSO3.",
+      "reactant": "Benzaldehyde",
+      "reagent": "Sat. NaHSO3",
+      "conditions": "Sat. NaHSO3",
+      "expectedProduct": "White crystalline PhCH(OH)SO3Na",
+      "equation": "Benzaldehyde --(Sat. NaHSO3)--> White crystalline PhCH(OH)SO3Na",
+      "stepByStepSolution": [
+        "Treat Benzaldehyde with Sat. NaHSO3.",
+        "Observe White crystalline PhCH(OH)SO3Na."
+      ],
+      "explanation": "Regenerated cleanly with dil. HCl or Na2CO3.",
+      "relevantConcept": "Aldehyde Purification",
+      "commonMistake": "Misidentifying product or test observation for Sat. NaHSO3.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nahso3-bisulfite-ex-2",
+      "title": "Acetophenone Exception",
+      "question": "Predict the outcome when Acetophenone (PhCOCH3) is treated with Sat. NaHSO3.",
+      "reactant": "Acetophenone (PhCOCH3)",
+      "reagent": "Sat. NaHSO3",
+      "conditions": "Sat. NaHSO3",
+      "expectedProduct": "No crystalline adduct",
+      "equation": "Acetophenone (PhCOCH3) --(Sat. NaHSO3)--> No crystalline adduct",
+      "stepByStepSolution": [
+        "Treat Acetophenone (PhCOCH3) with Sat. NaHSO3.",
+        "Observe No crystalline adduct."
+      ],
+      "explanation": "Steric/electronic deactivation prevents bisulfite addition.",
+      "relevantConcept": "Acetophenone Exception",
+      "commonMistake": "Misidentifying product or test observation for Sat. NaHSO3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nahso3-bisulfite-ex-3",
+      "title": "Pentan-2-one vs Pentan-3-one",
+      "question": "Predict the outcome when Pentan-2-one vs Pentan-3-one is treated with Sat. NaHSO3.",
+      "reactant": "Pentan-2-one vs Pentan-3-one",
+      "reagent": "Sat. NaHSO3",
+      "conditions": "Sat. NaHSO3",
+      "expectedProduct": "Pentan-2-one forms ppt; Pentan-3-one does not",
+      "equation": "Pentan-2-one vs Pentan-3-one --(Sat. NaHSO3)--> Pentan-2-one forms ppt; Pentan-3-one does not",
+      "stepByStepSolution": [
+        "Treat Pentan-2-one vs Pentan-3-one with Sat. NaHSO3.",
+        "Observe Pentan-2-one forms ppt; Pentan-3-one does not."
+      ],
+      "explanation": "Distinguishes methyl ketones from ethyl ketones.",
+      "relevantConcept": "Pentan-2-one vs Pentan-3-one",
+      "commonMistake": "Misidentifying product or test observation for Sat. NaHSO3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 99,
+  "examTier": "NCERT_CORE"
+}

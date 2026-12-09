@@ -1,0 +1,129 @@
+{
+  "reagentId": "zn-dust-delta",
+  "name": "Zinc Dust + Heat",
+  "formula": "Zn dust / Δ",
+  "abbreviation": "Zn dust / Δ",
+  "category": "Elimination Reagents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Dehalogenation",
+    "Phenol Deoxygenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Vicinal Dihalide",
+    "Phenol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Vicinal dihalide (RCHBrCHBrR')",
+      "startingExample": "Vicinal dihalide (RCHBrCHBrR')",
+      "product": "Alkene (RCH=CHR') + ZnBr2",
+      "productExample": "Alkene (RCH=CHR') + ZnBr2",
+      "conditions": "Zn dust / EtOH or AcOH, Δ"
+    },
+    {
+      "startingGroup": "Phenol (C6H5OH)",
+      "startingExample": "Phenol (C6H5OH)",
+      "product": "Benzene (C6H6) + ZnO",
+      "productExample": "Benzene (C6H6) + ZnO",
+      "conditions": "Zn dust, strong Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Zn dust",
+    "EtOH/Δ (dihalides) or dry distillation (phenols)"
+  ],
+  "mechanismSummary": "Reductive anti-elimination of vicinal dihalides to alkenes, and high-temperature deoxygenation of phenols to parent arenes (producing ZnO).",
+  "selectivity": {
+    "chemoselectivity": "Converts 1,1,2,2-tetrahalides to alkynes.",
+    "regioselectivity": "Forms C=C strictly between the two halogen-bearing carbons.",
+    "stereoselectivity": "Predominantly anti-elimination (meso-2,3-dibromobutane -> trans-but-2-ene)."
+  },
+  "exceptions": [
+    "Simple aliphatic alcohols are NOT reduced to alkanes by Zn dust/Δ."
+  ],
+  "commonExamTraps": [
+    "Thinking Zn dust/Δ reduces aliphatic ROH to RH—it only deoxygenates phenols (ArOH -> ArH)!"
+  ],
+  "examples": [
+    {
+      "exampleId": "zn-dust-delta-ex-1",
+      "title": "Phenol to Benzene",
+      "question": "Predict the major product when C6H5OH is treated with Zn dust / Δ.",
+      "reactant": "C6H5OH",
+      "reagent": "Zn dust / Δ",
+      "conditions": "Zn dust / Δ",
+      "expectedProduct": "C6H6 + ZnO",
+      "equation": "C6H5OH --(Zn dust / Δ)--> C6H6 + ZnO",
+      "stepByStepSolution": [
+        "Apply Zn dust / Δ under standard conditions to C6H5OH.",
+        "Obtain C6H6 + ZnO."
+      ],
+      "explanation": "Classic NCERT reaction of phenol.",
+      "relevantConcept": "Phenol to Benzene",
+      "commonMistake": "Confusing selectivity or stoichiometry of Zn dust / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "zn-dust-delta-ex-2",
+      "title": "Vicinal Dibromide to Alkene",
+      "question": "Predict the major product when 1,2-Dibromopropane is treated with Zn dust / Δ.",
+      "reactant": "1,2-Dibromopropane",
+      "reagent": "Zn dust / Δ",
+      "conditions": "Zn dust / Δ",
+      "expectedProduct": "Propene + ZnBr2",
+      "equation": "1,2-Dibromopropane --(Zn dust / Δ)--> Propene + ZnBr2",
+      "stepByStepSolution": [
+        "Apply Zn dust / Δ under standard conditions to 1,2-Dibromopropane.",
+        "Obtain Propene + ZnBr2."
+      ],
+      "explanation": "Clean dehalogenation.",
+      "relevantConcept": "Vicinal Dibromide to Alkene",
+      "commonMistake": "Confusing selectivity or stoichiometry of Zn dust / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "zn-dust-delta-ex-3",
+      "title": "meso-Dibromide Anti-Elimination",
+      "question": "Predict the major product when meso-2,3-Dibromobutane is treated with Zn dust / Δ.",
+      "reactant": "meso-2,3-Dibromobutane",
+      "reagent": "Zn dust / Δ",
+      "conditions": "Zn dust / Δ",
+      "expectedProduct": "trans-But-2-ene",
+      "equation": "meso-2,3-Dibromobutane --(Zn dust / Δ)--> trans-But-2-ene",
+      "stepByStepSolution": [
+        "Apply Zn dust / Δ under standard conditions to meso-2,3-Dibromobutane.",
+        "Obtain trans-But-2-ene."
+      ],
+      "explanation": "Anti-elimination of Br2.",
+      "relevantConcept": "meso-Dibromide Anti-Elimination",
+      "commonMistake": "Confusing selectivity or stoichiometry of Zn dust / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 89,
+  "examTier": "NCERT_CORE"
+}

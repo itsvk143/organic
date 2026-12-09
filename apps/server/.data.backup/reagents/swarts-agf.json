@@ -1,0 +1,124 @@
+{
+  "reagentId": "swarts-agf",
+  "name": "Swarts Fluorination Reagents",
+  "formula": "AgF / Hg2F2 / CoF2 / SbF3",
+  "abbreviation": "AgF / SbF3 (Swarts)",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Swarts Halogen Exchange"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl Chloride",
+    "Alkyl Bromide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkyl Bromide",
+      "startingExample": "CH3Br",
+      "product": "Alkyl Fluoride + AgBr↓",
+      "productExample": "CH3F + AgBr↓",
+      "conditions": "AgF or Hg2F2, warm"
+    },
+    {
+      "startingGroup": "Polychloromethane",
+      "startingExample": "CCl4",
+      "product": "Freon (CCl2F2)",
+      "productExample": "CCl2F2",
+      "conditions": "SbF3 / SbCl5"
+    }
+  ],
+  "reactionConditions": [
+    "Warming with metallic fluoride (AgF, Hg2F2, CoF2, SbF3)"
+  ],
+  "mechanismSummary": "Heavy-metal fluoride exchange replaces Cl/Br with F, driven by precipitation of insoluble AgX/Hg2X2.",
+  "selectivity": {
+    "chemoselectivity": "Standard method for alkyl fluorides.",
+    "regioselectivity": "Halogen-bearing carbon.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Does not work for aryl halides (use Balz-Schiemann HBF4/Δ for ArF)."
+  ],
+  "commonExamTraps": [
+    "Confusing Swarts (R–F from R–Br) with Finkelstein (R–I from R–Br)."
+  ],
+  "examples": [
+    {
+      "exampleId": "swarts-agf-ex-1",
+      "title": "Bromomethane to Fluoromethane",
+      "question": "Predict the product: CH3Br + AgF.",
+      "reactant": "Bromomethane",
+      "reagent": "AgF / SbF3 (Swarts)",
+      "conditions": "Warm",
+      "expectedProduct": "Fluoromethane + AgBr↓",
+      "equation": "CH3Br + AgF ──▶ CH3F + AgBr↓",
+      "stepByStepSolution": [
+        "AgBr precipitates out."
+      ],
+      "explanation": "NCERT Unit 10 Swarts reaction.",
+      "relevantConcept": "Swarts reaction",
+      "commonMistake": "Using NaF/acetone (NaF is insoluble and unreactive!).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "swarts-agf-ex-2",
+      "title": "Freon-12 Synthesis",
+      "question": "How is CCl2F2 prepared from CCl4?",
+      "reactant": "CCl4",
+      "reagent": "AgF / SbF3 (Swarts)",
+      "conditions": "SbF3",
+      "expectedProduct": "CCl2F2 (Freon-12)",
+      "equation": "3 CCl4 + 2 SbF3 ──▶ 3 CCl2F2 + 2 SbCl3",
+      "stepByStepSolution": [
+        "Swarts fluorination with SbF3."
+      ],
+      "explanation": "Industrial Freon synthesis.",
+      "relevantConcept": "Polyhalide Swarts exchange",
+      "commonMistake": "Writing CF4.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "swarts-agf-ex-3",
+      "title": "Alkyl vs Aryl Fluoride",
+      "question": "Compare reagents for preparing (a) CH3CH2F and (b) C6H5F.",
+      "reactant": "EtBr vs PhN2⁺Cl⁻",
+      "reagent": "AgF / SbF3 (Swarts)",
+      "conditions": "Swarts vs Balz-Schiemann",
+      "expectedProduct": "(a) AgF (Swarts); (b) HBF4, Δ (Balz-Schiemann)",
+      "equation": "EtBr + AgF → EtF; PhN2⁺ + HBF4/Δ → PhF",
+      "stepByStepSolution": [
+        "Aryl halides do not undergo Swarts exchange."
+      ],
+      "explanation": "Key fluorination distinction.",
+      "relevantConcept": "Swarts vs Balz-Schiemann",
+      "commonMistake": "Using AgF on chlorobenzene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 130,
+  "examTier": "JEE_MAIN_ADV"
+}

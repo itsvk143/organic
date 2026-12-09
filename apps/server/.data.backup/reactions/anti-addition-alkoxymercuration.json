@@ -1,0 +1,278 @@
+{
+  "reactionId": "anti-addition-alkoxymercuration",
+  "name": "Alkoxymercuration–Demercuration",
+  "aliases": [
+    "Markovnikov Ether Synthesis without Rearrangement"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Anti-Addition Reagents",
+  "reactants": [
+    "Alkene",
+    "Alcohol (R-OH)"
+  ],
+  "reagents": [
+    "1. Hg(OAc)2, R-OH",
+    "2. NaBH4 / OH-"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Room temperature"
+  ],
+  "products": [
+    "Markovnikov ether (no rearrangement)"
+  ],
+  "equation": "R'CH=CH2 ──(1. Hg(OAc)2, ROH 2. NaBH4/OH⁻)──▶ R'CH(OR)-CH3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Propene",
+      "width": 145,
+      "height": 75,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 26,
+          "y": 24
+        },
+        {
+          "id": "c2",
+          "label": "CH",
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": "c3",
+          "label": "CH2",
+          "x": 114,
+          "y": 48
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Cyclic Mercurinium Ion",
+      "width": 155,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "m",
+          "label": "CH3",
+          "x": 20,
+          "y": 64
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 54,
+          "y": 52
+        },
+        {
+          "id": "c3",
+          "label": "CH2",
+          "x": 100,
+          "y": 52
+        },
+        {
+          "id": "hg",
+          "label": "HgOAc",
+          "x": 77,
+          "y": 18,
+          "charge": "+"
+        }
+      ],
+      "bonds": [
+        {
+          "from": "m",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "hg",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "hg",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Markovnikov Ether",
+      "width": 145,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 26,
+          "y": 52
+        },
+        {
+          "id": "c2",
+          "label": "CH",
+          "x": 68,
+          "y": 52
+        },
+        {
+          "id": "c3",
+          "label": "CH3",
+          "x": 112,
+          "y": 52
+        },
+        {
+          "id": "or",
+          "label": "OR",
+          "x": 68,
+          "y": 18
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "or",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Bridged mercurinium ion prevents carbocation rearrangement; R-OH opens the ring anti at the more substituted carbon, and NaBH4 replaces C–HgOAc with C–H.",
+    "electronMovement": "Alkene → Mercurinium ion → R-OH anti attack at more substituted C → NaBH4 demercuration.",
+    "intermediates": [
+      "Cyclic mercurinium ion",
+      "β-Alkoxyalkylmercury intermediate"
+    ],
+    "stereochemistry": "Alkoxymercuration step is anti; NaBH4 radical demercuration scrambles stereochemistry (CAR/TAM does not apply to net product).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Anti-Alkoxymercuration",
+        "description": "R-OH opens mercurinium ion at more substituted C.",
+        "electronMovement": "Alkene → Mercurinium ion → R-OH anti attack at more substituted C → NaBH4 demercuration."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Demercuration",
+        "description": "NaBH4/OH⁻ replaces -HgOAc with -H.",
+        "electronMovement": "Alkene → Mercurinium ion → R-OH anti attack at more substituted C → NaBH4 demercuration."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "anti-addition-alkoxymercuration-ex-1",
+      "title": "Isobutylene + MeOH",
+      "question": "Predict the stereochemical and major product when (CH3)2C=CH2 + CH3OH reacts with 1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-.",
+      "reactant": "(CH3)2C=CH2 + CH3OH",
+      "reagent": "1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-",
+      "conditions": "Room temperature",
+      "expectedProduct": "tert-Butyl methyl ether (MTBE)",
+      "equation": "(CH3)2C=CH2 + CH3OH --(1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-)--> tert-Butyl methyl ether (MTBE)",
+      "stepByStepSolution": [
+        "Treat (CH3)2C=CH2 + CH3OH with 1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-.",
+        "Product: tert-Butyl methyl ether (MTBE)."
+      ],
+      "explanation": "Avoids E2 elimination of Williamson synthesis.",
+      "relevantConcept": "Isobutylene + MeOH",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Alkoxymercuration–Demercuration.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "anti-addition-alkoxymercuration-ex-2",
+      "title": "3,3-Dimethylbut-1-ene + EtOH",
+      "question": "Predict the stereochemical and major product when (CH3)3CCH=CH2 + EtOH reacts with 1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-.",
+      "reactant": "(CH3)3CCH=CH2 + EtOH",
+      "reagent": "1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-",
+      "conditions": "Room temperature",
+      "expectedProduct": "2-Ethoxy-3,3-dimethylbutane",
+      "equation": "(CH3)3CCH=CH2 + EtOH --(1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-)--> 2-Ethoxy-3,3-dimethylbutane",
+      "stepByStepSolution": [
+        "Treat (CH3)3CCH=CH2 + EtOH with 1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-.",
+        "Product: 2-Ethoxy-3,3-dimethylbutane."
+      ],
+      "explanation": "No carbocation rearrangement.",
+      "relevantConcept": "3,3-Dimethylbut-1-ene + EtOH",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Alkoxymercuration–Demercuration.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "anti-addition-alkoxymercuration-ex-3",
+      "title": "Styrene + MeOH",
+      "question": "Predict the stereochemical and major product when PhCH=CH2 + CH3OH reacts with 1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-.",
+      "reactant": "PhCH=CH2 + CH3OH",
+      "reagent": "1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-",
+      "conditions": "Room temperature",
+      "expectedProduct": "1-Methoxy-1-phenylethane",
+      "equation": "PhCH=CH2 + CH3OH --(1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-)--> 1-Methoxy-1-phenylethane",
+      "stepByStepSolution": [
+        "Treat PhCH=CH2 + CH3OH with 1. Hg(OAc)2, R-OH, 2. NaBH4 / OH-.",
+        "Product: 1-Methoxy-1-phenylethane."
+      ],
+      "explanation": "Markovnikov addition at benzylic C.",
+      "relevantConcept": "Styrene + MeOH",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Alkoxymercuration–Demercuration.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Uses stoichiometric mercury salts."
+  ],
+  "exceptions": [
+    "Use Hg(OCOCF3)2 for bulky 2°/3° alcohols."
+  ],
+  "importantObservations": [
+    "Addition of OR and H without rearrangement."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

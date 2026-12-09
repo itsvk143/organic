@@ -1,0 +1,121 @@
+{
+  "reagentId": "elbs-persulfate",
+  "name": "Potassium Persulfate (Elbs Oxidation)",
+  "formula": "K2S2O8 / OH⁻",
+  "abbreviation": "K2S2O8 / OH⁻",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Elbs Persulfate Hydroxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenol (unblocked para)",
+      "startingExample": "C6H5OH",
+      "product": "Hydroquinone (1,4-diol)",
+      "productExample": "p-HO–C6H4–OH",
+      "conditions": "1. K2S2O8 / NaOH, 2. H3O⁺"
+    },
+    {
+      "startingGroup": "p-Cresol (blocked para)",
+      "startingExample": "p-CH3C6H4OH",
+      "product": "4-Methylcatechol (ortho)",
+      "productExample": "4-Methylbenzene-1,2-diol",
+      "conditions": "1. K2S2O8 / NaOH, 2. H3O⁺"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous NaOH, 25 °C, followed by H3O⁺ hydrolysis"
+  ],
+  "mechanismSummary": "Phenoxide ion attacks the O–O bond of S2O8²⁻ at the para position (or ortho if para is blocked) to form an aryl sulfate ester, hydrolysed to a dihydric phenol.",
+  "selectivity": {
+    "chemoselectivity": "Direct hydroxylation of phenols.",
+    "regioselectivity": "Para-selective (ortho only if para is occupied).",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Anilines undergo Boyland-Sims oxidation (predominantly ortho-aminoaryl sulfate!)."
+  ],
+  "commonExamTraps": [
+    "Putting –OH at meta position."
+  ],
+  "examples": [
+    {
+      "exampleId": "elbs-persulfate-ex-1",
+      "title": "Phenol to Hydroquinone",
+      "question": "Predict the product: Phenol + 1. K2S2O8/NaOH, 2. H3O⁺.",
+      "reactant": "C6H5OH",
+      "reagent": "K2S2O8 / OH⁻",
+      "conditions": "25 °C, then H3O⁺",
+      "expectedProduct": "Hydroquinone (benzene-1,4-diol)",
+      "equation": "PhOH ──(1. K2S2O8/OH⁻, 2. H3O⁺)──▶ p-HO–C6H4–OH",
+      "stepByStepSolution": [
+        "Para hydroxylation via sulfate ester."
+      ],
+      "explanation": "Elbs persulfate oxidation.",
+      "relevantConcept": "Elbs oxidation",
+      "commonMistake": "Writing resorcinol (1,3-diol).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "elbs-persulfate-ex-2",
+      "title": "Para-Blocked Phenol",
+      "question": "Predict the product: 4-methylphenol + 1. K2S2O8/NaOH, 2. H3O⁺.",
+      "reactant": "p-Cresol",
+      "reagent": "K2S2O8 / OH⁻",
+      "conditions": "25 °C, H3O⁺",
+      "expectedProduct": "4-Methylcatechol (1,2-diol)",
+      "equation": "p-MeC6H4OH ──(Elbs)──▶ 4-Methylbenzene-1,2-diol",
+      "stepByStepSolution": [
+        "Para is blocked, so attack occurs ortho to –OH."
+      ],
+      "explanation": "Ortho fallback.",
+      "relevantConcept": "Regioselectivity of Elbs",
+      "commonMistake": "Displacing the methyl group.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "elbs-persulfate-ex-3",
+      "title": "Salicylic Acid Hydroxylation",
+      "question": "What is formed when salicylic acid undergoes Elbs persulfate oxidation?",
+      "reactant": "2-Hydroxybenzoic acid",
+      "reagent": "K2S2O8 / OH⁻",
+      "conditions": "K2S2O8/OH⁻, H3O⁺",
+      "expectedProduct": "Gentisic acid (2,5-dihydroxybenzoic acid)",
+      "equation": "Salicylic acid ──(Elbs)──▶ 2,5-Dihydroxybenzoic acid",
+      "stepByStepSolution": [
+        "–OH enters para to the phenolic –OH (position 5)."
+      ],
+      "explanation": "Pharmaceutical metabolite synthesis.",
+      "relevantConcept": "Substituted phenol Elbs",
+      "commonMistake": "Entering para to –COOH.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 234,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

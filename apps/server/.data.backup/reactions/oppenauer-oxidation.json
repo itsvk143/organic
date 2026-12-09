@@ -1,0 +1,164 @@
+{
+  "reactionId": "oppenauer-oxidation",
+  "name": "Oppenauer Oxidation",
+  "aliases": [
+    "Al(O-t-Bu)3 / Acetone Oxidation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "2° Alcohol (or Allylic/Steroidal alcohol)"
+  ],
+  "reagents": [
+    "Al(O-t-Bu)3",
+    "Excess acetone (or cyclohexanone)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Benzene or toluene, reflux"
+  ],
+  "products": [
+    "Ketone + Isopropanol"
+  ],
+  "equation": "C6H5CH(OH)CH3 + CH3COCH3 ──(Al(O-t-Bu)3)──▶ C6H5COCH3 + (CH3)2CHOH",
+  "structures": {
+    "reactantDiagram": {
+      "title": "2° Alcohol (or Allylic/Steroidal alcohol)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "2° Alcohol (or Allylic/Stero",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Ketone + Isopropanol",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Ketone + Isopropanol",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Exact reverse of MPV reduction: excess acetone acts as the hydride acceptor in a 6-membered cyclic Al-alkoxide transition state, mildly oxidizing 2° alcohols to ketones without affecting C=C or acid-sensitive groups.",
+    "electronMovement": "Cyclic 6-membered TS transfers α-H from 2° alkoxide to acetone carbonyl.",
+    "intermediates": [
+      "6-membered cyclic Al-alkoxide transition state"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Alkoxide Exchange",
+        "description": "2° alcohol exchanges onto Al(O-t-Bu)3.",
+        "electronMovement": "Cyclic 6-membered TS transfers α-H from 2° alkoxide to acetone carbonyl."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydride Transfer to Acetone",
+        "description": "Excess acetone drives oxidation cleanly to ketone.",
+        "electronMovement": "Cyclic 6-membered TS transfers α-H from 2° alkoxide to acetone carbonyl."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "oppenauer-oxidation-ex-1",
+      "title": "1-Phenylethanol to Acetophenone",
+      "question": "Predict the major product when PhCH(OH)CH3 undergoes Oppenauer Oxidation with Al(O-t-Bu)3, Excess acetone (or cyclohexanone).",
+      "reactant": "PhCH(OH)CH3",
+      "reagent": "Al(O-t-Bu)3, Excess acetone (or cyclohexanone)",
+      "conditions": "Benzene or toluene, reflux",
+      "expectedProduct": "PhCOCH3",
+      "equation": "PhCH(OH)CH3 --(Al(O-t-Bu)3, Excess acetone (or cyclohexanone))--> PhCOCH3",
+      "stepByStepSolution": [
+        "Treat PhCH(OH)CH3 with Al(O-t-Bu)3, Excess acetone (or cyclohexanone).",
+        "Major product: PhCOCH3."
+      ],
+      "explanation": "Mild oxidation of benzylic 2° alcohol.",
+      "relevantConcept": "1-Phenylethanol to Acetophenone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Oppenauer Oxidation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "oppenauer-oxidation-ex-2",
+      "title": "Cholesterol to Cholestenone",
+      "question": "Predict the major product when Cholesterol (homoallylic 2° alcohol) undergoes Oppenauer Oxidation with Al(O-t-Bu)3, Excess acetone (or cyclohexanone).",
+      "reactant": "Cholesterol (homoallylic 2° alcohol)",
+      "reagent": "Al(O-t-Bu)3, Excess acetone (or cyclohexanone)",
+      "conditions": "Benzene or toluene, reflux",
+      "expectedProduct": "4-Cholesten-3-one",
+      "equation": "Cholesterol (homoallylic 2° alcohol) --(Al(O-t-Bu)3, Excess acetone (or cyclohexanone))--> 4-Cholesten-3-one",
+      "stepByStepSolution": [
+        "Treat Cholesterol (homoallylic 2° alcohol) with Al(O-t-Bu)3, Excess acetone (or cyclohexanone).",
+        "Major product: 4-Cholesten-3-one."
+      ],
+      "explanation": "Oxidizes 2° -OH and shifts C=C into conjugation.",
+      "relevantConcept": "Cholesterol to Cholestenone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Oppenauer Oxidation.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "oppenauer-oxidation-ex-3",
+      "title": "Chemoselectivity over C=C",
+      "question": "Predict the major product when Cyclohex-2-en-1-ol undergoes Oppenauer Oxidation with Al(O-t-Bu)3, Excess acetone (or cyclohexanone).",
+      "reactant": "Cyclohex-2-en-1-ol",
+      "reagent": "Al(O-t-Bu)3, Excess acetone (or cyclohexanone)",
+      "conditions": "Benzene or toluene, reflux",
+      "expectedProduct": "Cyclohex-2-en-1-one",
+      "equation": "Cyclohex-2-en-1-ol --(Al(O-t-Bu)3, Excess acetone (or cyclohexanone))--> Cyclohex-2-en-1-one",
+      "stepByStepSolution": [
+        "Treat Cyclohex-2-en-1-ol with Al(O-t-Bu)3, Excess acetone (or cyclohexanone).",
+        "Major product: Cyclohex-2-en-1-one."
+      ],
+      "explanation": "Double bond remains untouched.",
+      "relevantConcept": "Chemoselectivity over C=C",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Oppenauer Oxidation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "1° alcohols can undergo aldol condensation with acetone as a side reaction."
+  ],
+  "exceptions": [
+    "Basic/neutral conditions tolerate acid-sensitive acetals."
+  ],
+  "importantObservations": [
+    "Exact thermodynamic reverse of MPV reduction."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

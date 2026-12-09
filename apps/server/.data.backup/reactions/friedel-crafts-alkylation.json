@@ -1,0 +1,171 @@
+{
+  "reactionId": "friedel-crafts-alkylation",
+  "name": "Friedel–Crafts Alkylation",
+  "aliases": [
+    "Aromatic Alkylation"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "Arene (e.g., Benzene)",
+    "Alkyl halide (R-X) or Alkene/Alcohol + Lewis acid"
+  ],
+  "reagents": [
+    "Anhydrous AlCl3 (or BF3, FeCl3)"
+  ],
+  "catalysts": [
+    "Anhydrous AlCl3"
+  ],
+  "conditions": [
+    "Anhydrous, 25–60 °C"
+  ],
+  "products": [
+    "Alkylbenzene + HX"
+  ],
+  "equation": "C6H6 + CH3Cl ──(anhyd. AlCl3)──▶ C6H5CH3 + HCl",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Arene (e.g., Benzene)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Arene (e.g., Benzene)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Alkylbenzene + HX",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Alkylbenzene + HX",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "AlCl3 generates a carbocation (or polarized complex) that undergoes electrophilic aromatic substitution (EAS). Carbocations rearrange (1° -> 2°/3°) before ring attack.",
+    "electronMovement": "R–Cl + AlCl3 → R⁺ AlCl4⁻; Benzene π-bond attacks R⁺ → Arenium ion → Deprotonation.",
+    "intermediates": [
+      "Carbocation (R⁺)",
+      "Arenium σ-complex"
+    ],
+    "rateDeterminingStep": "Loss of aromaticity during formation of the arenium σ-complex",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Electrophile Generation",
+        "description": "AlCl3 abstracts X⁻ to form R⁺ (which may rearrange).",
+        "electronMovement": "R–Cl + AlCl3 → R⁺ AlCl4⁻; Benzene π-bond attacks R⁺ → Arenium ion → Deprotonation.",
+        "intermediate": "R⁺ AlCl4⁻"
+      },
+      {
+        "stepNumber": 2,
+        "title": "EAS & Rearomatization",
+        "description": "Ring attacks R⁺, then AlCl4⁻ removes H⁺ to restore aromaticity.",
+        "electronMovement": "R–Cl + AlCl3 → R⁺ AlCl4⁻; Benzene π-bond attacks R⁺ → Arenium ion → Deprotonation."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "friedel-crafts-alkylation-ex-1",
+      "title": "Methylation of Benzene",
+      "question": "Predict the major product when C6H6 + CH3Cl undergoes this reaction with Anhyd. AlCl3.",
+      "reactant": "C6H6 + CH3Cl",
+      "reagent": "Anhyd. AlCl3",
+      "conditions": "Anhyd. AlCl3",
+      "expectedProduct": "Toluene (C6H5CH3)",
+      "equation": "C6H6 + CH3Cl --(Anhyd. AlCl3)--> Toluene (C6H5CH3)",
+      "stepByStepSolution": [
+        "Treat C6H6 + CH3Cl with Anhyd. AlCl3.",
+        "Major product formed: Toluene (C6H5CH3)."
+      ],
+      "explanation": "Direct alkylation.",
+      "relevantConcept": "Methylation of Benzene",
+      "commonMistake": "Misidentifying product or stereochemistry for Anhyd. AlCl3.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "friedel-crafts-alkylation-ex-2",
+      "title": "Carbocation Rearrangement to Cumene",
+      "question": "Predict the major product when C6H6 + CH3CH2CH2Cl undergoes this reaction with Anhyd. AlCl3.",
+      "reactant": "C6H6 + CH3CH2CH2Cl",
+      "reagent": "Anhyd. AlCl3",
+      "conditions": "Anhyd. AlCl3",
+      "expectedProduct": "Isopropylbenzene (Cumene, major)",
+      "equation": "C6H6 + CH3CH2CH2Cl --(Anhyd. AlCl3)--> Isopropylbenzene (Cumene, major)",
+      "stepByStepSolution": [
+        "Treat C6H6 + CH3CH2CH2Cl with Anhyd. AlCl3.",
+        "Major product formed: Isopropylbenzene (Cumene, major)."
+      ],
+      "explanation": "1,2-Hydride shift forms more stable 2° cation.",
+      "relevantConcept": "Carbocation Rearrangement to Cumene",
+      "commonMistake": "Misidentifying product or stereochemistry for Anhyd. AlCl3.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "friedel-crafts-alkylation-ex-3",
+      "title": "Failure on Nitrobenzene",
+      "question": "Predict the major product when PhNO2 + CH3Cl undergoes this reaction with Anhyd. AlCl3.",
+      "reactant": "PhNO2 + CH3Cl",
+      "reagent": "Anhyd. AlCl3",
+      "conditions": "Anhyd. AlCl3",
+      "expectedProduct": "No reaction",
+      "equation": "PhNO2 + CH3Cl --(Anhyd. AlCl3)--> No reaction",
+      "stepByStepSolution": [
+        "Treat PhNO2 + CH3Cl with Anhyd. AlCl3.",
+        "Major product formed: No reaction."
+      ],
+      "explanation": "Strongly deactivated rings fail Friedel-Crafts.",
+      "relevantConcept": "Failure on Nitrobenzene",
+      "commonMistake": "Misidentifying product or stereochemistry for Anhyd. AlCl3.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Carbocation rearrangement occurs",
+    "Polyalkylation occurs",
+    "Fails on -NO2, -COR, -CN, and -NH2 (salts with AlCl3)"
+  ],
+  "exceptions": [
+    "Vinyl and aryl halides do not react."
+  ],
+  "importantObservations": [
+    "Nitrobenzene is unreactive enough to serve as a solvent for Friedel-Crafts reactions."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

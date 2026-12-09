@@ -1,0 +1,127 @@
+{
+  "reagentId": "lassaigne-nitrogen-test",
+  "name": "Lassaigne's Nitrogen Test Reagent",
+  "formula": "Na fusion + FeSO4 / FeCl3 / H+",
+  "abbreviation": "Lassaigne's (N)",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Lassaigne Qualitative Test for Nitrogen"
+  ],
+  "compatibleFunctionalGroups": [
+    "Organic Nitrogen Compound"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "C, N-containing compound",
+      "startingExample": "C, N-containing compound",
+      "product": "Prussian blue Fe4[Fe(CN)6]3",
+      "productExample": "Prussian blue Fe4[Fe(CN)6]3",
+      "conditions": "1. Na fusion, 2. FeSO4/OH-, 3. FeCl3/H+"
+    },
+    {
+      "startingGroup": "C, N, S-containing compound (excess Na missing)",
+      "startingExample": "C, N, S-containing compound (excess Na missing)",
+      "product": "Blood-red Fe(SCN)2+",
+      "productExample": "Blood-red Fe(SCN)2+",
+      "conditions": "Na fusion (1:1) + FeCl3"
+    }
+  ],
+  "reactionConditions": [
+    "1. Fuse with Na metal, quench in H2O (SFE)",
+    "2. Boil with FeSO4, acidify with H2SO4, add FeCl3"
+  ],
+  "mechanismSummary": "Sodium fusion converts organic C + N into NaCN; boiling with FeSO4 forms Na4[Fe(CN)6], which reacts with Fe3+ in acid to give Prussian blue ferri-ferrocyanide (Fe4[Fe(CN)6]3).",
+  "selectivity": {
+    "chemoselectivity": "If BOTH N and S are present, NaSCN forms (blood-red color with Fe3+) unless excess Na converts NaSCN -> NaCN + Na2S.",
+    "regioselectivity": "Elemental detection.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Hydrazine (NH2NH2) and NH4Cl contain N but NO carbon, so they FAIL Lassaigne’s test unless mixed with sucrose/glucose!"
+  ],
+  "commonExamTraps": [
+    "Thinking hydrazine (N2H4) gives Prussian blue—it has NO carbon to form CN-!"
+  ],
+  "examples": [
+    {
+      "exampleId": "lassaigne-nitrogen-test-ex-1",
+      "title": "Prussian Blue Formula",
+      "question": "Predict the outcome when Aniline / Urea is treated with Lassaigne's (N).",
+      "reactant": "Aniline / Urea",
+      "reagent": "Lassaigne's (N)",
+      "conditions": "Lassaigne's (N)",
+      "expectedProduct": "Fe4[Fe(CN)6]3 (Prussian blue)",
+      "equation": "Aniline / Urea --(Lassaigne's (N))--> Fe4[Fe(CN)6]3 (Prussian blue)",
+      "stepByStepSolution": [
+        "Treat Aniline / Urea with Lassaigne's (N).",
+        "Observe Fe4[Fe(CN)6]3 (Prussian blue)."
+      ],
+      "explanation": "Standard NCERT qualitative analysis.",
+      "relevantConcept": "Prussian Blue Formula",
+      "commonMistake": "Misidentifying product or test observation for Lassaigne's (N).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "lassaigne-nitrogen-test-ex-2",
+      "title": "Thiourea Blood-Red Color",
+      "question": "Predict the outcome when NH2CSNH2 (with limited Na) + FeCl3 is treated with Lassaigne's (N).",
+      "reactant": "NH2CSNH2 (with limited Na) + FeCl3",
+      "reagent": "Lassaigne's (N)",
+      "conditions": "Lassaigne's (N)",
+      "expectedProduct": "[Fe(SCN)]2+ (blood red)",
+      "equation": "NH2CSNH2 (with limited Na) + FeCl3 --(Lassaigne's (N))--> [Fe(SCN)]2+ (blood red)",
+      "stepByStepSolution": [
+        "Treat NH2CSNH2 (with limited Na) + FeCl3 with Lassaigne's (N).",
+        "Observe [Fe(SCN)]2+ (blood red)."
+      ],
+      "explanation": "Both N and S form thiocyanate ion.",
+      "relevantConcept": "Thiourea Blood-Red Color",
+      "commonMistake": "Misidentifying product or test observation for Lassaigne's (N).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "lassaigne-nitrogen-test-ex-3",
+      "title": "Hydrazine Exception",
+      "question": "Predict the outcome when NH2NH2·HCl is treated with Lassaigne's (N).",
+      "reactant": "NH2NH2·HCl",
+      "reagent": "Lassaigne's (N)",
+      "conditions": "Lassaigne's (N)",
+      "expectedProduct": "Negative Lassaigne test",
+      "equation": "NH2NH2·HCl --(Lassaigne's (N))--> Negative Lassaigne test",
+      "stepByStepSolution": [
+        "Treat NH2NH2·HCl with Lassaigne's (N).",
+        "Observe Negative Lassaigne test."
+      ],
+      "explanation": "Lacks carbon needed to form NaCN.",
+      "relevantConcept": "Hydrazine Exception",
+      "commonMistake": "Misidentifying product or test observation for Lassaigne's (N).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Organic Chemistry – Some Basic Principles"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 118,
+  "examTier": "NCERT_CORE"
+}

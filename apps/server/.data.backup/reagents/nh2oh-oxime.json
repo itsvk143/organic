@@ -1,0 +1,129 @@
+{
+  "reagentId": "nh2oh-oxime",
+  "name": "Hydroxylamine",
+  "formula": "NH2OH·HCl / NaOAc",
+  "abbreviation": "NH2OH",
+  "category": "Special Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Oxime Formation",
+    "Carbonyl Confirmation in Glucose"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone",
+    "Aldose"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "Aldehyde / Ketone",
+      "product": "Oxime (R2C=N-OH) + H2O",
+      "productExample": "Oxime (R2C=N-OH) + H2O",
+      "conditions": "NH2OH·HCl / pH 4.5"
+    },
+    {
+      "startingGroup": "D-Glucose",
+      "startingExample": "D-Glucose",
+      "product": "D-Glucose oxime (confirms C=O)",
+      "productExample": "D-Glucose oxime (confirms C=O)",
+      "conditions": "NH2OH, H2O"
+    }
+  ],
+  "reactionConditions": [
+    "NH2OH·HCl + NaOAc buffer (pH ~4.5)"
+  ],
+  "mechanismSummary": "Weakly acidic buffer (pH 4.5) protonates C=O for nucleophilic attack by NH2OH without protonating all NH2OH, yielding crystalline oximes; in glucose, confirms the presence of a carbonyl group.",
+  "selectivity": {
+    "chemoselectivity": "Reacts with free/equilibrating carbonyls (glucose reacts, glucose pentaacetate does NOT).",
+    "regioselectivity": "Condenses at C=O.",
+    "stereoselectivity": "Unsymmetrical ketones give E/Z oxime isomers."
+  },
+  "exceptions": [
+    "Optimal pH is ~4.5; too acidic protonates NH2OH to unreactive NH3OH+, while too basic fails to activate C=O."
+  ],
+  "commonExamTraps": [
+    "Thinking oxime formation runs best at pH 1—optimum pH is ~4.5!"
+  ],
+  "examples": [
+    {
+      "exampleId": "nh2oh-oxime-ex-1",
+      "title": "Glucose Carbonyl Proof",
+      "question": "Predict the outcome when D-Glucose is treated with NH2OH.",
+      "reactant": "D-Glucose",
+      "reagent": "NH2OH",
+      "conditions": "NH2OH",
+      "expectedProduct": "Glucose oxime",
+      "equation": "D-Glucose --(NH2OH)--> Glucose oxime",
+      "stepByStepSolution": [
+        "Treat D-Glucose with NH2OH.",
+        "Observe Glucose oxime."
+      ],
+      "explanation": "NCERT proof that glucose contains a C=O group.",
+      "relevantConcept": "Glucose Carbonyl Proof",
+      "commonMistake": "Misidentifying product or test observation for NH2OH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nh2oh-oxime-ex-2",
+      "title": "Optimum pH for Oxime Formation",
+      "question": "Predict the outcome when Acetophenone + NH2OH·HCl is treated with NH2OH.",
+      "reactant": "Acetophenone + NH2OH·HCl",
+      "reagent": "NH2OH",
+      "conditions": "NH2OH",
+      "expectedProduct": "Acetophenone oxime (fastest at pH 4.5)",
+      "equation": "Acetophenone + NH2OH·HCl --(NH2OH)--> Acetophenone oxime (fastest at pH 4.5)",
+      "stepByStepSolution": [
+        "Treat Acetophenone + NH2OH·HCl with NH2OH.",
+        "Observe Acetophenone oxime (fastest at pH 4.5)."
+      ],
+      "explanation": "Balances C=O protonation and free NH2OH.",
+      "relevantConcept": "Optimum pH for Oxime Formation",
+      "commonMistake": "Misidentifying product or test observation for NH2OH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nh2oh-oxime-ex-3",
+      "title": "Wohl Degradation Step 1",
+      "question": "Predict the outcome when D-Glucose -> Oxime -> (Ac2O) -> is treated with NH2OH.",
+      "reactant": "D-Glucose -> Oxime -> (Ac2O) ->",
+      "reagent": "NH2OH",
+      "conditions": "NH2OH",
+      "expectedProduct": "Pentaacetylglucononitrile",
+      "equation": "D-Glucose -> Oxime -> (Ac2O) -> --(NH2OH)--> Pentaacetylglucononitrile",
+      "stepByStepSolution": [
+        "Treat D-Glucose -> Oxime -> (Ac2O) -> with NH2OH.",
+        "Observe Pentaacetylglucononitrile."
+      ],
+      "explanation": "Used to shorten aldoses by 1 carbon.",
+      "relevantConcept": "Wohl Degradation Step 1",
+      "commonMistake": "Misidentifying product or test observation for NH2OH.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 94,
+  "examTier": "NCERT_CORE"
+}

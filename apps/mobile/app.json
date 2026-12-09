@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Organic Chemistry – Reactions & Reagents",
+    "slug": "organic-chemistry-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0F2557",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.organicchem.reactions"
+    },
+    "android": {
+      "package": "com.organicchem.reactions",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F2557"
+      }
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "organic-chemistry-reactions-reagents"
+      }
+    }
+  }
+}

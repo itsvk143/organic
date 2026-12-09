@@ -1,0 +1,126 @@
+{
+  "reagentId": "red-al",
+  "name": "Red-Al (Vitride)",
+  "formula": "NaAlH2(OCH2CH2OCH3)2",
+  "abbreviation": "Red-Al",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Hydride Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Amide",
+    "Ester",
+    "Carboxylic Acid",
+    "Ketone",
+    "Nitrile",
+    "Propargyl Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Amide",
+      "startingExample": "RCONR′2",
+      "product": "Amine",
+      "productExample": "RCH2NR′2",
+      "conditions": "Toluene, 25–80 °C"
+    },
+    {
+      "startingGroup": "Propargyl Alcohol",
+      "startingExample": "RC≡C–CH2OH",
+      "product": "trans-Allylic Alcohol",
+      "productExample": "trans-RCH=CHCH2OH",
+      "conditions": "Et2O/THF, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Toluene or THF, 25–80 °C"
+  ],
+  "mechanismSummary": "Sodium bis(2-methoxyethoxy)aluminium hydride mirrors LiAlH4 reactivity while being soluble in aromatic solvents (toluene) and non-pyrophoric.",
+  "selectivity": {
+    "chemoselectivity": "Reduces all polar carbonyls; converts propargyl alcohols selectively to trans-allylic alcohols.",
+    "regioselectivity": "Intramolecular delivery to propargyl triple bond.",
+    "stereoselectivity": "trans-Allylic alcohol from propargyl alcohols."
+  },
+  "exceptions": [
+    "Safe industrial substitute for LiAlH4."
+  ],
+  "commonExamTraps": [
+    "Thinking Red-Al is weak like NaBH4 (it is strong like LiAlH4!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "red-al-ex-1",
+      "title": "Amide to Amine",
+      "question": "Predict the product: PhCON(CH3)2 + Red-Al in toluene.",
+      "reactant": "N,N-Dimethylbenzamide",
+      "reagent": "Red-Al",
+      "conditions": "Toluene, 60 °C",
+      "expectedProduct": "N,N-Dimethylbenzylamine",
+      "equation": "PhCONMe2 ──(Red-Al, toluene)──▶ PhCH2NMe2",
+      "stepByStepSolution": [
+        "C=O reduced to CH2 cleanly."
+      ],
+      "explanation": "Soluble in toluene.",
+      "relevantConcept": "Vitride amide reduction",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "red-al-ex-2",
+      "title": "Propargyl Alcohol to trans-Allylic Alcohol",
+      "question": "What is formed when but-2-yn-1-ol reacts with Red-Al?",
+      "reactant": "CH3C≡CCH2OH",
+      "reagent": "Red-Al",
+      "conditions": "THF, 25 °C",
+      "expectedProduct": "(E)-But-2-en-1-ol",
+      "equation": "CH3C≡CCH2OH ──(Red-Al)──▶ (E)-CH3CH=CHCH2OH",
+      "stepByStepSolution": [
+        "Al coordinates –OH and delivers H trans across the triple bond."
+      ],
+      "explanation": "Chelation-controlled trans-reduction.",
+      "relevantConcept": "Propargyl reduction",
+      "commonMistake": "Writing cis-alkene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "red-al-ex-3",
+      "title": "Ester Reduction",
+      "question": "What does Red-Al do to methyl benzoate?",
+      "reactant": "PhCOOMe",
+      "reagent": "Red-Al",
+      "conditions": "Toluene, then H2O",
+      "expectedProduct": "Benzyl alcohol + Methanol",
+      "equation": "PhCOOMe ──(Red-Al, H2O)──▶ PhCH2OH + MeOH",
+      "stepByStepSolution": [
+        "Mirrors LiAlH4 ester reduction."
+      ],
+      "explanation": "Strong hydride donor.",
+      "relevantConcept": "Red-Al strength",
+      "commonMistake": "Stopping at benzaldehyde.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 217,
+  "examTier": "JEE_MAIN_ADV"
+}

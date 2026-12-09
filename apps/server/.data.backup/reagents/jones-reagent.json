@@ -1,0 +1,126 @@
+{
+  "reagentId": "jones-reagent",
+  "name": "Jones Reagent",
+  "formula": "CrO3 / aq. H2SO4, Acetone",
+  "abbreviation": "Jones Reagent",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Strong Aqueous Cr(VI) Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Aldehyde"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "CH2=CHCH2CH2OH",
+      "product": "Carboxylic Acid (C=C intact)",
+      "productExample": "CH2=CHCH2COOH",
+      "conditions": "Acetone, 0–25 °C"
+    },
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "R2CHOH",
+      "product": "Ketone",
+      "productExample": "R2C=O",
+      "conditions": "Acetone, 0–25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous H2SO4 in acetone, 0–25 °C"
+  ],
+  "mechanismSummary": "Chromic acid (H2CrO4) oxidises 1° alcohol → aldehyde → aldehyde hydrate → carboxylic acid. Orange Cr(VI) reduces to green Cr(III).",
+  "selectivity": {
+    "chemoselectivity": "Does NOT cleave isolated C=C or C≡C bonds (unlike hot KMnO4!).",
+    "regioselectivity": "Oxidises carbinol carbon completely.",
+    "stereoselectivity": "Destroys carbinol stereocentre."
+  },
+  "exceptions": [
+    "Acid-sensitive acetals and THP ethers are hydrolysed by aq. H2SO4."
+  ],
+  "commonExamTraps": [
+    "Thinking Jones reagent stops at aldehyde (it goes to carboxylic acid!) or cleaves C=C bonds."
+  ],
+  "examples": [
+    {
+      "exampleId": "jones-reagent-ex-1",
+      "title": "Unsaturated 1° Alcohol",
+      "question": "Predict the product: CH2=CHCH2CH2OH + Jones reagent.",
+      "reactant": "But-3-en-1-ol",
+      "reagent": "Jones Reagent",
+      "conditions": "Acetone, 0 °C",
+      "expectedProduct": "But-3-enoic acid",
+      "equation": "CH2=CHCH2CH2OH ──(Jones)──▶ CH2=CHCH2COOH",
+      "stepByStepSolution": [
+        "1° –OH oxidises to –COOH while C=C stays intact."
+      ],
+      "explanation": "Preserves C=C unlike KMnO4.",
+      "relevantConcept": "Chemoselective strong oxidation",
+      "commonMistake": "Cleaving the double bond.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "jones-reagent-ex-2",
+      "title": "Colour Change Diagnostic",
+      "question": "What visual colour change occurs when a 1° or 2° alcohol reacts with Jones reagent?",
+      "reactant": "R2CHOH",
+      "reagent": "Jones Reagent",
+      "conditions": "Acetone",
+      "expectedProduct": "Orange (Cr6+) turns Green/Blue-Green (Cr3+)",
+      "equation": "Cr(VI) [orange] ──▶ Cr(III) [green]",
+      "stepByStepSolution": [
+        "3° alcohols do NOT give this colour change."
+      ],
+      "explanation": "Diagnostic test for 1°/2° vs 3° alcohols.",
+      "relevantConcept": "Bordwell-Wellman test",
+      "commonMistake": "Thinking 3° alcohols turn green.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "jones-reagent-ex-3",
+      "title": "2° Alcohol to Ketone",
+      "question": "Predict the product: Cyclohexanol + Jones reagent.",
+      "reactant": "Cyclohexanol",
+      "reagent": "Jones Reagent",
+      "conditions": "Acetone",
+      "expectedProduct": "Cyclohexanone",
+      "equation": "C6H11OH ──(Jones)──▶ C6H10O",
+      "stepByStepSolution": [
+        "Fast 2° alcohol oxidation."
+      ],
+      "explanation": "High yield ketone synthesis.",
+      "relevantConcept": "Jones oxidation",
+      "commonMistake": "Cleaving the ring to adipic acid (requires hot HNO3/KMnO4).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 11",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 27,
+  "examTier": "NCERT_CORE"
+}

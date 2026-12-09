@@ -1,0 +1,124 @@
+{
+  "reagentId": "benedicts-reagent",
+  "name": "Benedict's Reagent",
+  "formula": "CuSO4 + Na Citrate / Na2CO3",
+  "abbreviation": "Benedict's Reagent",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Reducing Sugar Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aliphatic Aldehyde",
+    "Reducing Sugar"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Reducing Sugar (D-Glucose)",
+      "startingExample": "D-Glucose",
+      "product": "D-Gluconate + Cu2O↓ (Red)",
+      "productExample": "D-Gluconate + Cu2O↓",
+      "conditions": "Heat"
+    },
+    {
+      "startingGroup": "Aromatic Aldehyde / Non-reducing Sugar",
+      "startingExample": "PhCHO / Sucrose",
+      "product": "No Reaction",
+      "productExample": "No Reaction",
+      "conditions": "Heat"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous Na2CO3 + sodium citrate, heating"
+  ],
+  "mechanismSummary": "Citrate-complexed Cu²⁺ in mild Na2CO3 oxidises aliphatic aldehydes and reducing sugars to brick-red Cu2O; milder and longer-shelf-life than Fehling.",
+  "selectivity": {
+    "chemoselectivity": "Positive for aldoses, ketoses, maltose, lactose; negative for sucrose and aromatic aldehydes.",
+    "regioselectivity": "Anomeric / aldehydic carbon.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Confusing citrate (Benedict) with tartrate (Fehling)."
+  ],
+  "examples": [
+    {
+      "exampleId": "benedicts-reagent-ex-1",
+      "title": "Glucose Detection",
+      "question": "Predict the result when D-glucose is heated with Benedict reagent.",
+      "reactant": "D-Glucose",
+      "reagent": "Benedict's Reagent",
+      "conditions": "Heat",
+      "expectedProduct": "Brick-red Cu2O precipitate",
+      "equation": "D-Glucose + 2 Cu²⁺ + 5 OH⁻ ──▶ D-Gluconate + Cu2O↓ + 3 H2O",
+      "stepByStepSolution": [
+        "Free hemiacetal opens to –CHO and reduces Cu²⁺."
+      ],
+      "explanation": "Clinical urine glucose test.",
+      "relevantConcept": "Benedict test",
+      "commonMistake": "Thinking cyclic glucose cannot react.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "benedicts-reagent-ex-2",
+      "title": "Benzaldehyde Test",
+      "question": "Does benzaldehyde give a positive Benedict test?",
+      "reactant": "PhCHO",
+      "reagent": "Benedict's Reagent",
+      "conditions": "Heat",
+      "expectedProduct": "No reaction (blue remains)",
+      "equation": "PhCHO + Benedict ──▶ No Cu2O",
+      "stepByStepSolution": [
+        "Too mild for resonance-stabilised aromatic aldehydes."
+      ],
+      "explanation": "Same selectivity as Fehling.",
+      "relevantConcept": "Benedict vs Tollens",
+      "commonMistake": "Saying positive.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "benedicts-reagent-ex-3",
+      "title": "Lactose vs Sucrose",
+      "question": "Why does lactose give a positive Benedict test while sucrose does not?",
+      "reactant": "Lactose vs Sucrose",
+      "reagent": "Benedict's Reagent",
+      "conditions": "Heat",
+      "expectedProduct": "Lactose has a free hemiacetal; sucrose does not",
+      "equation": "Lactose → Cu2O↓; Sucrose → no reaction",
+      "stepByStepSolution": [
+        "1→4 linkage in lactose leaves C-1 of glucose free."
+      ],
+      "explanation": "Glycosidic linkage structure.",
+      "relevantConcept": "Disaccharide reducing property",
+      "commonMistake": "Thinking all disaccharides are non-reducing.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": false,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 14"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 33,
+  "examTier": "NCERT_CORE"
+}

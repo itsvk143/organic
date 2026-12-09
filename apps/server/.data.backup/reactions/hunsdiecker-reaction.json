@@ -1,0 +1,166 @@
+{
+  "reactionId": "hunsdiecker-reaction",
+  "name": "Hunsdiecker Reaction",
+  "aliases": [
+    "Borodin-Hunsdiecker Decarboxylative Bromination"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Silver salt of carboxylic acid (RCOOAg)"
+  ],
+  "reagents": [
+    "Br2 in CCl4"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Reflux in anhydrous CCl4"
+  ],
+  "products": [
+    "Alkyl bromide (R-Br, 1 carbon less) + CO2↑ + AgBr↓"
+  ],
+  "equation": "CH3CH2COOAg + Br2 ──(CCl4, Δ)──▶ CH3CH2Br + CO2↑ + AgBr↓",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Silver salt of carboxylic acid (RCOOAg)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Silver salt of carboxylic ac",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Alkyl bromide (R-Br, 1 carbon less) + CO2↑ + AgBr↓",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Alkyl bromide (R-Br, 1 carbo",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Forms acyl hypobromite (RCOOBr), which undergoes homolytic O–Br cleavage, decarboxylation to R• radical, and bromine abstraction to give R–Br with one fewer carbon (step-down reaction).",
+    "electronMovement": "RCOO–Br → RCOO• + Br• → R• + CO2 → R–Br.",
+    "intermediates": [
+      "Acyl hypobromite (RCOOBr)",
+      "Alkyl radical (R•)"
+    ],
+    "stereochemistry": "Chiral α-carbons racemize via radical intermediate.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Acyl Hypobromite Formation",
+        "description": "RCOOAg + Br2 → RCOOBr + AgBr↓.",
+        "electronMovement": "RCOO–Br → RCOO• + Br• → R• + CO2 → R–Br.",
+        "intermediate": "RCOOBr"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Radical Decarboxylation",
+        "description": "Homolysis + CO2 loss gives R•, which abstracts Br• to yield RBr.",
+        "electronMovement": "RCOO–Br → RCOO• + Br• → R• + CO2 → R–Br."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "hunsdiecker-reaction-ex-1",
+      "title": "Silver Propanoate to Bromoethane",
+      "question": "Predict the major product when CH3CH2COOAg undergoes this reaction with Br2 / CCl4, Δ.",
+      "reactant": "CH3CH2COOAg",
+      "reagent": "Br2 / CCl4, Δ",
+      "conditions": "Br2 / CCl4, Δ",
+      "expectedProduct": "CH3CH2Br + CO2 + AgBr",
+      "equation": "CH3CH2COOAg --(Br2 / CCl4, Δ)--> CH3CH2Br + CO2 + AgBr",
+      "stepByStepSolution": [
+        "Treat CH3CH2COOAg with Br2 / CCl4, Δ.",
+        "Major product formed: CH3CH2Br + CO2 + AgBr."
+      ],
+      "explanation": "Step-down by 1 carbon.",
+      "relevantConcept": "Silver Propanoate to Bromoethane",
+      "commonMistake": "Misidentifying product or stereochemistry for Br2 / CCl4, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hunsdiecker-reaction-ex-2",
+      "title": "Silver Benzoate to Bromobenzene",
+      "question": "Predict the major product when PhCOOAg undergoes this reaction with Br2 / CCl4, Δ.",
+      "reactant": "PhCOOAg",
+      "reagent": "Br2 / CCl4, Δ",
+      "conditions": "Br2 / CCl4, Δ",
+      "expectedProduct": "PhBr + CO2 + AgBr",
+      "equation": "PhCOOAg --(Br2 / CCl4, Δ)--> PhBr + CO2 + AgBr",
+      "stepByStepSolution": [
+        "Treat PhCOOAg with Br2 / CCl4, Δ.",
+        "Major product formed: PhBr + CO2 + AgBr."
+      ],
+      "explanation": "Works for aryl carboxylates too.",
+      "relevantConcept": "Silver Benzoate to Bromobenzene",
+      "commonMistake": "Misidentifying product or stereochemistry for Br2 / CCl4, Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hunsdiecker-reaction-ex-3",
+      "title": "Simonini Ester Side-Reaction with I2",
+      "question": "Predict the major product when 2 RCOOAg + I2 undergoes this reaction with Br2 / CCl4, Δ.",
+      "reactant": "2 RCOOAg + I2",
+      "reagent": "Br2 / CCl4, Δ",
+      "conditions": "Br2 / CCl4, Δ",
+      "expectedProduct": "RCOOR (ester)",
+      "equation": "2 RCOOAg + I2 --(Br2 / CCl4, Δ)--> RCOOR (ester)",
+      "stepByStepSolution": [
+        "Treat 2 RCOOAg + I2 with Br2 / CCl4, Δ.",
+        "Major product formed: RCOOR (ester)."
+      ],
+      "explanation": "I2 gives esters instead of RI unless 1:1 controlled.",
+      "relevantConcept": "Simonini Ester Side-Reaction with I2",
+      "commonMistake": "Misidentifying product or stereochemistry for Br2 / CCl4, Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Using I2 with 2:1 RCOOAg gives esters (RCOOR) via Simonini reaction."
+  ],
+  "exceptions": [
+    "Yield order: 1° > 2° > 3° alkyl halides."
+  ],
+  "importantObservations": [
+    "Important step-down reaction reducing chain length by 1 carbon."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

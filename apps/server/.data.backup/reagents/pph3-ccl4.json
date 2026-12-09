@@ -1,0 +1,123 @@
+{
+  "reagentId": "pph3-ccl4",
+  "name": "Appel Chlorination (PPh3 / CCl4)",
+  "formula": "PPh3 / CCl4",
+  "abbreviation": "PPh3 / CCl4",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Appel Reaction"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Acid-Sensitive Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alcohol",
+      "startingExample": "R–OH",
+      "product": "Alkyl Chloride + Ph3P=O + CHCl3",
+      "productExample": "R–Cl",
+      "conditions": "Neutral, 25–60 °C"
+    },
+    {
+      "startingGroup": "Chiral 2° Alcohol",
+      "startingExample": "(S)-RCH(OH)R′",
+      "product": "(R)-RCH(Cl)R′ (Inversion)",
+      "productExample": "(R)-RCH(Cl)R′",
+      "conditions": "PPh3 / CCl4"
+    }
+  ],
+  "reactionConditions": [
+    "Neutral aprotic (CCl4 or CH2Cl2), 25–60 °C"
+  ],
+  "mechanismSummary": "PPh3 + CCl4 forms [Ph3P⁺CCl3]Cl⁻; alcohol attacks P to form alkoxyphosphonium ion [RO–P⁺Ph3], which undergoes SN2 backside attack by Cl⁻ driven by strong P=O bond formation.",
+  "selectivity": {
+    "chemoselectivity": "Completely neutral (no HCl/SO2); preserves acid-sensitive acetals and double bonds.",
+    "regioselectivity": "No carbocation rearrangement.",
+    "stereoselectivity": "100% SN2 Inversion."
+  },
+  "exceptions": [
+    "None for 1°/2° alcohols."
+  ],
+  "commonExamTraps": [
+    "Forgetting the CHCl3 and Ph3P=O byproducts."
+  ],
+  "examples": [
+    {
+      "exampleId": "pph3-ccl4-ex-1",
+      "title": "Appel Chlorination",
+      "question": "Predict the products: RCH2OH + PPh3 + CCl4.",
+      "reactant": "1° Alcohol",
+      "reagent": "PPh3 / CCl4",
+      "conditions": "Neutral",
+      "expectedProduct": "RCH2Cl + Ph3P=O + CHCl3",
+      "equation": "RCH2OH + PPh3 + CCl4 ──▶ RCH2Cl + Ph3P=O + CHCl3",
+      "stepByStepSolution": [
+        "Driven by formation of Ph3P=O (BDE ≈ 540 kJ/mol)."
+      ],
+      "explanation": "Mild neutral chlorination.",
+      "relevantConcept": "Appel reaction",
+      "commonMistake": "Writing CCl3 as a substituent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pph3-ccl4-ex-2",
+      "title": "Chiral Inversion",
+      "question": "Predict configuration: (R)-1-phenylethanol + PPh3 / CCl4.",
+      "reactant": "(R)-PhCH(OH)CH3",
+      "reagent": "PPh3 / CCl4",
+      "conditions": "25 °C",
+      "expectedProduct": "(S)-1-Chloro-1-phenylethane",
+      "equation": "(R)-PhCH(OH)Me ──(Appel)──▶ (S)-PhCH(Cl)Me",
+      "stepByStepSolution": [
+        "SN2 displacement of Ph3P=O."
+      ],
+      "explanation": "100% inversion.",
+      "relevantConcept": "Appel stereochemistry",
+      "commonMistake": "Predicting racemisation.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "pph3-ccl4-ex-3",
+      "title": "Acetal Compatibility",
+      "question": "Why is Appel chlorination preferred over SOCl2 for an alcohol containing a ketal?",
+      "reactant": "Ketal-alcohol",
+      "reagent": "PPh3 / CCl4",
+      "conditions": "PPh3 / CCl4",
+      "expectedProduct": "Ketal survives (neutral conditions)",
+      "equation": "Ketal-ROH ──(Appel)──▶ Ketal-RCl",
+      "stepByStepSolution": [
+        "No HCl acid is generated."
+      ],
+      "explanation": "Acid-free substitution.",
+      "relevantConcept": "Neutral halogenation",
+      "commonMistake": "Using HCl/ZnCl2.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 221,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

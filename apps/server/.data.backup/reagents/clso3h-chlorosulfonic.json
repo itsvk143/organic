@@ -1,0 +1,128 @@
+{
+  "reagentId": "clso3h-chlorosulfonic",
+  "name": "Chlorosulfonic Acid",
+  "formula": "ClSO3H",
+  "abbreviation": "ClSO3H",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Chlorosulfonation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arene",
+    "Acetanilide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Acetanilide",
+      "startingExample": "Acetanilide",
+      "product": "p-Acetamidobenzenesulfonyl chloride",
+      "productExample": "p-Acetamidobenzenesulfonyl chloride",
+      "conditions": "Excess ClSO3H, 50 °C (sulfa drug precursor)"
+    },
+    {
+      "startingGroup": "Benzene",
+      "startingExample": "Benzene",
+      "product": "Benzenesulfonyl chloride (PhSO2Cl)",
+      "productExample": "Benzenesulfonyl chloride (PhSO2Cl)",
+      "conditions": "2 equiv ClSO3H"
+    }
+  ],
+  "reactionConditions": [
+    "Excess ClSO3H (2–3 equiv)",
+    "0–60 °C"
+  ],
+  "mechanismSummary": "First equivalent sulfonates the arene to ArSO3H; second equivalent converts ArSO3H into arylsulfonyl chloride (ArSO2Cl).",
+  "selectivity": {
+    "chemoselectivity": "Direct one-pot route to sulfonyl chlorides for sulfa drugs and saccharin.",
+    "regioselectivity": "Strongly para-selective on acetanilide and toluene (o-toluenesulfonyl chloride is used for saccharin).",
+    "stereoselectivity": "Planar aromatic."
+  },
+  "exceptions": [
+    "Reacts violently with water."
+  ],
+  "commonExamTraps": [
+    "Thinking 1 equiv ClSO3H gives ArSO2Cl directly—2 equivalents are needed!"
+  ],
+  "examples": [
+    {
+      "exampleId": "clso3h-chlorosulfonic-ex-1",
+      "title": "Sulfanilamide Precursor",
+      "question": "Predict the major product when Acetanilide + excess ClSO3H is treated with ClSO3H.",
+      "reactant": "Acetanilide + excess ClSO3H",
+      "reagent": "ClSO3H",
+      "conditions": "ClSO3H",
+      "expectedProduct": "p-Acetamidobenzenesulfonyl chloride",
+      "equation": "Acetanilide + excess ClSO3H --(ClSO3H)--> p-Acetamidobenzenesulfonyl chloride",
+      "stepByStepSolution": [
+        "Apply ClSO3H under standard conditions to Acetanilide + excess ClSO3H.",
+        "Obtain p-Acetamidobenzenesulfonyl chloride."
+      ],
+      "explanation": "Key step in sulfa drug synthesis.",
+      "relevantConcept": "Sulfanilamide Precursor",
+      "commonMistake": "Confusing selectivity or stoichiometry of ClSO3H.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "clso3h-chlorosulfonic-ex-2",
+      "title": "Benzene to PhSO2Cl",
+      "question": "Predict the major product when Benzene + 2 ClSO3H is treated with ClSO3H.",
+      "reactant": "Benzene + 2 ClSO3H",
+      "reagent": "ClSO3H",
+      "conditions": "ClSO3H",
+      "expectedProduct": "Benzenesulfonyl chloride (Hinsberg reagent)",
+      "equation": "Benzene + 2 ClSO3H --(ClSO3H)--> Benzenesulfonyl chloride (Hinsberg reagent)",
+      "stepByStepSolution": [
+        "Apply ClSO3H under standard conditions to Benzene + 2 ClSO3H.",
+        "Obtain Benzenesulfonyl chloride (Hinsberg reagent)."
+      ],
+      "explanation": "Direct chlorosulfonation.",
+      "relevantConcept": "Benzene to PhSO2Cl",
+      "commonMistake": "Confusing selectivity or stoichiometry of ClSO3H.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "clso3h-chlorosulfonic-ex-3",
+      "title": "Toluene Chlorosulfonation",
+      "question": "Predict the major product when Toluene + ClSO3H is treated with ClSO3H.",
+      "reactant": "Toluene + ClSO3H",
+      "reagent": "ClSO3H",
+      "conditions": "ClSO3H",
+      "expectedProduct": "p- and o-Toluenesulfonyl chloride",
+      "equation": "Toluene + ClSO3H --(ClSO3H)--> p- and o-Toluenesulfonyl chloride",
+      "stepByStepSolution": [
+        "Apply ClSO3H under standard conditions to Toluene + ClSO3H.",
+        "Obtain p- and o-Toluenesulfonyl chloride."
+      ],
+      "explanation": "o-isomer leads to saccharin; p-isomer to TsCl.",
+      "relevantConcept": "Toluene Chlorosulfonation",
+      "commonMistake": "Confusing selectivity or stoichiometry of ClSO3H.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 141,
+  "examTier": "JEE_MAIN_ADV"
+}

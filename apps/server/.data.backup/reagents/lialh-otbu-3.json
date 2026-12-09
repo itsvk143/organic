@@ -1,0 +1,128 @@
+{
+  "reagentId": "lialh-otbu-3",
+  "name": "Lithium Tri-tert-butoxyaluminum Hydride",
+  "formula": "LiAlH(O-t-Bu)3",
+  "abbreviation": "LiAlH(O-t-Bu)3",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Attenuated Hydride Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Acid Chloride",
+    "Aldehyde (slow)",
+    "Ketone (slow)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Acid Chloride",
+      "startingExample": "p-NO2-C6H4COCl",
+      "product": "Aldehyde (stops cleanly)",
+      "productExample": "p-NO2-C6H4CHO",
+      "conditions": "-78 °C, diglyme/THF, then H2O"
+    },
+    {
+      "startingGroup": "Ester / Nitrile / Nitro",
+      "startingExample": "RCOOR′",
+      "product": "No Reaction at -78 °C",
+      "productExample": "No Reaction",
+      "conditions": "-78 °C"
+    }
+  ],
+  "reactionConditions": [
+    "-78 °C in diglyme or THF",
+    "Aqueous workup"
+  ],
+  "mechanismSummary": "Three bulky tert-butoxy groups inductively and sterically attenuate the remaining Al–H bond, so it reacts rapidly with highly electrophilic acid chlorides but ignores aldehydes at -78 °C.",
+  "selectivity": {
+    "chemoselectivity": "Reduces acid chlorides selectively to aldehydes in the presence of nitro, ester, and nitrile groups.",
+    "regioselectivity": "Acyl carbon attack only.",
+    "stereoselectivity": "Equatorial attack on hindered cyclic ketones at higher temperatures."
+  },
+  "exceptions": [
+    "Excess reagent at room temperature slowly reduces the aldehyde to a 1° alcohol."
+  ],
+  "commonExamTraps": [
+    "Assuming it reduces esters or nitro groups like LiAlH4."
+  ],
+  "examples": [
+    {
+      "exampleId": "lialh-otbu-3-ex-1",
+      "title": "p-Nitrobenzoyl Chloride to Aldehyde",
+      "question": "Predict the product when p-NO2C6H4COCl reacts with LiAlH(O-t-Bu)3 at -78 °C.",
+      "reactant": "p-NO2C6H4COCl",
+      "reagent": "LiAlH(O-t-Bu)3",
+      "conditions": "-78 °C, THF, H2O",
+      "expectedProduct": "p-Nitrobenzaldehyde",
+      "equation": "p-NO2C6H4COCl ──(1. LiAlH(O-t-Bu)3, -78°C, 2. H2O)──▶ p-NO2C6H4CHO",
+      "stepByStepSolution": [
+        "Bulky hydride attacks more reactive RCOCl.",
+        "Stops at aldehyde at -78 °C; –NO2 is untouched."
+      ],
+      "explanation": "Standard non-catalytic alternative to Rosenmund reduction.",
+      "relevantConcept": "Sterically attenuated hydride",
+      "commonMistake": "Reducing –COCl to –CH2OH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "lialh-otbu-3-ex-2",
+      "title": "Keto-Acyl Chloride Selectivity",
+      "question": "Which group is reduced faster in CH3COCH2CH2COCl with 1 eq LiAlH(O-t-Bu)3 at -78 °C?",
+      "reactant": "CH3COCH2CH2COCl",
+      "reagent": "LiAlH(O-t-Bu)3",
+      "conditions": "-78 °C",
+      "expectedProduct": "4-Oxopentanal (CH3COCH2CH2CHO)",
+      "equation": "CH3COCH2CH2COCl ──(LiAlH(O-t-Bu)3, -78°C)──▶ CH3COCH2CH2CHO",
+      "stepByStepSolution": [
+        "Acid chloride is far more electrophilic than ketone."
+      ],
+      "explanation": "Stops at aldehyde without touching ketone.",
+      "relevantConcept": "Electrophilicity order: RCOCl > RCHO > RCOR′",
+      "commonMistake": "Reducing the ketone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lialh-otbu-3-ex-3",
+      "title": "Temperature Effect",
+      "question": "What happens if benzoyl chloride is treated with excess LiAlH(O-t-Bu)3 at 25 °C?",
+      "reactant": "PhCOCl",
+      "reagent": "LiAlH(O-t-Bu)3",
+      "conditions": "25 °C, excess",
+      "expectedProduct": "Benzyl alcohol (PhCH2OH)",
+      "equation": "PhCOCl ──(excess, 25°C)──▶ PhCH2OH",
+      "stepByStepSolution": [
+        "Higher temperature overcomes steric barrier and reduces PhCHO further."
+      ],
+      "explanation": "Low temperature (-78 °C) is required to stop at aldehyde.",
+      "relevantConcept": "Temperature control",
+      "commonMistake": "Assuming it never reduces aldehydes.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "rosenmund-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Solomons & Fryhle",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 215,
+  "examTier": "JEE_MAIN_ADV"
+}

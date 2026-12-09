@@ -1,0 +1,129 @@
+{
+  "reagentId": "oxymercuration-hgoac2-nabh4",
+  "name": "Oxymercuration–Demercuration Reagent",
+  "formula": "1. Hg(OAc)2 / H2O, 2. NaBH4 / OH-",
+  "abbreviation": "Hg(OAc)2, H2O / NaBH4",
+  "category": "Addition Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Oxymercuration-Demercuration",
+    "Markovnikov Hydration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "3,3-Dimethylbut-1-ene",
+      "startingExample": "3,3-Dimethylbut-1-ene",
+      "product": "3,3-Dimethylbutan-2-ol (NO rearrangement!)",
+      "productExample": "3,3-Dimethylbutan-2-ol (NO rearrangement!)",
+      "conditions": "1. Hg(OAc)2/H2O-THF, 2. NaBH4/NaOH"
+    },
+    {
+      "startingGroup": "Propene",
+      "startingExample": "Propene",
+      "product": "Propan-2-ol",
+      "productExample": "Propan-2-ol",
+      "conditions": "1. Hg(OAc)2/H2O, 2. NaBH4"
+    }
+  ],
+  "reactionConditions": [
+    "1. Hg(OAc)2 in THF/H2O, 25 °C",
+    "2. NaBH4 in aq. NaOH"
+  ],
+  "mechanismSummary": "Electrophilic Hg(OAc)+ forms a bridged cyclic mercurinium ion that prevents carbocation rearrangement; H2O attacks the more substituted carbon (anti-addition), and NaBH4 replaces C–HgOAc with C–H.",
+  "selectivity": {
+    "chemoselectivity": "Avoids acid-catalyzed skeletal rearrangements completely.",
+    "regioselectivity": "Strictly Markovnikov (-OH at more substituted carbon) without rearrangement.",
+    "stereoselectivity": "Oxymercuration is anti, but radical NaBH4 demercuration scrambles stereochemistry at the C–Hg carbon."
+  },
+  "exceptions": [
+    "None for standard alkenes; strained cyclopropanes can also undergo ring-opening oxymercuration."
+  ],
+  "commonExamTraps": [
+    "Predicting a rearranged alcohol from 3,3-dimethylbut-1-ene—oxymercuration NEVER rearranges!"
+  ],
+  "examples": [
+    {
+      "exampleId": "oxymercuration-hgoac2-nabh4-ex-1",
+      "title": "No Rearrangement Hydration",
+      "question": "Predict the outcome when 3,3-Dimethylbut-1-ene is treated with Hg(OAc)2, H2O / NaBH4.",
+      "reactant": "3,3-Dimethylbut-1-ene",
+      "reagent": "Hg(OAc)2, H2O / NaBH4",
+      "conditions": "Hg(OAc)2, H2O / NaBH4",
+      "expectedProduct": "3,3-Dimethylbutan-2-ol",
+      "equation": "3,3-Dimethylbut-1-ene --(Hg(OAc)2, H2O / NaBH4)--> 3,3-Dimethylbutan-2-ol",
+      "stepByStepSolution": [
+        "Treat 3,3-Dimethylbut-1-ene with Hg(OAc)2, H2O / NaBH4.",
+        "Observe 3,3-Dimethylbutan-2-ol."
+      ],
+      "explanation": "Bridged mercurinium ion prevents 1,2-methyl shift.",
+      "relevantConcept": "No Rearrangement Hydration",
+      "commonMistake": "Misidentifying product or test observation for Hg(OAc)2, H2O / NaBH4.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "oxymercuration-hgoac2-nabh4-ex-2",
+      "title": "1-Methylcyclopentene Hydration",
+      "question": "Predict the outcome when 1-Methylcyclopentene is treated with Hg(OAc)2, H2O / NaBH4.",
+      "reactant": "1-Methylcyclopentene",
+      "reagent": "Hg(OAc)2, H2O / NaBH4",
+      "conditions": "Hg(OAc)2, H2O / NaBH4",
+      "expectedProduct": "1-Methylcyclopentanol",
+      "equation": "1-Methylcyclopentene --(Hg(OAc)2, H2O / NaBH4)--> 1-Methylcyclopentanol",
+      "stepByStepSolution": [
+        "Treat 1-Methylcyclopentene with Hg(OAc)2, H2O / NaBH4.",
+        "Observe 1-Methylcyclopentanol."
+      ],
+      "explanation": "Markovnikov hydration to 3° alcohol.",
+      "relevantConcept": "1-Methylcyclopentene Hydration",
+      "commonMistake": "Misidentifying product or test observation for Hg(OAc)2, H2O / NaBH4.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "oxymercuration-hgoac2-nabh4-ex-3",
+      "title": "Isotopic Labeling with NaBD4",
+      "question": "Predict the outcome when Propene + 1. Hg(OAc)2/H2O, 2. NaBD4 is treated with Hg(OAc)2, H2O / NaBH4.",
+      "reactant": "Propene + 1. Hg(OAc)2/H2O, 2. NaBD4",
+      "reagent": "Hg(OAc)2, H2O / NaBH4",
+      "conditions": "Hg(OAc)2, H2O / NaBH4",
+      "expectedProduct": "1-Deuteriopropan-2-ol",
+      "equation": "Propene + 1. Hg(OAc)2/H2O, 2. NaBD4 --(Hg(OAc)2, H2O / NaBH4)--> 1-Deuteriopropan-2-ol",
+      "stepByStepSolution": [
+        "Treat Propene + 1. Hg(OAc)2/H2O, 2. NaBD4 with Hg(OAc)2, H2O / NaBH4.",
+        "Observe 1-Deuteriopropan-2-ol."
+      ],
+      "explanation": "D from NaBD4 replaces -HgOAc at C-1.",
+      "relevantConcept": "Isotopic Labeling with NaBD4",
+      "commonMistake": "Misidentifying product or test observation for Hg(OAc)2, H2O / NaBH4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 144,
+  "examTier": "JEE_MAIN_ADV"
+}

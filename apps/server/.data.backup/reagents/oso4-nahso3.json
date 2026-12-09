@@ -1,0 +1,121 @@
+{
+  "reagentId": "oso4-nahso3",
+  "name": "Osmium Tetroxide",
+  "formula": "OsO4, then NaHSO3",
+  "abbreviation": "OsO4 / NaHSO3",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Syn-Dihydroxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "trans-But-2-ene",
+      "startingExample": "trans-CH3CH=CHCH3",
+      "product": "(±)-Butane-2,3-diol",
+      "productExample": "(±)-Butane-2,3-diol",
+      "conditions": "1. OsO4, 2. aq. NaHSO3"
+    },
+    {
+      "startingGroup": "cis-But-2-ene",
+      "startingExample": "cis-CH3CH=CHCH3",
+      "product": "meso-Butane-2,3-diol",
+      "productExample": "meso-2,3-Butanediol",
+      "conditions": "1. OsO4, 2. NaHSO3"
+    }
+  ],
+  "reactionConditions": [
+    "Pyridine/ether or THF, followed by aq. NaHSO3 / Na2SO3"
+  ],
+  "mechanismSummary": "Concerted [3+2] cycloaddition forms a cyclic osmate(VI) ester; reductive hydrolysis with NaHSO3 yields cis-1,2-diols in much higher yield than KMnO4.",
+  "selectivity": {
+    "chemoselectivity": "Does not over-oxidise or cleave C=C.",
+    "regioselectivity": "Attacks more electron-rich C=C faster.",
+    "stereoselectivity": "100% Syn-dihydroxylation from the less hindered face."
+  },
+  "exceptions": [
+    "Expensive and toxic (use catalytic OsO4/NMO in practice)."
+  ],
+  "commonExamTraps": [
+    "Writing trans-diol (anti-dihydroxylation requires mCPBA followed by H3O⁺!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "oso4-nahso3-ex-1",
+      "title": "trans-But-2-ene Dihydroxylation",
+      "question": "Predict the stereoisomer: trans-But-2-ene + 1. OsO4, 2. NaHSO3.",
+      "reactant": "trans-But-2-ene",
+      "reagent": "OsO4 / NaHSO3",
+      "conditions": "25 °C",
+      "expectedProduct": "Racemic (±)-butane-2,3-diol",
+      "equation": "trans-But-2-ene ──(OsO4, NaHSO3)──▶ (±)-Butane-2,3-diol",
+      "stepByStepSolution": [
+        "Syn addition to trans-alkene gives racemic mixture."
+      ],
+      "explanation": "No over-oxidation.",
+      "relevantConcept": "OsO4 syn-dihydroxylation",
+      "commonMistake": "Writing meso.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "oso4-nahso3-ex-2",
+      "title": "Syn vs Anti Diol Synthesis",
+      "question": "How to convert cyclopentene into (a) cis-diol and (b) trans-diol?",
+      "reactant": "Cyclopentene",
+      "reagent": "OsO4 / NaHSO3",
+      "conditions": "OsO4 vs mCPBA/H3O+",
+      "expectedProduct": "(a) OsO4 → cis-diol; (b) mCPBA then H3O+ → trans-diol",
+      "equation": "Cyclopentene ──(OsO4)──▶ cis-diol; ──(mCPBA, H3O⁺)──▶ trans-diol",
+      "stepByStepSolution": [
+        "OsO4 is syn; epoxidation + SN2 opening is anti."
+      ],
+      "explanation": "Fundamental stereochemistry pair.",
+      "relevantConcept": "Syn vs anti dihydroxylation",
+      "commonMistake": "Swapping the two.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "oso4-nahso3-ex-3",
+      "title": "Facial Selectivity",
+      "question": "On norbornene, which face does OsO4 attack?",
+      "reactant": "Norbornene",
+      "reagent": "OsO4 / NaHSO3",
+      "conditions": "OsO4, NaHSO3",
+      "expectedProduct": "exo-cis-Diol",
+      "equation": "Norbornene ──(OsO4)──▶ exo,exo-Norbornane-2,3-diol",
+      "stepByStepSolution": [
+        "Exo face is far less sterically hindered than endo face."
+      ],
+      "explanation": "Steric approach control.",
+      "relevantConcept": "Exo facial selectivity",
+      "commonMistake": "Writing endo-diol.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 148,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,126 @@
+{
+  "reagentId": "ch2n2",
+  "name": "Diazomethane",
+  "formula": "CH2N2",
+  "abbreviation": "CH2N2 / Et2O",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Methyl Esterification",
+    "Methyl Etherification",
+    "Arndt-Eistert"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid",
+    "Phenol",
+    "Acyl Chloride (Arndt-Eistert)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Carboxylic Acid",
+      "startingExample": "RCOOH",
+      "product": "Methyl Ester + N2↑",
+      "productExample": "RCOOCH3 + N2↑",
+      "conditions": "Et2O, 0–25 °C"
+    },
+    {
+      "startingGroup": "Phenol",
+      "startingExample": "ArOH",
+      "product": "Aryl Methyl Ether + N2↑",
+      "productExample": "ArOCH3 + N2↑",
+      "conditions": "Et2O"
+    }
+  ],
+  "reactionConditions": [
+    "Diethyl ether, 0–25 °C (toxic/explosive yellow gas)"
+  ],
+  "mechanismSummary": "Acidic –OH protonates CH2N2 to CH3N2⁺, which undergoes instantaneous SN2 attack by RCOO⁻/ArO⁻ with N2 gas as the sole byproduct.",
+  "selectivity": {
+    "chemoselectivity": "Does NOT react with normal neutral aliphatic alcohols (ROH, pKa ~16) unless Lewis acid (HBF4) is added!",
+    "regioselectivity": "Acidic –OH (pKa < 11).",
+    "stereoselectivity": "Preserves all chiral centres."
+  },
+  "exceptions": [
+    "With acyl chlorides (RCOCl), excess CH2N2 gives α-diazoketones → Arndt-Eistert homologation (1 C longer acid) with Ag2O/H2O!"
+  ],
+  "commonExamTraps": [
+    "Methylating a normal aliphatic alcohol (ROH) with CH2N2 alone (needs pKa < 11 like RCOOH or ArOH!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "ch2n2-ex-1",
+      "title": "Carboxylic Acid Methylation",
+      "question": "Predict the products: PhCOOH + CH2N2 / Et2O.",
+      "reactant": "Benzoic acid",
+      "reagent": "CH2N2 / Et2O",
+      "conditions": "Et2O, 25 °C",
+      "expectedProduct": "Methyl benzoate + N2↑",
+      "equation": "PhCOOH + CH2N2 ──▶ PhCOOCH3 + N2↑",
+      "stepByStepSolution": [
+        "Quantitative, neutral esterification."
+      ],
+      "explanation": "No acid catalyst needed.",
+      "relevantConcept": "Diazomethane esterification",
+      "commonMistake": "Writing acetophenone.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ch2n2-ex-2",
+      "title": "Acid + Alcohol Competition",
+      "question": "Predict the product: 4-hydroxybenzoic acid + 1 eq CH2N2 / Et2O.",
+      "reactant": "p-HOC6H4COOH",
+      "reagent": "CH2N2 / Et2O",
+      "conditions": "1 eq CH2N2",
+      "expectedProduct": "Methyl 4-hydroxybenzoate (–COOH is more acidic than phenol)",
+      "equation": "p-HOC6H4COOH + 1 eq CH2N2 ──▶ p-HOC6H4COOCH3",
+      "stepByStepSolution": [
+        "pKa(COOH) ≈ 4.5 << pKa(PhOH) ≈ 10."
+      ],
+      "explanation": "Acidity-controlled selectivity.",
+      "relevantConcept": "pKa selectivity with CH2N2",
+      "commonMistake": "Methylating the phenolic –OH first.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "ch2n2-ex-3",
+      "title": "Arndt-Eistert Homologation",
+      "question": "Predict the product: PhCOCl + 1. excess CH2N2, 2. Ag2O / H2O.",
+      "reactant": "Benzoyl chloride",
+      "reagent": "CH2N2 / Et2O",
+      "conditions": "Two-step",
+      "expectedProduct": "Phenylacetic acid (PhCH2COOH, 1 C longer)",
+      "equation": "PhCOCl ──(CH2N2)──▶ PhCOCHN2 ──(Ag2O/H2O)──▶ PhCH2COOH",
+      "stepByStepSolution": [
+        "Wolff rearrangement of α-diazoketone via ketene."
+      ],
+      "explanation": "Carboxylic acid homologation.",
+      "relevantConcept": "Arndt-Eistert synthesis",
+      "commonMistake": "Writing methyl benzoate.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 80,
+  "examTier": "NCERT_CORE"
+}

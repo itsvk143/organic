@@ -1,0 +1,171 @@
+{
+  "reactionId": "kolbes-electrolysis",
+  "name": "Kolbe's Electrolysis",
+  "aliases": [
+    "Kolbe Electrochemical Decarboxylation"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "Aqueous sodium/potassium carboxylate (RCOONa / RCOOK)"
+  ],
+  "reagents": [
+    "DC Electrolysis (Pt electrodes)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Concentrated aqueous RCOONa/RCOOK",
+    "Platinum electrodes"
+  ],
+  "products": [
+    "Symmetrical alkane/alkene/alkyne (at anode)",
+    "CO2 (at anode)",
+    "H2 + NaOH (at cathode)"
+  ],
+  "equation": "2 CH3COONa + 2 H2O ──(electrolysis)──▶ C2H6 + 2 CO2↑ (anode) + H2↑ + 2 NaOH (cathode)",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aqueous sodium/potassium carboxylate (RCOONa / RCOOK)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Aqueous sodium/potassium car",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Symmetrical alkane/alkene/alkyne (at anode)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Symmetrical alkane/alkene/al",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Anodic oxidation of carboxylate ions gives acyloxy radicals (RCOO•), which decarboxylate to alkyl radicals (R•) and dimerize to symmetrical hydrocarbons (R–R).",
+    "electronMovement": "RCOO⁻ - e⁻ → RCOO• → R• + CO2; 2 R• → R–R",
+    "intermediates": [
+      "Acyloxy radical (RCOO•)",
+      "Alkyl radical (R•)"
+    ],
+    "rateDeterminingStep": "Single-electron oxidation and decarboxylation at the anode",
+    "stereochemistry": "Racemization occurs at chiral α-carbons via planar radical intermediate.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Anodic Oxidation",
+        "description": "Carboxylate anion loses one electron at the anode to form RCOO•.",
+        "electronMovement": "RCOO⁻ - e⁻ → RCOO• → R• + CO2; 2 R• → R–R",
+        "intermediate": "RCOO•"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Decarboxylation & Coupling",
+        "description": "Loss of CO2 yields R• radicals, which dimerize to R–R.",
+        "electronMovement": "RCOO⁻ - e⁻ → RCOO• → R• + CO2; 2 R• → R–R",
+        "intermediate": "R•"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "kolbes-electrolysis-ex-1",
+      "title": "Ethane from Sodium Acetate",
+      "question": "Predict the major product when 2 CH3COONa undergoes this reaction with Electrolysis (aq.).",
+      "reactant": "2 CH3COONa",
+      "reagent": "Electrolysis (aq.)",
+      "conditions": "Electrolysis (aq.)",
+      "expectedProduct": "C2H6 + 2 CO2 (anode) + H2 (cathode)",
+      "equation": "2 CH3COONa --(Electrolysis (aq.))--> C2H6 + 2 CO2 (anode) + H2 (cathode)",
+      "stepByStepSolution": [
+        "Treat 2 CH3COONa with Electrolysis (aq.).",
+        "Major product formed: C2H6 + 2 CO2 (anode) + H2 (cathode)."
+      ],
+      "explanation": "Methyl radicals dimerize to ethane.",
+      "relevantConcept": "Ethane from Sodium Acetate",
+      "commonMistake": "Misidentifying product or stereochemistry for Electrolysis (aq.).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kolbes-electrolysis-ex-2",
+      "title": "Ethene from Sodium Succinate",
+      "question": "Predict the major product when Sodium succinate undergoes this reaction with Electrolysis (aq.).",
+      "reactant": "Sodium succinate",
+      "reagent": "Electrolysis (aq.)",
+      "conditions": "Electrolysis (aq.)",
+      "expectedProduct": "CH2=CH2 + 2 CO2",
+      "equation": "Sodium succinate --(Electrolysis (aq.))--> CH2=CH2 + 2 CO2",
+      "stepByStepSolution": [
+        "Treat Sodium succinate with Electrolysis (aq.).",
+        "Major product formed: CH2=CH2 + 2 CO2."
+      ],
+      "explanation": "1,2-diradical closes to ethene.",
+      "relevantConcept": "Ethene from Sodium Succinate",
+      "commonMistake": "Misidentifying product or stereochemistry for Electrolysis (aq.).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "kolbes-electrolysis-ex-3",
+      "title": "Acetylene from Potassium Maleate",
+      "question": "Predict the major product when Potassium maleate undergoes this reaction with Electrolysis (aq.).",
+      "reactant": "Potassium maleate",
+      "reagent": "Electrolysis (aq.)",
+      "conditions": "Electrolysis (aq.)",
+      "expectedProduct": "HC≡CH + 2 CO2",
+      "equation": "Potassium maleate --(Electrolysis (aq.))--> HC≡CH + 2 CO2",
+      "stepByStepSolution": [
+        "Treat Potassium maleate with Electrolysis (aq.).",
+        "Major product formed: HC≡CH + 2 CO2."
+      ],
+      "explanation": "Vinyl diradical closes to ethyne.",
+      "relevantConcept": "Acetylene from Potassium Maleate",
+      "commonMistake": "Misidentifying product or stereochemistry for Electrolysis (aq.).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Methane (CH4) cannot be prepared by Kolbe electrolysis."
+  ],
+  "exceptions": [
+    "2°/3° carboxylates give significant alkene/ester side products."
+  ],
+  "importantObservations": [
+    "Solution becomes increasingly basic (pH rises) as NaOH forms at the cathode."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

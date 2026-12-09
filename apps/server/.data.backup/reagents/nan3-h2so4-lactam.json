@@ -1,0 +1,128 @@
+{
+  "reagentId": "nan3-h2so4-lactam",
+  "name": "Sodium Azide + Sulfuric Acid (Lactam Synthesis)",
+  "formula": "NaN3 / H2SO4 (on Cyclic Ketones)",
+  "abbreviation": "NaN3 / H2SO4",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Ring Expansion",
+    "Schmidt Lactam Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Cyclic Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cyclohexanone",
+      "startingExample": "Cyclohexanone",
+      "product": "ε-Caprolactam (7-membered)",
+      "productExample": "ε-Caprolactam (7-membered)",
+      "conditions": "NaN3, conc. H2SO4, 0–25 °C"
+    },
+    {
+      "startingGroup": "2-Methylcyclohexanone",
+      "startingExample": "2-Methylcyclohexanone",
+      "product": "7-Methylazepan-2-one (more substituted C migrates)",
+      "productExample": "7-Methylazepan-2-one (more substituted C migrates)",
+      "conditions": "NaN3, H2SO4"
+    }
+  ],
+  "reactionConditions": [
+    "NaN3 + H2SO4 or TFA",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Acid-catalyzed addition of HN3 to a cyclic ketone followed by N2 loss and 1,2-ring-bond migration onto nitrogen yields a ring-expanded lactam (+1 ring atom).",
+  "selectivity": {
+    "chemoselectivity": "Converts ketones directly to lactams in one step.",
+    "regioselectivity": "The more substituted (more electron-rich) α-carbon migrates preferentially to nitrogen.",
+    "stereoselectivity": "Retention of configuration at migrating bridgehead/chiral carbon."
+  },
+  "exceptions": [
+    "Excess NaN3 can form tetrazoles from the lactam/imidoyl intermediate."
+  ],
+  "commonExamTraps": [
+    "Migrating the less substituted carbon on 2-methylcyclohexanone—the more substituted C-2 migrates to N!"
+  ],
+  "examples": [
+    {
+      "exampleId": "nan3-h2so4-lactam-ex-1",
+      "title": "Cyclopentanone to δ-Valerolactam",
+      "question": "Predict the major product when Cyclopentanone is treated with NaN3 / H2SO4.",
+      "reactant": "Cyclopentanone",
+      "reagent": "NaN3 / H2SO4",
+      "conditions": "NaN3 / H2SO4",
+      "expectedProduct": "Piperidin-2-one (δ-valerolactam)",
+      "equation": "Cyclopentanone --(NaN3 / H2SO4)--> Piperidin-2-one (δ-valerolactam)",
+      "stepByStepSolution": [
+        "Apply NaN3 / H2SO4 under standard conditions to Cyclopentanone.",
+        "Obtain Piperidin-2-one (δ-valerolactam)."
+      ],
+      "explanation": "5-membered ketone expands to 6-membered lactam.",
+      "relevantConcept": "Cyclopentanone to δ-Valerolactam",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaN3 / H2SO4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nan3-h2so4-lactam-ex-2",
+      "title": "2-Methylcyclohexanone Regioselectivity",
+      "question": "Predict the major product when 2-Methylcyclohexanone is treated with NaN3 / H2SO4.",
+      "reactant": "2-Methylcyclohexanone",
+      "reagent": "NaN3 / H2SO4",
+      "conditions": "NaN3 / H2SO4",
+      "expectedProduct": "7-Methylazepan-2-one (N attached to C-2)",
+      "equation": "2-Methylcyclohexanone --(NaN3 / H2SO4)--> 7-Methylazepan-2-one (N attached to C-2)",
+      "stepByStepSolution": [
+        "Apply NaN3 / H2SO4 under standard conditions to 2-Methylcyclohexanone.",
+        "Obtain 7-Methylazepan-2-one (N attached to C-2)."
+      ],
+      "explanation": "More substituted C-2 has higher migratory aptitude.",
+      "relevantConcept": "2-Methylcyclohexanone Regioselectivity",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaN3 / H2SO4.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nan3-h2so4-lactam-ex-3",
+      "title": "Cyclobutanone Expansion",
+      "question": "Predict the major product when Cyclobutanone is treated with NaN3 / H2SO4.",
+      "reactant": "Cyclobutanone",
+      "reagent": "NaN3 / H2SO4",
+      "conditions": "NaN3 / H2SO4",
+      "expectedProduct": "Pyrrolidin-2-one (γ-butyrolactam)",
+      "equation": "Cyclobutanone --(NaN3 / H2SO4)--> Pyrrolidin-2-one (γ-butyrolactam)",
+      "stepByStepSolution": [
+        "Apply NaN3 / H2SO4 under standard conditions to Cyclobutanone.",
+        "Obtain Pyrrolidin-2-one (γ-butyrolactam)."
+      ],
+      "explanation": "Relieves 4-membered ring strain.",
+      "relevantConcept": "Cyclobutanone Expansion",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaN3 / H2SO4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 291,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

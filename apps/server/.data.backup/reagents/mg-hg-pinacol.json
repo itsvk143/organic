@@ -1,0 +1,123 @@
+{
+  "reagentId": "mg-hg-pinacol",
+  "name": "Magnesium Amalgam (Pinacol Coupling)",
+  "formula": "Mg/Hg or Na / THF",
+  "abbreviation": "Mg/Hg, then H2O",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Pinacol Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ketone",
+    "Aldehyde"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone (2 eq)",
+      "startingExample": "2 (CH3)2C=O",
+      "product": "Vicinal Diol (Pinacol)",
+      "productExample": "(CH3)2C(OH)–C(OH)(CH3)2",
+      "conditions": "1. Mg/Hg, benzene, 2. H2O"
+    },
+    {
+      "startingGroup": "Aromatic Ketone",
+      "startingExample": "2 Ph2C=O",
+      "product": "Benzopinacol",
+      "productExample": "Ph2C(OH)–C(OH)Ph2",
+      "conditions": "Mg/Hg, then H2O"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous benzene/THF, followed by H2O hydrolysis"
+  ],
+  "mechanismSummary": "Mg transfers one electron to each ketone to form ketyl radical anions, which dimerise via C–C bond formation and chelate Mg²⁺.",
+  "selectivity": {
+    "chemoselectivity": "Reductive dimerisation to 1,2-diols.",
+    "regioselectivity": "C–C bond between carbonyl carbons.",
+    "stereoselectivity": "Chelation favours dl / racemic or meso depending on substrate."
+  },
+  "exceptions": [
+    "Acidification of pinacol triggers Pinacol-Pinacolone Rearrangement!"
+  ],
+  "commonExamTraps": [
+    "Forgetting H2O workup or confusing pinacol coupling with McMurry alkene synthesis."
+  ],
+  "examples": [
+    {
+      "exampleId": "mg-hg-pinacol-ex-1",
+      "title": "Acetone to Pinacol",
+      "question": "Predict the product: 2 (CH3)2C=O + 1. Mg/Hg, 2. H2O.",
+      "reactant": "Acetone",
+      "reagent": "Mg/Hg, then H2O",
+      "conditions": "Mg/Hg, then H2O",
+      "expectedProduct": "2,3-Dimethylbutane-2,3-diol (Pinacol)",
+      "equation": "2 (CH3)2C=O ──(1. Mg/Hg, 2. H2O)──▶ (CH3)2C(OH)C(OH)(CH3)2",
+      "stepByStepSolution": [
+        "Ketyl radical dimerisation."
+      ],
+      "explanation": "Classic synthesis of pinacol.",
+      "relevantConcept": "Pinacol coupling",
+      "commonMistake": "Writing 2,3-dimethylbut-2-ene.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mg-hg-pinacol-ex-2",
+      "title": "Pinacol-Pinacolone Follow-up",
+      "question": "What happens when pinacol is heated with H2SO4?",
+      "reactant": "Pinacol",
+      "reagent": "Mg/Hg, then H2O",
+      "conditions": "H2SO4, Δ",
+      "expectedProduct": "Pinacolone (3,3-dimethylbutan-2-one)",
+      "equation": "(CH3)2C(OH)C(OH)(CH3)2 ──(H⁺, Δ)──▶ (CH3)3CCOCH3 + H2O",
+      "stepByStepSolution": [
+        "Protonation, loss of H2O, 1,2-methyl shift."
+      ],
+      "explanation": "NCERT/JEE classic rearrangement.",
+      "relevantConcept": "Pinacol-pinacolone rearrangement",
+      "commonMistake": "Forming a diene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mg-hg-pinacol-ex-3",
+      "title": "Ketyl Radical Intermediate",
+      "question": "Identify the reactive intermediate in Mg/Hg pinacol coupling.",
+      "reactant": "R2C=O",
+      "reagent": "Mg/Hg, then H2O",
+      "conditions": "Mg/Hg",
+      "expectedProduct": "Ketyl radical anion (R2C•–O⁻)",
+      "equation": "R2C=O + e⁻ ──▶ R2C•–O⁻",
+      "stepByStepSolution": [
+        "Single-electron transfer from Mg."
+      ],
+      "explanation": "Dimerisation of two ketyl radicals.",
+      "relevantConcept": "Ketyl radical",
+      "commonMistake": "Writing carbocation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 248,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

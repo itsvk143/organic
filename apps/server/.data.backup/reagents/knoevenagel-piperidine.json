@@ -1,0 +1,130 @@
+{
+  "reagentId": "knoevenagel-piperidine",
+  "name": "Piperidine / Pyridine (Knoevenagel)",
+  "formula": "Piperidine or Pyridine",
+  "abbreviation": "Piperidine / Pyridine",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Knoevenagel Condensation",
+    "Doebner Modification"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone",
+    "Active Methylene Compound"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde + CH2(COOEt)2",
+      "startingExample": "Aldehyde + CH2(COOEt)2",
+      "product": "Alkylidene malonate (RCH=C(COOEt)2)",
+      "productExample": "Alkylidene malonate (RCH=C(COOEt)2)",
+      "conditions": "Piperidine (cat.), Δ"
+    },
+    {
+      "startingGroup": "Aldehyde + CH2(COOH)2",
+      "startingExample": "Aldehyde + CH2(COOH)2",
+      "product": "(E)-α,β-Unsaturated acid (RCH=CHCOOH)",
+      "productExample": "(E)-α,β-Unsaturated acid (RCH=CHCOOH)",
+      "conditions": "Pyridine / Piperidine, Δ (Doebner)"
+    }
+  ],
+  "reactionConditions": [
+    "Catalytic piperidine or pyridine",
+    "EtOH or benzene, Δ"
+  ],
+  "mechanismSummary": "Weak amine base catalyzes nucleophilic addition of active methylene compounds (Z–CH2–Z', e.g., malonic acid, malononitrile, diethyl malonate) to aldehydes/ketones (often via an iminium ion intermediate) followed by dehydration to form α,β-unsaturated dicarbonyls/acids.",
+  "selectivity": {
+    "chemoselectivity": "Active methylene (pKa 9–13) is selectively deprotonated without triggering self-aldol of enolizable aldehydes.",
+    "regioselectivity": "Condensation occurs strictly at the active methylene carbon.",
+    "stereoselectivity": "Doebner modification with malonic acid + pyridine/piperidine decarboxylates cleanly to the (E)-α,β-unsaturated carboxylic acid."
+  },
+  "exceptions": [
+    "Simple ketones react more slowly than aldehydes unless strong acceptors like malononitrile are used."
+  ],
+  "commonExamTraps": [
+    "Forgetting that malonic acid in pyridine/piperidine (Doebner) loses CO2 to give the mono-acid RCH=CHCOOH, whereas diethyl malonate keeps both ester groups!"
+  ],
+  "examples": [
+    {
+      "exampleId": "knoevenagel-piperidine-ex-1",
+      "title": "Doebner Modification to Cinnamic Acid",
+      "question": "Predict the product of benzaldehyde + malonic acid heated in pyridine/piperidine.",
+      "reactant": "PhCHO + CH2(COOH)2",
+      "reagent": "Piperidine / Pyridine",
+      "conditions": "Pyridine / Piperidine, Δ",
+      "expectedProduct": "(E)-Cinnamic acid (PhCH=CHCOOH) + CO2 + H2O",
+      "equation": "PhCHO + CH2(COOH)2 -> (E)-PhCH=CHCOOH + CO2 + H2O",
+      "stepByStepSolution": [
+        "Piperidine catalyzes condensation of PhCHO and malonic acid.",
+        "Dehydration and decarboxylation yield (E)-cinnamic acid."
+      ],
+      "explanation": "Milder alternative to Perkin condensation for cinnamic acids.",
+      "relevantConcept": "Knoevenagel-Doebner condensation.",
+      "commonMistake": "Retaining both -COOH groups.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "knoevenagel-piperidine-ex-2",
+      "title": "Benzaldehyde + Diethyl Malonate",
+      "question": "What forms from PhCHO + CH2(COOEt)2 with catalytic piperidine?",
+      "reactant": "PhCHO + CH2(COOEt)2",
+      "reagent": "Piperidine / Pyridine",
+      "conditions": "Piperidine (cat.), EtOH, Δ",
+      "expectedProduct": "Diethyl benzylidenemalonate (PhCH=C(COOEt)2)",
+      "equation": "PhCHO + CH2(COOEt)2 -> PhCH=C(COOEt)2 + H2O",
+      "stepByStepSolution": [
+        "Malonate adds to PhCHO/iminium and dehydrates.",
+        "Ester groups do not decarboxylate under mild Knoevenagel conditions."
+      ],
+      "explanation": "Esters remain intact without hydrolysis.",
+      "relevantConcept": "Knoevenagel condensation.",
+      "commonMistake": "Expecting decarboxylation of esters.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "knoevenagel-piperidine-ex-3",
+      "title": "Malononitrile Knoevenagel",
+      "question": "Predict the product of acetone + CH2(CN)2 with catalytic piperidine.",
+      "reactant": "CH3COCH3 + CH2(CN)2",
+      "reagent": "Piperidine / Pyridine",
+      "conditions": "Piperidine (cat.)",
+      "expectedProduct": "2-(Propan-2-ylidene)malononitrile ((CH3)2C=C(CN)2)",
+      "equation": "(CH3)2C=O + CH2(CN)2 -> (CH3)2C=C(CN)2 + H2O",
+      "stepByStepSolution": [
+        "Highly acidic malononitrile (pKa 11) condenses readily even with ketones."
+      ],
+      "explanation": "Strongly stabilized carbanion drives condensation.",
+      "relevantConcept": "Active methylene reactivity.",
+      "commonMistake": "Predicting self-aldol of acetone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 186,
+  "examTier": "JEE_MAIN_ADV"
+}

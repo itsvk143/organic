@@ -1,0 +1,257 @@
+{
+  "reactionId": "lindlar-reduction",
+  "name": "Lindlar's Reduction",
+  "aliases": [
+    "Poisoned Palladium Hydrogenation"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Alkyne"
+  ],
+  "reagents": [
+    "H2",
+    "Pd-CaCO3 poisoned with Pb(OAc)2 / quinoline (or Pd-BaSO4, S)"
+  ],
+  "catalysts": [
+    "Lindlar's catalyst"
+  ],
+  "conditions": [
+    "Room temperature, 1 atm H2"
+  ],
+  "products": [
+    "cis-Alkene (Z-alkene)"
+  ],
+  "equation": "CH3C≡CCH3 + H2 ──(Lindlar cat.)──▶ cis-CH3CH=CHCH3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "But-2-yne",
+      "width": 155,
+      "height": 65,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 34
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 60,
+          "y": 34
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 34
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 34
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 3
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Catalyst poisoning lowers Pd activity so it hydrogenates alkynes rapidly via syn-addition on the metal surface, then stops cleanly at the cis-alkene without over-reduction to alkane.",
+    "electronMovement": "Surface syn-delivery of two H atoms to the alkyne π-bond.",
+    "intermediates": [
+      "Surface-bound vinyl palladium species"
+    ],
+    "stereochemistry": "Strict syn-addition yielding cis-(Z)-alkenes.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Alkyne Adsorption",
+        "description": "Triple bond binds strongly to poisoned Pd surface.",
+        "electronMovement": "Surface syn-delivery of two H atoms to the alkyne π-bond."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Syn-Hydrogenation",
+        "description": "Delivers both H atoms to the same face, releasing cis-alkene.",
+        "electronMovement": "Surface syn-delivery of two H atoms to the alkyne π-bond."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "lindlar-reduction-ex-1",
+      "title": "But-2-yne to cis-But-2-ene",
+      "question": "Predict the major product when CH3C≡CCH3 undergoes this reaction with H2 / Lindlar's catalyst.",
+      "reactant": "CH3C≡CCH3",
+      "reagent": "H2 / Lindlar's catalyst",
+      "conditions": "H2 / Lindlar's catalyst",
+      "expectedProduct": "cis-But-2-ene",
+      "equation": "CH3C≡CCH3 --(H2 / Lindlar's catalyst)--> cis-But-2-ene",
+      "stepByStepSolution": [
+        "Treat CH3C≡CCH3 with H2 / Lindlar's catalyst.",
+        "Major product formed: cis-But-2-ene."
+      ],
+      "explanation": "Classic syn-partial reduction.",
+      "relevantConcept": "But-2-yne to cis-But-2-ene",
+      "commonMistake": "Misidentifying product or stereochemistry for H2 / Lindlar's catalyst.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "lindlar-reduction-ex-2",
+      "title": "Diphenylacetylene Reduction",
+      "question": "Predict the major product when PhC≡CPh undergoes this reaction with H2 / Lindlar's catalyst.",
+      "reactant": "PhC≡CPh",
+      "reagent": "H2 / Lindlar's catalyst",
+      "conditions": "H2 / Lindlar's catalyst",
+      "expectedProduct": "(Z)-Stilbene",
+      "equation": "PhC≡CPh --(H2 / Lindlar's catalyst)--> (Z)-Stilbene",
+      "stepByStepSolution": [
+        "Treat PhC≡CPh with H2 / Lindlar's catalyst.",
+        "Major product formed: (Z)-Stilbene."
+      ],
+      "explanation": "Selective cis-alkene synthesis.",
+      "relevantConcept": "Diphenylacetylene Reduction",
+      "commonMistake": "Misidentifying product or stereochemistry for H2 / Lindlar's catalyst.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "lindlar-reduction-ex-3",
+      "title": "Terminal Alkyne to Alkene",
+      "question": "Predict the major product when Hex-1-yne undergoes this reaction with H2 / Lindlar's catalyst.",
+      "reactant": "Hex-1-yne",
+      "reagent": "H2 / Lindlar's catalyst",
+      "conditions": "H2 / Lindlar's catalyst",
+      "expectedProduct": "Hex-1-ene",
+      "equation": "Hex-1-yne --(H2 / Lindlar's catalyst)--> Hex-1-ene",
+      "stepByStepSolution": [
+        "Treat Hex-1-yne with H2 / Lindlar's catalyst.",
+        "Major product formed: Hex-1-ene."
+      ],
+      "explanation": "Stops cleanly at terminal alkene.",
+      "relevantConcept": "Terminal Alkyne to Alkene",
+      "commonMistake": "Misidentifying product or stereochemistry for H2 / Lindlar's catalyst.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Prolonged exposure can slowly over-reduce terminal alkenes."
+  ],
+  "exceptions": [
+    "Contrast with Birch reduction (Na/liq. NH3) which gives trans-alkenes."
+  ],
+  "importantObservations": [
+    "Complementary stereoselectivity to Birch reduction."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

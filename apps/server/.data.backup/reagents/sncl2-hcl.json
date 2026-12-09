@@ -1,0 +1,126 @@
+{
+  "reagentId": "sncl2-hcl",
+  "name": "Stannous Chloride & HCl (Stephen)",
+  "formula": "SnCl2 / HCl, then H3O⁺",
+  "abbreviation": "SnCl2 / HCl",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Stephen Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl Nitrile",
+    "Aryl Nitrile"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Nitrile",
+      "startingExample": "CH3CN",
+      "product": "Aldehyde",
+      "productExample": "CH3CHO",
+      "conditions": "1. SnCl2/HCl (ether), 2. H2O, boil"
+    },
+    {
+      "startingGroup": "Diazonium Salt (excess SnCl2)",
+      "startingExample": "ArN2⁺Cl⁻",
+      "product": "Arylhydrazine",
+      "productExample": "ArNHNH2",
+      "conditions": "SnCl2 / HCl"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous ether saturated with HCl gas, then boiling H2O"
+  ],
+  "mechanismSummary": "Sn(II) transfers 2 electrons to protonated nitrile to form an insoluble aldimine stannichloride salt, which hydrolyses to an aldehyde.",
+  "selectivity": {
+    "chemoselectivity": "Converts R–CN to R–CHO without over-reduction to alcohol.",
+    "regioselectivity": "Nitrile carbon.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Sterically hindered nitriles give poor yields (use DIBAL-H instead)."
+  ],
+  "commonExamTraps": [
+    "Writing RCH2NH2 instead of RCHO."
+  ],
+  "examples": [
+    {
+      "exampleId": "sncl2-hcl-ex-1",
+      "title": "Ethanenitrile to Ethanal",
+      "question": "Predict the product: CH3CN + 1. SnCl2/HCl, 2. H3O+.",
+      "reactant": "CH3CN",
+      "reagent": "SnCl2 / HCl",
+      "conditions": "Ether, then boil H2O",
+      "expectedProduct": "Ethanal (CH3CHO)",
+      "equation": "CH3CN ──(1. SnCl2/HCl, 2. H3O⁺)──▶ CH3CHO + NH4⁺",
+      "stepByStepSolution": [
+        "Imine intermediate [CH3CH=NH2]2[SnCl6] hydrolyses to CH3CHO."
+      ],
+      "explanation": "NCERT Unit 12 named reaction.",
+      "relevantConcept": "Stephen reduction",
+      "commonMistake": "Writing ethanamine.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sncl2-hcl-ex-2",
+      "title": "Benzonitrile to Benzaldehyde",
+      "question": "Convert benzonitrile to benzaldehyde.",
+      "reactant": "C6H5CN",
+      "reagent": "SnCl2 / HCl",
+      "conditions": "SnCl2/HCl, H2O",
+      "expectedProduct": "Benzaldehyde",
+      "equation": "PhCN ──(SnCl2/HCl, H2O)──▶ PhCHO",
+      "stepByStepSolution": [
+        "Aldimine salt precipitates and hydrolyses."
+      ],
+      "explanation": "Works for both alkyl and aryl nitriles.",
+      "relevantConcept": "Aryl nitrile reduction",
+      "commonMistake": "Writing benzoic acid.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "sncl2-hcl-ex-3",
+      "title": "Intermediate Identification",
+      "question": "What is the intermediate before hydrolysis in Stephen reduction?",
+      "reactant": "RCN",
+      "reagent": "SnCl2 / HCl",
+      "conditions": "SnCl2/HCl",
+      "expectedProduct": "Aldimine (RCH=NH·HCl)",
+      "equation": "RCN + SnCl2 + 3 HCl ──▶ RCH=NH·HCl + SnCl4",
+      "stepByStepSolution": [
+        "2e⁻ reduction stops at imine."
+      ],
+      "explanation": "Imine hydrolysis releases NH4Cl + RCHO.",
+      "relevantConcept": "Imine intermediate",
+      "commonMistake": "Writing primary amine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "rosenmund-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 56,
+  "examTier": "NCERT_CORE"
+}

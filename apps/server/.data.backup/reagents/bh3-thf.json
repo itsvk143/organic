@@ -1,0 +1,139 @@
+{
+  "reagentId": "bh3-thf",
+  "name": "Borane–Tetrahydrofuran Complex",
+  "formula": "BH3·THF",
+  "abbreviation": "BH3·THF",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Electrophilic Reduction",
+    "Hydroboration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid",
+    "Alkene",
+    "Alkyne",
+    "Amide",
+    "Nitrile"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Carboxylic Acid",
+      "startingExample": "RCOOH",
+      "product": "Primary Alcohol",
+      "productExample": "RCH2OH",
+      "conditions": "THF, 0–25 °C, then H3O⁺"
+    },
+    {
+      "startingGroup": "Alkene",
+      "startingExample": "RCH=CH2",
+      "product": "Trialkylborane (→ 1° Alcohol with H2O2/OH⁻)",
+      "productExample": "RCH2CH2OH",
+      "conditions": "THF, 25 °C"
+    },
+    {
+      "startingGroup": "Ester / Nitro / Halide",
+      "startingExample": "RCOOR′",
+      "product": "Unreactive / Very Slow",
+      "productExample": "Intact",
+      "conditions": "THF, 0 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF, 0–25 °C"
+  ],
+  "mechanismSummary": "Electrophilic boron coordinates to the electron-rich carbonyl oxygen of –COOH (forming a triacyloxyborane intermediate), enabling rapid reduction of carboxylic acids faster than esters or ketones.",
+  "selectivity": {
+    "chemoselectivity": "Reduces –COOH selectively in the presence of esters, nitro groups, and aryl halides!",
+    "regioselectivity": "Anti-Markovnikov addition to alkenes.",
+    "stereoselectivity": "Syn-addition across C=C."
+  },
+  "exceptions": [
+    "If both C=C and –COOH are present, hydroboration of C=C also occurs."
+  ],
+  "commonExamTraps": [
+    "Thinking NaBH4 or LiAlH4 is needed for –COOH when an ester must be preserved (only BH3·THF reduces –COOH over –COOR!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "bh3-thf-ex-1",
+      "title": "Acid vs Ester Chemoselectivity",
+      "question": "Predict the product: HOOC–CH2CH2–COOCH3 + 1. BH3·THF, 2. H3O⁺.",
+      "reactant": "Monomethyl succinate",
+      "reagent": "BH3·THF",
+      "conditions": "THF, 0 °C, H3O⁺",
+      "expectedProduct": "Methyl 4-hydroxybutanoate (HOCH2CH2CH2COOCH3)",
+      "equation": "HOOC(CH2)2COOMe ──(1. BH3·THF, 2. H3O⁺)──▶ HOCH2(CH2)2COOMe",
+      "stepByStepSolution": [
+        "BH3·THF selectively reduces electron-rich –COOH.",
+        "Ester –COOCH3 remains intact."
+      ],
+      "explanation": "Opposite selectivity to NaBH4/LiAlH4.",
+      "relevantConcept": "Electrophilic vs nucleophilic reduction",
+      "commonMistake": "Reducing the ester instead of the acid.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "bh3-thf-ex-2",
+      "title": "Propene Hydroboration",
+      "question": "What is formed when propene reacts with BH3·THF followed by H2O2/OH⁻?",
+      "reactant": "CH3CH=CH2",
+      "reagent": "BH3·THF",
+      "conditions": "THF, then H2O2/OH⁻",
+      "expectedProduct": "Propan-1-ol",
+      "equation": "CH3CH=CH2 ──(1. BH3·THF, 2. H2O2/OH⁻)──▶ CH3CH2CH2OH",
+      "stepByStepSolution": [
+        "Syn anti-Markovnikov hydroboration followed by oxidation."
+      ],
+      "explanation": "Core NCERT reaction.",
+      "relevantConcept": "Hydroboration-oxidation",
+      "commonMistake": "Writing propan-2-ol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "bh3-thf-ex-3",
+      "title": "Nitrobenzoic Acid Reduction",
+      "question": "Predict the product of p-NO2C6H4COOH + BH3·THF (followed by H2O).",
+      "reactant": "4-Nitrobenzoic acid",
+      "reagent": "BH3·THF",
+      "conditions": "THF, 25 °C",
+      "expectedProduct": "4-Nitrobenzyl alcohol",
+      "equation": "p-NO2C6H4COOH ──(BH3·THF, H2O)──▶ p-NO2C6H4CH2OH",
+      "stepByStepSolution": [
+        "–NO2 is untouched; –COOH reduces to –CH2OH."
+      ],
+      "explanation": "Clean chemoselectivity.",
+      "relevantConcept": "Functional group tolerance",
+      "commonMistake": "Reducing –NO2 to –NH2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [
+    "hydroboration-oxidation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 11",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 160,
+  "examTier": "JEE_MAIN_ADV"
+}

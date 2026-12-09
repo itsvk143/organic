@@ -1,0 +1,130 @@
+{
+  "reagentId": "nanh2-liq-nh3-alkyne",
+  "name": "Sodamide in Liquid Ammonia (Elimination)",
+  "formula": "NaNH2 / liq. NH3",
+  "abbreviation": "NaNH2 / NH3",
+  "category": "Elimination Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Double Dehydrohalogenation",
+    "Alkyne Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Vicinal Dihalide",
+    "Geminal Dihalide",
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Vicinal/Geminal dihalide",
+      "startingExample": "Vicinal/Geminal dihalide",
+      "product": "Alkyne",
+      "productExample": "Alkyne",
+      "conditions": "2–3 equiv NaNH2 / liq. NH3, then H2O"
+    },
+    {
+      "startingGroup": "Terminal alkyne",
+      "startingExample": "Terminal alkyne",
+      "product": "Sodium acetylide (RC≡CNa)",
+      "productExample": "Sodium acetylide (RC≡CNa)",
+      "conditions": "1 equiv NaNH2 / liq. NH3"
+    }
+  ],
+  "reactionConditions": [
+    "Liquid NH3 (-33 °C) or mineral oil (150 °C)",
+    "Excess NaNH2 + H2O workup for terminal alkynes"
+  ],
+  "mechanismSummary": "Very strong amide base (NH2-, pKa NH3 ≈ 38) drives two consecutive E2 eliminations on vicinal or geminal dihalides to form alkynes; 3 equiv are needed for terminal alkynes so the acidic sp C–H is deprotonated until aqueous workup.",
+  "selectivity": {
+    "chemoselectivity": "Stronger than alc. KOH, enabling the difficult second elimination from vinyl halides.",
+    "regioselectivity": "Forms terminal alkynes cleanly when excess NaNH2 + H2O workup is used (alumina/NaNH2 isomerizes internal alkynes to terminal).",
+    "stereoselectivity": "Anti-E2 elimination."
+  },
+  "exceptions": [
+    "If water workup is omitted for a terminal alkyne, it remains as RC≡C-Na+."
+  ],
+  "commonExamTraps": [
+    "Using 2 equiv instead of 3 equiv NaNH2 for converting RCHBrCH2Br to RC≡CH (the 3rd equiv is consumed by terminal alkyne acidity)."
+  ],
+  "examples": [
+    {
+      "exampleId": "nanh2-liq-nh3-alkyne-ex-1",
+      "title": "Vicinal Dihalide to Terminal Alkyne",
+      "question": "Predict the major product when 1,2-Dibromopropane is treated with NaNH2 / liq. NH3.",
+      "reactant": "1,2-Dibromopropane",
+      "reagent": "NaNH2 / NH3",
+      "conditions": "NaNH2 / liq. NH3",
+      "expectedProduct": "Propyne (after H2O)",
+      "equation": "1,2-Dibromopropane --(NaNH2 / liq. NH3)--> Propyne (after H2O)",
+      "stepByStepSolution": [
+        "Apply NaNH2 / liq. NH3 under standard conditions to 1,2-Dibromopropane.",
+        "Obtain Propyne (after H2O)."
+      ],
+      "explanation": "3 equiv NaNH2 drives double E2 and acetylide formation; H2O restores propyne.",
+      "relevantConcept": "Vicinal Dihalide to Terminal Alkyne",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNH2 / liq. NH3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nanh2-liq-nh3-alkyne-ex-2",
+      "title": "Geminal Dihalide to Alkyne",
+      "question": "Predict the major product when 1,1-Dichlorobutane is treated with NaNH2 / liq. NH3.",
+      "reactant": "1,1-Dichlorobutane",
+      "reagent": "NaNH2 / NH3",
+      "conditions": "NaNH2 / liq. NH3",
+      "expectedProduct": "But-1-yne",
+      "equation": "1,1-Dichlorobutane --(NaNH2 / liq. NH3)--> But-1-yne",
+      "stepByStepSolution": [
+        "Apply NaNH2 / liq. NH3 under standard conditions to 1,1-Dichlorobutane.",
+        "Obtain But-1-yne."
+      ],
+      "explanation": "Double dehydrohalogenation of gem-dihalide.",
+      "relevantConcept": "Geminal Dihalide to Alkyne",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNH2 / liq. NH3.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nanh2-liq-nh3-alkyne-ex-3",
+      "title": "Internal to Terminal Alkyne Isomerization",
+      "question": "Predict the major product when But-2-yne is treated with NaNH2 / liq. NH3.",
+      "reactant": "But-2-yne",
+      "reagent": "NaNH2 / NH3",
+      "conditions": "NaNH2 / liq. NH3",
+      "expectedProduct": "But-1-yne (after H2O)",
+      "equation": "But-2-yne --(NaNH2 / liq. NH3)--> But-1-yne (after H2O)",
+      "stepByStepSolution": [
+        "Apply NaNH2 / liq. NH3 under standard conditions to But-2-yne.",
+        "Obtain But-1-yne (after H2O)."
+      ],
+      "explanation": "Hot NaNH2 shifts triple bond to terminal position due to acetylide salt stability.",
+      "relevantConcept": "Internal to Terminal Alkyne Isomerization",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNH2 / liq. NH3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 82,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,124 @@
+{
+  "reagentId": "k3fe-cn-6",
+  "name": "Potassium Ferricyanide",
+  "formula": "K3[Fe(CN)6] / OH⁻",
+  "abbreviation": "K3[Fe(CN)6] / OH⁻",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Phenolic Radical Coupling",
+    "Sharpless AD Co-oxidant"
+  ],
+  "compatibleFunctionalGroups": [
+    "2-Naphthol",
+    "Phenol",
+    "Alkene (with OsO4 in AD-mix)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2-Naphthol",
+      "startingExample": "2-Naphthol",
+      "product": "1,1′-Bi-2-naphthol (BINOL)",
+      "productExample": "BINOL",
+      "conditions": "aq. NaOH, 25–60 °C"
+    },
+    {
+      "startingGroup": "p-Cresol",
+      "startingExample": "2 p-Cresol",
+      "product": "Pummerer's Ketone (ortho-para coupling)",
+      "productExample": "Pummerer's ketone",
+      "conditions": "K3[Fe(CN)6] / OH⁻"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous NaOH or t-BuOH/H2O (AD-mix)"
+  ],
+  "mechanismSummary": "Mild 1-electron oxidant (Fe³⁺ → Fe²⁺) oxidises phenoxides to phenoxy radicals, which undergo C–C dimerisation (e.g. 2-naphthol → BINOL), and acts as stoichiometric oxidant in Sharpless AD-mix.",
+  "selectivity": {
+    "chemoselectivity": "Selective 1e⁻ phenolic coupling without destroying aromaticity.",
+    "regioselectivity": "C-1 of 2-naphthol (giving BINOL).",
+    "stereoselectivity": "With chiral ligands in AD-mix-α/β, gives enantioselective syn-diols."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Expecting ring cleavage instead of oxidative C–C dimerisation."
+  ],
+  "examples": [
+    {
+      "exampleId": "k3fe-cn-6-ex-1",
+      "title": "2-Naphthol to BINOL",
+      "question": "Predict the product: 2-naphthol + K3[Fe(CN)6] / NaOH.",
+      "reactant": "2-Naphthol",
+      "reagent": "K3[Fe(CN)6] / OH⁻",
+      "conditions": "aq. NaOH",
+      "expectedProduct": "1,1′-Bi-2-naphthol (BINOL)",
+      "equation": "2 2-Naphthol + 2 [Fe(CN)6]³⁻ + 2 OH⁻ ──▶ BINOL + 2 [Fe(CN)6]⁴⁻ + 2 H2O",
+      "stepByStepSolution": [
+        "Phenoxy radical couples at C-1, followed by tautomerisation."
+      ],
+      "explanation": "Famous chiral ligand precursor.",
+      "relevantConcept": "Oxidative phenolic coupling",
+      "commonMistake": "Writing 1,2-naphthoquinone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "k3fe-cn-6-ex-2",
+      "title": "Role in Sharpless AD-mix",
+      "question": "What is the stoichiometric oxidant in Sharpless Asymmetric Dihydroxylation (AD-mix-α/β)?",
+      "reactant": "Alkene + AD-mix",
+      "reagent": "K3[Fe(CN)6] / OH⁻",
+      "conditions": "t-BuOH/H2O",
+      "expectedProduct": "K3[Fe(CN)6] reoxidises Os(VI) to Os(VIII)",
+      "equation": "Os(VI) + 2 [Fe(CN)6]³⁻ ──▶ Os(VIII) + 2 [Fe(CN)6]⁴⁻",
+      "stepByStepSolution": [
+        "Keeps OsO4 catalytic in biphasic medium."
+      ],
+      "explanation": "Sharpless AD mechanism.",
+      "relevantConcept": "AD-mix co-oxidant",
+      "commonMistake": "Saying NMO is in AD-mix.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "k3fe-cn-6-ex-3",
+      "title": "Redox Half-Reaction",
+      "question": "What does [Fe(CN)6]³⁻ reduce to?",
+      "reactant": "K3[Fe(CN)6]",
+      "reagent": "K3[Fe(CN)6] / OH⁻",
+      "conditions": "Alkaline",
+      "expectedProduct": "[Fe(CN)6]⁴⁻ (Ferrocyanide)",
+      "equation": "[Fe(CN)6]³⁻ + e⁻ ──▶ [Fe(CN)6]⁴⁻",
+      "stepByStepSolution": [
+        "1-electron reduction."
+      ],
+      "explanation": "Coordination redox.",
+      "relevantConcept": "1e⁻ oxidant",
+      "commonMistake": "Writing Fe²⁺ + 6 CN⁻.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 242,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

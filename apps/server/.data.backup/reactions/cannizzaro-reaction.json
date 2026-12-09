@@ -1,0 +1,207 @@
+{
+  "reactionId": "cannizzaro-reaction",
+  "name": "Cannizzaro Reaction",
+  "aliases": [
+    "Disproportionation of Non-Enolisable Aldehydes"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Aldehyde WITHOUT α-hydrogen (e.g., HCHO, C6H5CHO, (CH3)3CCHO)"
+  ],
+  "reagents": [
+    "Concentrated NaOH or KOH (50% aq. alkali)"
+  ],
+  "catalysts": [
+    "Strong base (OH⁻)"
+  ],
+  "conditions": [
+    "Room temperature to gentle heating",
+    "Concentrated alkali"
+  ],
+  "products": [
+    "Carboxylate salt (oxidised product)",
+    "Primary alcohol (reduced product)"
+  ],
+  "equation": "2 HCHO + conc. NaOH  ──▶  CH3OH + HCOONa",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Formaldehyde (No α-H)",
+      "width": 240,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 110,
+          "y": 60
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 110,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 170,
+          "y": 60
+        }
+      ],
+      "bonds": [
+        {
+          "from": "h1",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "c1",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Nucleophilic attack of OH⁻ on the carbonyl carbon forms a tetrahedral dianion/monoanion intermediate, which transfers a hydride ion (H⁻) directly to a second aldehyde molecule in the rate-determining step.",
+    "electronMovement": "OH⁻ attacks C=O → Hydride (H⁻) transfers to second C=O → Fast proton exchange gives RCOO⁻ and RCH2OH.",
+    "intermediates": [
+      "Hydroxyalkoxide tetrahedral intermediate"
+    ],
+    "rateDeterminingStep": "Hydride transfer from tetrahedral intermediate to second aldehyde molecule",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Nucleophilic Addition of OH⁻",
+        "description": "OH⁻ attacks the carbonyl carbon of the aldehyde to form a tetrahedral alkoxide intermediate.",
+        "electronMovement": "HO⁻ → C=O; C=O π-bond → O⁻",
+        "intermediate": "R–CH(OH)(O⁻)"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydride Transfer (RDS)",
+        "description": "The tetrahedral intermediate transfers a hydride ion (H⁻) directly to the carbonyl carbon of a second aldehyde molecule.",
+        "electronMovement": "O⁻ → C=O; C–H bond → second aldehyde C=O",
+        "intermediate": "RCOOH + RCH2O⁻"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Proton Exchange",
+        "description": "Fast acid-base proton transfer yields the thermodynamically stable carboxylate salt and alcohol.",
+        "electronMovement": "RCH2O⁻ abstracts H⁺ from RCOOH"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "can-ex-1",
+      "title": "Self-Cannizzaro of Benzaldehyde",
+      "question": "Identify the products formed when benzaldehyde is warmed with 50% NaOH.",
+      "reactant": "C6H5CHO (Benzaldehyde)",
+      "reagent": "50% aq. NaOH",
+      "conditions": "Warm",
+      "expectedProduct": "Benzyl alcohol + Sodium benzoate",
+      "equation": "2 C6H5CHO + NaOH (conc.) ──▶ C6H5CH2OH + C6H5COONa",
+      "stepByStepSolution": [
+        "Benzaldehyde lacks α-H (ipso carbon has no H).",
+        "One molecule is reduced to benzyl alcohol (C6H5CH2OH).",
+        "The other is oxidised to sodium benzoate (C6H5COONa)."
+      ],
+      "explanation": "Disproportionation occurs because no enolisable α-hydrogen is present.",
+      "relevantConcept": "Self-Cannizzaro disproportionation",
+      "commonMistake": "Writing benzoic acid instead of sodium benzoate in basic medium before acidification.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "can-ex-2",
+      "title": "Crossed Cannizzaro with Formaldehyde",
+      "question": "Predict the major products when benzaldehyde and formaldehyde react with concentrated KOH.",
+      "reactant": "C6H5CHO + HCHO",
+      "reagent": "conc. KOH",
+      "conditions": "Room temperature",
+      "expectedProduct": "Benzyl alcohol + Potassium formate",
+      "equation": "C6H5CHO + HCHO + KOH ──▶ C6H5CH2OH + HCOOK",
+      "stepByStepSolution": [
+        "HCHO is more electrophilic and less sterically hindered than C6H5CHO.",
+        "OH⁻ preferentially attacks HCHO to form CH2(OH)(O⁻).",
+        "HCHO acts as the hydride donor, getting oxidised to HCOOK, while C6H5CHO is reduced to C6H5CH2OH."
+      ],
+      "explanation": "In crossed Cannizzaro with HCHO, formaldehyde is ALWAYS oxidised to formate because it forms the tetrahedral adduct faster.",
+      "relevantConcept": "Crossed Cannizzaro selectivity",
+      "commonMistake": "Oxidising benzaldehyde to benzoate instead of formaldehyde to formate.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "can-ex-3",
+      "title": "Intramolecular Cannizzaro of Phenylglyoxal",
+      "question": "What is the product when phenylglyoxal (Ph–CO–CHO) is treated with aqueous NaOH followed by H3O⁺?",
+      "reactant": "C6H5–CO–CHO",
+      "reagent": "1. aq. NaOH  2. H3O⁺",
+      "conditions": "Room temperature",
+      "expectedProduct": "Mandelic acid (Ph–CH(OH)–COOH)",
+      "equation": "Ph–CO–CHO ──(1. NaOH, 2. H3O⁺)──▶ Ph–CH(OH)–COOH",
+      "stepByStepSolution": [
+        "Aldehyde carbon is more electrophilic than ketone carbon, so OH⁻ attacks –CHO.",
+        "Intramolecular hydride transfer occurs from the aldehyde adduct to the adjacent ketone carbonyl.",
+        "Protonation on acidification yields α-hydroxy acid (mandelic acid)."
+      ],
+      "explanation": "1,2-Dicarbonyls without α-H undergo rapid intramolecular Cannizzaro reaction.",
+      "relevantConcept": "Intramolecular Cannizzaro reaction",
+      "commonMistake": "Attacking the ketone group first instead of the more reactive aldehyde group.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Aldehydes with α-hydrogen undergo Aldol condensation instead of Cannizzaro.",
+    "Ketones do not undergo Cannizzaro reaction."
+  ],
+  "exceptions": [
+    "2-Methylpropanal (isobutyraldehyde) has 1 α-H but with concentrated alkali at high temperature (450 K) gives Cannizzaro-type products due to steric hindrance in aldol.",
+    "Chloral (CCl3CHO) undergoes haloform-like C–C cleavage with NaOH to yield CHCl3 + HCOONa instead of Cannizzaro."
+  ],
+  "importantObservations": [
+    "Third-order kinetics in dilute/moderate base: Rate = k[RCHO]²[OH⁻]; fourth-order at very high [OH⁻].",
+    "Deuterium labelling (D2O solvent) shows NO deuterium incorporation at the CH2 of alcohol, proving direct intramolecular/intermolecular hydride transfer."
+  ],
+  "relatedReactions": [
+    "aldol-condensation",
+    "haloform-reaction",
+    "benzoin-condensation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

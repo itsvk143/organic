@@ -1,0 +1,122 @@
+{
+  "reagentId": "nabio3",
+  "name": "Sodium Bismuthate",
+  "formula": "NaBiO3",
+  "abbreviation": "NaBiO3 / H⁺",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Acidic Glycol & α-Hydroxy Acid Cleavage"
+  ],
+  "compatibleFunctionalGroups": [
+    "1,2-Diol",
+    "α-Hydroxy Acid"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α-Hydroxy Acid",
+      "startingExample": "CH3CH(OH)COOH",
+      "product": "Aldehyde + CO2",
+      "productExample": "CH3CHO + CO2",
+      "conditions": "aq. H3PO4, 25 °C"
+    },
+    {
+      "startingGroup": "1,2-Diol",
+      "startingExample": "RCH(OH)CH(OH)R′",
+      "product": "RCHO + R′CHO",
+      "productExample": "RCHO + R′CHO",
+      "conditions": "AcOH or H3PO4"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous H3PO4 or AcOH, 25 °C"
+  ],
+  "mechanismSummary": "Strong Bi(V) oxidant cleaves 1,2-diols and α-hydroxy acids rapidly in acidic aqueous media (where Bi(V) reduces to Bi(III)).",
+  "selectivity": {
+    "chemoselectivity": "Cleaves 1,2-oxygenated C–C bonds like HIO4.",
+    "regioselectivity": "Vicinal C–C bond.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Insoluble in water/organics (heterogeneous suspension)."
+  ],
+  "commonExamTraps": [
+    "Confusing its cleavage products with simple alcohol oxidation."
+  ],
+  "examples": [
+    {
+      "exampleId": "nabio3-ex-1",
+      "title": "Lactic Acid Cleavage",
+      "question": "Predict the products: CH3CH(OH)COOH + NaBiO3 / H3PO4.",
+      "reactant": "Lactic acid",
+      "reagent": "NaBiO3 / H⁺",
+      "conditions": "H3PO4, 25 °C",
+      "expectedProduct": "Ethanal + CO2",
+      "equation": "CH3CH(OH)COOH ──(NaBiO3/H3PO4)──▶ CH3CHO + CO2",
+      "stepByStepSolution": [
+        "C1–C2 bond cleaves; –COOH becomes CO2."
+      ],
+      "explanation": "Clean α-hydroxy acid cleavage.",
+      "relevantConcept": "Bismuthate cleavage",
+      "commonMistake": "Writing pyruvic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nabio3-ex-2",
+      "title": "Pinacol Cleavage",
+      "question": "Predict the product: Pinacol + NaBiO3 / AcOH.",
+      "reactant": "(CH3)2C(OH)C(OH)(CH3)2",
+      "reagent": "NaBiO3 / H⁺",
+      "conditions": "AcOH",
+      "expectedProduct": "2 Acetone",
+      "equation": "Pinacol ──(NaBiO3)──▶ 2 (CH3)2CO",
+      "stepByStepSolution": [
+        "Cleaves central C–C bond."
+      ],
+      "explanation": "Alternative to HIO4.",
+      "relevantConcept": "Glycol cleavage",
+      "commonMistake": "Writing pinacolone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nabio3-ex-3",
+      "title": "Bi(V) Redox Change",
+      "question": "What does Bi(V) in NaBiO3 reduce to?",
+      "reactant": "NaBiO3",
+      "reagent": "NaBiO3 / H⁺",
+      "conditions": "Acidic",
+      "expectedProduct": "Bi³⁺",
+      "equation": "Bi(V) + 2 e⁻ ──▶ Bi(III)",
+      "stepByStepSolution": [
+        "Inert-pair effect makes Bi(III) very stable, making Bi(V) a fierce oxidant."
+      ],
+      "explanation": "p-Block + organic crossover.",
+      "relevantConcept": "Inert pair effect oxidant",
+      "commonMistake": "Saying Bi(0).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 236,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

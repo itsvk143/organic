@@ -1,0 +1,132 @@
+{
+  "reagentId": "zerewitinoff-ch3mgbr",
+  "name": "Methylmagnesium Bromide (Zerewitinoff Test)",
+  "formula": "CH3MgBr",
+  "abbreviation": "CH3MgBr (Zerewitinoff)",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Zerewitinoff Active Hydrogen Estimation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alcohol",
+    "Phenol",
+    "Carboxylic Acid",
+    "1°/2° Amine",
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "R-OH / R-NH2 / R-SH / RC≡CH",
+      "startingExample": "R-OH / R-NH2 / R-SH / RC≡CH",
+      "product": "1 mol CH4↑ per active H",
+      "productExample": "1 mol CH4↑ per active H",
+      "conditions": "Excess CH3MgBr / dry ether or anisole"
+    },
+    {
+      "startingGroup": "Polyol (n -OH groups)",
+      "startingExample": "Polyol (n -OH groups)",
+      "product": "n mol CH4↑",
+      "productExample": "n mol CH4↑",
+      "conditions": "Excess CH3MgBr"
+    }
+  ],
+  "reactionConditions": [
+    "Excess CH3MgBr in dry ether/dibutyl ether",
+    "Gas burette measurement at STP"
+  ],
+  "mechanismSummary": "Quantitative acid-base reaction: CH3(δ-) abstracts every active acidic proton (-OH, -NH, -SH, -C≡CH) instantaneously to evolve 1 mole of CH4 gas (22.4 L at STP) per active hydrogen.",
+  "selectivity": {
+    "chemoselectivity": "Counts total active hydrogens; ketones/esters consume CH3MgBr by addition without evolving CH4.",
+    "regioselectivity": "Acid-base proton transfer.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Primary amine (-NH2) evolves 1 mol CH4 rapidly at RT (2nd N-H only on heating); amide (-CONH2) evolves 1 mol at RT."
+  ],
+  "commonExamTraps": [
+    "Forgetting that 1 mole of active H gives 1 mole of CH4 (22.4 L at STP), whereas Na metal gives 0.5 mole of H2 (11.2 L at STP)!"
+  ],
+  "examples": [
+    {
+      "exampleId": "zerewitinoff-ch3mgbr-ex-1",
+      "title": "Counting -OH Groups in Glucose",
+      "question": "Predict the major product when 1 mol α-D-Glucose + excess CH3MgBr is treated with CH3MgBr (Zerewitinoff).",
+      "reactant": "1 mol α-D-Glucose + excess CH3MgBr",
+      "reagent": "CH3MgBr (Zerewitinoff)",
+      "conditions": "CH3MgBr (Zerewitinoff)",
+      "expectedProduct": "5 mol CH4↑",
+      "equation": "1 mol α-D-Glucose + excess CH3MgBr --(CH3MgBr (Zerewitinoff))--> 5 mol CH4↑",
+      "stepByStepSolution": [
+        "Apply CH3MgBr (Zerewitinoff) under standard conditions to 1 mol α-D-Glucose + excess CH3MgBr.",
+        "Obtain 5 mol CH4↑."
+      ],
+      "explanation": "Five -OH groups in cyclic glucose evolve 5 mol CH4.",
+      "relevantConcept": "Counting -OH Groups in Glucose",
+      "commonMistake": "Confusing selectivity or stoichiometry of CH3MgBr (Zerewitinoff).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "zerewitinoff-ch3mgbr-ex-2",
+      "title": "p-Hydroxybenzoic Acid",
+      "question": "Predict the major product when 1 mol p-HOC6H4COOH + excess CH3MgBr is treated with CH3MgBr (Zerewitinoff).",
+      "reactant": "1 mol p-HOC6H4COOH + excess CH3MgBr",
+      "reagent": "CH3MgBr (Zerewitinoff)",
+      "conditions": "CH3MgBr (Zerewitinoff)",
+      "expectedProduct": "2 mol CH4↑",
+      "equation": "1 mol p-HOC6H4COOH + excess CH3MgBr --(CH3MgBr (Zerewitinoff))--> 2 mol CH4↑",
+      "stepByStepSolution": [
+        "Apply CH3MgBr (Zerewitinoff) under standard conditions to 1 mol p-HOC6H4COOH + excess CH3MgBr.",
+        "Obtain 2 mol CH4↑."
+      ],
+      "explanation": "Both phenolic -OH and -COOH have active H.",
+      "relevantConcept": "p-Hydroxybenzoic Acid",
+      "commonMistake": "Confusing selectivity or stoichiometry of CH3MgBr (Zerewitinoff).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "zerewitinoff-ch3mgbr-ex-3",
+      "title": "4-Amino-1-butyne at RT",
+      "question": "Predict the major product when 1 mol H2N(CH2)2C≡CH + excess CH3MgBr is treated with CH3MgBr (Zerewitinoff).",
+      "reactant": "1 mol H2N(CH2)2C≡CH + excess CH3MgBr",
+      "reagent": "CH3MgBr (Zerewitinoff)",
+      "conditions": "CH3MgBr (Zerewitinoff)",
+      "expectedProduct": "2 mol CH4↑ (at RT)",
+      "equation": "1 mol H2N(CH2)2C≡CH + excess CH3MgBr --(CH3MgBr (Zerewitinoff))--> 2 mol CH4↑ (at RT)",
+      "stepByStepSolution": [
+        "Apply CH3MgBr (Zerewitinoff) under standard conditions to 1 mol H2N(CH2)2C≡CH + excess CH3MgBr.",
+        "Obtain 2 mol CH4↑ (at RT)."
+      ],
+      "explanation": "One from -NH2 (rapid) and one from ≡C-H.",
+      "relevantConcept": "4-Amino-1-butyne at RT",
+      "commonMistake": "Confusing selectivity or stoichiometry of CH3MgBr (Zerewitinoff).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Organic Chemistry – Some Basic Principles"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "MS Chouhan"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 193,
+  "examTier": "JEE_MAIN_ADV"
+}

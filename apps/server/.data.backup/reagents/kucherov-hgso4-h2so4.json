@@ -1,0 +1,128 @@
+{
+  "reagentId": "kucherov-hgso4-h2so4",
+  "name": "Mercuric Sulfate + Dilute H2SO4 (Kucherov)",
+  "formula": "HgSO4 / dil. H2SO4",
+  "abbreviation": "HgSO4 / H2SO4",
+  "category": "Addition Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Kucherov Alkyne Hydration",
+    "Markovnikov Addition"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Acetylene (HC≡CH)",
+      "startingExample": "Acetylene (HC≡CH)",
+      "product": "Acetaldehyde (CH3CHO)",
+      "productExample": "Acetaldehyde (CH3CHO)",
+      "conditions": "HgSO4 / dil. H2SO4, 333 K"
+    },
+    {
+      "startingGroup": "Propyne (CH3C≡CH)",
+      "startingExample": "Propyne (CH3C≡CH)",
+      "product": "Acetone (CH3COCH3)",
+      "productExample": "Acetone (CH3COCH3)",
+      "conditions": "HgSO4 / dil. H2SO4, 333 K"
+    }
+  ],
+  "reactionConditions": [
+    "1% HgSO4 in 20–40% H2SO4",
+    "333 K (60 °C)"
+  ],
+  "mechanismSummary": "Hg2+ coordinates to the alkyne π-bond to form a cyclic mercurinium ion; Markovnikov H2O attack and proto-demercuration give an enol, which rapidly tautomerizes to an aldehyde (from acetylene) or ketone (all other terminal/symmetrical alkynes).",
+  "selectivity": {
+    "chemoselectivity": "Hydrates alkynes selectively in the presence of unactivated alkenes? No, alkenes also hydrate in H2SO4, but Hg2+ is specifically required for sluggish alkynes.",
+    "regioselectivity": "Markovnikov addition (-OH goes to more substituted sp carbon); acetylene is the ONLY alkyne that gives an aldehyde!",
+    "stereoselectivity": "Tautomerization gives achiral carbonyls."
+  },
+  "exceptions": [
+    "Unsymmetrical internal alkynes (e.g. pent-2-yne) give a mixture of two ketones unless a phenyl/EWG directs regioselectivity."
+  ],
+  "commonExamTraps": [
+    "Thinking propyne + HgSO4/H2SO4 gives propanal—ONLY acetylene gives an aldehyde; propyne gives acetone!"
+  ],
+  "examples": [
+    {
+      "exampleId": "kucherov-hgso4-h2so4-ex-1",
+      "title": "Acetylene to Acetaldehyde",
+      "question": "Predict the outcome when HC≡CH is treated with HgSO4 / dil. H2SO4.",
+      "reactant": "HC≡CH",
+      "reagent": "HgSO4 / H2SO4",
+      "conditions": "HgSO4 / dil. H2SO4",
+      "expectedProduct": "CH3CHO",
+      "equation": "HC≡CH --(HgSO4 / dil. H2SO4)--> CH3CHO",
+      "stepByStepSolution": [
+        "Treat HC≡CH with HgSO4 / dil. H2SO4.",
+        "Observe CH3CHO."
+      ],
+      "explanation": "Vinyl alcohol tautomerizes to ethanal.",
+      "relevantConcept": "Acetylene to Acetaldehyde",
+      "commonMistake": "Misidentifying product or test observation for HgSO4 / dil. H2SO4.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kucherov-hgso4-h2so4-ex-2",
+      "title": "Propyne to Acetone",
+      "question": "Predict the outcome when CH3C≡CH is treated with HgSO4 / dil. H2SO4.",
+      "reactant": "CH3C≡CH",
+      "reagent": "HgSO4 / H2SO4",
+      "conditions": "HgSO4 / dil. H2SO4",
+      "expectedProduct": "CH3COCH3",
+      "equation": "CH3C≡CH --(HgSO4 / dil. H2SO4)--> CH3COCH3",
+      "stepByStepSolution": [
+        "Treat CH3C≡CH with HgSO4 / dil. H2SO4.",
+        "Observe CH3COCH3."
+      ],
+      "explanation": "Markovnikov hydration puts =O at C-2.",
+      "relevantConcept": "Propyne to Acetone",
+      "commonMistake": "Misidentifying product or test observation for HgSO4 / dil. H2SO4.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kucherov-hgso4-h2so4-ex-3",
+      "title": "Phenylacetylene Hydration",
+      "question": "Predict the outcome when PhC≡CH is treated with HgSO4 / dil. H2SO4.",
+      "reactant": "PhC≡CH",
+      "reagent": "HgSO4 / H2SO4",
+      "conditions": "HgSO4 / dil. H2SO4",
+      "expectedProduct": "Acetophenone (PhCOCH3)",
+      "equation": "PhC≡CH --(HgSO4 / dil. H2SO4)--> Acetophenone (PhCOCH3)",
+      "stepByStepSolution": [
+        "Treat PhC≡CH with HgSO4 / dil. H2SO4.",
+        "Observe Acetophenone (PhCOCH3)."
+      ],
+      "explanation": "Benzylic stabilization directs -OH to C-1.",
+      "relevantConcept": "Phenylacetylene Hydration",
+      "commonMistake": "Misidentifying product or test observation for HgSO4 / dil. H2SO4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 & 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 143,
+  "examTier": "JEE_MAIN_ADV"
+}

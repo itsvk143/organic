@@ -1,0 +1,165 @@
+{
+  "reactionId": "bouveault-blanc-reduction",
+  "name": "Bouveault–Blanc Reduction",
+  "aliases": [
+    "Dissolving Sodium Ester Reduction"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Reduction Reactions",
+  "reactants": [
+    "Ester (RCOOR')"
+  ],
+  "reagents": [
+    "Na metal",
+    "Ethanol (C2H5OH)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Reflux in ethanol"
+  ],
+  "products": [
+    "1° Alcohol (RCH2OH) + R'OH"
+  ],
+  "equation": "CH3COOC2H5 + 4 Na + 4 C2H5OH ──▶ 2 C2H5OH + 4 C2H5ONa",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Ester (RCOOR')",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Ester (RCOOR')",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "1° Alcohol (RCH2OH) + R'OH",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "1° Alcohol (RCH2OH) + R'OH",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Four sequential single-electron transfers from Na metal coupled with protonation from ethanol reduce esters via an aldehyde intermediate into 1° alcohols.",
+    "electronMovement": "Na → e⁻ to ester C=O → EtOH protonation → -EtO⁻ → Aldehyde → 1° Alcohol.",
+    "intermediates": [
+      "Ketyl radical anion",
+      "Aldehyde"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Acyl Radical Anion",
+        "description": "Two electrons + protonation convert ester to aldehyde.",
+        "electronMovement": "Na → e⁻ to ester C=O → EtOH protonation → -EtO⁻ → Aldehyde → 1° Alcohol."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Alcohol Formation",
+        "description": "Two more electrons + protonation reduce aldehyde to 1° alcohol.",
+        "electronMovement": "Na → e⁻ to ester C=O → EtOH protonation → -EtO⁻ → Aldehyde → 1° Alcohol."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "bouveault-blanc-reduction-ex-1",
+      "title": "Ethyl Acetate to Ethanol",
+      "question": "Predict the major product when CH3COOEt undergoes Bouveault–Blanc Reduction with Na metal, Ethanol (C2H5OH).",
+      "reactant": "CH3COOEt",
+      "reagent": "Na metal, Ethanol (C2H5OH)",
+      "conditions": "Reflux in ethanol",
+      "expectedProduct": "2 CH3CH2OH",
+      "equation": "CH3COOEt --(Na metal, Ethanol (C2H5OH))--> 2 CH3CH2OH",
+      "stepByStepSolution": [
+        "Treat CH3COOEt with Na metal, Ethanol (C2H5OH).",
+        "Major product: 2 CH3CH2OH."
+      ],
+      "explanation": "Classic Bouveault-Blanc reduction.",
+      "relevantConcept": "Ethyl Acetate to Ethanol",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Bouveault–Blanc Reduction.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "bouveault-blanc-reduction-ex-2",
+      "title": "Methyl Benzoate to Benzyl Alcohol",
+      "question": "Predict the major product when PhCOOMe undergoes Bouveault–Blanc Reduction with Na metal, Ethanol (C2H5OH).",
+      "reactant": "PhCOOMe",
+      "reagent": "Na metal, Ethanol (C2H5OH)",
+      "conditions": "Reflux in ethanol",
+      "expectedProduct": "PhCH2OH + CH3OH",
+      "equation": "PhCOOMe --(Na metal, Ethanol (C2H5OH))--> PhCH2OH + CH3OH",
+      "stepByStepSolution": [
+        "Treat PhCOOMe with Na metal, Ethanol (C2H5OH).",
+        "Major product: PhCH2OH + CH3OH."
+      ],
+      "explanation": "Reduces aromatic esters to benzylic alcohols.",
+      "relevantConcept": "Methyl Benzoate to Benzyl Alcohol",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Bouveault–Blanc Reduction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "bouveault-blanc-reduction-ex-3",
+      "title": "Contrast with NaBH4",
+      "question": "Predict the major product when RCOOR' + NaBH4 vs Na/EtOH undergoes Bouveault–Blanc Reduction with Na metal, Ethanol (C2H5OH).",
+      "reactant": "RCOOR' + NaBH4 vs Na/EtOH",
+      "reagent": "Na metal, Ethanol (C2H5OH)",
+      "conditions": "Reflux in ethanol",
+      "expectedProduct": "No reaction (NaBH4) vs RCH2OH (Bouveault-Blanc)",
+      "equation": "RCOOR' + NaBH4 vs Na/EtOH --(Na metal, Ethanol (C2H5OH))--> No reaction (NaBH4) vs RCH2OH (Bouveault-Blanc)",
+      "stepByStepSolution": [
+        "Treat RCOOR' + NaBH4 vs Na/EtOH with Na metal, Ethanol (C2H5OH).",
+        "Major product: No reaction (NaBH4) vs RCH2OH (Bouveault-Blanc)."
+      ],
+      "explanation": "NaBH4 is too mild for esters; Na/EtOH reduces them.",
+      "relevantConcept": "Contrast with NaBH4",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Bouveault–Blanc Reduction.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Isolated C=C bonds are usually untouched, though conjugated alkenes/nitriles can be reduced."
+  ],
+  "exceptions": [
+    "Historically replaced by LiAlH4 in labs, but frequently tested in JEE/NEET."
+  ],
+  "importantObservations": [
+    "Nitriles under Na/EtOH undergo Mendius reduction to 1° amines."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

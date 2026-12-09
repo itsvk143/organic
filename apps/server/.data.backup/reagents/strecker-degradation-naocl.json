@@ -1,0 +1,128 @@
+{
+  "reagentId": "strecker-degradation-naocl",
+  "name": "Sodium Hypochlorite (Strecker Degradation)",
+  "formula": "NaOCl (aq.)",
+  "abbreviation": "NaOCl (Strecker Deg.)",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Strecker Degradation",
+    "Oxidative Decarboxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "α-Amino Acid"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α-Amino acid (RCH(NH2)COOH)",
+      "startingExample": "α-Amino acid (RCH(NH2)COOH)",
+      "product": "Aldehyde (RCHO) + NH3 + CO2",
+      "productExample": "Aldehyde (RCHO) + NH3 + CO2",
+      "conditions": "NaOCl, H2O, Δ"
+    },
+    {
+      "startingGroup": "Phenylalanine",
+      "startingExample": "Phenylalanine",
+      "product": "Phenylacetaldehyde + NH3 + CO2",
+      "productExample": "Phenylacetaldehyde + NH3 + CO2",
+      "conditions": "NaOCl, H2O, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous NaOCl (or ninhydrin)",
+    "Warm"
+  ],
+  "mechanismSummary": "N-Chlorination of an α-amino acid followed by dehydrochlorination and decarboxylation yields an imine (RCH=NH), which hydrolyzes to an aldehyde with one fewer carbon, NH3, and CO2.",
+  "selectivity": {
+    "chemoselectivity": "Selective oxidative decarboxylation of α-amino acids.",
+    "regioselectivity": "Converts -CH(NH2)COOH to -CHO.",
+    "stereoselectivity": "Destroys α-stereocenter."
+  },
+  "exceptions": [
+    "β-Amino acids do not undergo Strecker degradation."
+  ],
+  "commonExamTraps": [
+    "Confusing Strecker synthesis (RCHO -> α-amino acid) with Strecker degradation (α-amino acid -> RCHO)."
+  ],
+  "examples": [
+    {
+      "exampleId": "strecker-degradation-naocl-ex-1",
+      "title": "Alanine to Acetaldehyde",
+      "question": "Predict the major product when CH3CH(NH2)COOH is treated with NaOCl (Strecker Deg.).",
+      "reactant": "CH3CH(NH2)COOH",
+      "reagent": "NaOCl (Strecker Deg.)",
+      "conditions": "NaOCl (Strecker Deg.)",
+      "expectedProduct": "CH3CHO + NH3 + CO2",
+      "equation": "CH3CH(NH2)COOH --(NaOCl (Strecker Deg.))--> CH3CHO + NH3 + CO2",
+      "stepByStepSolution": [
+        "Apply NaOCl (Strecker Deg.) under standard conditions to CH3CH(NH2)COOH.",
+        "Obtain CH3CHO + NH3 + CO2."
+      ],
+      "explanation": "Step-down by 1 carbon.",
+      "relevantConcept": "Alanine to Acetaldehyde",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOCl (Strecker Deg.).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "strecker-degradation-naocl-ex-2",
+      "title": "Phenylalanine to Phenylacetaldehyde",
+      "question": "Predict the major product when PhCH2CH(NH2)COOH is treated with NaOCl (Strecker Deg.).",
+      "reactant": "PhCH2CH(NH2)COOH",
+      "reagent": "NaOCl (Strecker Deg.)",
+      "conditions": "NaOCl (Strecker Deg.)",
+      "expectedProduct": "PhCH2CHO + NH3 + CO2",
+      "equation": "PhCH2CH(NH2)COOH --(NaOCl (Strecker Deg.))--> PhCH2CHO + NH3 + CO2",
+      "stepByStepSolution": [
+        "Apply NaOCl (Strecker Deg.) under standard conditions to PhCH2CH(NH2)COOH.",
+        "Obtain PhCH2CHO + NH3 + CO2."
+      ],
+      "explanation": "Produces characteristic floral aroma.",
+      "relevantConcept": "Phenylalanine to Phenylacetaldehyde",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOCl (Strecker Deg.).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "strecker-degradation-naocl-ex-3",
+      "title": "Glycine Degradation",
+      "question": "Predict the major product when H2NCH2COOH is treated with NaOCl (Strecker Deg.).",
+      "reactant": "H2NCH2COOH",
+      "reagent": "NaOCl (Strecker Deg.)",
+      "conditions": "NaOCl (Strecker Deg.)",
+      "expectedProduct": "HCHO + NH3 + CO2",
+      "equation": "H2NCH2COOH --(NaOCl (Strecker Deg.))--> HCHO + NH3 + CO2",
+      "stepByStepSolution": [
+        "Apply NaOCl (Strecker Deg.) under standard conditions to H2NCH2COOH.",
+        "Obtain HCHO + NH3 + CO2."
+      ],
+      "explanation": "Formaldehyde is formed.",
+      "relevantConcept": "Glycine Degradation",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOCl (Strecker Deg.).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 243,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

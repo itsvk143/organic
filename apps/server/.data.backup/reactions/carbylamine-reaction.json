@@ -1,0 +1,138 @@
+{
+  "reactionId": "carbylamine-reaction",
+  "name": "Carbylamine Reaction",
+  "aliases": [
+    "Isocyanide Test"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Primary amine (1° aliphatic or aromatic: R–NH2 / Ar–NH2)"
+  ],
+  "reagents": [
+    "CHCl3 (Chloroform) + Ethanolic KOH"
+  ],
+  "catalysts": [
+    "OH⁻"
+  ],
+  "conditions": [
+    "Warming"
+  ],
+  "products": [
+    "Isocyanide / Carbylamine (R–NC, foul-smelling) + 3 KCl + 3 H2O"
+  ],
+  "equation": "R–NH2 + CHCl3 + 3 KOH  ──(Δ)──▶  R–N≡C (foul smell) + 3 KCl + 3 H2O",
+  "structures": {},
+  "mechanism": {
+    "summary": "Dichlorocarbene (:CCl2) generated from CHCl3 + KOH is attacked by the lone pair of the primary amine, followed by base-induced elimination of two HCl molecules to yield the isocyanide.",
+    "electronMovement": "R–NH2 → :CCl2 → R–NH–CHCl2 → –2 HCl (KOH) → R–N⁺≡C⁻.",
+    "intermediates": [
+      "Dichlorocarbene (:CCl2)",
+      "R–NH–CHCl2"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Dichlorocarbene Formation",
+        "description": "KOH + CHCl3 → :CCl2.",
+        "electronMovement": "OH⁻ → CHCl3"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Nucleophilic Attack & Elimination",
+        "description": "RNH2 attacks :CCl2 and loses 2 HCl to form R–NC.",
+        "electronMovement": "N: → :CCl2; 2× E2 elimination"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "carb-ex-1",
+      "title": "Distinguishing Aniline and N-Methylaniline",
+      "question": "Which test distinguishes aniline (1° amine) from N-methylaniline (2° amine)?",
+      "reactant": "C6H5NH2 vs C6H5NHCH3",
+      "reagent": "CHCl3 + alc. KOH, Δ",
+      "conditions": "Warm",
+      "expectedProduct": "Aniline gives foul-smelling phenyl isocyanide (C6H5NC); N-methylaniline gives no reaction",
+      "equation": "C6H5NH2 + CHCl3 + 3 KOH ──(Δ)──▶ C6H5NC + 3 KCl + 3 H2O",
+      "stepByStepSolution": [
+        "Only 1° amines have two N–H hydrogens required to eliminate 2 HCl and form R–NC."
+      ],
+      "explanation": "Specific chemical test for primary amines (both aliphatic and aromatic).",
+      "relevantConcept": "Carbylamine test for 1° amines",
+      "commonMistake": "Thinking aromatic 1° amines do not give carbylamine test (they DO).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "carb-ex-2",
+      "title": "Reduction of Isocyanide Product",
+      "question": "What is formed when the product of CH3CH2NH2 + CHCl3/KOH is reduced with LiAlH4?",
+      "reactant": "CH3CH2NC",
+      "reagent": "LiAlH4 / dry ether",
+      "conditions": "Reduction",
+      "expectedProduct": "N-Methylethanamine (CH3CH2NHCH3, a 2° amine)",
+      "equation": "CH3CH2NC ──(LiAlH4)──▶ CH3CH2NHCH3",
+      "stepByStepSolution": [
+        "Isocyanide (–NC) reduces to –NHCH3 (secondary amine).",
+        "Contrast: Cyanide (–CN) reduces to –CH2NH2 (primary amine)."
+      ],
+      "explanation": "Classic NCERT sequence linking carbylamine to 2° amine synthesis.",
+      "relevantConcept": "Reduction of isocyanide vs cyanide",
+      "commonMistake": "Writing propan-1-amine instead of N-methylethanamine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "carb-ex-3",
+      "title": "Electrophile Identity",
+      "question": "Identify the reactive electrophilic intermediate in the carbylamine reaction.",
+      "reactant": "CHCl3 + KOH",
+      "reagent": "alc. KOH",
+      "conditions": "Warm",
+      "expectedProduct": "Singlet dichlorocarbene (:CCl2)",
+      "equation": "CHCl3 + OH⁻ ──▶ :CCl2 + Cl⁻ + H2O",
+      "stepByStepSolution": [
+        "Same carbene intermediate as in Reimer-Tiemann reaction."
+      ],
+      "explanation": "Links Reimer-Tiemann and Carbylamine mechanisms.",
+      "relevantConcept": "Carbene chemistry",
+      "commonMistake": "Identifying CCl3⁻ as the final attacking electrophile.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "2° and 3° amines do NOT give this test."
+  ],
+  "exceptions": [
+    "None."
+  ],
+  "importantObservations": [
+    "Offensive, unmistakable foul odour of isocyanide."
+  ],
+  "relatedReactions": [
+    "reimer-tiemann-reaction",
+    "hofmann-bromamide-degradation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

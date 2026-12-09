@@ -1,0 +1,124 @@
+{
+  "reagentId": "pcl3",
+  "name": "Phosphorus Trichloride",
+  "formula": "PCl3",
+  "abbreviation": "PCl3",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "SN2 Chlorination"
+  ],
+  "compatibleFunctionalGroups": [
+    "1°/2° Alcohol",
+    "Carboxylic Acid"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alcohol (3 eq)",
+      "startingExample": "3 CH3CH2OH",
+      "product": "3 Alkyl Chloride + H3PO3",
+      "productExample": "3 CH3CH2Cl + H3PO3",
+      "conditions": "25–60 °C"
+    },
+    {
+      "startingGroup": "Carboxylic Acid (3 eq)",
+      "startingExample": "3 RCOOH",
+      "product": "3 Acyl Chloride + H3PO3",
+      "productExample": "3 RCOCl + H3PO3",
+      "conditions": "Warm"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous, 25–60 °C"
+  ],
+  "mechanismSummary": "3 equivalents of alcohol react with 1 equivalent of PCl3 via SN2 inversion to yield 3 R–Cl and phosphorous acid (H3PO3).",
+  "selectivity": {
+    "chemoselectivity": "Does NOT react with ketones/aldehydes to form gem-dichlorides (unlike PCl5!).",
+    "regioselectivity": "Carbinol / acyl carbon.",
+    "stereoselectivity": "SN2 Inversion."
+  },
+  "exceptions": [
+    "None for 1°/2° alcohols."
+  ],
+  "commonExamTraps": [
+    "Writing H3PO4 instead of H3PO3 as the byproduct."
+  ],
+  "examples": [
+    {
+      "exampleId": "pcl3-ex-1",
+      "title": "Ethanol Stoichiometry",
+      "question": "Write the balanced equation for ethanol + PCl3.",
+      "reactant": "3 CH3CH2OH",
+      "reagent": "PCl3",
+      "conditions": "Warm",
+      "expectedProduct": "3 CH3CH2Cl + H3PO3",
+      "equation": "3 CH3CH2OH + PCl3 ──▶ 3 CH3CH2Cl + H3PO3",
+      "stepByStepSolution": [
+        "All 3 P–Cl bonds are displaced."
+      ],
+      "explanation": "NCERT Unit 10.",
+      "relevantConcept": "PCl3 stoichiometry",
+      "commonMistake": "Writing POCl3 + HCl.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "pcl3-ex-2",
+      "title": "Acetic Acid to Acetyl Chloride",
+      "question": "Predict the product: 3 CH3COOH + PCl3.",
+      "reactant": "Ethanoic acid",
+      "reagent": "PCl3",
+      "conditions": "Warm",
+      "expectedProduct": "3 Ethanoyl chloride + H3PO3",
+      "equation": "3 CH3COOH + PCl3 ──▶ 3 CH3COCl + H3PO3",
+      "stepByStepSolution": [
+        "–OH replaced by –Cl."
+      ],
+      "explanation": "NCERT Unit 12.",
+      "relevantConcept": "Acyl chloride prep",
+      "commonMistake": "Writing trichloroacetic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "pcl3-ex-3",
+      "title": "Ketone Non-Reactivity",
+      "question": "Does acetone form 2,2-dichloropropane with PCl3?",
+      "reactant": "CH3COCH3",
+      "reagent": "PCl3",
+      "conditions": "PCl3",
+      "expectedProduct": "No gem-dichloride (requires PCl5)",
+      "equation": "Acetone + PCl3 ──▶ No gem-dichlorination",
+      "stepByStepSolution": [
+        "PCl3 lacks the 5-coordinate P(V) driving force for C=O exchange."
+      ],
+      "explanation": "PCl3 vs PCl5.",
+      "relevantConcept": "PCl3 vs PCl5",
+      "commonMistake": "Confusing PCl3 with PCl5.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 3,
+  "examTier": "NCERT_CORE"
+}

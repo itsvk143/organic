@@ -1,0 +1,354 @@
+{
+  "reactionId": "syn-addition-diimide",
+  "name": "Diimide Reduction",
+  "aliases": [
+    "N2H2 Concerted Syn-Hydrogenation"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Symmetrical or unstrained alkene"
+  ],
+  "reagents": [
+    "N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "EtOH or THF, 25–60 °C"
+  ],
+  "products": [
+    "Alkane + N2↑"
+  ],
+  "equation": "RCH=CHR + N2H2 ──▶ RCH2-CH2R + N2↑",
+  "structures": {
+    "reactantDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "6-Membered Cyclic N2H2 TS",
+      "width": 145,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 44,
+          "y": 24
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 100,
+          "y": 24
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 44,
+          "y": 50
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 100,
+          "y": 50
+        },
+        {
+          "id": "n1",
+          "label": "N",
+          "x": 56,
+          "y": 74
+        },
+        {
+          "id": "n2",
+          "label": "N",
+          "x": 88,
+          "y": 74
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 2
+        },
+        {
+          "from": "c1",
+          "to": "h1",
+          "order": "dashed"
+        },
+        {
+          "from": "c2",
+          "to": "h2",
+          "order": "dashed"
+        },
+        {
+          "from": "h1",
+          "to": "n1",
+          "order": "dashed"
+        },
+        {
+          "from": "h2",
+          "to": "n2",
+          "order": "dashed"
+        },
+        {
+          "from": "n1",
+          "to": "n2",
+          "order": 2
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Butane (+ N2↑)",
+      "width": 155,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 58,
+          "y": 44
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 98,
+          "y": 44
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 44
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 58,
+          "y": 16
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 98,
+          "y": 16
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": "wedge"
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": "wedge"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "cis-Diimide (HN=NH) transfers two hydrogens simultaneously in a concerted 6-electron pericyclic cyclic transition state (group transfer), driven by formation of N≡N gas.",
+    "electronMovement": "Concerted 6-membered cyclic TS: two N–H bonds transfer syn to C=C, releasing N2.",
+    "intermediates": [
+      "cis-Diimide (HN=NH)",
+      "6-membered pericyclic transition state"
+    ],
+    "stereochemistry": "100% stereospecific SYN-addition of H2 (CSM / TSR applies for D2-diimide N2D2).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "In Situ Diimide Generation",
+        "description": "Hydrazine + H2O2/O2 generates transient cis-N2H2.",
+        "electronMovement": "Concerted 6-membered cyclic TS: two N–H bonds transfer syn to C=C, releasing N2.",
+        "intermediate": "HN=NH"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Concerted Syn-Transfer",
+        "description": "Pericyclic 6-electron TS delivers both H atoms syn, expelling N2.",
+        "electronMovement": "Concerted 6-membered cyclic TS: two N–H bonds transfer syn to C=C, releasing N2."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "syn-addition-diimide-ex-1",
+      "title": "cis-Alkene + N2D2 (CSM)",
+      "question": "Predict the stereochemical and major product when cis-But-2-ene + N2D2 reacts with N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+).",
+      "reactant": "cis-But-2-ene + N2D2",
+      "reagent": "N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+)",
+      "conditions": "EtOH or THF, 25–60 °C",
+      "expectedProduct": "meso-2,3-Dideuteriobutane",
+      "equation": "cis-But-2-ene + N2D2 --(N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+))--> meso-2,3-Dideuteriobutane",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene + N2D2 with N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+).",
+        "Product: meso-2,3-Dideuteriobutane."
+      ],
+      "explanation": "Cis + Syn = Meso.",
+      "relevantConcept": "cis-Alkene + N2D2 (CSM)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Diimide Reduction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "syn-addition-diimide-ex-2",
+      "title": "trans-Alkene + N2D2 (TSR)",
+      "question": "Predict the stereochemical and major product when trans-But-2-ene + N2D2 reacts with N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+).",
+      "reactant": "trans-But-2-ene + N2D2",
+      "reagent": "N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+)",
+      "conditions": "EtOH or THF, 25–60 °C",
+      "expectedProduct": "(±)-2,3-Dideuteriobutane",
+      "equation": "trans-But-2-ene + N2D2 --(N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+))--> (±)-2,3-Dideuteriobutane",
+      "stepByStepSolution": [
+        "Treat trans-But-2-ene + N2D2 with N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+).",
+        "Product: (±)-2,3-Dideuteriobutane."
+      ],
+      "explanation": "Trans + Syn = Racemic.",
+      "relevantConcept": "trans-Alkene + N2D2 (TSR)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Diimide Reduction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "syn-addition-diimide-ex-3",
+      "title": "Chemoselective Alkene Reduction",
+      "question": "Predict the stereochemical and major product when Allylic disulfide or peroxide + N2H2 reacts with N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+).",
+      "reactant": "Allylic disulfide or peroxide + N2H2",
+      "reagent": "N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+)",
+      "conditions": "EtOH or THF, 25–60 °C",
+      "expectedProduct": "Saturated disulfide/peroxide",
+      "equation": "Allylic disulfide or peroxide + N2H2 --(N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+))--> Saturated disulfide/peroxide",
+      "stepByStepSolution": [
+        "Treat Allylic disulfide or peroxide + N2H2 with N2H2 (generated in situ from NH2NH2 + H2O2 / O2 / Cu2+).",
+        "Product: Saturated disulfide/peroxide."
+      ],
+      "explanation": "Selectively reduces non-polar C=C without cleaving weak S–S or O–O bonds or C=O!",
+      "relevantConcept": "Chemoselective Alkene Reduction",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Diimide Reduction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Polar C=O, C≡N, and -NO2 bonds are NOT reduced by diimide."
+  ],
+  "exceptions": [
+    "Selectively reduces symmetrical/less-substituted C=C faster than hindered C=C."
+  ],
+  "importantObservations": [
+    "Concerted cyclic hydrogen transfer driven by N2 extrusion."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

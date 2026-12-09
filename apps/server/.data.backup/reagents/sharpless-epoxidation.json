@@ -1,0 +1,121 @@
+{
+  "reagentId": "sharpless-epoxidation",
+  "name": "Sharpless Asymmetric Epoxidation",
+  "formula": "t-BuOOH / Ti(O-i-Pr)4, (+)- or (-)-DET",
+  "abbreviation": "Sharpless Epox. (t-BuOOH/Ti/DET)",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Enantioselective Allylic Alcohol Epoxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Allylic Alcohol ONLY"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Allylic Alcohol with (+)-DET",
+      "startingExample": "(E)-Hex-2-en-1-ol",
+      "product": "(2S,3S)-Epoxy Alcohol (>95% ee)",
+      "productExample": "(2S,3S)-3-Propyloxirane-2-methanol",
+      "conditions": "t-BuOOH, Ti(O-i-Pr)4, (+)-DET, -20 °C"
+    },
+    {
+      "startingGroup": "Isolated Alkene (no –OH)",
+      "startingExample": "Hex-2-ene",
+      "product": "No Reaction",
+      "productExample": "No Reaction",
+      "conditions": "Sharpless conditions"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2, 4Å MS, -20 °C"
+  ],
+  "mechanismSummary": "Allylic –OH and t-BuOOH coordinate to a chiral dimeric Ti(IV)-tartrate complex, delivering oxygen selectively to one enantioface (>90% ee).",
+  "selectivity": {
+    "chemoselectivity": "Reacts ONLY with allylic alcohols (requires –OH coordination to Ti).",
+    "regioselectivity": "C=C adjacent to –CH2OH.",
+    "stereoselectivity": "Enantioselective: (+)-DET attacks from bottom (with CH2OH at lower right); (-)-DET attacks from top."
+  },
+  "exceptions": [
+    "Homoallylic alcohols react very slowly and with poor ee."
+  ],
+  "commonExamTraps": [
+    "Applying Sharpless epoxidation to a simple alkene lacking an allylic –OH!"
+  ],
+  "examples": [
+    {
+      "exampleId": "sharpless-epoxidation-ex-1",
+      "title": "Substrate Requirement",
+      "question": "In geraniol (has two C=C bonds, one allylic to –OH and one isolated), which reacts in Sharpless epoxidation?",
+      "reactant": "Geraniol",
+      "reagent": "Sharpless Epox. (t-BuOOH/Ti/DET)",
+      "conditions": "t-BuOOH, Ti(O-i-Pr)4, (+)-DET",
+      "expectedProduct": "ONLY the 2,3-C=C adjacent to –OH is epoxidised",
+      "equation": "Geraniol ──(Sharpless)──▶ 2,3-Epoxygeraniol",
+      "stepByStepSolution": [
+        "Coordination of –OH to Ti is mandatory."
+      ],
+      "explanation": "Regio- and enantioselective.",
+      "relevantConcept": "Allylic –OH requirement",
+      "commonMistake": "Epoxidising the 6,7-C=C.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "sharpless-epoxidation-ex-2",
+      "title": "Enantiomer Switch",
+      "question": "How do you obtain the opposite enantiomer in Sharpless epoxidation?",
+      "reactant": "Allylic alcohol",
+      "reagent": "Sharpless Epox. (t-BuOOH/Ti/DET)",
+      "conditions": "(-)-DET instead of (+)-DET",
+      "expectedProduct": "Opposite enantiomeric epoxide",
+      "equation": "(+)-DET → (2S,3S); (-)-DET → (2R,3R) for E-allylic alcohols",
+      "stepByStepSolution": [
+        "Tartrate enantiomer controls facial delivery."
+      ],
+      "explanation": "Predictable mnemonic.",
+      "relevantConcept": "Chiral ligand control",
+      "commonMistake": "Changing t-BuOOH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "sharpless-epoxidation-ex-3",
+      "title": "Simple Alkene Failure",
+      "question": "What happens when cyclohexene is treated with t-BuOOH / Ti(O-i-Pr)4 / (+)-DET?",
+      "reactant": "Cyclohexene",
+      "reagent": "Sharpless Epox. (t-BuOOH/Ti/DET)",
+      "conditions": "-20 °C",
+      "expectedProduct": "No reaction",
+      "equation": "Simple alkene lacks –OH → unreactive",
+      "stepByStepSolution": [
+        "Cannot bind to titanium catalyst."
+      ],
+      "explanation": "Key limitation.",
+      "relevantConcept": "Sharpless scope",
+      "commonMistake": "Predicting chiral epoxide.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 241,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

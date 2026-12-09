@@ -1,0 +1,130 @@
+{
+  "reagentId": "oleum-sulfonation",
+  "name": "Oleum (Fuming Sulfuric Acid)",
+  "formula": "H2SO4 + SO3",
+  "abbreviation": "Oleum (H2SO4 + SO3)",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Aromatic Sulfonation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arene",
+    "Alkylbenzene",
+    "Phenol",
+    "Naphthalene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzene",
+      "startingExample": "Benzene",
+      "product": "Benzenesulfonic acid (C6H5SO3H)",
+      "productExample": "Benzenesulfonic acid (C6H5SO3H)",
+      "conditions": "Oleum, 25–60 °C"
+    },
+    {
+      "startingGroup": "Naphthalene",
+      "startingExample": "Naphthalene",
+      "product": "1-Naphthalenesulfonic acid (353 K) vs 2-isomer (433 K)",
+      "productExample": "1-Naphthalenesulfonic acid (353 K) vs 2-isomer (433 K)",
+      "conditions": "Conc. H2SO4 / Oleum"
+    }
+  ],
+  "reactionConditions": [
+    "Fuming H2SO4 (H2S2O7)",
+    "25–160 °C"
+  ],
+  "mechanismSummary": "Neutral SO3 is the active electrophile. Unlike nitration/halogenation, sulfonation is REVERSIBLE (desulfonation occurs with superheated steam/dil. H2SO4), allowing -SO3H to be used as a removable blocking group.",
+  "selectivity": {
+    "chemoselectivity": "Shows a strong kinetic isotope effect (kH/kD > 1) because C–H cleavage is partially rate-determining.",
+    "regioselectivity": "Reversibility allows thermodynamic control (e.g. naphthalene at 433 K -> β-isomer; phenol at 373 K -> para-isomer).",
+    "stereoselectivity": "Planar aromatic."
+  },
+  "exceptions": [
+    "Aniline forms anilinium hydrogen sulfate, which rearranges on baking (453–473 K) to sulfanilic acid (zwitterion)."
+  ],
+  "commonExamTraps": [
+    "Forgetting that sulfonation is reversible (used as a blocking group) and shows a primary kinetic isotope effect!"
+  ],
+  "examples": [
+    {
+      "exampleId": "oleum-sulfonation-ex-1",
+      "title": "Benzene Sulfonation",
+      "question": "Predict the major product when Benzene is treated with Oleum.",
+      "reactant": "Benzene",
+      "reagent": "Oleum (H2SO4 + SO3)",
+      "conditions": "Oleum",
+      "expectedProduct": "Benzenesulfonic acid",
+      "equation": "Benzene --(Oleum)--> Benzenesulfonic acid",
+      "stepByStepSolution": [
+        "Apply Oleum under standard conditions to Benzene.",
+        "Obtain Benzenesulfonic acid."
+      ],
+      "explanation": "SO3 is the electrophile.",
+      "relevantConcept": "Benzene Sulfonation",
+      "commonMistake": "Confusing selectivity or stoichiometry of Oleum.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "oleum-sulfonation-ex-2",
+      "title": "Naphthalene Temperature Control",
+      "question": "Predict the major product when Naphthalene + H2SO4 at 433 K is treated with Oleum.",
+      "reactant": "Naphthalene + H2SO4 at 433 K",
+      "reagent": "Oleum (H2SO4 + SO3)",
+      "conditions": "Oleum",
+      "expectedProduct": "Naphthalene-2-sulfonic acid (thermodynamic)",
+      "equation": "Naphthalene + H2SO4 at 433 K --(Oleum)--> Naphthalene-2-sulfonic acid (thermodynamic)",
+      "stepByStepSolution": [
+        "Apply Oleum under standard conditions to Naphthalene + H2SO4 at 433 K.",
+        "Obtain Naphthalene-2-sulfonic acid (thermodynamic)."
+      ],
+      "explanation": "Reversibility favors less hindered β-position at high T.",
+      "relevantConcept": "Naphthalene Temperature Control",
+      "commonMistake": "Confusing selectivity or stoichiometry of Oleum.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "oleum-sulfonation-ex-3",
+      "title": "Aniline to Sulfanilic Acid",
+      "question": "Predict the major product when Aniline + H2SO4, 453–473 K is treated with Oleum.",
+      "reactant": "Aniline + H2SO4, 453–473 K",
+      "reagent": "Oleum (H2SO4 + SO3)",
+      "conditions": "Oleum",
+      "expectedProduct": "Sulfanilic acid (zwitterion)",
+      "equation": "Aniline + H2SO4, 453–473 K --(Oleum)--> Sulfanilic acid (zwitterion)",
+      "stepByStepSolution": [
+        "Apply Oleum under standard conditions to Aniline + H2SO4, 453–473 K.",
+        "Obtain Sulfanilic acid (zwitterion)."
+      ],
+      "explanation": "Standard NCERT synthesis.",
+      "relevantConcept": "Aniline to Sulfanilic Acid",
+      "commonMistake": "Confusing selectivity or stoichiometry of Oleum.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 74,
+  "examTier": "NCERT_CORE"
+}

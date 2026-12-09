@@ -1,0 +1,126 @@
+{
+  "reagentId": "lossen-rconhoh",
+  "name": "Hydroxamic Acid + Base (Lossen)",
+  "formula": "RCONHOH / Base (or Ac2O)",
+  "abbreviation": "RCONHOH / Base (Lossen)",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Lossen Rearrangement"
+  ],
+  "compatibleFunctionalGroups": [
+    "Hydroxamic Acid"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Hydroxamic acid (RCONHOH)",
+      "startingExample": "Hydroxamic acid (RCONHOH)",
+      "product": "Isocyanate (RN=C=O) -> 1° Amine (RNH2)",
+      "productExample": "Isocyanate (RN=C=O) -> 1° Amine (RNH2)",
+      "conditions": "1. Ac2O/TsCl, 2. Base/H2O, Δ"
+    },
+    {
+      "startingGroup": "O-Acyl hydroxamate (RCONHOAc)",
+      "startingExample": "O-Acyl hydroxamate (RCONHOAc)",
+      "product": "1° Amine (RNH2, retention of chirality)",
+      "productExample": "1° Amine (RNH2, retention of chirality)",
+      "conditions": "Aq. NaOH, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "O-Acylation/sulfonylation + aq. base, Δ"
+  ],
+  "mechanismSummary": "O-Acylated hydroxamic acid (RCONHOCOR') is deprotonated by base and undergoes concerted 1,2-migration of R to nitrogen with expulsion of carboxylate, forming an isocyanate -> 1° amine.",
+  "selectivity": {
+    "chemoselectivity": "Electron-donating R accelerates migration; electron-withdrawing R'COO- accelerates leaving group departure.",
+    "regioselectivity": "Converts RCOOH derivative to RNH2 (1 C less).",
+    "stereoselectivity": "Retention of configuration at migrating carbon."
+  },
+  "exceptions": [
+    "Free hydroxamic acid itself rearranges slowly without O-activation."
+  ],
+  "commonExamTraps": [
+    "Forgetting that Hofmann, Curtius, Schmidt (on RCOOH), and Lossen ALL share the same isocyanate intermediate and give 1° amines with 1 fewer carbon!"
+  ],
+  "examples": [
+    {
+      "exampleId": "lossen-rconhoh-ex-1",
+      "title": "Benzohydroxamic Acid Rearrangement",
+      "question": "Predict the major product when PhCONHOAc is treated with RCONHOH / Base.",
+      "reactant": "PhCONHOAc",
+      "reagent": "RCONHOH / Base (Lossen)",
+      "conditions": "RCONHOH / Base",
+      "expectedProduct": "Aniline (PhNH2) + CO2 (after H2O)",
+      "equation": "PhCONHOAc --(RCONHOH / Base)--> Aniline (PhNH2) + CO2 (after H2O)",
+      "stepByStepSolution": [
+        "Apply RCONHOH / Base under standard conditions to PhCONHOAc.",
+        "Obtain Aniline (PhNH2) + CO2 (after H2O)."
+      ],
+      "explanation": "Concerted migration to isocyanate.",
+      "relevantConcept": "Benzohydroxamic Acid Rearrangement",
+      "commonMistake": "Confusing selectivity or stoichiometry of RCONHOH / Base.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lossen-rconhoh-ex-2",
+      "title": "Stereoretention in Lossen",
+      "question": "Predict the major product when (R)-Chiral hydroxamate is treated with RCONHOH / Base.",
+      "reactant": "(R)-Chiral hydroxamate",
+      "reagent": "RCONHOH / Base (Lossen)",
+      "conditions": "RCONHOH / Base",
+      "expectedProduct": "(R)-1° Amine",
+      "equation": "(R)-Chiral hydroxamate --(RCONHOH / Base)--> (R)-1° Amine",
+      "stepByStepSolution": [
+        "Apply RCONHOH / Base under standard conditions to (R)-Chiral hydroxamate.",
+        "Obtain (R)-1° Amine."
+      ],
+      "explanation": "Same stereochemical retention as Curtius/Hofmann.",
+      "relevantConcept": "Stereoretention in Lossen",
+      "commonMistake": "Confusing selectivity or stoichiometry of RCONHOH / Base.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lossen-rconhoh-ex-3",
+      "title": "Rate Effect of O-Substituent",
+      "question": "Predict the major product when PhCONHO-SO2Ph vs PhCONHOH is treated with RCONHOH / Base.",
+      "reactant": "PhCONHO-SO2Ph vs PhCONHOH",
+      "reagent": "RCONHOH / Base (Lossen)",
+      "conditions": "RCONHOH / Base",
+      "expectedProduct": "PhCONHO-SO2Ph rearranges much faster",
+      "equation": "PhCONHO-SO2Ph vs PhCONHOH --(RCONHOH / Base)--> PhCONHO-SO2Ph rearranges much faster",
+      "stepByStepSolution": [
+        "Apply RCONHOH / Base under standard conditions to PhCONHO-SO2Ph vs PhCONHOH.",
+        "Obtain PhCONHO-SO2Ph rearranges much faster."
+      ],
+      "explanation": "Better leaving group lowers activation barrier.",
+      "relevantConcept": "Rate Effect of O-Substituent",
+      "commonMistake": "Confusing selectivity or stoichiometry of RCONHOH / Base.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 288,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

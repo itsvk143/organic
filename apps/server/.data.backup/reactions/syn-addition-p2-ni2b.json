@@ -1,0 +1,257 @@
+{
+  "reactionId": "syn-addition-p2-ni2b",
+  "name": "P-2 Catalyst Alkyne Reduction (Ni2B)",
+  "aliases": [
+    "Brown P-2 Nickel Boride Reduction"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Internal alkyne"
+  ],
+  "reagents": [
+    "H2 / Ni2B (P-2 catalyst)"
+  ],
+  "catalysts": [
+    "Ni2B (P-2)"
+  ],
+  "conditions": [
+    "EtOH, RT, 1 atm H2"
+  ],
+  "products": [
+    "cis-Alkene (Z-alkene)"
+  ],
+  "equation": "RC≡CR + H2 ──(Ni2B, P-2)──▶ cis-RCH=CHR",
+  "structures": {
+    "reactantDiagram": {
+      "title": "But-2-yne",
+      "width": 155,
+      "height": 65,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 34
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 60,
+          "y": 34
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 34
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 34
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 3
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Brown’s P-2 nickel boride (Ni2B) catalyst adsorbs the alkyne and H2 on the metal surface, delivering two hydrogens selectively to the same face (syn-addition) and stopping cleanly at the cis-alkene.",
+    "electronMovement": "Metal-surface syn-H2 delivery across the triple bond.",
+    "intermediates": [
+      "Surface-bound vinyl nickel intermediate"
+    ],
+    "stereochemistry": "100% stereospecific SYN-addition yielding cis-(Z)-alkenes.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Alkyne Adsorption",
+        "description": "Internal alkyne coordinates to Ni2B surface.",
+        "electronMovement": "Metal-surface syn-H2 delivery across the triple bond."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Syn-Hydrogenation",
+        "description": "Delivers both H atoms to one face, releasing cis-alkene.",
+        "electronMovement": "Metal-surface syn-H2 delivery across the triple bond."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "syn-addition-p2-ni2b-ex-1",
+      "title": "Hex-3-yne + H2 / P-2 Ni2B",
+      "question": "Predict the stereochemical and major product when Hex-3-yne reacts with H2 / Ni2B (P-2 catalyst).",
+      "reactant": "Hex-3-yne",
+      "reagent": "H2 / Ni2B (P-2 catalyst)",
+      "conditions": "EtOH, RT, 1 atm H2",
+      "expectedProduct": "cis-Hex-3-ene",
+      "equation": "Hex-3-yne --(H2 / Ni2B (P-2 catalyst))--> cis-Hex-3-ene",
+      "stepByStepSolution": [
+        "Treat Hex-3-yne with H2 / Ni2B (P-2 catalyst).",
+        "Product: cis-Hex-3-ene."
+      ],
+      "explanation": "Syn-selective semi-hydrogenation.",
+      "relevantConcept": "Hex-3-yne + H2 / P-2 Ni2B",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in P-2 Catalyst Alkyne Reduction (Ni2B).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-p2-ni2b-ex-2",
+      "title": "Oct-4-yne Reduction",
+      "question": "Predict the stereochemical and major product when Oct-4-yne reacts with H2 / Ni2B (P-2 catalyst).",
+      "reactant": "Oct-4-yne",
+      "reagent": "H2 / Ni2B (P-2 catalyst)",
+      "conditions": "EtOH, RT, 1 atm H2",
+      "expectedProduct": "(Z)-Oct-4-ene",
+      "equation": "Oct-4-yne --(H2 / Ni2B (P-2 catalyst))--> (Z)-Oct-4-ene",
+      "stepByStepSolution": [
+        "Treat Oct-4-yne with H2 / Ni2B (P-2 catalyst).",
+        "Product: (Z)-Oct-4-ene."
+      ],
+      "explanation": "High cis/trans selectivity (>98%).",
+      "relevantConcept": "Oct-4-yne Reduction",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in P-2 Catalyst Alkyne Reduction (Ni2B).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-p2-ni2b-ex-3",
+      "title": "Comparison with Lindlar",
+      "question": "Predict the stereochemical and major product when P-2 Ni2B vs Lindlar reacts with H2 / Ni2B (P-2 catalyst).",
+      "reactant": "P-2 Ni2B vs Lindlar",
+      "reagent": "H2 / Ni2B (P-2 catalyst)",
+      "conditions": "EtOH, RT, 1 atm H2",
+      "expectedProduct": "Both give cis-alkene; Ni2B is lead-free",
+      "equation": "P-2 Ni2B vs Lindlar --(H2 / Ni2B (P-2 catalyst))--> Both give cis-alkene; Ni2B is lead-free",
+      "stepByStepSolution": [
+        "Treat P-2 Ni2B vs Lindlar with H2 / Ni2B (P-2 catalyst).",
+        "Product: Both give cis-alkene; Ni2B is lead-free."
+      ],
+      "explanation": "Distinct catalyst from Pd-CaCO3/Pb(OAc)2.",
+      "relevantConcept": "Comparison with Lindlar",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in P-2 Catalyst Alkyne Reduction (Ni2B).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Separate mechanism from BH3/AcOH hydroboration-protonolysis; terminal alkynes can over-reduce if not monitored."
+  ],
+  "exceptions": [
+    "Verified: \"Rosenmund-type\" is a misnomer—true Rosenmund reduces RCOCl to RCHO over Pd-BaSO4/S."
+  ],
+  "importantObservations": [
+    "Non-toxic, lead-free alternative to Lindlar’s catalyst."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

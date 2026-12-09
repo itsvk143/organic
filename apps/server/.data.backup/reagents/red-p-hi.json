@@ -1,0 +1,134 @@
+{
+  "reagentId": "red-p-hi",
+  "name": "Red Phosphorus & Hydroiodic Acid",
+  "formula": "Red P / HI",
+  "abbreviation": "Red P / HI",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Exhaustive Deoxygenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alcohol",
+    "Aldehyde",
+    "Ketone",
+    "Carboxylic Acid",
+    "Carbohydrate"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Carboxylic Acid",
+      "startingExample": "CH3COOH",
+      "product": "Alkane (same C count)",
+      "productExample": "CH3CH3",
+      "conditions": "423 K (150 °C), sealed tube"
+    },
+    {
+      "startingGroup": "Alcohol / Aldehyde / Ketone",
+      "startingExample": "CH3CH2OH",
+      "product": "Alkane",
+      "productExample": "CH3CH3",
+      "conditions": "423 K"
+    },
+    {
+      "startingGroup": "D-Glucose",
+      "startingExample": "C6H12O6",
+      "product": "n-Hexane",
+      "productExample": "C6H14",
+      "conditions": "Prolonged heating"
+    }
+  ],
+  "reactionConditions": [
+    "150 °C (423 K), sealed tube"
+  ],
+  "mechanismSummary": "HI substitutes –OH with –I and reduces R–I to R–H (producing I2); Red Phosphorus reacts with I2 to regenerate HI continuously.",
+  "selectivity": {
+    "chemoselectivity": "Non-selective exhaustive deoxygenation of almost all oxygen-containing functional groups.",
+    "regioselectivity": "Preserves carbon skeleton.",
+    "stereoselectivity": "Destroys chiral centres at oxygen-bearing carbons."
+  },
+  "exceptions": [
+    "Proves unbranched carbon chain in glucose (NCERT Biomolecules!)."
+  ],
+  "commonExamTraps": [
+    "Losing a carbon when reducing RCOOH with Red P/HI (carbon count stays the SAME!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "red-p-hi-ex-1",
+      "title": "Glucose to n-Hexane",
+      "question": "What is formed on prolonged heating of D-glucose with HI and Red P?",
+      "reactant": "D-Glucose",
+      "reagent": "Red P / HI",
+      "conditions": "Δ, prolonged",
+      "expectedProduct": "n-Hexane",
+      "equation": "C6H12O6 ──(Red P / HI, Δ)──▶ CH3(CH2)4CH3",
+      "stepByStepSolution": [
+        "All –OH and –CHO groups are stripped to CH2/CH3."
+      ],
+      "explanation": "NCERT Class 12 proof that glucose has 6 carbons in a straight chain.",
+      "relevantConcept": "Glucose structure elucidation",
+      "commonMistake": "Writing cyclohexane.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "red-p-hi-ex-2",
+      "title": "Acetic Acid to Ethane",
+      "question": "Predict the product: CH3COOH + Red P / HI (423 K).",
+      "reactant": "CH3COOH",
+      "reagent": "Red P / HI",
+      "conditions": "423 K",
+      "expectedProduct": "Ethane (C2H6)",
+      "equation": "CH3COOH + 6 HI ──(Red P)──▶ C2H6 + 2 H2O + 3 I2",
+      "stepByStepSolution": [
+        "Carboxylic acid reduces all the way to alkane."
+      ],
+      "explanation": "Preserves both carbons.",
+      "relevantConcept": "Exhaustive acid reduction",
+      "commonMistake": "Writing methane.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "red-p-hi-ex-3",
+      "title": "Role of Red Phosphorus",
+      "question": "Why is Red P added with HI?",
+      "reactant": "HI + I2",
+      "reagent": "Red P / HI",
+      "conditions": "423 K",
+      "expectedProduct": "Regenerates HI from I2",
+      "equation": "2 P + 3 I2 + 6 H2O ──▶ 2 H3PO3 + 6 HI",
+      "stepByStepSolution": [
+        "Removes I2 and maintains high [HI]."
+      ],
+      "explanation": "Drives reduction forward.",
+      "relevantConcept": "HI regeneration",
+      "commonMistake": "Thinking Red P is the reducing agent directly.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 14"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 55,
+  "examTier": "NCERT_CORE"
+}

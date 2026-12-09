@@ -1,0 +1,122 @@
+{
+  "reagentId": "mscl-et3n",
+  "name": "Mesyl Chloride & Triethylamine",
+  "formula": "CH3SO2Cl / Et3N",
+  "abbreviation": "MsCl / Et3N",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Mesylate Activation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alcohol",
+      "startingExample": "RCH2OH",
+      "product": "Alkyl Mesylate (Retention)",
+      "productExample": "RCH2OMs",
+      "conditions": "CH2Cl2, Et3N, 0 °C"
+    },
+    {
+      "startingGroup": "β-Hydroxy Ketone",
+      "startingExample": "Aldol adduct",
+      "product": "α,β-Unsaturated Ketone (E1cb elimination)",
+      "productExample": "Enone",
+      "conditions": "MsCl, excess Et3N"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2, Et3N, 0 °C"
+  ],
+  "mechanismSummary": "Et3N deprotonates MsCl to generate reactive sulfene (CH2=SO2), which converts –OH to mesylate (–OMs) rapidly with 100% retention of configuration.",
+  "selectivity": {
+    "chemoselectivity": "Faster and less sterically demanding than TsCl.",
+    "regioselectivity": "–OH group.",
+    "stereoselectivity": "100% Retention during mesylation."
+  },
+  "exceptions": [
+    "With excess Et3N on β-hydroxy carbonyls, mesylate eliminates immediately to enone!"
+  ],
+  "commonExamTraps": [
+    "Thinking C–O bond breaks during mesylation."
+  ],
+  "examples": [
+    {
+      "exampleId": "mscl-et3n-ex-1",
+      "title": "Alcohol Mesylation",
+      "question": "Predict the product: RCH2OH + MsCl / Et3N.",
+      "reactant": "1° Alcohol",
+      "reagent": "MsCl / Et3N",
+      "conditions": "CH2Cl2, 0 °C",
+      "expectedProduct": "RCH2OMs + Et3NH⁺Cl⁻",
+      "equation": "RCH2OH + CH3SO2Cl ──(Et3N)──▶ RCH2OSO2CH3",
+      "stepByStepSolution": [
+        "Sulfene intermediate is trapped by ROH."
+      ],
+      "explanation": "Fast leaving-group activation.",
+      "relevantConcept": "Mesylate formation",
+      "commonMistake": "Writing RCH2Cl.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mscl-et3n-ex-2",
+      "title": "Aldol Dehydration via MsCl",
+      "question": "Predict the product: 4-hydroxy-4-phenylbutan-2-one + MsCl / excess Et3N.",
+      "reactant": "PhCH(OH)CH2COCH3",
+      "reagent": "MsCl / Et3N",
+      "conditions": "CH2Cl2, 25 °C",
+      "expectedProduct": "4-Phenylbut-3-en-2-one",
+      "equation": "PhCH(OH)CH2COCH3 ──(MsCl/Et3N)──▶ PhCH=CHCOCH3",
+      "stepByStepSolution": [
+        "Mesylate forms and undergoes base-induced E1cb elimination."
+      ],
+      "explanation": "Mild dehydration of aldols.",
+      "relevantConcept": "MsCl/Et3N dehydration",
+      "commonMistake": "Stopping at mesylate.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mscl-et3n-ex-3",
+      "title": "Sulfene Intermediate",
+      "question": "Identify the reactive intermediate formed from CH3SO2Cl + Et3N.",
+      "reactant": "MsCl + Et3N",
+      "reagent": "MsCl / Et3N",
+      "conditions": "0 °C",
+      "expectedProduct": "Sulfene (CH2=SO2)",
+      "equation": "CH3SO2Cl + Et3N ──▶ CH2=SO2 + Et3NH⁺Cl⁻",
+      "stepByStepSolution": [
+        "E2 elimination of HCl from MsCl."
+      ],
+      "explanation": "Why MsCl + Et3N is so fast.",
+      "relevantConcept": "Sulfene mechanism",
+      "commonMistake": "Assuming direct SN2 at S only.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 138,
+  "examTier": "JEE_MAIN_ADV"
+}

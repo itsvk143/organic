@@ -1,0 +1,163 @@
+{
+  "reactionId": "swarts-reaction",
+  "name": "Swarts Reaction",
+  "aliases": [
+    "Alkyl Fluoride Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Halogens",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "Alkyl chloride or bromide (R-Cl / R-Br)"
+  ],
+  "reagents": [
+    "AgF, Hg2F2, CoF2, or SbF3"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Heating"
+  ],
+  "products": [
+    "Alkyl fluoride (R-F)"
+  ],
+  "equation": "CH3Br + AgF ──▶ CH3F + AgBr↓",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Alkyl chloride or bromide (R-Cl / R-Br)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Alkyl chloride or bromide (R",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Alkyl fluoride (R-F)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Alkyl fluoride (R-F)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Heavy-metal fluorides polarize the C–X bond and deliver fluoride to convert alkyl chlorides/bromides into alkyl fluorides (since direct F2 fluorination is explosive).",
+    "electronMovement": "Metal-assisted halogen exchange replacing -Cl/-Br with -F.",
+    "intermediates": [
+      "Metal-halide polarized complex"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Halide Activation",
+        "description": "Heavy metal cation (Ag⁺/Hg2²⁺) coordinates X⁻.",
+        "electronMovement": "Metal-assisted halogen exchange replacing -Cl/-Br with -F."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Fluoride Transfer",
+        "description": "Forms strong C–F bond and insoluble AgX.",
+        "electronMovement": "Metal-assisted halogen exchange replacing -Cl/-Br with -F."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "swarts-reaction-ex-1",
+      "title": "Bromomethane to Fluoromethane",
+      "question": "Predict the major product when CH3Br undergoes this reaction with AgF.",
+      "reactant": "CH3Br",
+      "reagent": "AgF",
+      "conditions": "AgF",
+      "expectedProduct": "CH3F + AgBr",
+      "equation": "CH3Br --(AgF)--> CH3F + AgBr",
+      "stepByStepSolution": [
+        "Treat CH3Br with AgF.",
+        "Major product formed: CH3F + AgBr."
+      ],
+      "explanation": "Classic NCERT Swarts synthesis.",
+      "relevantConcept": "Bromomethane to Fluoromethane",
+      "commonMistake": "Misidentifying product or stereochemistry for AgF.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "swarts-reaction-ex-2",
+      "title": "Chloroethane to Fluoroethane",
+      "question": "Predict the major product when CH3CH2Cl + Hg2F2 undergoes this reaction with AgF.",
+      "reactant": "CH3CH2Cl + Hg2F2",
+      "reagent": "AgF",
+      "conditions": "AgF",
+      "expectedProduct": "CH3CH2F + Hg2Cl2",
+      "equation": "CH3CH2Cl + Hg2F2 --(AgF)--> CH3CH2F + Hg2Cl2",
+      "stepByStepSolution": [
+        "Treat CH3CH2Cl + Hg2F2 with AgF.",
+        "Major product formed: CH3CH2F + Hg2Cl2."
+      ],
+      "explanation": "Mercurous fluoride also works.",
+      "relevantConcept": "Chloroethane to Fluoroethane",
+      "commonMistake": "Misidentifying product or stereochemistry for AgF.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "swarts-reaction-ex-3",
+      "title": "Freon Synthesis",
+      "question": "Predict the major product when CCl4 + SbF3 undergoes this reaction with AgF.",
+      "reactant": "CCl4 + SbF3",
+      "reagent": "AgF",
+      "conditions": "AgF",
+      "expectedProduct": "CCl2F2 (Freon-12)",
+      "equation": "CCl4 + SbF3 --(AgF)--> CCl2F2 (Freon-12)",
+      "stepByStepSolution": [
+        "Treat CCl4 + SbF3 with AgF.",
+        "Major product formed: CCl2F2 (Freon-12)."
+      ],
+      "explanation": "Industrial synthesis of chlorofluorocarbons.",
+      "relevantConcept": "Freon Synthesis",
+      "commonMistake": "Misidentifying product or stereochemistry for AgF.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Not suitable for sensitive alcohols (use DAST instead)."
+  ],
+  "exceptions": [
+    "NaF/KF in acetone does NOT work well (unlike NaI in Finkelstein)."
+  ],
+  "importantObservations": [
+    "Best NCERT method for alkyl fluorides."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

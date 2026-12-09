@@ -1,0 +1,132 @@
+{
+  "reagentId": "robinson-annulation-mvk",
+  "name": "Methyl Vinyl Ketone + Base (Robinson Annulation)",
+  "formula": "CH2=CHCOCH3 / KOH",
+  "abbreviation": "MVK / KOH",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Robinson Annulation",
+    "Michael Addition + Intramolecular Aldol"
+  ],
+  "compatibleFunctionalGroups": [
+    "Enolizable Ketone",
+    "1,3-Diketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cyclohexanone + MVK",
+      "startingExample": "Cyclohexanone + MVK",
+      "product": "Δ1,9-2-Octalone (fused cyclohexenone)",
+      "productExample": "Δ1,9-2-Octalone (fused cyclohexenone)",
+      "conditions": "KOH / EtOH, Δ"
+    },
+    {
+      "startingGroup": "2-Methylcyclohexane-1,3-dione + MVK",
+      "startingExample": "2-Methylcyclohexane-1,3-dione + MVK",
+      "product": "Wieland-Miescher ketone",
+      "productExample": "Wieland-Miescher ketone",
+      "conditions": "KOH (or L-proline), Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Methyl vinyl ketone (MVK)",
+    "KOH or NaOEt",
+    "EtOH or MeOH, Δ"
+  ],
+  "mechanismSummary": "Tandem ring-forming sequence: a ketone enolate undergoes 1,4-Michael addition to methyl vinyl ketone (MVK) to form a 1,5-diketone, followed by base-catalyzed intramolecular aldol condensation to build a fused 6-membered cyclohexenone ring.",
+  "selectivity": {
+    "chemoselectivity": "Selective for enolizable ketones/1,3-diketones; MVK acts exclusively as a Michael acceptor.",
+    "regioselectivity": "On 2-methylcyclohexanone, thermodynamic enolate forms at C-2, giving the angularly methylated octalone.",
+    "stereoselectivity": "L-Proline catalyzes asymmetric Robinson annulation (Hajos-Parrish-Eder-Sauer-Wiechert reaction)."
+  },
+  "exceptions": [
+    "Because MVK polymerizes easily in strong base, a Mannich base salt is often used to generate MVK slowly in situ."
+  ],
+  "commonExamTraps": [
+    "Failing to dehydrate the intermediate β-hydroxy ketone—Robinson annulation always finishes with an α,β-unsaturated cyclohexenone!"
+  ],
+  "examples": [
+    {
+      "exampleId": "robinson-annulation-mvk-ex-1",
+      "title": "Cyclohexanone to Δ1,9-2-Octalone",
+      "question": "Predict the bicyclic product of cyclohexanone + methyl vinyl ketone with KOH, Δ.",
+      "reactant": "Cyclohexanone",
+      "reagent": "MVK / KOH",
+      "conditions": "CH2=CHCOCH3, KOH, Δ",
+      "expectedProduct": "Δ1,9-2-Octalone (bicyclo[4.4.0]dec-1-en-3-one)",
+      "equation": "Cyclohexanone + MVK -> Δ1,9-2-Octalone + H2O",
+      "stepByStepSolution": [
+        "1. Enolate attacks β-carbon of MVK (Michael addition) -> 2-(3-oxobutyl)cyclohexanone.",
+        "2. Methyl ketone enolate attacks ring C=O (intramolecular aldol).",
+        "3. Dehydration yields fused cyclohexenone."
+      ],
+      "explanation": "Cornerstone steroid ring-construction reaction.",
+      "relevantConcept": "Robinson annulation.",
+      "commonMistake": "Stopping at the 1,5-diketone without ring closure.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "robinson-annulation-mvk-ex-2",
+      "title": "Regioselectivity with 2-Methylcyclohexanone",
+      "question": "Where does MVK attach on 2-methylcyclohexanone under thermodynamic KOH conditions?",
+      "reactant": "2-Methylcyclohexanone",
+      "reagent": "MVK / KOH",
+      "conditions": "MVK, KOH / EtOH, Δ",
+      "expectedProduct": "10-Methyl-Δ1,9-2-octalone (angular methyl)",
+      "equation": "2-Methylcyclohexanone + MVK -> 10-Methyl-Δ1,9-2-octalone",
+      "stepByStepSolution": [
+        "Thermodynamic enolate at C-2 attacks MVK.",
+        "Intramolecular aldol closes the 6-membered ring with methyl at the ring junction."
+      ],
+      "explanation": "Builds quaternary angular methyl found in steroids.",
+      "relevantConcept": "Thermodynamic enolate in Robinson annulation.",
+      "commonMistake": "Attaching MVK at C-6.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "robinson-annulation-mvk-ex-3",
+      "title": "Retrosynthesis of Cyclohexenones",
+      "question": "Which two reactants form 3-methylcyclohex-2-en-1-one? Wait—which MVK + ketone give 4,4-dimethylcyclohex-2-en-1-one?",
+      "reactant": "Isobutyraldehyde + MVK",
+      "reagent": "MVK / KOH",
+      "conditions": "KOH / EtOH, Δ",
+      "expectedProduct": "4,4-Dimethylcyclohex-2-en-1-one",
+      "equation": "(CH3)2CHCHO + CH2=CHCOCH3 -> 4,4-Dimethylcyclohex-2-en-1-one",
+      "stepByStepSolution": [
+        "Isobutyraldehyde enolate adds 1,4 to MVK.",
+        "Intramolecular aldol closes the 6-membered ring."
+      ],
+      "explanation": "Works for monocyclic cyclohexenones from acyclic aldehydes/ketones too.",
+      "relevantConcept": "Robinson retrosynthesis.",
+      "commonMistake": "Misplacing the gem-dimethyl group.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 273,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

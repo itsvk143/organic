@@ -1,0 +1,165 @@
+{
+  "reactionId": "mendius-reduction",
+  "name": "Mendius Reduction",
+  "aliases": [
+    "Nitrile Reduction with Na/EtOH"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Reduction Reactions",
+  "reactants": [
+    "Alkyl nitrile (R-CN) or Isocyanide (R-NC)"
+  ],
+  "reagents": [
+    "Na / C2H5OH (or LiAlH4)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Ethanol, reflux"
+  ],
+  "products": [
+    "1° Amine (RCH2NH2 from RCN)",
+    "2° Methylamine (RNHCH3 from RNC)"
+  ],
+  "equation": "CH3C≡N + 4 [H] ──(Na / C2H5OH)──▶ CH3CH2NH2",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Alkyl nitrile (R-CN) or Isocyanide (R-NC)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Alkyl nitrile (R-CN) or Isoc",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "1° Amine (RCH2NH2 from RCN)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "1° Amine (RCH2NH2 from RCN)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Dissolving sodium in ethanol transfers electrons and protons sequentially across the C≡N triple bond to reduce nitriles to 1° amines (or isocyanides to N-methyl 2° amines).",
+    "electronMovement": "Na → e⁻ to C≡N + EtOH protonation (repeated 4 times) → RCH2NH2.",
+    "intermediates": [
+      "Imine (RCH=NH)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Imine Stage",
+        "description": "Two electrons + 2 H+ reduce nitrile to imine.",
+        "electronMovement": "Na → e⁻ to C≡N + EtOH protonation (repeated 4 times) → RCH2NH2.",
+        "intermediate": "RCH=NH"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Amine Formation",
+        "description": "Further reduction yields 1° amine RCH2NH2.",
+        "electronMovement": "Na → e⁻ to C≡N + EtOH protonation (repeated 4 times) → RCH2NH2."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "mendius-reduction-ex-1",
+      "title": "Acetonitrile to Ethylamine",
+      "question": "Predict the major product when CH3CN undergoes this reaction with Na / C2H5OH.",
+      "reactant": "CH3CN",
+      "reagent": "Na / C2H5OH",
+      "conditions": "Na / C2H5OH",
+      "expectedProduct": "CH3CH2NH2",
+      "equation": "CH3CN --(Na / C2H5OH)--> CH3CH2NH2",
+      "stepByStepSolution": [
+        "Treat CH3CN with Na / C2H5OH.",
+        "Major product formed: CH3CH2NH2."
+      ],
+      "explanation": "Chain ascends by 1 carbon from RX -> RCN -> RCH2NH2.",
+      "relevantConcept": "Acetonitrile to Ethylamine",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / C2H5OH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "mendius-reduction-ex-2",
+      "title": "Isocyanide to 2° Amine",
+      "question": "Predict the major product when PhNC undergoes this reaction with Na / C2H5OH.",
+      "reactant": "PhNC",
+      "reagent": "Na / C2H5OH",
+      "conditions": "Na / C2H5OH",
+      "expectedProduct": "PhNHCH3 (N-methylaniline)",
+      "equation": "PhNC --(Na / C2H5OH)--> PhNHCH3 (N-methylaniline)",
+      "stepByStepSolution": [
+        "Treat PhNC with Na / C2H5OH.",
+        "Major product formed: PhNHCH3 (N-methylaniline)."
+      ],
+      "explanation": "Distinguishes RCN (1° amine) from RNC (2° amine).",
+      "relevantConcept": "Isocyanide to 2° Amine",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / C2H5OH.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mendius-reduction-ex-3",
+      "title": "Benzonitrile to Benzylamine",
+      "question": "Predict the major product when PhCN undergoes this reaction with Na / C2H5OH.",
+      "reactant": "PhCN",
+      "reagent": "Na / C2H5OH",
+      "conditions": "Na / C2H5OH",
+      "expectedProduct": "PhCH2NH2",
+      "equation": "PhCN --(Na / C2H5OH)--> PhCH2NH2",
+      "stepByStepSolution": [
+        "Treat PhCN with Na / C2H5OH.",
+        "Major product formed: PhCH2NH2."
+      ],
+      "explanation": "Standard ascending amine synthesis.",
+      "relevantConcept": "Benzonitrile to Benzylamine",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / C2H5OH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Esters on the same molecule are also reduced by Na/EtOH (Bouveault-Blanc)."
+  ],
+  "exceptions": [
+    "Mild partial reduction (SnCl2/HCl or DIBAL-H) stops at aldehydes instead."
+  ],
+  "importantObservations": [
+    "Key step in stepping up an amine chain via R-X -> R-CN -> R-CH2NH2."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

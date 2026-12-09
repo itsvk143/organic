@@ -1,0 +1,166 @@
+{
+  "reactionId": "benzoin-condensation",
+  "name": "Benzoin Condensation",
+  "aliases": [
+    "Cyanide-Catalyzed Umpolung Coupling"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "2 equivalents Aromatic aldehyde (ArCHO)"
+  ],
+  "reagents": [
+    "Alcoholic KCN or NaCN (catalytic)"
+  ],
+  "catalysts": [
+    "CN⁻ (or Thiamine / NHC)"
+  ],
+  "conditions": [
+    "EtOH-H2O, reflux"
+  ],
+  "products": [
+    "α-Hydroxy ketone (Benzoin, ArCH(OH)COAr)"
+  ],
+  "equation": "2 C6H5CHO ──(alc. KCN, Δ)──▶ C6H5CH(OH)COC6H5",
+  "structures": {
+    "reactantDiagram": {
+      "title": "2 equivalents Aromatic aldehyde (ArCHO)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "2 equivalents Aromatic aldeh",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "α-Hydroxy ketone (Benzoin, ArCH(OH)COAr)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "α-Hydroxy ketone (Benzoin, A",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "CN- acts as a nucleophilic umpolung catalyst: adds to ArCHO, stabilizes a carbanion at the carbonyl carbon via proton transfer, attacks a second ArCHO, and leaves to regenerate CN-.",
+    "electronMovement": "CN⁻ + ArCHO → ArCH(O⁻)CN ↔ ArC⁻(OH)CN → attacks 2nd ArCHO → -CN⁻ → Benzoin.",
+    "intermediates": [
+      "Cyanohydrin carbanion [ArC⁻(OH)CN]"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Umpolung Carbanion",
+        "description": "CN⁻ adds and proton shift forms resonance-stabilized carbanion.",
+        "electronMovement": "CN⁻ + ArCHO → ArCH(O⁻)CN ↔ ArC⁻(OH)CN → attacks 2nd ArCHO → -CN⁻ → Benzoin.",
+        "intermediate": "PhC⁻(OH)CN"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Coupling & Catalyst Release",
+        "description": "Attacks 2nd PhCHO and expels CN⁻ to yield benzoin.",
+        "electronMovement": "CN⁻ + ArCHO → ArCH(O⁻)CN ↔ ArC⁻(OH)CN → attacks 2nd ArCHO → -CN⁻ → Benzoin."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "benzoin-condensation-ex-1",
+      "title": "Benzaldehyde to Benzoin",
+      "question": "Predict the major product when 2 PhCHO undergoes this reaction with Alc. KCN (cat.), Δ.",
+      "reactant": "2 PhCHO",
+      "reagent": "Alc. KCN (cat.), Δ",
+      "conditions": "Alc. KCN (cat.), Δ",
+      "expectedProduct": "PhCH(OH)COPh",
+      "equation": "2 PhCHO --(Alc. KCN (cat.), Δ)--> PhCH(OH)COPh",
+      "stepByStepSolution": [
+        "Treat 2 PhCHO with Alc. KCN (cat.), Δ.",
+        "Major product formed: PhCH(OH)COPh."
+      ],
+      "explanation": "Classic α-hydroxy ketone synthesis.",
+      "relevantConcept": "Benzaldehyde to Benzoin",
+      "commonMistake": "Misidentifying product or stereochemistry for Alc. KCN (cat.), Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "benzoin-condensation-ex-2",
+      "title": "Furfural to Furoin",
+      "question": "Predict the major product when 2 Furfural undergoes this reaction with Alc. KCN (cat.), Δ.",
+      "reactant": "2 Furfural",
+      "reagent": "Alc. KCN (cat.), Δ",
+      "conditions": "Alc. KCN (cat.), Δ",
+      "expectedProduct": "Furoin",
+      "equation": "2 Furfural --(Alc. KCN (cat.), Δ)--> Furoin",
+      "stepByStepSolution": [
+        "Treat 2 Furfural with Alc. KCN (cat.), Δ.",
+        "Major product formed: Furoin."
+      ],
+      "explanation": "Heteroaromatic aldehydes also undergo benzoin.",
+      "relevantConcept": "Furfural to Furoin",
+      "commonMistake": "Misidentifying product or stereochemistry for Alc. KCN (cat.), Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "benzoin-condensation-ex-3",
+      "title": "Why OH⁻ Fails",
+      "question": "Predict the major product when 2 PhCHO + conc. NaOH undergoes this reaction with Alc. KCN (cat.), Δ.",
+      "reactant": "2 PhCHO + conc. NaOH",
+      "reagent": "Alc. KCN (cat.), Δ",
+      "conditions": "Alc. KCN (cat.), Δ",
+      "expectedProduct": "PhCH2OH + PhCOONa (Cannizzaro)",
+      "equation": "2 PhCHO + conc. NaOH --(Alc. KCN (cat.), Δ)--> PhCH2OH + PhCOONa (Cannizzaro)",
+      "stepByStepSolution": [
+        "Treat 2 PhCHO + conc. NaOH with Alc. KCN (cat.), Δ.",
+        "Major product formed: PhCH2OH + PhCOONa (Cannizzaro)."
+      ],
+      "explanation": "OH⁻ cannot stabilize the carbanion.",
+      "relevantConcept": "Why OH⁻ Fails",
+      "commonMistake": "Misidentifying product or stereochemistry for Alc. KCN (cat.), Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Aliphatic aldehydes with α-H undergo aldol instead."
+  ],
+  "exceptions": [
+    "Strong EDGs (p-NMe2) or EWGs (p-NO2) inhibit homocoupling."
+  ],
+  "importantObservations": [
+    "Cyanide acts simultaneously as nucleophile, anion stabilizer, and leaving group."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

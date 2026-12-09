@@ -1,0 +1,132 @@
+{
+  "reagentId": "heck-pdoac2-pph3",
+  "name": "Mizoroki-Heck Reaction System",
+  "formula": "Pd(OAc)2 / PPh3, Et3N",
+  "abbreviation": "Pd(OAc)2 / PPh3, Et3N",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Cross-Coupling",
+    "Mizoroki-Heck Reaction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aryl Halide",
+    "Vinyl Halide",
+    "Monosubstituted Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "ArX + CH2=CH-EWG",
+      "startingExample": "ArX + CH2=CH-EWG",
+      "product": "(E)-Ar-CH=CH-EWG",
+      "productExample": "(E)-Ar-CH=CH-EWG",
+      "conditions": "Pd(OAc)2, PPh3, Et3N, DMF, Δ"
+    },
+    {
+      "startingGroup": "2-Iodo-N-allylaniline",
+      "startingExample": "2-Iodo-N-allylaniline",
+      "product": "Indole / Indoline (intramolecular Heck)",
+      "productExample": "Indole / Indoline (intramolecular Heck)",
+      "conditions": "Pd(OAc)2, PPh3, K2CO3, DMF"
+    }
+  ],
+  "reactionConditions": [
+    "Pd(OAc)2 (cat.)",
+    "PPh3 ligand",
+    "Et3N or K2CO3 base",
+    "DMF or MeCN, 80–110 °C"
+  ],
+  "mechanismSummary": "Pd(0)-catalyzed coupling of an aryl or vinyl halide with a monosubstituted (typically electron-poor) alkene. Involves oxidative addition, syn-migratory insertion into the alkene, C–C bond rotation, and syn-β-hydride elimination to give predominantly (E)-alkenes.",
+  "selectivity": {
+    "chemoselectivity": "Does not require an organometallic partner (unlike Suzuki/Stille); works directly with C–H of terminal alkenes.",
+    "regioselectivity": "Adds the aryl/vinyl group selectively to the less sterically hindered terminal (=CH2) carbon.",
+    "stereoselectivity": "Strongly favors the thermodynamically more stable (E)-alkene via syn-insertion/syn-β-H elimination."
+  },
+  "exceptions": [
+    "Substrates without a β-hydrogen after migratory insertion cannot undergo β-hydride elimination cleanly."
+  ],
+  "commonExamTraps": [
+    "Attaching the aryl group to the internal substituted alkene carbon instead of the less hindered terminal =CH2 carbon."
+  ],
+  "examples": [
+    {
+      "exampleId": "heck-pdoac2-pph3-ex-1",
+      "title": "Iodobenzene + Ethyl Acrylate",
+      "question": "Predict the major product of PhI + CH2=CHCOOEt with Pd(OAc)2, PPh3, and Et3N.",
+      "reactant": "PhI + CH2=CHCOOEt",
+      "reagent": "Pd(OAc)2 / PPh3, Et3N",
+      "conditions": "Pd(OAc)2, PPh3, Et3N, DMF",
+      "expectedProduct": "(E)-Ethyl cinnamate ((E)-PhCH=CHCOOEt)",
+      "equation": "PhI + CH2=CHCOOEt -> (E)-PhCH=CHCOOEt + Et3NH+I-",
+      "stepByStepSolution": [
+        "PhPdI inserts syn across CH2=CHCOOEt placing Ph at =CH2.",
+        "Bond rotation + syn-β-H elimination yields (E)-cinnamate."
+      ],
+      "explanation": "Classic Heck synthesis of (E)-cinnamates.",
+      "relevantConcept": "Mizoroki-Heck reaction.",
+      "commonMistake": "Attaching Ph to the α-carbon next to COOEt.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "heck-pdoac2-pph3-ex-2",
+      "title": "Styrene Synthesis from ArBr + Ethene",
+      "question": "What is formed when 4-bromoacetophenone couples with styrene under Heck conditions?",
+      "reactant": "4-CH3COC6H4Br + PhCH=CH2",
+      "reagent": "Pd(OAc)2 / PPh3, Et3N",
+      "conditions": "Pd(OAc)2, PPh3, Et3N",
+      "expectedProduct": "(E)-4-Acetylstilbene",
+      "equation": "4-CH3COC6H4Br + PhCH=CH2 -> (E)-4-CH3COC6H4CH=CHPh",
+      "stepByStepSolution": [
+        "Aryl group adds to terminal =CH2 of styrene.",
+        "Syn-β-H elimination forms trans-stilbene derivative."
+      ],
+      "explanation": "Ketone group is completely tolerated.",
+      "relevantConcept": "Heck synthesis of (E)-stilbenes.",
+      "commonMistake": "Predicting the 1,1-diarylethene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "heck-pdoac2-pph3-ex-3",
+      "title": "Intramolecular Heck Cyclization",
+      "question": "What ring size forms from 2-iodo-N-allylaniline under Heck conditions?",
+      "reactant": "2-Iodo-N-allylaniline",
+      "reagent": "Pd(OAc)2 / PPh3, Et3N",
+      "conditions": "Pd(OAc)2, PPh3, K2CO3",
+      "expectedProduct": "Indole / 3-methyleneindoline derivative",
+      "equation": "2-Iodo-N-allylaniline -> Indoline/Indole scaffold",
+      "stepByStepSolution": [
+        "5-exo-trig migratory insertion followed by β-H elimination builds the 5-membered N-heterocycle."
+      ],
+      "explanation": "Intramolecular Heck is a key heterocycle synthesis.",
+      "relevantConcept": "Intramolecular Heck cyclization.",
+      "commonMistake": "Missing the 5-exo ring closure.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 266,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

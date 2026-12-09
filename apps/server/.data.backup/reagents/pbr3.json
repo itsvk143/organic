@@ -1,0 +1,125 @@
+{
+  "reagentId": "pbr3",
+  "name": "Phosphorus Tribromide",
+  "formula": "PBr3",
+  "abbreviation": "PBr3",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "SN2 Bromination"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Allylic/Benzylic Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Branched 1° Alcohol",
+      "startingExample": "(CH3)2CHCH2OH",
+      "product": "Unrearranged 1° Bromide",
+      "productExample": "(CH3)2CHCH2Br",
+      "conditions": "0–25 °C"
+    },
+    {
+      "startingGroup": "Chiral 2° Alcohol",
+      "startingExample": "(S)-Butan-2-ol",
+      "product": "(R)-2-Bromobutane (Inversion)",
+      "productExample": "(R)-2-Bromobutane",
+      "conditions": "0 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous Et2O or neat, 0–25 °C"
+  ],
+  "mechanismSummary": "Converts –OH into a good –OPBr2 leaving group, which is immediately displaced by Br⁻ via SN2 backside attack with inversion and zero carbocation rearrangement.",
+  "selectivity": {
+    "chemoselectivity": "Preserves alkenes, esters, and aromatics.",
+    "regioselectivity": "No skeletal rearrangement.",
+    "stereoselectivity": "100% SN2 Inversion."
+  },
+  "exceptions": [
+    "3° alcohols give poor yields/elimination with PBr3 (use HBr for 3° alcohols)."
+  ],
+  "commonExamTraps": [
+    "Rearranging neopentyl or isobutyl alcohol with PBr3 (it proceeds via SN2, NOT SN1!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "pbr3-ex-1",
+      "title": "Isobutyl Alcohol without Rearrangement",
+      "question": "Compare products of (CH3)2CHCH2OH with (a) conc. HBr/Δ and (b) PBr3.",
+      "reactant": "2-Methylpropan-1-ol",
+      "reagent": "PBr3",
+      "conditions": "0 °C",
+      "expectedProduct": "(a) tert-Butyl bromide (rearranged); (b) Isobutyl bromide (unrearranged)",
+      "equation": "(CH3)2CHCH2OH ──(PBr3)──▶ (CH3)2CHCH2Br",
+      "stepByStepSolution": [
+        "PBr3 avoids free carbocation formation."
+      ],
+      "explanation": "Key advantage over HBr.",
+      "relevantConcept": "No rearrangement in PBr3",
+      "commonMistake": "Writing tert-butyl bromide for PBr3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pbr3-ex-2",
+      "title": "Stereochemical Inversion",
+      "question": "Predict configuration: (R)-octan-2-ol + PBr3.",
+      "reactant": "(R)-Octan-2-ol",
+      "reagent": "PBr3",
+      "conditions": "Et2O, 0 °C",
+      "expectedProduct": "(S)-2-Bromooctane",
+      "equation": "(R)-ROH ──(PBr3)──▶ (S)-RBr",
+      "stepByStepSolution": [
+        "SN2 displacement of –OPBr2 by Br⁻."
+      ],
+      "explanation": "Clean inversion.",
+      "relevantConcept": "PBr3 SN2 inversion",
+      "commonMistake": "Predicting racemisation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pbr3-ex-3",
+      "title": "Allylic Alcohol Bromination",
+      "question": "Predict the product: CH2=CHCH2OH + PBr3.",
+      "reactant": "Allyl alcohol",
+      "reagent": "PBr3",
+      "conditions": "0 °C",
+      "expectedProduct": "3-Bromoprop-1-ene (Allyl bromide)",
+      "equation": "CH2=CHCH2OH ──(PBr3)──▶ CH2=CHCH2Br",
+      "stepByStepSolution": [
+        "C=C is untouched."
+      ],
+      "explanation": "Preserves double bond.",
+      "relevantConcept": "Allylic bromination",
+      "commonMistake": "Adding Br2 across C=C.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 122,
+  "examTier": "JEE_MAIN_ADV"
+}

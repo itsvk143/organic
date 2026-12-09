@@ -1,0 +1,147 @@
+{
+  "reagentId": "pcc",
+  "name": "Pyridinium Chlorochromate",
+  "formula": "C5H5NH⁺ CrO3Cl⁻",
+  "abbreviation": "PCC",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Controlled Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Allylic Alcohol",
+    "Benzylic Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Primary Alcohol (1°)",
+      "startingExample": "CH3CH2OH",
+      "product": "Aldehyde (stops at aldehyde)",
+      "productExample": "CH3CHO",
+      "conditions": "Anhydrous CH2Cl2, 298 K",
+      "notes": "No water present, so aldehyde does not form hydrate and is NOT over-oxidised to carboxylic acid."
+    },
+    {
+      "startingGroup": "Secondary Alcohol (2°)",
+      "startingExample": "CH3CH(OH)CH3",
+      "product": "Ketone",
+      "productExample": "CH3COCH3",
+      "conditions": "Anhydrous CH2Cl2, 298 K"
+    },
+    {
+      "startingGroup": "Tertiary Alcohol (3°)",
+      "startingExample": "(CH3)3COH",
+      "product": "No Reaction",
+      "productExample": "No Reaction",
+      "conditions": "CH2Cl2",
+      "exceptions": "Allylic 3° alcohols can undergo oxidative rearrangement (Babler oxidation)."
+    },
+    {
+      "startingGroup": "Allylic / Benzylic Alcohol",
+      "startingExample": "CH2=CH–CH2OH",
+      "product": "α,β-Unsaturated Aldehyde",
+      "productExample": "CH2=CH–CHO",
+      "conditions": "CH2Cl2, 298 K",
+      "notes": "C=C double bond is NOT cleaved."
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous CH2Cl2 (dichloromethane)",
+    "Room temperature (298 K)"
+  ],
+  "mechanismSummary": "Alcohol attacks Cr(VI) to form a chromate ester, followed by intramolecular E2-like proton elimination by pyridine/Cl⁻ to yield C=O and Cr(IV).",
+  "selectivity": {
+    "chemoselectivity": "Oxidises 1°/2° alcohols selectively without cleaving C=C, C≡C, or aromatic rings.",
+    "regioselectivity": "Stops cleanly at the aldehyde stage for 1° alcohols.",
+    "stereoselectivity": "Destroys stereocentre at carbinol carbon (sp³ → sp²)."
+  },
+  "exceptions": [
+    "Presence of moisture/water causes hydrate formation and over-oxidation to carboxylic acid.",
+    "5°/4°? No—3° alcohols do not oxidise under normal conditions."
+  ],
+  "commonExamTraps": [
+    "Confusing PCC (stops at RCHO) with Jones reagent or KMnO4 (goes to RCOOH)."
+  ],
+  "examples": [
+    {
+      "exampleId": "pcc-ex-1",
+      "title": "1° Alcohol to Aldehyde",
+      "question": "What is the product when butan-1-ol is treated with PCC in CH2Cl2?",
+      "reactant": "CH3CH2CH2CH2OH",
+      "reagent": "PCC / CH2Cl2",
+      "conditions": "298 K, anhydrous",
+      "expectedProduct": "Butanal (CH3CH2CH2CHO)",
+      "equation": "CH3CH2CH2CH2OH ──(PCC / CH2Cl2)──▶ CH3CH2CH2CHO",
+      "stepByStepSolution": [
+        "PCC in anhydrous CH2Cl2 oxidises 1° alcohol to aldehyde and stops."
+      ],
+      "explanation": "Classic NCERT reagent for 1° alcohol → aldehyde.",
+      "relevantConcept": "Controlled oxidation",
+      "commonMistake": "Writing butanoic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "pcc-ex-2",
+      "title": "Chemoselective Oxidation of Geraniol / Allylic Alcohol",
+      "question": "Predict the product of CH3–CH=CH–CH2OH + PCC in CH2Cl2.",
+      "reactant": "But-2-en-1-ol",
+      "reagent": "PCC",
+      "conditions": "CH2Cl2, 298 K",
+      "expectedProduct": "But-2-enal (CH3–CH=CH–CHO)",
+      "equation": "CH3CH=CHCH2OH ──(PCC)──▶ CH3CH=CHCHO",
+      "stepByStepSolution": [
+        "C=C double bond remains untouched while –CH2OH is oxidised to –CHO."
+      ],
+      "explanation": "PCC is mild and preserves alkenes.",
+      "relevantConcept": "Chemoselectivity of PCC",
+      "commonMistake": "Cleaving the C=C bond.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pcc-ex-3",
+      "title": "Diol Oxidation with 1 eq PCC",
+      "question": "Which –OH is oxidised faster when butane-1,3-diol reacts with 1 eq PCC?",
+      "reactant": "CH3CH(OH)CH2CH2OH",
+      "reagent": "PCC (1 eq)",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "3-Hydroxybutanal (or keto-alcohol depending on steric vs electronic; 1° –OH is less hindered)",
+      "equation": "CH3CH(OH)CH2CH2OH ──(1 eq PCC)──▶ CH3CH(OH)CH2CHO (major, less hindered)",
+      "stepByStepSolution": [
+        "Bulky pyridinium chlorochromate ester forms faster at the less sterically hindered 1° alcohol."
+      ],
+      "explanation": "Steric accessibility favours 1° alcohol oxidation with 1 eq PCC.",
+      "relevantConcept": "Steric selectivity in chromate ester formation",
+      "commonMistake": "Assuming 2° always reacts faster.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "jones-oxidation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 11"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z",
+  "examSequence": 26,
+  "examTier": "NCERT_CORE"
+}

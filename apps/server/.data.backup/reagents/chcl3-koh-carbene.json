@@ -1,0 +1,140 @@
+{
+  "reagentId": "chcl3-koh-carbene",
+  "name": "Chloroform + Base (Dichlorocarbene)",
+  "formula": "CHCl3 / KOH",
+  "abbreviation": "CHCl3 / KOH",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Reimer-Tiemann Reaction",
+    "Carbylamine Reaction",
+    "Cyclopropanation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenol",
+    "Alkene",
+    "1° Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenol",
+      "startingExample": "Phenol",
+      "product": "Salicylaldehyde (o-hydroxybenzaldehyde)",
+      "productExample": "Salicylaldehyde (o-hydroxybenzaldehyde)",
+      "conditions": "1. CHCl3 / aq. NaOH, 340 K, 2. H3O+"
+    },
+    {
+      "startingGroup": "Alkene",
+      "startingExample": "Alkene",
+      "product": "1,1-Dichlorocyclopropane",
+      "productExample": "1,1-Dichlorocyclopropane",
+      "conditions": "CHCl3 / conc. KOH (or t-BuOK)"
+    },
+    {
+      "startingGroup": "1° Amine (RNH2)",
+      "startingExample": "1° Amine (RNH2)",
+      "product": "Isocyanide (RNC, foul smell)",
+      "productExample": "Isocyanide (RNC, foul smell)",
+      "conditions": "CHCl3 / alc. KOH, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous or alcoholic KOH/NaOH",
+    "340 K (65–70 °C)"
+  ],
+  "mechanismSummary": "α-Elimination of HCl from CHCl3 by strong base generates neutral, electrophilic singlet dichlorocarbene (:CCl2). It attacks phenoxide ortho to -O- (Reimer-Tiemann), adds stereospecifically syn to alkenes, and reacts with 1° amines to give isocyanides (carbylamine test).",
+  "selectivity": {
+    "chemoselectivity": "Reacts with electron-rich phenoxides, alkenes, and 1° amines (2° and 3° amines fail the carbylamine test).",
+    "regioselectivity": "Ortho-selective on phenoxide (minor para); para-cresol gives an abnormal cyclohexadienone product that resists rearomatization.",
+    "stereoselectivity": "Singlet :CCl2 adds stereospecifically syn to cis/trans alkenes."
+  },
+  "exceptions": [
+    "4-Methylphenol (p-cresol) yields a gem-dichloromethyl cyclohexadienone byproduct alongside the ortho-aldehyde."
+  ],
+  "commonExamTraps": [
+    "Thinking CCl4 + KOH gives Reimer-Tiemann aldehyde—actually CCl4 + KOH gives salicylic acid (ortho-carboxylation).",
+    "Forgetting that carbylamine test is positive ONLY for 1° aliphatic and 1° aromatic amines."
+  ],
+  "examples": [
+    {
+      "exampleId": "chcl3-koh-carbene-ex-1",
+      "title": "Reimer-Tiemann Formylation of Phenol",
+      "question": "Predict the major product when phenol is heated with CHCl3 and aq. NaOH followed by H3O+.",
+      "reactant": "Phenol",
+      "reagent": "CHCl3 / KOH",
+      "conditions": "1. CHCl3 / aq. NaOH, 340 K; 2. H3O+",
+      "expectedProduct": "Salicylaldehyde (2-hydroxybenzaldehyde)",
+      "equation": "C6H5OH + CHCl3 + 4 NaOH -> o-HOC6H4CHO",
+      "stepByStepSolution": [
+        "Base forms phenoxide and :CCl2.",
+        "Phenoxide attacks :CCl2 at ortho position.",
+        "Hydrolysis of -CHCl2 and acidification yields salicylaldehyde."
+      ],
+      "explanation": "Electrophilic aromatic substitution by neutral :CCl2.",
+      "relevantConcept": "Reimer-Tiemann reaction.",
+      "commonMistake": "Predicting para-hydroxybenzaldehyde as major.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "chcl3-koh-carbene-ex-2",
+      "title": "Carbylamine Test for 1° Amine",
+      "question": "What happens when aniline is warmed with CHCl3 and alcoholic KOH?",
+      "reactant": "Aniline (PhNH2)",
+      "reagent": "CHCl3 / KOH",
+      "conditions": "CHCl3 / alc. KOH, Δ",
+      "expectedProduct": "Phenyl isocyanide (PhNC)",
+      "equation": "PhNH2 + CHCl3 + 3 KOH -> PhNC + 3 KCl + 3 H2O",
+      "stepByStepSolution": [
+        "Dichlorocarbene is attacked by the 1° amine nitrogen.",
+        "Two eliminations of HCl yield foul-smelling PhNC."
+      ],
+      "explanation": "Diagnostic test for 1° amines.",
+      "relevantConcept": "Carbylamine (isocyanide) reaction.",
+      "commonMistake": "Expecting N-methylaniline (2° amine) to give a positive test.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "chcl3-koh-carbene-ex-3",
+      "title": "Dichlorocyclopropanation of trans-But-2-ene",
+      "question": "What is the stereochemistry of the product from trans-but-2-ene + CHCl3 / t-BuOK?",
+      "reactant": "trans-But-2-ene",
+      "reagent": "CHCl3 / KOH",
+      "conditions": "CHCl3 / t-BuOK",
+      "expectedProduct": "trans-1,1-Dichloro-2,3-dimethylcyclopropane",
+      "equation": "trans-CH3CH=CHCH3 + :CCl2 -> trans-1,1-Dichloro-2,3-dimethylcyclopropane",
+      "stepByStepSolution": [
+        "Singlet :CCl2 adds in one concerted step to the trans alkene."
+      ],
+      "explanation": "Singlet carbene addition is stereospecific.",
+      "relevantConcept": "Singlet carbene syn-addition.",
+      "commonMistake": "Predicting cis-trans scrambling.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 70,
+  "examTier": "NCERT_CORE"
+}

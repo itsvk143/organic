@@ -1,0 +1,126 @@
+{
+  "reagentId": "dialkylcadmium-r2cd",
+  "name": "Dialkylcadmium",
+  "formula": "R2Cd",
+  "abbreviation": "R2Cd",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Nucleophilic Acyl Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Acid Chloride"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Acid chloride (R'COCl)",
+      "startingExample": "Acid chloride (R'COCl)",
+      "product": "Ketone (R'COR)",
+      "productExample": "Ketone (R'COR)",
+      "conditions": "R2Cd / Dry Et2O"
+    },
+    {
+      "startingGroup": "2 RMgX + CdCl2",
+      "startingExample": "2 RMgX + CdCl2",
+      "product": "R2Cd (in situ)",
+      "productExample": "R2Cd (in situ)",
+      "conditions": "Dry Et2O"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous Et2O or benzene",
+    "Prepared in situ from 2 RMgX + CdCl2"
+  ],
+  "mechanismSummary": "Mild, less polarized organometallic reagent generated from 2 RMgX + CdCl2. Low reactivity toward ketones and esters allows selective nucleophilic acyl substitution on acid chlorides (R'COCl) to stop cleanly at the ketone stage.",
+  "selectivity": {
+    "chemoselectivity": "Reacts with acid chlorides (RCOCl) but leaves ketones, esters, and nitriles untouched.",
+    "regioselectivity": "Attacks exclusively the acyl carbon of acid chlorides.",
+    "stereoselectivity": "No stereocenter generated at the carbonyl carbon."
+  },
+  "exceptions": [
+    "Toxic cadmium waste has largely replaced R2Cd with R2CuLi in modern labs, though still frequently tested in JEE/NEET."
+  ],
+  "commonExamTraps": [
+    "Thinking R2Cd reacts with esters or ketones to give 3° alcohols—it is too mild and stops at ketones."
+  ],
+  "examples": [
+    {
+      "exampleId": "dialkylcadmium-r2cd-ex-1",
+      "title": "Benzoyl Chloride to Acetophenone",
+      "question": "What is formed when 2 PhCOCl reacts with (CH3)2Cd?",
+      "reactant": "PhCOCl",
+      "reagent": "R2Cd",
+      "conditions": "(CH3)2Cd / Dry Et2O",
+      "expectedProduct": "2 PhCOCH3 + CdCl2",
+      "equation": "2 PhCOCl + (CH3)2Cd -> 2 PhCOCH3 + CdCl2",
+      "stepByStepSolution": [
+        "Both methyl groups on Cd transfer to 2 equiv PhCOCl.",
+        "Reaction stops cleanly at acetophenone."
+      ],
+      "explanation": "Classic NCERT method for preparing ketones from acyl chlorides.",
+      "relevantConcept": "Ketone synthesis from acid chlorides.",
+      "commonMistake": "Writing 2-phenylpropan-2-ol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "dialkylcadmium-r2cd-ex-2",
+      "title": "Selective Acyl Chloride Reaction in Presence of Ester",
+      "question": "Predict the product of EtOOC-(CH2)3-COCl + Me2Cd.",
+      "reactant": "EtOOC-(CH2)3-COCl",
+      "reagent": "R2Cd",
+      "conditions": "Me2Cd / Et2O",
+      "expectedProduct": "EtOOC-(CH2)3-COCH3",
+      "equation": "EtOOC(CH2)3COCl + 0.5 Me2Cd -> EtOOC(CH2)3COCH3",
+      "stepByStepSolution": [
+        "Me2Cd attacks only the more electrophilic acid chloride.",
+        "The ester group remains intact."
+      ],
+      "explanation": "High chemoselectivity of dialkylcadmium.",
+      "relevantConcept": "Chemoselective ketone formation.",
+      "commonMistake": "Attacking the ester carbonyl.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "dialkylcadmium-r2cd-ex-3",
+      "title": "Preparation from Grignard",
+      "question": "How is (C2H5)2Cd prepared in situ?",
+      "reactant": "C2H5MgBr",
+      "reagent": "R2Cd",
+      "conditions": "CdCl2 / Dry Et2O",
+      "expectedProduct": "(C2H5)2Cd + 2 MgBrCl",
+      "equation": "2 C2H5MgBr + CdCl2 -> (C2H5)2Cd + 2 MgBrCl",
+      "stepByStepSolution": [
+        "Transmetallation transfers two ethyl groups from Mg to Cd."
+      ],
+      "explanation": "Standard transmetallation preparation.",
+      "relevantConcept": "Transmetallation to milder organometallic.",
+      "commonMistake": "Using 1:1 stoichiometry instead of 2:1.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 172,
+  "examTier": "JEE_MAIN_ADV"
+}

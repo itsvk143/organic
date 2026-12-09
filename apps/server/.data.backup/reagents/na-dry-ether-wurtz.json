@@ -1,0 +1,136 @@
+{
+  "reagentId": "na-dry-ether-wurtz",
+  "name": "Sodium in Dry Ether (Wurtz / Fittig)",
+  "formula": "Na / Dry Ether",
+  "abbreviation": "Na / Dry Ether",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Wurtz Reaction",
+    "Wurtz-Fittig Reaction",
+    "Fittig Reaction"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alkyl Halide",
+    "Aryl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 RX (1° alkyl halide)",
+      "startingExample": "2 RX (1° alkyl halide)",
+      "product": "Symmetrical alkane (R-R)",
+      "productExample": "Symmetrical alkane (R-R)",
+      "conditions": "Na / Dry Et2O (Wurtz)"
+    },
+    {
+      "startingGroup": "ArX + RX",
+      "startingExample": "ArX + RX",
+      "product": "Alkylarene (Ar-R)",
+      "productExample": "Alkylarene (Ar-R)",
+      "conditions": "Na / Dry Et2O (Wurtz-Fittig)"
+    },
+    {
+      "startingGroup": "2 ArX",
+      "startingExample": "2 ArX",
+      "product": "Biaryl (Ar-Ar)",
+      "productExample": "Biaryl (Ar-Ar)",
+      "conditions": "Na / Dry Et2O (Fittig)"
+    }
+  ],
+  "reactionConditions": [
+    "Sodium metal",
+    "Strictly anhydrous diethyl ether"
+  ],
+  "mechanismSummary": "Single-electron transfer from Na forms alkyl/aryl radicals and organosodium carbanions (RNa), which couple via SN2 (or radical combination) to form R–R (Wurtz), Ar–R (Wurtz-Fittig), or Ar–Ar (Fittig).",
+  "selectivity": {
+    "chemoselectivity": "Fails in presence of moisture or protic groups (Na reacts violently with H2O/ROH).",
+    "regioselectivity": "Unsymmetrical Wurtz coupling (RX + R'X) gives a poor statistical mixture of R-R, R'-R', and R-R'.",
+    "stereoselectivity": "Chiral alkyl halides undergo racemization via radical intermediates; intramolecular Wurtz closes small rings (cyclopropane, cyclobutane)."
+  },
+  "exceptions": [
+    "Cannot synthesize methane (CH4) by Wurtz reaction.",
+    "3° alkyl halides undergo disproportionation/elimination to alkenes instead of coupling."
+  ],
+  "commonExamTraps": [
+    "Trying to prepare propane cleanly from CH3Br + C2H5Br—gives ethane, propane, and butane mixture.",
+    "Using 3° halides like t-BuBr in Wurtz—gives isobutylene + isobutane, not 2,2,3,3-tetramethylbutane."
+  ],
+  "examples": [
+    {
+      "exampleId": "na-dry-ether-wurtz-ex-1",
+      "title": "Wurtz-Fittig Synthesis of Toluene",
+      "question": "Predict the major cross-coupled product of bromobenzene + bromomethane with Na in dry ether.",
+      "reactant": "C6H5Br + CH3Br",
+      "reagent": "Na / Dry Ether",
+      "conditions": "2 Na / Dry Ether",
+      "expectedProduct": "Toluene (C6H5CH3) + 2 NaBr",
+      "equation": "C6H5Br + CH3Br + 2 Na -> C6H5CH3 + 2 NaBr",
+      "stepByStepSolution": [
+        "Na forms phenylsodium (PhNa) which attacks CH3Br via SN2 faster than PhBr."
+      ],
+      "explanation": "Wurtz-Fittig works well because ArNa + 1° RBr is faster than Ar-Ar coupling.",
+      "relevantConcept": "Wurtz-Fittig reaction.",
+      "commonMistake": "Confusing with Friedel-Crafts alkylation.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "na-dry-ether-wurtz-ex-2",
+      "title": "Intramolecular Wurtz Ring Closure",
+      "question": "What is formed when 1,3-dibromopropane reacts with Na in dry ether?",
+      "reactant": "BrCH2CH2CH2Br",
+      "reagent": "Na / Dry Ether",
+      "conditions": "2 Na / Dry Ether",
+      "expectedProduct": "Cyclopropane + 2 NaBr",
+      "equation": "Br(CH2)3Br + 2 Na -> Cyclopropane + 2 NaBr",
+      "stepByStepSolution": [
+        "One end forms carbanion/radical and attacks the other C-Br intramolecularly."
+      ],
+      "explanation": "Intramolecular Wurtz efficiently builds 3- and 4-membered rings.",
+      "relevantConcept": "Intramolecular Wurtz reaction.",
+      "commonMistake": "Writing hexadiene or polymer.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "na-dry-ether-wurtz-ex-3",
+      "title": "Fittig Reaction of Chlorobenzene",
+      "question": "What product forms when 2 equiv chlorobenzene are heated with Na in dry ether?",
+      "reactant": "C6H5Cl",
+      "reagent": "Na / Dry Ether",
+      "conditions": "2 Na / Dry Ether",
+      "expectedProduct": "Biphenyl (C6H5-C6H5)",
+      "equation": "2 C6H5Cl + 2 Na -> C6H5-C6H5 + 2 NaCl",
+      "stepByStepSolution": [
+        "Two aryl halides couple via organosodium/radical pathway."
+      ],
+      "explanation": "Standard Fittig biaryl synthesis.",
+      "relevantConcept": "Fittig reaction.",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 64,
+  "examTier": "NCERT_CORE"
+}

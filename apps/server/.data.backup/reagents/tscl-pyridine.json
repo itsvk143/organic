@@ -1,0 +1,123 @@
+{
+  "reagentId": "tscl-pyridine",
+  "name": "Tosyl Chloride & Pyridine",
+  "formula": "p-CH3C6H4SO2Cl / Pyridine",
+  "abbreviation": "TsCl / Pyridine",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Tosylate Activation (Retention)"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Chiral 2° Alcohol",
+      "startingExample": "(R)-Butan-2-ol",
+      "product": "(R)-Butan-2-yl tosylate (100% Retention)",
+      "productExample": "(R)-ROTs",
+      "conditions": "Pyridine, 0 °C"
+    },
+    {
+      "startingGroup": "Tosylate + Nucleophile",
+      "startingExample": "(R)-ROTs + Nu⁻",
+      "product": "(S)-RNu (SN2 Inversion)",
+      "productExample": "(S)-RNu",
+      "conditions": "DMSO/DMF"
+    }
+  ],
+  "reactionConditions": [
+    "Pyridine, 0–25 °C"
+  ],
+  "mechanismSummary": "Alcohol oxygen attacks sulfur of TsCl, breaking only the O–H bond; the chiral C–O bond stays untouched (100% retention), turning poor –OH into an excellent –OTs leaving group.",
+  "selectivity": {
+    "chemoselectivity": "Selective for 1° –OH over 2° –OH at 0 °C.",
+    "regioselectivity": "Less hindered –OH.",
+    "stereoselectivity": "100% RETENTION during tosylation."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Predicting inversion during TsCl/Py step (inversion happens only in the NEXT SN2 step!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "tscl-pyridine-ex-1",
+      "title": "Retention of Configuration",
+      "question": "Predict configuration: (R)-butan-2-ol + TsCl / pyridine.",
+      "reactant": "(R)-Butan-2-ol",
+      "reagent": "TsCl / Pyridine",
+      "conditions": "0 °C",
+      "expectedProduct": "(R)-Butan-2-yl tosylate (Retention)",
+      "equation": "(R)-ROH + TsCl ──(Py)──▶ (R)-ROTs",
+      "stepByStepSolution": [
+        "C–O bond is not broken."
+      ],
+      "explanation": "100% retention.",
+      "relevantConcept": "Tosylation stereochemistry",
+      "commonMistake": "Writing (S)-tosylate.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "tscl-pyridine-ex-2",
+      "title": "Net Inversion vs Net Retention",
+      "question": "Compare (R)-ROH → (1) TsCl/Py, (2) NaOAc with (R)-ROH → (1) SOCl2/Py, (2) NaOAc.",
+      "reactant": "(R)-ROH",
+      "reagent": "TsCl / Pyridine",
+      "conditions": "Two-step",
+      "expectedProduct": "TsCl path = net inversion (S); SOCl2/Py path = double inversion = net retention (R)!",
+      "equation": "R ──(TsCl)──▶ R ──(OAc⁻)──▶ S; R ──(SOCl2/Py)──▶ S ──(OAc⁻)──▶ R",
+      "stepByStepSolution": [
+        "Count the number of SN2 inversions at carbon!"
+      ],
+      "explanation": "Classic JEE stereochemistry.",
+      "relevantConcept": "Stereochemical cycle",
+      "commonMistake": "Counting tosylation as an inversion.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "tscl-pyridine-ex-3",
+      "title": "1° vs 2° Diol Selectivity",
+      "question": "In butane-1,3-diol + 1 eq TsCl / Py, which –OH is tosylated?",
+      "reactant": "HOCH2CH2CH(OH)CH3",
+      "reagent": "TsCl / Pyridine",
+      "conditions": "0 °C",
+      "expectedProduct": "1° –OH (3-hydroxybutyl tosylate)",
+      "equation": "1° –OH >> 2° –OH",
+      "stepByStepSolution": [
+        "Bulky TsCl reacts faster at less hindered 1° –OH."
+      ],
+      "explanation": "Steric selectivity.",
+      "relevantConcept": "Selective 1° tosylation",
+      "commonMistake": "Tosylating 2° –OH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Solomons"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 137,
+  "examTier": "JEE_MAIN_ADV"
+}

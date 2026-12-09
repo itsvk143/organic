@@ -1,0 +1,299 @@
+{
+  "reactionId": "hydroboration-oxidation",
+  "name": "Hydroboration-Oxidation",
+  "aliases": [
+    "Anti-Markovnikov Syn Hydration of Alkenes"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Alkene (e.g., Propene)"
+  ],
+  "reagents": [
+    "1. BH3 / THF (or B2H6)",
+    "2. H2O2 / OH⁻"
+  ],
+  "catalysts": [
+    "None"
+  ],
+  "conditions": [
+    "THF solvent, 273–298 K"
+  ],
+  "products": [
+    "Alcohol (Anti-Markovnikov, Syn addition, NO rearrangement)"
+  ],
+  "equation": "3 R–CH=CH2 + BH3 ──(THF)──▶ (R–CH2–CH2)3B ──(H2O2 / OH⁻)──▶ 3 R–CH2–CH2–OH + B(OH)3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Propene",
+      "width": 145,
+      "height": 75,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 26,
+          "y": 24
+        },
+        {
+          "id": "c2",
+          "label": "CH",
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": "c3",
+          "label": "CH2",
+          "x": 114,
+          "y": 48
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "4-Membered Syn TS",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "m",
+          "label": "CH3",
+          "x": 20,
+          "y": 24
+        },
+        {
+          "id": "c2",
+          "label": "CH",
+          "x": 54,
+          "y": 40
+        },
+        {
+          "id": "c3",
+          "label": "CH2",
+          "x": 102,
+          "y": 40
+        },
+        {
+          "id": "h",
+          "label": "H",
+          "x": 54,
+          "y": 72
+        },
+        {
+          "id": "b",
+          "label": "BH2",
+          "x": 102,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "m",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c2",
+          "to": "h",
+          "order": "dashed"
+        },
+        {
+          "from": "c3",
+          "to": "b",
+          "order": "dashed"
+        },
+        {
+          "from": "h",
+          "to": "b",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Propan-1-ol (Anti-Mark.)",
+      "width": 155,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 48
+        },
+        {
+          "id": "c2",
+          "label": "CH2",
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": "c3",
+          "label": "CH2",
+          "x": 104,
+          "y": 48
+        },
+        {
+          "id": "oh",
+          "label": "OH",
+          "x": 136,
+          "y": 24
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "oh",
+          "order": "wedge"
+        }
+      ],
+      "annotations": [
+        {
+          "x": 80,
+          "y": 74,
+          "text": "Syn H & OH addition",
+          "color": "#047857"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Concerted 4-membered cyclic transition state adds B to the less hindered carbon and H to the more substituted carbon (syn). Oxidation with H2O2/OH⁻ replaces C–B with C–OH with complete retention of configuration.",
+    "electronMovement": "Alkene π → empty p-orbital of B; B–H → more substituted C (concerted) → HOO⁻ attacks B → 1,2-alkyl shift.",
+    "intermediates": [
+      "Trialkylborane (R3B)"
+    ],
+    "stereochemistry": "100% SYN addition (H and OH end up on the same face); no carbocation rearrangement.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Concerted Hydroboration",
+        "description": "BH3 adds across C=C via a 4-centre transition state, placing B at the less sterically hindered carbon.",
+        "electronMovement": "π-bond → B; B–H → C"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Peroxide Oxidation",
+        "description": "HOO⁻ attacks boron; alkyl group migrates from B to O with retention, followed by hydrolysis.",
+        "electronMovement": "HOO⁻ → B; C–B → O"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "hbo-ex-1",
+      "title": "Propene to Propan-1-ol",
+      "question": "What is the major product when propene is treated with BH3/THF followed by H2O2/NaOH?",
+      "reactant": "CH3–CH=CH2",
+      "reagent": "1. BH3/THF  2. H2O2/OH⁻",
+      "conditions": "298 K",
+      "expectedProduct": "Propan-1-ol (CH3CH2CH2OH)",
+      "equation": "CH3CH=CH2 ──(1. BH3/THF, 2. H2O2/OH⁻)──▶ CH3CH2CH2OH",
+      "stepByStepSolution": [
+        "Boron attaches to terminal CH2 (less hindered).",
+        "Oxidation replaces B with OH, giving propan-1-ol."
+      ],
+      "explanation": "Overall anti-Markovnikov hydration of an alkene.",
+      "relevantConcept": "Anti-Markovnikov hydration",
+      "commonMistake": "Writing propan-2-ol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hbo-ex-2",
+      "title": "No Rearrangement in 3,3-Dimethylbut-1-ene",
+      "question": "Predict the major alcohol from 3,3-dimethylbut-1-ene using (a) H3O⁺ and (b) BH3/THF, H2O2/OH⁻.",
+      "reactant": "(CH3)3C–CH=CH2",
+      "reagent": "H3O⁺ vs BH3/H2O2",
+      "conditions": "Room temp",
+      "expectedProduct": "(a) 2,3-dimethylbutan-2-ol (rearranged); (b) 3,3-dimethylbutan-1-ol (unrearranged)",
+      "equation": "(CH3)3CCH=CH2 ──(BH3, H2O2)──▶ (CH3)3CCH2CH2OH",
+      "stepByStepSolution": [
+        "Acid-catalysed hydration forms a 2° carbocation that undergoes 1,2-methyl shift.",
+        "Hydroboration-oxidation has NO carbocation intermediate, so no rearrangement occurs."
+      ],
+      "explanation": "Absence of carbocation avoids skeletal rearrangement.",
+      "relevantConcept": "No rearrangement in HBO",
+      "commonMistake": "Rearranging the skeleton during hydroboration.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hbo-ex-3",
+      "title": "Syn Stereochemistry on 1-Methylcyclopentene",
+      "question": "What is the stereochemical relationship between –H and –OH added to 1-methylcyclopentene in hydroboration-oxidation?",
+      "reactant": "1-Methylcyclopentene",
+      "reagent": "1. BD3/THF  2. H2O2/OH⁻",
+      "conditions": "298 K",
+      "expectedProduct": "trans-2-Methylcyclopentan-1-ol (because D and OH are cis/syn to each other!)",
+      "equation": "1-Methylcyclopentene ──(BD3, H2O2/OH⁻)──▶ trans-2-Methylcyclopentan-1-ol (D and OH syn)",
+      "stepByStepSolution": [
+        "D and B add syn to the same face, with B at C-2 (less hindered).",
+        "Oxidation retains configuration, so D (at C-1) and OH (at C-2) are cis to each other, meaning CH3 and OH are trans."
+      ],
+      "explanation": "Syn addition of H and OH places the CH3 group and OH group trans to each other.",
+      "relevantConcept": "Syn addition stereochemistry",
+      "commonMistake": "Writing cis-2-methylcyclopentanol.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Reacts with C≡C alkynes too (yielding aldehydes/ketones after tautomerisation)."
+  ],
+  "exceptions": [
+    "None for simple alkenes."
+  ],
+  "importantObservations": [
+    "Anti-Markovnikov regioselectivity, Syn stereoselectivity, No carbocation rearrangement."
+  ],
+  "relatedReactions": [
+    "oxymercuration-demercuration",
+    "markovnikov-addition"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 11"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

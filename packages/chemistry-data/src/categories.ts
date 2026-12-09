@@ -1,0 +1,68 @@
+import type { CategoryMeta } from '@organic/shared-types';
+
+export const LEARNING_CATEGORIES: CategoryMeta[] = [
+  {
+    categoryId: 'named_reactions',
+    name: 'Named Reactions',
+    shortName: 'Reactions',
+    displayOrder: 1,
+    description: 'Essential NCERT, JEE & NEET named organic reactions with equations & examples.',
+    isActive: true,
+  },
+  {
+    categoryId: 'reagents',
+    name: 'Reagents Handbook',
+    shortName: 'Reagents',
+    displayOrder: 2,
+    description: 'Oxidising, reducing & selective reagents with transformation matrices.',
+    isActive: true,
+  },
+  {
+    categoryId: 'mechanisms',
+    name: 'Reaction Mechanisms',
+    shortName: 'Mechanisms',
+    displayOrder: 3,
+    description: 'Step-by-step curved-arrow mechanisms, intermediates & stereochemistry.',
+    isActive: true,
+  },
+  {
+    categoryId: 'solved_examples',
+    name: 'Solved Examples',
+    shortName: 'Examples',
+    displayOrder: 4,
+    description: 'Worked NEET, JEE Main & JEE Advanced problems with common mistakes.',
+    isActive: true,
+  },
+  {
+    categoryId: 'conversions',
+    name: 'Functional Group Conversions',
+    shortName: 'Conversions',
+    displayOrder: 5,
+    description: 'Multi-step synthetic pathways between organic functional groups.',
+    isActive: true,
+  },
+  {
+    categoryId: 'important_reactions',
+    name: 'Important Reactions',
+    shortName: 'Important',
+    displayOrder: 6,
+    description: 'High-yield exam reactions for rapid last-minute revision.',
+    isActive: true,
+  },
+  {
+    categoryId: 'practice_questions',
+    name: 'Practice Questions',
+    shortName: 'Practice',
+    displayOrder: 7,
+    description: 'Interactive MCQs across all 10 JEE/NEET question formats.',
+    isActive: true,
+  },
+  {
+    categoryId: 'flashcards',
+    name: 'Reaction Flashcards',
+    shortName: 'Flashcards',
+    displayOrder: 8,
+    description: 'Active-recall flashcards with SM-2 spaced repetition.',
+    isActive: true,
+  },
+];

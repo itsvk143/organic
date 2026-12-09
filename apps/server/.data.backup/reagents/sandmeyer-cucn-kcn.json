@@ -1,0 +1,128 @@
+{
+  "reagentId": "sandmeyer-cucn-kcn",
+  "name": "Cuprous Cyanide + KCN (Sandmeyer Cyanation)",
+  "formula": "CuCN / KCN",
+  "abbreviation": "CuCN / KCN",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Sandmeyer Cyanation",
+    "Aryl Nitrile Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arenediazonium Salt"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "ArN2+Cl-",
+      "startingExample": "ArN2+Cl-",
+      "product": "Aryl nitrile (ArCN) + N2↑",
+      "productExample": "Aryl nitrile (ArCN) + N2↑",
+      "conditions": "CuCN / KCN, H2O, 60 °C"
+    },
+    {
+      "startingGroup": "ArCN (after H3O+)",
+      "startingExample": "ArCN (after H3O+)",
+      "product": "Benzoic acid derivative (ArCOOH)",
+      "productExample": "Benzoic acid derivative (ArCOOH)",
+      "conditions": "1. CuCN/KCN, 2. H3O+, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "CuCN + aq. KCN",
+    "50–80 °C"
+  ],
+  "mechanismSummary": "Copper(I)-catalyzed single-electron radical substitution replaces -N2+ on arenediazonium salts with -CN to yield aryl nitriles (which cannot be made by SN2 on ArBr!).",
+  "selectivity": {
+    "chemoselectivity": "Key step in converting aniline -> benzoic acid or benzylamine.",
+    "regioselectivity": "Strictly ipso-substitution.",
+    "stereoselectivity": "Planar sp2."
+  },
+  "exceptions": [
+    "Neutralize strongly acidic diazonium solution first so HCN gas does not evolve."
+  ],
+  "commonExamTraps": [
+    "Thinking KCN alone converts PhN2+Cl- to PhCN cleanly—CuCN catalyst is required!"
+  ],
+  "examples": [
+    {
+      "exampleId": "sandmeyer-cucn-kcn-ex-1",
+      "title": "Benzenediazonium to Benzonitrile",
+      "question": "Predict the major product when PhN2+Cl- is treated with CuCN / KCN.",
+      "reactant": "PhN2+Cl-",
+      "reagent": "CuCN / KCN",
+      "conditions": "CuCN / KCN",
+      "expectedProduct": "PhCN + N2↑",
+      "equation": "PhN2+Cl- --(CuCN / KCN)--> PhCN + N2↑",
+      "stepByStepSolution": [
+        "Apply CuCN / KCN under standard conditions to PhN2+Cl-.",
+        "Obtain PhCN + N2↑."
+      ],
+      "explanation": "Classic Sandmeyer cyanation.",
+      "relevantConcept": "Benzenediazonium to Benzonitrile",
+      "commonMistake": "Confusing selectivity or stoichiometry of CuCN / KCN.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sandmeyer-cucn-kcn-ex-2",
+      "title": "Aniline to Benzoic Acid",
+      "question": "Predict the major product when PhNH2 -> PhN2+Cl- -> PhCN is treated with CuCN / KCN.",
+      "reactant": "PhNH2 -> PhN2+Cl- -> PhCN",
+      "reagent": "CuCN / KCN",
+      "conditions": "CuCN / KCN",
+      "expectedProduct": "PhCOOH (on H3O+ hydrolysis)",
+      "equation": "PhNH2 -> PhN2+Cl- -> PhCN --(CuCN / KCN)--> PhCOOH (on H3O+ hydrolysis)",
+      "stepByStepSolution": [
+        "Apply CuCN / KCN under standard conditions to PhNH2 -> PhN2+Cl- -> PhCN.",
+        "Obtain PhCOOH (on H3O+ hydrolysis)."
+      ],
+      "explanation": "Adds 1 carbon to aromatic ring.",
+      "relevantConcept": "Aniline to Benzoic Acid",
+      "commonMistake": "Confusing selectivity or stoichiometry of CuCN / KCN.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sandmeyer-cucn-kcn-ex-3",
+      "title": "p-Toluidine to p-Toluic Acid",
+      "question": "Predict the major product when p-CH3C6H4N2+Cl- is treated with CuCN / KCN.",
+      "reactant": "p-CH3C6H4N2+Cl-",
+      "reagent": "CuCN / KCN",
+      "conditions": "CuCN / KCN",
+      "expectedProduct": "p-CH3C6H4CN",
+      "equation": "p-CH3C6H4N2+Cl- --(CuCN / KCN)--> p-CH3C6H4CN",
+      "stepByStepSolution": [
+        "Apply CuCN / KCN under standard conditions to p-CH3C6H4N2+Cl-.",
+        "Obtain p-CH3C6H4CN."
+      ],
+      "explanation": "Unattainable via direct SN2 on p-bromotoluene.",
+      "relevantConcept": "p-Toluidine to p-Toluic Acid",
+      "commonMistake": "Confusing selectivity or stoichiometry of CuCN / KCN.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 17,
+  "examTier": "NCERT_CORE"
+}

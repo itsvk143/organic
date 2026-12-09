@@ -1,0 +1,128 @@
+{
+  "reagentId": "meoh-dry-hcl-glycoside",
+  "name": "Methanol + Dry HCl (Glycoside Synthesis)",
+  "formula": "CH3OH / dry HCl",
+  "abbreviation": "MeOH / dry HCl",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Fischer Glycosidation",
+    "Acetal Formation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Cyclic Monosaccharide (Hemiacetal)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "D-Glucose",
+      "startingExample": "D-Glucose",
+      "product": "Methyl α- and β-D-glucopyranoside (non-reducing)",
+      "productExample": "Methyl α- and β-D-glucopyranoside (non-reducing)",
+      "conditions": "Dry MeOH, HCl (g), Δ"
+    },
+    {
+      "startingGroup": "Methyl α-D-glucoside + Tollens’",
+      "startingExample": "Methyl α-D-glucoside + Tollens’",
+      "product": "No silver mirror (non-reducing acetal)",
+      "productExample": "No silver mirror (non-reducing acetal)",
+      "conditions": "Tollens’ reagent"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous CH3OH + dry HCl gas",
+    "Reflux"
+  ],
+  "mechanismSummary": "Converts ONLY the anomeric hemiacetal -OH (C-1) into a methyl acetal (glycoside) via an oxocarbenium ion, leaving the other four -OH groups untouched. Methyl glucosides no longer mutarotate and are non-reducing!",
+  "selectivity": {
+    "chemoselectivity": "Selective for the anomeric C-1 -OH (does not methylate C-2, C-3, C-4, C-6 -OH).",
+    "regioselectivity": "C-1 anomeric carbon only.",
+    "stereoselectivity": "Thermodynamic anomeric effect favors methyl α-D-glucopyranoside (~66%) over β (~33%)."
+  },
+  "exceptions": [
+    "Unlike Tollens/Fehling-positive glucose, methyl α/β-D-glucosides do NOT reduce Tollens’ or Fehling’s reagents!"
+  ],
+  "commonExamTraps": [
+    "Thinking methyl α-D-glucoside mutarotates or reduces Tollens’ reagent—locking the anomeric acetal stops mutarotation and reducing behavior!"
+  ],
+  "examples": [
+    {
+      "exampleId": "meoh-dry-hcl-glycoside-ex-1",
+      "title": "Glucose to Methyl Glucosides",
+      "question": "Predict the outcome when D-Glucose is treated with MeOH / dry HCl.",
+      "reactant": "D-Glucose",
+      "reagent": "MeOH / dry HCl",
+      "conditions": "MeOH / dry HCl",
+      "expectedProduct": "Methyl α- and β-D-glucopyranoside",
+      "equation": "D-Glucose --(MeOH / dry HCl)--> Methyl α- and β-D-glucopyranoside",
+      "stepByStepSolution": [
+        "Treat D-Glucose with MeOH / dry HCl.",
+        "Observe Methyl α- and β-D-glucopyranoside."
+      ],
+      "explanation": "Anomeric effect favors α-anomer.",
+      "relevantConcept": "Glucose to Methyl Glucosides",
+      "commonMistake": "Misidentifying product or test observation for MeOH / dry HCl.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "meoh-dry-hcl-glycoside-ex-2",
+      "title": "Loss of Mutarotation",
+      "question": "Predict the outcome when Methyl α-D-glucopyranoside in H2O is treated with MeOH / dry HCl.",
+      "reactant": "Methyl α-D-glucopyranoside in H2O",
+      "reagent": "MeOH / dry HCl",
+      "conditions": "MeOH / dry HCl",
+      "expectedProduct": "No mutarotation; negative Tollens’ test",
+      "equation": "Methyl α-D-glucopyranoside in H2O --(MeOH / dry HCl)--> No mutarotation; negative Tollens’ test",
+      "stepByStepSolution": [
+        "Treat Methyl α-D-glucopyranoside in H2O with MeOH / dry HCl.",
+        "Observe No mutarotation; negative Tollens’ test."
+      ],
+      "explanation": "Acetal is stable in neutral/basic water.",
+      "relevantConcept": "Loss of Mutarotation",
+      "commonMistake": "Misidentifying product or test observation for MeOH / dry HCl.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "meoh-dry-hcl-glycoside-ex-3",
+      "title": "Contrast with Me2SO4 / NaOH",
+      "question": "Predict the outcome when Methyl α-D-glucoside + Me2SO4/NaOH is treated with MeOH / dry HCl.",
+      "reactant": "Methyl α-D-glucoside + Me2SO4/NaOH",
+      "reagent": "MeOH / dry HCl",
+      "conditions": "MeOH / dry HCl",
+      "expectedProduct": "Methyl 2,3,4,6-tetra-O-methyl-α-D-glucoside",
+      "equation": "Methyl α-D-glucoside + Me2SO4/NaOH --(MeOH / dry HCl)--> Methyl 2,3,4,6-tetra-O-methyl-α-D-glucoside",
+      "stepByStepSolution": [
+        "Treat Methyl α-D-glucoside + Me2SO4/NaOH with MeOH / dry HCl.",
+        "Observe Methyl 2,3,4,6-tetra-O-methyl-α-D-glucoside."
+      ],
+      "explanation": "Exhaustive methylation hits remaining four -OH groups.",
+      "relevantConcept": "Contrast with Me2SO4 / NaOH",
+      "commonMistake": "Misidentifying product or test observation for MeOH / dry HCl.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 95,
+  "examTier": "NCERT_CORE"
+}

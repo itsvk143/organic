@@ -1,0 +1,123 @@
+{
+  "reagentId": "hbf4-balz-schiemann",
+  "name": "Fluoroboric Acid (Balz-Schiemann)",
+  "formula": "HBF4, then Δ",
+  "abbreviation": "HBF4 / Δ",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Balz-Schiemann Fluorination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arenediazonium Salt"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Arenediazonium Salt",
+      "startingExample": "PhN2⁺Cl⁻",
+      "product": "Aryl Fluoride + N2↑ + BF3↑",
+      "productExample": "PhF",
+      "conditions": "1. HBF4, 2. Δ"
+    },
+    {
+      "startingGroup": "p-Toluenediazonium Salt",
+      "startingExample": "p-CH3C6H4N2⁺Cl⁻",
+      "product": "4-Fluorotoluene",
+      "productExample": "p-CH3C6H4F",
+      "conditions": "1. HBF4, 2. Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous HBF4 (precipitate salt), dry and heat gently"
+  ],
+  "mechanismSummary": "Precipitates insoluble ArN2⁺BF4⁻, which thermally decomposes via aryl cation / F⁻ transfer to give ArF + N2↑ + BF3↑.",
+  "selectivity": {
+    "chemoselectivity": "Only reliable NCERT method for aryl fluorides.",
+    "regioselectivity": "Ipso carbon of –N2⁺.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "CuF/HF Sandmeyer does NOT work!"
+  ],
+  "commonExamTraps": [
+    "Writing CuF/HF for fluorobenzene."
+  ],
+  "examples": [
+    {
+      "exampleId": "hbf4-balz-schiemann-ex-1",
+      "title": "Aniline to Fluorobenzene",
+      "question": "How is aniline converted to fluorobenzene?",
+      "reactant": "C6H5NH2",
+      "reagent": "HBF4 / Δ",
+      "conditions": "1. NaNO2/HCl (0°C), 2. HBF4, Δ",
+      "expectedProduct": "Fluorobenzene",
+      "equation": "PhN2⁺Cl⁻ + HBF4 ──▶ PhN2⁺BF4⁻ ──(Δ)──▶ PhF + N2↑ + BF3↑",
+      "stepByStepSolution": [
+        "Diazotisation followed by Balz-Schiemann pyrolysis."
+      ],
+      "explanation": "NCERT Unit 13.",
+      "relevantConcept": "Balz-Schiemann reaction",
+      "commonMistake": "Using CuF.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hbf4-balz-schiemann-ex-2",
+      "title": "Byproducts of Pyrolysis",
+      "question": "Identify the gaseous byproducts of heating PhN2⁺BF4⁻.",
+      "reactant": "PhN2⁺BF4⁻",
+      "reagent": "HBF4 / Δ",
+      "conditions": "Heat",
+      "expectedProduct": "N2 + BF3",
+      "equation": "PhN2⁺BF4⁻ ──(Δ)──▶ PhF + N2↑ + BF3↑",
+      "stepByStepSolution": [
+        "BF4⁻ donates F⁻ and leaves as BF3."
+      ],
+      "explanation": "NCERT equation.",
+      "relevantConcept": "Balz-Schiemann stoichiometry",
+      "commonMistake": "Writing HF.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hbf4-balz-schiemann-ex-3",
+      "title": "m-Nitroaniline to m-Fluoronitrobenzene",
+      "question": "Predict the product: m-NO2C6H4N2⁺BF4⁻ + Δ.",
+      "reactant": "m-NO2C6H4N2⁺BF4⁻",
+      "reagent": "HBF4 / Δ",
+      "conditions": "Heat",
+      "expectedProduct": "1-Fluoro-3-nitrobenzene",
+      "equation": "m-NO2C6H4N2⁺BF4⁻ ──(Δ)──▶ m-NO2C6H4F + N2 + BF3",
+      "stepByStepSolution": [
+        "Works even with EWG –NO2."
+      ],
+      "explanation": "Regiospecific aryl fluoride.",
+      "relevantConcept": "Substituted Balz-Schiemann",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 131,
+  "examTier": "JEE_MAIN_ADV"
+}

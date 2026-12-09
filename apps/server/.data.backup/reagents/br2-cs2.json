@@ -1,0 +1,124 @@
+{
+  "reagentId": "br2-cs2",
+  "name": "Bromine in CS2 (Low-Polarity Monobromination)",
+  "formula": "Br2 / CS2 (273 K)",
+  "abbreviation": "Br2 / CS2",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Electrophilic Aromatic Monobromination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenol",
+    "Anisole"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenol",
+      "startingExample": "C6H5OH",
+      "product": "4-Bromophenol (major) + 2-Bromophenol (minor)",
+      "productExample": "p-BrC6H4OH",
+      "conditions": "CS2 or CHCl3, 273 K"
+    },
+    {
+      "startingGroup": "Anisole",
+      "startingExample": "C6H5OCH3",
+      "product": "4-Bromoanisole (major)",
+      "productExample": "p-BrC6H4OCH3",
+      "conditions": "Br2 / AcOH"
+    }
+  ],
+  "reactionConditions": [
+    "Low-polarity CS2 or CHCl3 at 273 K (0 °C)"
+  ],
+  "mechanismSummary": "Non-polar CS2 suppresses phenol ionisation to phenoxide (PhO⁻), keeping ring activation moderate so EAS stops at monobromination (predominantly para due to sterics).",
+  "selectivity": {
+    "chemoselectivity": "Monobromination (unlike Br2/H2O which gives 2,4,6-tribromophenol!).",
+    "regioselectivity": "Para (major) >> Ortho (minor).",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Aniline still requires acetylation (acetanilide) before Br2/AcOH to stop cleanly at 4-bromoacetanilide."
+  ],
+  "commonExamTraps": [
+    "Writing 2,4,6-tribromophenol when solvent is CS2 at 273 K."
+  ],
+  "examples": [
+    {
+      "exampleId": "br2-cs2-ex-1",
+      "title": "Phenol Monobromination",
+      "question": "Predict the major product: Phenol + Br2 / CS2 at 273 K.",
+      "reactant": "C6H5OH",
+      "reagent": "Br2 / CS2",
+      "conditions": "CS2, 273 K",
+      "expectedProduct": "4-Bromophenol (major)",
+      "equation": "C6H5OH + Br2 ──(CS2, 273 K)──▶ p-BrC6H4OH (major) + o-BrC6H4OH",
+      "stepByStepSolution": [
+        "Neutral phenol is less activated than phenoxide, giving mono-EAS."
+      ],
+      "explanation": "NCERT Unit 11.",
+      "relevantConcept": "Solvent control in phenol bromination",
+      "commonMistake": "Writing 2,4,6-tribromophenol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-cs2-ex-2",
+      "title": "H2O vs CS2 Comparison",
+      "question": "Compare phenol + Br2 in (a) H2O and (b) CS2 at 273 K.",
+      "reactant": "Phenol",
+      "reagent": "Br2 / CS2",
+      "conditions": "H2O vs CS2",
+      "expectedProduct": "(a) 2,4,6-Tribromophenol; (b) p-Bromophenol",
+      "equation": "PhOH + Br2/H2O → 2,4,6-Br3C6H2OH; PhOH + Br2/CS2 → p-BrC6H4OH",
+      "stepByStepSolution": [
+        "Polarity controls phenoxide formation."
+      ],
+      "explanation": "Classic NCERT contrast.",
+      "relevantConcept": "Phenol solvent effect",
+      "commonMistake": "Reversing the two.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-cs2-ex-3",
+      "title": "Anisole Monobromination",
+      "question": "Predict the major product: Anisole + Br2 / CH3COOH.",
+      "reactant": "C6H5OCH3",
+      "reagent": "Br2 / CS2",
+      "conditions": "AcOH, 25 °C",
+      "expectedProduct": "4-Bromoanisole (~90%)",
+      "equation": "PhOCH3 + Br2 ──(AcOH)──▶ p-BrC6H4OCH3",
+      "stepByStepSolution": [
+        "–OCH3 cannot ionise, so EAS stops at para-monobromination even without FeBr3."
+      ],
+      "explanation": "NCERT Unit 11.",
+      "relevantConcept": "Anisole bromination",
+      "commonMistake": "Writing 2,4,6-tribromoanisole.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 11"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 7,
+  "examTier": "NCERT_CORE"
+}

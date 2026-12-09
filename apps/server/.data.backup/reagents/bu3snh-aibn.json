@@ -1,0 +1,123 @@
+{
+  "reagentId": "bu3snh-aibn",
+  "name": "Tributyltin Hydride & AIBN",
+  "formula": "Bu3SnH / AIBN",
+  "abbreviation": "Bu3SnH / AIBN",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Free Radical Dehalogenation",
+    "Radical Cyclisation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl/Aryl Halide (I, Br, Cl)",
+    "Xanthate (Barton-McCombie)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkyl / Aryl Halide",
+      "startingExample": "R–Br",
+      "product": "Alkane / Arene (R–H)",
+      "productExample": "R–H",
+      "conditions": "AIBN, toluene, Δ or hν"
+    },
+    {
+      "startingGroup": "5-Hexenyl Bromide",
+      "startingExample": "CH2=CH(CH2)4Br",
+      "product": "Methylcyclopentane (5-exo-trig)",
+      "productExample": "Methylcyclopentane",
+      "conditions": "Bu3SnH, AIBN, dilute"
+    }
+  ],
+  "reactionConditions": [
+    "Toluene/benzene, AIBN initiator, 80 °C or UV"
+  ],
+  "mechanismSummary": "Bu3Sn• radical abstracts X• (I > Br > Cl) to form R•, which abstracts H• from Bu3SnH.",
+  "selectivity": {
+    "chemoselectivity": "Tolerates alcohols, ketones, esters, and amides.",
+    "regioselectivity": "Reactivity: R–I > R–Br > R–Cl >> R–F (unreactive).",
+    "stereoselectivity": "Planar radical intermediate leads to racemisation."
+  },
+  "exceptions": [
+    "5-exo-trig cyclisation is kinetically favoured over 6-endo-trig!"
+  ],
+  "commonExamTraps": [
+    "Predicting 6-membered ring (cyclohexane) from 5-hexenyl radical instead of 5-exo methylcyclopentane."
+  ],
+  "examples": [
+    {
+      "exampleId": "bu3snh-aibn-ex-1",
+      "title": "Aryl Bromide Dehalogenation",
+      "question": "Predict the product: p-Br-C6H4-COOCH3 + Bu3SnH / AIBN, Δ.",
+      "reactant": "Methyl 4-bromobenzoate",
+      "reagent": "Bu3SnH / AIBN",
+      "conditions": "Toluene, 80 °C",
+      "expectedProduct": "Methyl benzoate",
+      "equation": "p-BrC6H4COOMe ──(Bu3SnH, AIBN)──▶ C6H5COOMe",
+      "stepByStepSolution": [
+        "Radical dehalogenation leaves ester intact."
+      ],
+      "explanation": "Mild radical C–Br cleavage.",
+      "relevantConcept": "Radical dehalogenation",
+      "commonMistake": "Reducing the ester.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "bu3snh-aibn-ex-2",
+      "title": "5-exo-trig Radical Cyclisation",
+      "question": "What is the major product of 6-bromohex-1-ene + Bu3SnH / AIBN (high dilution)?",
+      "reactant": "CH2=CH(CH2)4Br",
+      "reagent": "Bu3SnH / AIBN",
+      "conditions": "High dilution, 80 °C",
+      "expectedProduct": "Methylcyclopentane",
+      "equation": "CH2=CH(CH2)4Br ──(Bu3SnH, AIBN)──▶ Methylcyclopentane",
+      "stepByStepSolution": [
+        "Hex-5-enyl radical undergoes fast 5-exo-trig cyclisation before H-abstraction."
+      ],
+      "explanation": "Baldwin rules / kinetic 5-exo preference.",
+      "relevantConcept": "5-exo-trig cyclisation",
+      "commonMistake": "Writing cyclohexane or hex-1-ene.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "bu3snh-aibn-ex-3",
+      "title": "Halide Reactivity Order",
+      "question": "Which reacts fastest with Bu3SnH/AIBN: R–I, R–Br, or R–Cl?",
+      "reactant": "R–X",
+      "reagent": "Bu3SnH / AIBN",
+      "conditions": "AIBN",
+      "expectedProduct": "R–I > R–Br > R–Cl",
+      "equation": "C–I bond weakest → fastest X• abstraction",
+      "stepByStepSolution": [
+        "Weakest C–X bond reacts fastest."
+      ],
+      "explanation": "Allows selective reduction of Br in presence of Cl.",
+      "relevantConcept": "Bond dissociation energy",
+      "commonMistake": "Reversing the order.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 250,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

@@ -1,0 +1,125 @@
+{
+  "reagentId": "br2-red-p-hvz",
+  "name": "Bromine & Red Phosphorus (HVZ)",
+  "formula": "Br2 / Red P, then H2O",
+  "abbreviation": "Br2 / Red P (HVZ)",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Hell-Volhard-Zelinsky α-Bromination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid with α-H"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Carboxylic Acid (α-H)",
+      "startingExample": "CH3CH2COOH",
+      "product": "α-Bromo Carboxylic Acid",
+      "productExample": "CH3CH(Br)COOH",
+      "conditions": "1. Br2, cat. Red P, 2. H2O"
+    },
+    {
+      "startingGroup": "Acid without α-H (e.g. PhCOOH)",
+      "startingExample": "(CH3)3CCOOH",
+      "product": "No α-Bromination",
+      "productExample": "No Reaction",
+      "conditions": "Br2 / Red P"
+    }
+  ],
+  "reactionConditions": [
+    "Catalytic Red P + Br2, followed by H2O"
+  ],
+  "mechanismSummary": "PBr3 (from Red P + Br2) converts acid to acyl bromide, which enolises and brominates at α-C; acyl exchange regenerates α-bromo acid.",
+  "selectivity": {
+    "chemoselectivity": "Selective for α-position of carboxylic acids.",
+    "regioselectivity": "Strictly α-carbon (C-2).",
+    "stereoselectivity": "Racemic."
+  },
+  "exceptions": [
+    "Requires at least one α-H (HCOOH, PhCOOH, (CH3)3CCOOH do not react)."
+  ],
+  "commonExamTraps": [
+    "Brominating at β-position."
+  ],
+  "examples": [
+    {
+      "exampleId": "br2-red-p-hvz-ex-1",
+      "title": "Propanoic Acid HVZ",
+      "question": "Predict the product: CH3CH2COOH + 1. Br2/Red P, 2. H2O.",
+      "reactant": "Propanoic acid",
+      "reagent": "Br2 / Red P (HVZ)",
+      "conditions": "Warm, then H2O",
+      "expectedProduct": "2-Bromopropanoic acid",
+      "equation": "CH3CH2COOH ──(Br2/Red P, H2O)──▶ CH3CH(Br)COOH",
+      "stepByStepSolution": [
+        "α-C is selectively brominated."
+      ],
+      "explanation": "NCERT Unit 12.",
+      "relevantConcept": "HVZ reaction",
+      "commonMistake": "Writing 3-bromopropanoic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-red-p-hvz-ex-2",
+      "title": "Butanoic Acid + NH3",
+      "question": "Predict B: CH3CH2CH2COOH ──(Br2/Red P, H2O)──▶ A ──(excess NH3)──▶ B.",
+      "reactant": "Butanoic acid",
+      "reagent": "Br2 / Red P (HVZ)",
+      "conditions": "Two-step",
+      "expectedProduct": "2-Aminobutanoic acid",
+      "equation": "PrCOOH ──▶ EtCH(Br)COOH ──(NH3)──▶ EtCH(NH2)COOH",
+      "stepByStepSolution": [
+        "HVZ + SN2 amination."
+      ],
+      "explanation": "α-Amino acid synthesis.",
+      "relevantConcept": "HVZ to amino acid",
+      "commonMistake": "Substituting at C-3 or C-4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "br2-red-p-hvz-ex-3",
+      "title": "Pivalic Acid Failure",
+      "question": "Why does (CH3)3CCOOH fail the HVZ reaction?",
+      "reactant": "2,2-Dimethylpropanoic acid",
+      "reagent": "Br2 / Red P (HVZ)",
+      "conditions": "Br2/Red P",
+      "expectedProduct": "No reaction (lacks α-H)",
+      "equation": "(CH3)3CCOOH + Br2/Red P ──▶ No α-bromination",
+      "stepByStepSolution": [
+        "Enolisation of acyl bromide is impossible without α-H."
+      ],
+      "explanation": "α-H requirement.",
+      "relevantConcept": "HVZ limitation",
+      "commonMistake": "Brominating methyl groups.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [
+    "hell-volhard-zelinsky"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 9,
+  "examTier": "NCERT_CORE"
+}

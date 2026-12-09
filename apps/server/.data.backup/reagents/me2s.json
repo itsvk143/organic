@@ -1,0 +1,124 @@
+{
+  "reagentId": "me2s",
+  "name": "Dimethyl Sulfide",
+  "formula": "(CH3)2S",
+  "abbreviation": "Me2S / DMS",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Reductive Ozonolysis Workup"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ozonide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkene Ozonide",
+      "startingExample": "RCH=CHR′ + O3",
+      "product": "Aldehydes / Ketones + DMSO",
+      "productExample": "RCHO + R′CHO + Me2S=O",
+      "conditions": "1. O3 (-78 °C), 2. Me2S"
+    },
+    {
+      "startingGroup": "Terminal Alkene Ozonide",
+      "startingExample": "RCH=CH2 + O3",
+      "product": "RCHO + HCHO",
+      "productExample": "RCHO + HCHO",
+      "conditions": "CH2Cl2, -78 °C → 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2, -78 °C to 25 °C"
+  ],
+  "mechanismSummary": "Sulfur lone pair of Me2S nucleophilically cleaves the secondary ozonide O–O bond, yielding two carbonyls and dimethyl sulfoxide (DMSO).",
+  "selectivity": {
+    "chemoselectivity": "Completely neutral, anhydrous reductive workup; preserves aldehydes and acid/base-sensitive groups.",
+    "regioselectivity": "Cleaves C=C into two C=O.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Requires volatile Me2S (bp 37 °C) in fume hood."
+  ],
+  "commonExamTraps": [
+    "Oxidising aldehydes to acids (that happens with H2O2, NOT Me2S!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "me2s-ex-1",
+      "title": "1-Methylcyclohexene Ozonolysis",
+      "question": "Predict the product: 1-methylcyclohexene + 1. O3 (-78 °C), 2. Me2S.",
+      "reactant": "1-Methylcyclohexene",
+      "reagent": "Me2S / DMS",
+      "conditions": "-78 °C, Me2S",
+      "expectedProduct": "6-Oxoheptanal",
+      "equation": "1-Me-cyclohexene ──(O3, Me2S)──▶ CH3CO(CH2)4CHO + DMSO",
+      "stepByStepSolution": [
+        "Ring opens to a keto-aldehyde without oxidising –CHO."
+      ],
+      "explanation": "Neutral reductive ozonolysis.",
+      "relevantConcept": "Reductive ozonolysis",
+      "commonMistake": "Writing 6-oxoheptanoic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "me2s-ex-2",
+      "title": "Byproduct Identification",
+      "question": "What is Me2S converted into during ozonolysis workup?",
+      "reactant": "Ozonide + Me2S",
+      "reagent": "Me2S / DMS",
+      "conditions": "25 °C",
+      "expectedProduct": "DMSO ((CH3)2S=O)",
+      "equation": "Ozonide + Me2S ──▶ 2 C=O + Me2S=O",
+      "stepByStepSolution": [
+        "Sulfur oxidises from -2 to 0 (sulfoxide)."
+      ],
+      "explanation": "Stoichiometric oxygen acceptor.",
+      "relevantConcept": "DMS oxidation",
+      "commonMistake": "Writing Me2SO2.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "me2s-ex-3",
+      "title": "Acetal-Containing Alkene",
+      "question": "Why is Me2S preferred over Zn/AcOH when an acid-sensitive ketal is present?",
+      "reactant": "Alkene-ketal",
+      "reagent": "Me2S / DMS",
+      "conditions": "1. O3, 2. Me2S",
+      "expectedProduct": "Ketal preserved",
+      "equation": "Alkene-ketal ──(O3, Me2S)──▶ Carbonyl-ketal",
+      "stepByStepSolution": [
+        "Me2S is neutral and anhydrous; AcOH/H2O could hydrolyse the ketal."
+      ],
+      "explanation": "Mildest ozonolysis workup.",
+      "relevantConcept": "Protecting group compatibility",
+      "commonMistake": "Hydrolysing the ketal.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "ozonolysis"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Clayden",
+    "Solomons"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 212,
+  "examTier": "JEE_MAIN_ADV"
+}

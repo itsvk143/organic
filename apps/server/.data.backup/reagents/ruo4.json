@@ -1,0 +1,126 @@
+{
+  "reagentId": "ruo4",
+  "name": "Ruthenium Tetroxide",
+  "formula": "RuCl3 (cat.) / NaIO4",
+  "abbreviation": "RuO4",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Vigorous Oxidative Cleavage",
+    "Arene Ring Degradation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aromatic Ring",
+    "Alkene",
+    "Alkyne",
+    "Ether"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenylacetic Acid",
+      "startingExample": "PhCH2COOH",
+      "product": "Malonic Acid (phenyl ring → COOH)",
+      "productExample": "HOOC–CH2–COOH",
+      "conditions": "RuCl3 (cat.), NaIO4, CCl4/MeCN/H2O"
+    },
+    {
+      "startingGroup": "Cyclic Ether (THF)",
+      "startingExample": "THF",
+      "product": "γ-Butyrolactone",
+      "productExample": "γ-Butyrolactone",
+      "conditions": "RuO4"
+    }
+  ],
+  "reactionConditions": [
+    "Catalytic RuCl3 + NaIO4 in CCl4/MeCN/H2O"
+  ],
+  "mechanismSummary": "Far stronger than OsO4; cleaves alkenes to carboxylic acids/ketones and degrades electron-rich or unsubstituted phenyl rings all the way to –COOH.",
+  "selectivity": {
+    "chemoselectivity": "Destroys benzene rings while preserving attached saturated carboxylic acid chains.",
+    "regioselectivity": "Converts entire Ph– group into –COOH.",
+    "stereoselectivity": "Preserves adjacent chiral centres (used to determine absolute configuration of chiral phenyl compounds!)."
+  },
+  "exceptions": [
+    "Strongly deactivated rings (like –NO2-substituted arenes) resist RuO4 cleavage."
+  ],
+  "commonExamTraps": [
+    "Thinking RuO4 stops at a cis-diol like OsO4 (RuO4 cleaves C=C and even benzene rings!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "ruo4-ex-1",
+      "title": "Phenylacetic Acid to Malonic Acid",
+      "question": "Predict the product: C6H5CH2COOH + RuCl3 (cat.) / NaIO4.",
+      "reactant": "Phenylacetic acid",
+      "reagent": "RuO4",
+      "conditions": "CCl4/MeCN/H2O",
+      "expectedProduct": "Malonic acid (HOOC–CH2–COOH)",
+      "equation": "PhCH2COOH ──(RuO4)──▶ HOOC–CH2–COOH",
+      "stepByStepSolution": [
+        "Phenyl ring oxidises to –COOH while –CH2COOH stays intact."
+      ],
+      "explanation": "Opposite to KMnO4 (which gives benzoic acid)!",
+      "relevantConcept": "RuO4 arene degradation",
+      "commonMistake": "Writing benzoic acid.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "ruo4-ex-2",
+      "title": "KMnO4 vs RuO4 on Ethylbenzene",
+      "question": "Compare products of ethylbenzene with (a) hot KMnO4 and (b) RuO4.",
+      "reactant": "PhCH2CH3",
+      "reagent": "RuO4",
+      "conditions": "KMnO4 vs RuO4",
+      "expectedProduct": "(a) Benzoic acid (side chain oxidised); (b) Propanoic acid (ring oxidised)",
+      "equation": "PhEt ──(KMnO4)──▶ PhCOOH; PhEt ──(RuO4)──▶ EtCOOH",
+      "stepByStepSolution": [
+        "KMnO4 destroys side chain; RuO4 destroys ring!"
+      ],
+      "explanation": "Complementary oxidative degradation.",
+      "relevantConcept": "Ring vs side-chain oxidation",
+      "commonMistake": "Writing benzoic acid for both.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "ruo4-ex-3",
+      "title": "THF to γ-Butyrolactone",
+      "question": "What does RuO4 do to tetrahydrofuran (THF)?",
+      "reactant": "THF",
+      "reagent": "RuO4",
+      "conditions": "RuO4, CCl4/H2O",
+      "expectedProduct": "γ-Butyrolactone",
+      "equation": "THF ──(RuO4)──▶ γ-Butyrolactone",
+      "stepByStepSolution": [
+        "α-CH2 next to ether oxygen oxidises to C=O."
+      ],
+      "explanation": "Ether to ester oxidation.",
+      "relevantConcept": "Ether oxidation",
+      "commonMistake": "Writing succinic acid.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Advanced",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 235,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

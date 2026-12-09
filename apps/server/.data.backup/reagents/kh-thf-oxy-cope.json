@@ -1,0 +1,130 @@
+{
+  "reagentId": "kh-thf-oxy-cope",
+  "name": "Potassium Hydride (Oxy-Cope Accelerator)",
+  "formula": "KH / THF (with 18-crown-6)",
+  "abbreviation": "KH / THF",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Anionic Oxy-Cope Rearrangement",
+    "Hindered Alcohol Deprotonation"
+  ],
+  "compatibleFunctionalGroups": [
+    "3-Hydroxy-1,5-diene",
+    "Hindered Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "3-Hydroxy-1,5-diene",
+      "startingExample": "3-Hydroxy-1,5-diene",
+      "product": "δ,ε-Unsaturated carbonyl (10^12 rate acceleration!)",
+      "productExample": "δ,ε-Unsaturated carbonyl (10^12 rate acceleration!)",
+      "conditions": "KH, 18-crown-6, THF, 25 °C"
+    },
+    {
+      "startingGroup": "Hindered 3° alcohol",
+      "startingExample": "Hindered 3° alcohol",
+      "product": "Potassium alkoxide + H2↑",
+      "productExample": "Potassium alkoxide + H2↑",
+      "conditions": "KH / THF, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF",
+    "KH + 18-crown-6",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Deprotonates 3-hydroxy-1,5-dienes to potassium alkoxides; the negative charge on oxygen weakens the adjacent C3–C4 σ-bond and accelerates [3,3]-sigmatropic oxy-Cope rearrangement by 10^10–10^17 fold (proceeding at RT instead of 200 °C).",
+  "selectivity": {
+    "chemoselectivity": "More reactive base than NaH for hindered alcohols.",
+    "regioselectivity": "[3,3]-sigmatropic shift forms an enolate that tautomerizes to a δ,ε-unsaturated ketone/aldehyde.",
+    "stereoselectivity": "Chair-like [3,3] transition state gives predictable E/Z alkene and diastereomer geometry."
+  },
+  "exceptions": [
+    "LiH is too covalent and fails to give the huge anionic oxy-Cope acceleration."
+  ],
+  "commonExamTraps": [
+    "Thinking anionic oxy-Cope requires 200 °C like neutral Cope—KH + 18-crown-6 runs at room temperature!"
+  ],
+  "examples": [
+    {
+      "exampleId": "kh-thf-oxy-cope-ex-1",
+      "title": "Anionic Oxy-Cope Rearrangement",
+      "question": "Predict the major product when 3-Hydroxyhexa-1,5-diene + KH / 18-crown-6 is treated with KH / THF.",
+      "reactant": "3-Hydroxyhexa-1,5-diene + KH / 18-crown-6",
+      "reagent": "KH / THF",
+      "conditions": "KH / THF",
+      "expectedProduct": "Hex-5-enal (after H2O)",
+      "equation": "3-Hydroxyhexa-1,5-diene + KH / 18-crown-6 --(KH / THF)--> Hex-5-enal (after H2O)",
+      "stepByStepSolution": [
+        "Apply KH / THF under standard conditions to 3-Hydroxyhexa-1,5-diene + KH / 18-crown-6.",
+        "Obtain Hex-5-enal (after H2O)."
+      ],
+      "explanation": "10^12 rate acceleration allows RT [3,3]-shift.",
+      "relevantConcept": "Anionic Oxy-Cope Rearrangement",
+      "commonMistake": "Confusing selectivity or stoichiometry of KH / THF.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "kh-thf-oxy-cope-ex-2",
+      "title": "Bicyclic Ring Expansion via Oxy-Cope",
+      "question": "Predict the major product when 1-Vinylcyclohex-2-en-1-ol + KH is treated with KH / THF.",
+      "reactant": "1-Vinylcyclohex-2-en-1-ol + KH",
+      "reagent": "KH / THF",
+      "conditions": "KH / THF",
+      "expectedProduct": "Cyclodec-5-enone derivative",
+      "equation": "1-Vinylcyclohex-2-en-1-ol + KH --(KH / THF)--> Cyclodec-5-enone derivative",
+      "stepByStepSolution": [
+        "Apply KH / THF under standard conditions to 1-Vinylcyclohex-2-en-1-ol + KH.",
+        "Obtain Cyclodec-5-enone derivative."
+      ],
+      "explanation": "Rapid synthesis of medium rings.",
+      "relevantConcept": "Bicyclic Ring Expansion via Oxy-Cope",
+      "commonMistake": "Confusing selectivity or stoichiometry of KH / THF.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "kh-thf-oxy-cope-ex-3",
+      "title": "Hindered Alkoxide Formation",
+      "question": "Predict the major product when Adamantan-1-ol + KH is treated with KH / THF.",
+      "reactant": "Adamantan-1-ol + KH",
+      "reagent": "KH / THF",
+      "conditions": "KH / THF",
+      "expectedProduct": "Potassium 1-adamantoxide + H2↑",
+      "equation": "Adamantan-1-ol + KH --(KH / THF)--> Potassium 1-adamantoxide + H2↑",
+      "stepByStepSolution": [
+        "Apply KH / THF under standard conditions to Adamantan-1-ol + KH.",
+        "Obtain Potassium 1-adamantoxide + H2↑."
+      ],
+      "explanation": "Clean deprotonation of bulky 3° alcohol.",
+      "relevantConcept": "Hindered Alkoxide Formation",
+      "commonMistake": "Confusing selectivity or stoichiometry of KH / THF.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 284,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

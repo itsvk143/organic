@@ -1,0 +1,122 @@
+{
+  "reagentId": "nh4hs-na2s",
+  "name": "Ammonium Hydrosulfide / Sodium Sulfide (Zinin)",
+  "formula": "NH4HS or Na2S",
+  "abbreviation": "NH4HS / Na2S",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Zinin Selective Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Polynitroarenes"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "m-Dinitrobenzene",
+      "startingExample": "m-C6H4(NO2)2",
+      "product": "m-Nitroaniline (ONLY one NO2 reduced)",
+      "productExample": "m-NO2C6H4NH2",
+      "conditions": "NH4HS or Na2S, EtOH/H2O, Δ"
+    },
+    {
+      "startingGroup": "2,4-Dinitrotoluene",
+      "startingExample": "2,4-(NO2)2C6H3CH3",
+      "product": "4-Methyl-3-nitroaniline (less hindered NO2 reduced)",
+      "productExample": "4-NH2-2-NO2-toluene",
+      "conditions": "Na2S, EtOH"
+    }
+  ],
+  "reactionConditions": [
+    "EtOH / H2O, warming"
+  ],
+  "mechanismSummary": "Mild sulfide/hydrosulfide transfer selectively reduces only ONE nitro group in a polynitroarene.",
+  "selectivity": {
+    "chemoselectivity": "Stops after reducing one –NO2 group.",
+    "regioselectivity": "Reduces the less sterically hindered (or more electron-deficient) –NO2 group.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Sn/HCl reduces BOTH nitro groups in m-dinitrobenzene to m-phenylenediamine."
+  ],
+  "commonExamTraps": [
+    "Reducing both –NO2 groups with NH4HS."
+  ],
+  "examples": [
+    {
+      "exampleId": "nh4hs-na2s-ex-1",
+      "title": "m-Dinitrobenzene to m-Nitroaniline",
+      "question": "Which reagent converts m-dinitrobenzene to m-nitroaniline selectively?",
+      "reactant": "m-C6H4(NO2)2",
+      "reagent": "NH4HS / Na2S",
+      "conditions": "EtOH/H2O, Δ",
+      "expectedProduct": "m-Nitroaniline",
+      "equation": "m-C6H4(NO2)2 ──(NH4HS)──▶ m-NO2C6H4NH2",
+      "stepByStepSolution": [
+        "Zinin reduction reduces only one –NO2."
+      ],
+      "explanation": "Standard route to nitroanilines.",
+      "relevantConcept": "Zinin reduction",
+      "commonMistake": "Using Fe/HCl (reduces both).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nh4hs-na2s-ex-2",
+      "title": "Steric Selectivity in 2,4-Dinitrotoluene",
+      "question": "Which –NO2 is reduced faster in 2,4-dinitrotoluene by Na2S?",
+      "reactant": "2,4-Dinitrotoluene",
+      "reagent": "NH4HS / Na2S",
+      "conditions": "Na2S / EtOH",
+      "expectedProduct": "4-Amino-2-nitrotoluene (4-position reduced)",
+      "equation": "2,4-(NO2)2-toluene ──(Na2S)──▶ 4-NH2-2-NO2-toluene",
+      "stepByStepSolution": [
+        "4-NO2 is unhindered; 2-NO2 is ortho to CH3."
+      ],
+      "explanation": "Steric preference for para-NO2.",
+      "relevantConcept": "Regioselective Zinin",
+      "commonMistake": "Reducing the 2-NO2 group.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nh4hs-na2s-ex-3",
+      "title": "Picric Acid Partial Reduction",
+      "question": "What is formed when picric acid reacts with Na2S?",
+      "reactant": "2,4,6-Trinitrophenol",
+      "reagent": "NH4HS / Na2S",
+      "conditions": "Na2S, H2O",
+      "expectedProduct": "Picramic acid (2-amino-4,6-dinitrophenol)",
+      "equation": "Picric acid ──(Na2S)──▶ 2-Amino-4,6-dinitrophenol",
+      "stepByStepSolution": [
+        "One ortho-NO2 is reduced selectively."
+      ],
+      "explanation": "Classic dye chemistry example.",
+      "relevantConcept": "Polynitro reduction",
+      "commonMistake": "Reducing all 3 nitro groups.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Solomons"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 60,
+  "examTier": "NCERT_CORE"
+}

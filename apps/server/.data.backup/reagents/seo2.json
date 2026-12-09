@@ -1,0 +1,124 @@
+{
+  "reagentId": "seo2",
+  "name": "Selenium Dioxide (Riley Oxidation)",
+  "formula": "SeO2",
+  "abbreviation": "SeO2",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "α-Carbonyl Oxidation",
+    "Riley Allylic Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde/Ketone with α-CH2/CH3",
+    "Alkene (allylic C–H)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone / Aldehyde",
+      "startingExample": "CH3COCH3",
+      "product": "1,2-Dicarbonyl",
+      "productExample": "CH3COCHO + Se",
+      "conditions": "AcOH or dioxane, Δ"
+    },
+    {
+      "startingGroup": "Alkene (Allylic Oxidation)",
+      "startingExample": "Cyclohexene",
+      "product": "Allylic Alcohol (CH2 > CH3 > CH)",
+      "productExample": "Cyclohex-2-en-1-ol",
+      "conditions": "SeO2, EtOH/H2O, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Dioxane, AcOH, or EtOH, reflux"
+  ],
+  "mechanismSummary": "(1) Enol attacks SeO2 to form 1,2-dicarbonyls. (2) Alkenes undergo ene reaction with SeO2 followed by [2,3]-sigmatropic shift to give allylic alcohols on the MORE substituted side.",
+  "selectivity": {
+    "chemoselectivity": "Oxidises α-CH2/CH3 next to C=O, or allylic C–H without cleaving C=C.",
+    "regioselectivity": "Allylic priority: CH2 > CH3 > CH on the more substituted end of C=C.",
+    "stereoselectivity": "E-allylic alcohol favoured."
+  },
+  "exceptions": [
+    "In 1-methylcyclohexene, oxidation occurs at the endocyclic allylic CH2 (C-6) or exocyclic CH3? Actually CH2 > CH3 gives 2-methylcyclohex-2-en-1-ol (or 6-hydroxy-1-methylcyclohexene)!"
+  ],
+  "commonExamTraps": [
+    "Oxidising the C=C bond itself instead of the allylic C–H."
+  ],
+  "examples": [
+    {
+      "exampleId": "seo2-ex-1",
+      "title": "Acetone to Methylglyoxal",
+      "question": "Predict the product: CH3COCH3 + SeO2.",
+      "reactant": "Propanone",
+      "reagent": "SeO2",
+      "conditions": "Dioxane, Δ",
+      "expectedProduct": "2-Oxopropanal (Methylglyoxal)",
+      "equation": "CH3COCH3 + SeO2 ──▶ CH3COCHO + Se↓ + H2O",
+      "stepByStepSolution": [
+        "One α-CH3 oxidises to –CHO."
+      ],
+      "explanation": "Classic 1,2-dicarbonyl synthesis.",
+      "relevantConcept": "α-Methylene/methyl oxidation",
+      "commonMistake": "Writing pyruvic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "seo2-ex-2",
+      "title": "Acetaldehyde to Glyoxal",
+      "question": "What is formed when ethanal is heated with SeO2?",
+      "reactant": "CH3CHO",
+      "reagent": "SeO2",
+      "conditions": "Δ",
+      "expectedProduct": "Glyoxal (OHC–CHO)",
+      "equation": "CH3CHO + SeO2 ──▶ OHC–CHO + Se + H2O",
+      "stepByStepSolution": [
+        "α-CH3 converts to –CHO."
+      ],
+      "explanation": "Industrial/lab glyoxal prep.",
+      "relevantConcept": "Riley carbonyl oxidation",
+      "commonMistake": "Writing acetic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "seo2-ex-3",
+      "title": "Riley Allylic Oxidation of Alkene",
+      "question": "Predict the product: 2-Methylbut-2-ene + SeO2.",
+      "reactant": "(CH3)2C=CHCH3",
+      "reagent": "SeO2",
+      "conditions": "EtOH, Δ",
+      "expectedProduct": "(E)-2-Methylbut-2-en-1-ol (oxidises at more substituted end)",
+      "equation": "(CH3)2C=CHCH3 ──(SeO2)──▶ HOCH2C(CH3)=CHCH3",
+      "stepByStepSolution": [
+        "Ene reaction occurs at the more substituted side of C=C."
+      ],
+      "explanation": "Regioselective allylic hydroxylation.",
+      "relevantConcept": "Riley ene + [2,3]-shift",
+      "commonMistake": "Oxidising the C-4 methyl.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 154,
+  "examTier": "JEE_MAIN_ADV"
+}

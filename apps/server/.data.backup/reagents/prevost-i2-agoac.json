@@ -1,0 +1,122 @@
+{
+  "reagentId": "prevost-i2-agoac",
+  "name": "Iodine & Silver Acetate (Anhydrous Prevost)",
+  "formula": "1. I2, AgOAc (dry), 2. OH⁻",
+  "abbreviation": "I2 / AgOAc (dry - Prevost)",
+  "category": "Special Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Prevost Anti-Dihydroxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cyclohexene",
+      "startingExample": "C6H10",
+      "product": "trans-Cyclohexane-1,2-diol",
+      "productExample": "trans-1,2-Cyclohexanediol",
+      "conditions": "Anhydrous C6H6/CCl4, then OH⁻/H2O"
+    },
+    {
+      "startingGroup": "cis-But-2-ene",
+      "startingExample": "cis-But-2-ene",
+      "product": "(±)-Butane-2,3-diol",
+      "productExample": "(±)-2,3-Butanediol",
+      "conditions": "Dry I2/AgOAc, then OH⁻"
+    }
+  ],
+  "reactionConditions": [
+    "Strictly anhydrous benzene/CCl4, followed by alkaline hydrolysis"
+  ],
+  "mechanismSummary": "I2 forms iodonium ion → AcO⁻ opens anti → neighboring-group participation (NGP) by ester carbonyl forms cyclic acetoxonium ion (inversion #2) → second AcO⁻ opens it anti (inversion #3) → trans-diacetate → trans-diol.",
+  "selectivity": {
+    "chemoselectivity": "Stereospecific anti-dihydroxylation.",
+    "regioselectivity": "Alkene carbons.",
+    "stereoselectivity": "100% ANTI-dihydroxylation → trans-diol from cyclohexene."
+  },
+  "exceptions": [
+    "Adding water switches it to Woodward syn-dihydroxylation (cis-diol)!"
+  ],
+  "commonExamTraps": [
+    "Confusing Prevost (dry → trans-diol) with Woodward (wet → cis-diol)."
+  ],
+  "examples": [
+    {
+      "exampleId": "prevost-i2-agoac-ex-1",
+      "title": "Cyclohexene Prevost",
+      "question": "Predict the stereoisomer: Cyclohexene + 1. I2, AgOAc (anhydrous), 2. OH⁻/H2O.",
+      "reactant": "Cyclohexene",
+      "reagent": "I2 / AgOAc (dry - Prevost)",
+      "conditions": "Strictly dry",
+      "expectedProduct": "trans-Cyclohexane-1,2-diol",
+      "equation": "Cyclohexene ──(dry I2/AgOAc, OH⁻)──▶ trans-1,2-Cyclohexanediol",
+      "stepByStepSolution": [
+        "Three SN2 inversions (net anti) give trans-diacetate."
+      ],
+      "explanation": "Classic NGP stereochemistry.",
+      "relevantConcept": "Prevost anti-dihydroxylation",
+      "commonMistake": "Writing cis-diol.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "prevost-i2-agoac-ex-2",
+      "title": "Cyclic Intermediate",
+      "question": "Identify the key cyclic intermediate in both Prevost and Woodward reactions.",
+      "reactant": "2-Iodoalkyl acetate",
+      "reagent": "I2 / AgOAc (dry - Prevost)",
+      "conditions": "Ag⁺",
+      "expectedProduct": "Cyclic acetoxonium ion (dioxolan-2-ylium)",
+      "equation": "NGP displacement of I⁻ forms 5-membered acetoxonium ion",
+      "stepByStepSolution": [
+        "Carbonyl O displaces I⁻ intramolecularly."
+      ],
+      "explanation": "Neighboring group participation.",
+      "relevantConcept": "Acetoxonium NGP",
+      "commonMistake": "Writing free carbocation.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "prevost-i2-agoac-ex-3",
+      "title": "Prevost vs Woodward",
+      "question": "How does water change the stereochemical outcome of I2/AgOAc on cyclohexene?",
+      "reactant": "Cyclohexene",
+      "reagent": "I2 / AgOAc (dry - Prevost)",
+      "conditions": "Dry vs Wet",
+      "expectedProduct": "Dry (Prevost) = trans-diol; Wet (Woodward) = cis-diol",
+      "equation": "Dry → trans; Wet → cis",
+      "stepByStepSolution": [
+        "H2O attacks the acetoxonium C=O carbon instead of SN2 ring carbon."
+      ],
+      "explanation": "Famous stereochemical pair.",
+      "relevantConcept": "Prevost vs Woodward",
+      "commonMistake": "Mixing them up.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Advanced",
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 134,
+  "examTier": "JEE_MAIN_ADV"
+}

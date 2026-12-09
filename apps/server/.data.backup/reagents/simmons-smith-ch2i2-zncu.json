@@ -1,0 +1,130 @@
+{
+  "reagentId": "simmons-smith-ch2i2-zncu",
+  "name": "Simmons-Smith Reagent",
+  "formula": "CH2I2 / Zn-Cu",
+  "abbreviation": "CH2I2 / Zn-Cu",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Cyclopropanation",
+    "Carbenoid Addition"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Allylic Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkene (cis or trans)",
+      "startingExample": "Alkene (cis or trans)",
+      "product": "Cyclopropane (cis or trans, stereospecific)",
+      "productExample": "Cyclopropane (cis or trans, stereospecific)",
+      "conditions": "CH2I2, Zn-Cu couple, Et2O"
+    },
+    {
+      "startingGroup": "Allylic alcohol",
+      "startingExample": "Allylic alcohol",
+      "product": "Syn-cyclopropyl carbinol",
+      "productExample": "Syn-cyclopropyl carbinol",
+      "conditions": "CH2I2, Zn-Cu, Et2O (OH-directed)"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous Et2O",
+    "Zn-Cu couple",
+    "Reflux"
+  ],
+  "mechanismSummary": "Generates an electrophilic iodomethylzinc iodide carbenoid (ICH2ZnI) without forming free :CH2 carbene. Transfers a -CH2- group in a single concerted butterfly transition state (syn-addition) across alkenes.",
+  "selectivity": {
+    "chemoselectivity": "Reacts faster with electron-rich alkenes and allylic alcohols than electron-poor alkenes.",
+    "regioselectivity": "Preferentially cyclopropanates the more substituted double bond or one bearing an allylic -OH.",
+    "stereoselectivity": "100% stereospecific syn-addition (cis-alkene -> cis-cyclopropane; trans-alkene -> trans-cyclopropane); allylic -OH directs syn facial delivery via chelation."
+  },
+  "exceptions": [
+    "Does not insert unselectively into C-H bonds like free :CH2 from CH2N2/hν."
+  ],
+  "commonExamTraps": [
+    "Thinking free :CH2 carbene is formed—free carbene gives C-H insertion byproducts, whereas Simmons-Smith is a clean zinc carbenoid."
+  ],
+  "examples": [
+    {
+      "exampleId": "simmons-smith-ch2i2-zncu-ex-1",
+      "title": "Stereospecific cis-But-2-ene Cyclopropanation",
+      "question": "What is the product when cis-but-2-ene is treated with CH2I2 and Zn-Cu?",
+      "reactant": "cis-But-2-ene",
+      "reagent": "CH2I2 / Zn-Cu",
+      "conditions": "CH2I2, Zn-Cu, Et2O",
+      "expectedProduct": "cis-1,2-Dimethylcyclopropane",
+      "equation": "cis-CH3CH=CHCH3 + CH2I2/Zn-Cu -> cis-1,2-Dimethylcyclopropane",
+      "stepByStepSolution": [
+        "ICH2ZnI approaches the alkene in a concerted butterfly transition state.",
+        "Both methyl groups remain cis on the cyclopropane ring."
+      ],
+      "explanation": "Concerted syn-addition preserves alkene geometry.",
+      "relevantConcept": "Stereospecific carbenoid cyclopropanation.",
+      "commonMistake": "Predicting a mixture of cis and trans isomers.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "simmons-smith-ch2i2-zncu-ex-2",
+      "title": "Allylic Alcohol Directed Cyclopropanation",
+      "question": "Which face of cyclohex-2-en-1-ol is cyclopropanated by Simmons-Smith reagent?",
+      "reactant": "Cyclohex-2-en-1-ol",
+      "reagent": "CH2I2 / Zn-Cu",
+      "conditions": "CH2I2, Zn-Cu, Et2O",
+      "expectedProduct": "cis-Bicyclo[4.1.0]heptan-2-ol (syn to -OH)",
+      "equation": "Cyclohex-2-en-1-ol + CH2I2/Zn-Cu -> syn-Bicyclo[4.1.0]heptan-2-ol",
+      "stepByStepSolution": [
+        "Zinc coordinates to the allylic -OH oxygen.",
+        "Delivers -CH2- selectively to the same face (syn) as -OH."
+      ],
+      "explanation": "Chelation control by allylic alcohols is a hallmark of Simmons-Smith.",
+      "relevantConcept": "Hydroxyl-directed diastereoselectivity.",
+      "commonMistake": "Assuming steric hindrance forces anti addition.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "simmons-smith-ch2i2-zncu-ex-3",
+      "title": "Limonene Regioselective Cyclopropanation",
+      "question": "Which double bond in 1-methylcyclohexene vs allylbenzene reacts faster with ICH2ZnI?",
+      "reactant": "1-Methylcyclohexene",
+      "reagent": "CH2I2 / Zn-Cu",
+      "conditions": "CH2I2, Zn-Cu, Et2O",
+      "expectedProduct": "1-Methylbicyclo[4.1.0]heptane",
+      "equation": "1-Methylcyclohexene + CH2I2/Zn-Cu -> 1-Methylbicyclo[4.1.0]heptane",
+      "stepByStepSolution": [
+        "Electrophilic carbenoid reacts faster with the more electron-rich trisubstituted alkene."
+      ],
+      "explanation": "More alkyl-substituted alkenes are more nucleophilic.",
+      "relevantConcept": "Electrophilic carbenoid reactivity trend.",
+      "commonMistake": "Reversing the reactivity order.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 174,
+  "examTier": "JEE_MAIN_ADV"
+}

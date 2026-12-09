@@ -1,0 +1,160 @@
+{
+  "reactionId": "haloform-reaction",
+  "name": "Haloform Reaction",
+  "aliases": [
+    "Iodoform Test",
+    "Lieben Haloform Reaction"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Methyl ketones (R–CO–CH3)",
+    "Acetaldehyde (CH3CHO)",
+    "Ethanol (CH3CH2OH)",
+    "2° alcohols with CH3CH(OH)– group"
+  ],
+  "reagents": [
+    "X2 (I2, Br2, or Cl2) + NaOH (or NaOX)"
+  ],
+  "catalysts": [
+    "OH⁻"
+  ],
+  "conditions": [
+    "Warming with X2 / NaOH"
+  ],
+  "products": [
+    "Haloform (CHX3; yellow ppt for CHI3)",
+    "Carboxylate salt (RCOONa) with one carbon less"
+  ],
+  "equation": "R–CO–CH3 + 3 I2 + 4 NaOH  ──▶  CHI3 (yellow ppt) ↓ + RCOONa + 3 NaI + 3 H2O",
+  "structures": {},
+  "mechanism": {
+    "summary": "Exhaustive α-halogenation of the methyl group forms a trihalomethyl ketone (R–CO–CX3), followed by nucleophilic acyl substitution by OH⁻ where CX3⁻ leaves as a good leaving group and abstracts a proton to form CHX3.",
+    "electronMovement": "Enolate formation → 3× halogenation to R–CO–CX3 → OH⁻ attacks C=O → CX3⁻ expelled → proton transfer.",
+    "intermediates": [
+      "Enolate",
+      "R–CO–CH2X",
+      "R–CO–CHX2",
+      "R–CO–CX3",
+      "Tetrahedral intermediate"
+    ],
+    "rateDeterminingStep": "First enolisation (α-deprotonation) step",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Base-Catalysed Halogenation",
+        "description": "OH⁻ abstracts α-H from the CH3 group, and the enolate reacts with X2. Because X is electron-withdrawing, the remaining α-Hs are even more acidic, leading to rapid trihalogenation.",
+        "electronMovement": "OH⁻ → α-H; Enolate → X–X",
+        "intermediate": "R–CO–CX3"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Nucleophilic Attack & C–C Cleavage",
+        "description": "OH⁻ attacks the carbonyl carbon of R–CO–CX3, expelling CX3⁻ (stabilised by three inductive –I halogens).",
+        "electronMovement": "HO⁻ → C=O; C–CX3 bond → CX3⁻",
+        "intermediate": "R–COOH + CX3⁻"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Proton Transfer",
+        "description": "Strongly basic CX3⁻ irreversibly abstracts H⁺ from RCOOH to give CHX3 and RCOO⁻.",
+        "electronMovement": "CX3⁻ → H–OOCR"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "halo-ex-1",
+      "title": "Distinguishing Propan-1-ol and Propan-2-ol",
+      "question": "Which alcohol gives a yellow precipitate with I2 and NaOH: propan-1-ol or propan-2-ol?",
+      "reactant": "CH3CH(OH)CH3 vs CH3CH2CH2OH",
+      "reagent": "I2 + NaOH",
+      "conditions": "Warm",
+      "expectedProduct": "Propan-2-ol gives CHI3 (yellow ppt) + CH3COONa; Propan-1-ol gives no reaction",
+      "equation": "CH3CH(OH)CH3 + 4 I2 + 6 NaOH ──▶ CHI3 ↓ + CH3COONa + 5 NaI + 5 H2O",
+      "stepByStepSolution": [
+        "NaOI (from I2 + NaOH) first oxidises CH3CH(OH)CH3 to acetone (CH3COCH3).",
+        "Acetone contains the CH3–CO– group and undergoes iodoform reaction to give yellow CHI3.",
+        "Propan-1-ol oxidises to propanal (CH3CH2CHO), which lacks CH3–CO–."
+      ],
+      "explanation": "Ethanol is the only primary alcohol that gives a positive iodoform test.",
+      "relevantConcept": "Iodoform test for CH3CH(OH)– and CH3CO– groups",
+      "commonMistake": "Thinking all secondary alcohols give iodoform test (pentan-3-ol does NOT).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "halo-ex-2",
+      "title": "β-Keto Acid vs Ester in Haloform",
+      "question": "Why does ethyl acetoacetate (CH3COCH2COOC2H5) NOT give a positive iodoform test?",
+      "reactant": "CH3COCH2COOC2H5",
+      "reagent": "I2 + NaOH",
+      "conditions": "Warm",
+      "expectedProduct": "No CHI3 precipitate (active methylene reacts instead)",
+      "equation": "CH3COCH2COOC2H5 + OH⁻ ──▶ CH3CO–CH⁻–COOC2H5 (more acidic CH2)",
+      "stepByStepSolution": [
+        "The active methylene (–CH2–) between two carbonyls has pKa ≈ 11, far more acidic than the terminal CH3 (pKa ≈ 20).",
+        "Base selectively deprotonates the –CH2– group rather than the methyl group."
+      ],
+      "explanation": "Competitive deprotonation at a more acidic active methylene prevents triiodination of the methyl group.",
+      "relevantConcept": "Active methylene acidity exception in Haloform",
+      "commonMistake": "Assuming any molecule with a CH3–CO– moiety automatically gives CHI3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "halo-ex-3",
+      "title": "Synthetic Use: Methyl Ketone to Carboxylic Acid",
+      "question": "How is 2-methylbut-3-en-2-one converted to 2-methylprop-2-enoic acid without affecting the C=C bond?",
+      "reactant": "CH2=C(CH3)–CO–CH3",
+      "reagent": "1. NaOCl (Cl2/NaOH)  2. H3O⁺",
+      "conditions": "25–30 °C",
+      "expectedProduct": "CH2=C(CH3)–COOH + CHCl3",
+      "equation": "CH2=C(CH3)COCH3 ──(1. NaOCl, 2. H3O⁺)──▶ CH2=C(CH3)COOH + CHCl3",
+      "stepByStepSolution": [
+        "NaOCl selectively cleaves the CH3–CO– group via haloform without oxidising the C=C double bond.",
+        "Acidification of the carboxylate salt yields the unsaturated carboxylic acid."
+      ],
+      "explanation": "Haloform is a classic chemoselective way to convert methyl ketones to carboxylic acids with one fewer carbon.",
+      "relevantConcept": "Chemoselective oxidation of methyl ketones",
+      "commonMistake": "Using KMnO4/H+, which would also cleave the C=C bond.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Only compounds with CH3–CO– or CH3–CH(OH)– (oxidisable to CH3–CO–) react."
+  ],
+  "exceptions": [
+    "Esters (CH3COOR), amides (CH3CONH2), and acid chlorides (CH3COCl) do NOT give haloform test because –OR/–NH2/–Cl resonance/hydrolysis interferes.",
+    "Active methylene compounds like CH3COCH2COOR do not give positive iodoform."
+  ],
+  "importantObservations": [
+    "CHI3 is a pale yellow crystalline solid with a characteristic antiseptic smell.",
+    "Rate of haloform reaction is independent of [X2] and halogen identity (Cl2, Br2, I2 react at the same rate) because enolisation is the RDS."
+  ],
+  "relatedReactions": [
+    "aldol-condensation",
+    "cannizzaro-reaction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

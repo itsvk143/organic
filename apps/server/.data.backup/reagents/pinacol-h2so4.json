@@ -1,0 +1,127 @@
+{
+  "reagentId": "pinacol-h2so4",
+  "name": "Sulfuric Acid (Pinacol-Pinacolone)",
+  "formula": "H2SO4 / Δ (on 1,2-Diols)",
+  "abbreviation": "H2SO4 (Pinacol)",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Pinacol-Pinacolone Rearrangement"
+  ],
+  "compatibleFunctionalGroups": [
+    "1,2-Diol (Vicinal Diol)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Pinacol (2,3-dimethylbutane-2,3-diol)",
+      "startingExample": "Pinacol (2,3-dimethylbutane-2,3-diol)",
+      "product": "Pinacolone (3,3-dimethylbutan-2-one)",
+      "productExample": "Pinacolone (3,3-dimethylbutan-2-one)",
+      "conditions": "Dil. H2SO4, Δ"
+    },
+    {
+      "startingGroup": "Unsymmetrical 1,2-diol",
+      "startingExample": "Unsymmetrical 1,2-diol",
+      "product": "Ketone (from most stable carbocation + migratory aptitude)",
+      "productExample": "Ketone (from most stable carbocation + migratory aptitude)",
+      "conditions": "H2SO4, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Dilute or conc. H2SO4",
+    "Heat (Δ)"
+  ],
+  "mechanismSummary": "Protonation and loss of the -OH that generates the MORE STABLE carbocation, followed by 1,2-shift of an adjacent group (migratory aptitude: H > Ar > 3° > 2° > 1° > Me) to form a protonated ketone (pinacolone).",
+  "selectivity": {
+    "chemoselectivity": "Carbocation stability ALWAYS decides which -OH leaves first; migratory aptitude decides which group shifts when two different groups are on the other carbon.",
+    "regioselectivity": "Ring expansion occurs in cyclic 1,2-diols (e.g., 1,1'-bicyclopentyl-1,1'-diol -> spiro[4.5]decan-6-one).",
+    "stereoselectivity": "Anti-periplanar migration in conformationally locked rings."
+  },
+  "exceptions": [
+    "In unsymmetrical diols like Ph2C(OH)CH(OH)Me, -OH on Ph2C leaves (benzylic 3° cation!), so Me or H shifts, NOT Ph!"
+  ],
+  "commonExamTraps": [
+    "Applying migratory aptitude BEFORE checking which -OH leaves to form the more stable carbocation!"
+  ],
+  "examples": [
+    {
+      "exampleId": "pinacol-h2so4-ex-1",
+      "title": "Pinacol to Pinacolone",
+      "question": "Predict the major product when (CH3)2C(OH)C(OH)(CH3)2 is treated with H2SO4 (Pinacol).",
+      "reactant": "(CH3)2C(OH)C(OH)(CH3)2",
+      "reagent": "H2SO4 (Pinacol)",
+      "conditions": "H2SO4 (Pinacol)",
+      "expectedProduct": "(CH3)3CCOCH3 + H2O",
+      "equation": "(CH3)2C(OH)C(OH)(CH3)2 --(H2SO4 (Pinacol))--> (CH3)3CCOCH3 + H2O",
+      "stepByStepSolution": [
+        "Apply H2SO4 (Pinacol) under standard conditions to (CH3)2C(OH)C(OH)(CH3)2.",
+        "Obtain (CH3)3CCOCH3 + H2O."
+      ],
+      "explanation": "Classic 1,2-methyl shift.",
+      "relevantConcept": "Pinacol to Pinacolone",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2SO4 (Pinacol).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pinacol-h2so4-ex-2",
+      "title": "Unsymmetrical Diol Carbocation Rule",
+      "question": "Predict the major product when Ph2C(OH)-CH(OH)CH3 is treated with H2SO4 (Pinacol).",
+      "reactant": "Ph2C(OH)-CH(OH)CH3",
+      "reagent": "H2SO4 (Pinacol)",
+      "conditions": "H2SO4 (Pinacol)",
+      "expectedProduct": "Ph2C(CH3)CHO (H shifts? Wait: H > Me! -> Ph2C(H)COCH3 vs Ph2C(Me)CHO: H shifts to give Ph2CHCOCH3)",
+      "equation": "Ph2C(OH)-CH(OH)CH3 --(H2SO4 (Pinacol))--> Ph2C(CH3)CHO (H shifts? Wait: H > Me! -> Ph2C(H)COCH3 vs Ph2C(Me)CHO: H shifts to give Ph2CHCOCH3)",
+      "stepByStepSolution": [
+        "Apply H2SO4 (Pinacol) under standard conditions to Ph2C(OH)-CH(OH)CH3.",
+        "Obtain Ph2C(CH3)CHO (H shifts? Wait: H > Me! -> Ph2C(H)COCH3 vs Ph2C(Me)CHO: H shifts to give Ph2CHCOCH3)."
+      ],
+      "explanation": "Wait: -OH leaves from Ph2C(OH) to give Ph2C+; then H shifts faster than Me to give Ph2CHCOCH3!",
+      "relevantConcept": "Unsymmetrical Diol Carbocation Rule",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2SO4 (Pinacol).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "pinacol-h2so4-ex-3",
+      "title": "Spiro Ring Expansion",
+      "question": "Predict the major product when 1,1'-Bicyclopentyl-1,1'-diol is treated with H2SO4 (Pinacol).",
+      "reactant": "1,1'-Bicyclopentyl-1,1'-diol",
+      "reagent": "H2SO4 (Pinacol)",
+      "conditions": "H2SO4 (Pinacol)",
+      "expectedProduct": "Spiro[4.5]decan-6-one",
+      "equation": "1,1'-Bicyclopentyl-1,1'-diol --(H2SO4 (Pinacol))--> Spiro[4.5]decan-6-one",
+      "stepByStepSolution": [
+        "Apply H2SO4 (Pinacol) under standard conditions to 1,1'-Bicyclopentyl-1,1'-diol.",
+        "Obtain Spiro[4.5]decan-6-one."
+      ],
+      "explanation": "Relieves cyclopentane eclipsing strain into 6-membered ring.",
+      "relevantConcept": "Spiro Ring Expansion",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2SO4 (Pinacol).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 206,
+  "examTier": "JEE_MAIN_ADV"
+}

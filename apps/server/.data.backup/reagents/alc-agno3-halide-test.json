@@ -1,0 +1,130 @@
+{
+  "reagentId": "alc-agno3-halide-test",
+  "name": "Alcoholic Silver Nitrate",
+  "formula": "AgNO3 / EtOH",
+  "abbreviation": "Alc. AgNO3",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Halide Reactivity Test",
+    "SN1 Precipitation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl Halide",
+    "Allylic/Benzylic Halide",
+    "Acyl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "R-Cl / R-Br / R-I",
+      "startingExample": "R-Cl / R-Br / R-I",
+      "product": "AgCl (white), AgBr (pale yellow), AgI (yellow) ppt",
+      "productExample": "AgCl (white), AgBr (pale yellow), AgI (yellow) ppt",
+      "conditions": "AgNO3 / EtOH"
+    },
+    {
+      "startingGroup": "Vinyl / Aryl halide (CH2=CHCl, PhCl)",
+      "startingExample": "Vinyl / Aryl halide (CH2=CHCl, PhCl)",
+      "product": "No precipitate (negative)",
+      "productExample": "No precipitate (negative)",
+      "conditions": "AgNO3 / EtOH"
+    }
+  ],
+  "reactionConditions": [
+    "Ethanolic AgNO3",
+    "RT to warm"
+  ],
+  "mechanismSummary": "Ag+ abstracts X- to precipitate insoluble AgX via SN1 carbocation formation. Rate of precipitation follows carbocation stability (3°/allylic/benzylic > 2° > 1°) and leaving group ability (RI > RBr > RCl).",
+  "selectivity": {
+    "chemoselectivity": "Vinyl and aryl halides do NOT give AgX ppt due to partial double-bond character of C–X.",
+    "regioselectivity": "C-X cleavage.",
+    "stereoselectivity": "SN1 racemization."
+  },
+  "exceptions": [
+    "Cyclopropenyl/tropylium halides (C7H7Br) give instantaneous AgBr ppt because aromatic cations form!"
+  ],
+  "commonExamTraps": [
+    "Thinking chlorobenzene or vinyl chloride gives white AgCl ppt with alc. AgNO3—they give NO precipitate!"
+  ],
+  "examples": [
+    {
+      "exampleId": "alc-agno3-halide-test-ex-1",
+      "title": "Benzyl Chloride vs Chlorobenzene",
+      "question": "Predict the outcome when PhCH2Cl vs PhCl is treated with Alc. AgNO3.",
+      "reactant": "PhCH2Cl vs PhCl",
+      "reagent": "Alc. AgNO3",
+      "conditions": "Alc. AgNO3",
+      "expectedProduct": "PhCH2Cl gives immediate white AgCl ppt; PhCl gives no ppt",
+      "equation": "PhCH2Cl vs PhCl --(Alc. AgNO3)--> PhCH2Cl gives immediate white AgCl ppt; PhCl gives no ppt",
+      "stepByStepSolution": [
+        "Treat PhCH2Cl vs PhCl with Alc. AgNO3.",
+        "Observe PhCH2Cl gives immediate white AgCl ppt; PhCl gives no ppt."
+      ],
+      "explanation": "Resonance stabilization of PhCH2+ vs sp2 C-Cl.",
+      "relevantConcept": "Benzyl Chloride vs Chlorobenzene",
+      "commonMistake": "Misidentifying product or test observation for Alc. AgNO3.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "alc-agno3-halide-test-ex-2",
+      "title": "Tropylium Bromide Test",
+      "question": "Predict the outcome when Cycloheptatrienyl bromide is treated with Alc. AgNO3.",
+      "reactant": "Cycloheptatrienyl bromide",
+      "reagent": "Alc. AgNO3",
+      "conditions": "Alc. AgNO3",
+      "expectedProduct": "Instantaneous pale yellow AgBr ppt",
+      "equation": "Cycloheptatrienyl bromide --(Alc. AgNO3)--> Instantaneous pale yellow AgBr ppt",
+      "stepByStepSolution": [
+        "Treat Cycloheptatrienyl bromide with Alc. AgNO3.",
+        "Observe Instantaneous pale yellow AgBr ppt."
+      ],
+      "explanation": "Forms aromatic 6π tropylium cation.",
+      "relevantConcept": "Tropylium Bromide Test",
+      "commonMistake": "Misidentifying product or test observation for Alc. AgNO3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "alc-agno3-halide-test-ex-3",
+      "title": "Bridgehead Halide",
+      "question": "Predict the outcome when 1-Bromobicyclo[2.2.1]heptane is treated with Alc. AgNO3.",
+      "reactant": "1-Bromobicyclo[2.2.1]heptane",
+      "reagent": "Alc. AgNO3",
+      "conditions": "Alc. AgNO3",
+      "expectedProduct": "No precipitate at RT",
+      "equation": "1-Bromobicyclo[2.2.1]heptane --(Alc. AgNO3)--> No precipitate at RT",
+      "stepByStepSolution": [
+        "Treat 1-Bromobicyclo[2.2.1]heptane with Alc. AgNO3.",
+        "Observe No precipitate at RT."
+      ],
+      "explanation": "Bredt’s rule prevents planar bridgehead carbocation.",
+      "relevantConcept": "Bridgehead Halide",
+      "commonMistake": "Misidentifying product or test observation for Alc. AgNO3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 106,
+  "examTier": "NCERT_CORE"
+}

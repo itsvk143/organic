@@ -1,0 +1,130 @@
+{
+  "reagentId": "gabriel-phthalimide",
+  "name": "Gabriel Phthalimide Synthesis System",
+  "formula": "Phthalimide + KOH then RX, NH2NH2",
+  "abbreviation": "Phthalimide / KOH",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Gabriel Phthalimide Synthesis",
+    "Pure 1° Amine Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alkyl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alkyl halide (RCH2Br)",
+      "startingExample": "1° Alkyl halide (RCH2Br)",
+      "product": "Pure 1° aliphatic amine (RCH2NH2)",
+      "productExample": "Pure 1° aliphatic amine (RCH2NH2)",
+      "conditions": "1. Phthalimide/KOH, 2. RCH2Br, 3. NH2NH2 or NaOH"
+    },
+    {
+      "startingGroup": "Ethyl chloroacetate (ClCH2COOEt)",
+      "startingExample": "Ethyl chloroacetate (ClCH2COOEt)",
+      "product": "Glycine (after hydrolysis)",
+      "productExample": "Glycine (after hydrolysis)",
+      "conditions": "1. Phthalimide/KOH, 2. ClCH2COOEt, 3. H3O+, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "1. Ethanolic KOH",
+    "2. 1° RX, Δ",
+    "3. Hydrazine (NH2NH2) or aq. NaOH"
+  ],
+  "mechanismSummary": "KOH deprotonates phthalimide (pKa 8.3) to potassium phthalimide, which performs clean SN2 on 1° alkyl halides without polyalkylation; hydrazine or base cleavage releases pure 1° aliphatic amine.",
+  "selectivity": {
+    "chemoselectivity": "Zero 2° or 3° amine contamination (unlike Hoffmann ammonolysis of RX).",
+    "regioselectivity": "SN2 at 1° carbon.",
+    "stereoselectivity": "SN2 inversion on chiral 1°/2° substrates."
+  },
+  "exceptions": [
+    "Cannot prepare AROMATIC 1° amines (aniline) because ArX does not undergo SN2 with potassium phthalimide!",
+    "3° halides undergo E2 elimination."
+  ],
+  "commonExamTraps": [
+    "Thinking Gabriel phthalimide synthesis can prepare aniline from chlorobenzene—it CANNOT!"
+  ],
+  "examples": [
+    {
+      "exampleId": "gabriel-phthalimide-ex-1",
+      "title": "Pure Ethylamine Synthesis",
+      "question": "Predict the major product when CH3CH2Br is treated with Phthalimide / KOH.",
+      "reactant": "CH3CH2Br",
+      "reagent": "Phthalimide / KOH",
+      "conditions": "Phthalimide / KOH",
+      "expectedProduct": "CH3CH2NH2 (no Et2NH or Et3N)",
+      "equation": "CH3CH2Br --(Phthalimide / KOH)--> CH3CH2NH2 (no Et2NH or Et3N)",
+      "stepByStepSolution": [
+        "Apply Phthalimide / KOH under standard conditions to CH3CH2Br.",
+        "Obtain CH3CH2NH2 (no Et2NH or Et3N)."
+      ],
+      "explanation": "Classic NCERT method for pure 1° aliphatic amines.",
+      "relevantConcept": "Pure Ethylamine Synthesis",
+      "commonMistake": "Confusing selectivity or stoichiometry of Phthalimide / KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "gabriel-phthalimide-ex-2",
+      "title": "Failure with Aryl Halides",
+      "question": "Predict the major product when Chlorobenzene (PhCl) is treated with Phthalimide / KOH.",
+      "reactant": "Chlorobenzene (PhCl)",
+      "reagent": "Phthalimide / KOH",
+      "conditions": "Phthalimide / KOH",
+      "expectedProduct": "No aniline formed",
+      "equation": "Chlorobenzene (PhCl) --(Phthalimide / KOH)--> No aniline formed",
+      "stepByStepSolution": [
+        "Apply Phthalimide / KOH under standard conditions to Chlorobenzene (PhCl).",
+        "Obtain No aniline formed."
+      ],
+      "explanation": "C(sp2)-Cl bond resists SN2.",
+      "relevantConcept": "Failure with Aryl Halides",
+      "commonMistake": "Confusing selectivity or stoichiometry of Phthalimide / KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "gabriel-phthalimide-ex-3",
+      "title": "Glycine Synthesis",
+      "question": "Predict the major product when ClCH2COOEt is treated with Phthalimide / KOH.",
+      "reactant": "ClCH2COOEt",
+      "reagent": "Phthalimide / KOH",
+      "conditions": "Phthalimide / KOH",
+      "expectedProduct": "Glycine (after hydrolysis)",
+      "equation": "ClCH2COOEt --(Phthalimide / KOH)--> Glycine (after hydrolysis)",
+      "stepByStepSolution": [
+        "Apply Phthalimide / KOH under standard conditions to ClCH2COOEt.",
+        "Obtain Glycine (after hydrolysis)."
+      ],
+      "explanation": "Gabriel synthesis of α-amino acids.",
+      "relevantConcept": "Glycine Synthesis",
+      "commonMistake": "Confusing selectivity or stoichiometry of Phthalimide / KOH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 18,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,165 @@
+{
+  "reactionId": "stephen-reaction",
+  "name": "Stephen Reaction",
+  "aliases": [
+    "Stephen Aldehyde Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Alkyl or aryl nitrile (R-C≡N)"
+  ],
+  "reagents": [
+    "SnCl2 + HCl",
+    "H3O+ (boiling H2O)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Anhydrous Et2O/HCl, then steam/H3O+"
+  ],
+  "products": [
+    "Aldehyde (R-CHO)"
+  ],
+  "equation": "R-C≡N + SnCl2 + 2 HCl ──▶ R-CH=NH·HCl ──(H3O+)──▶ R-CHO + NH4Cl",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Alkyl or aryl nitrile (R-C≡N)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Alkyl or aryl nitrile (R-C≡N",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Aldehyde (R-CHO)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Aldehyde (R-CHO)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "SnCl2 reduces the protonated nitrile to an aldimine stannichloride salt, which precipitates and hydrolyzes cleanly upon boiling in water to an aldehyde.",
+    "electronMovement": "Sn²⁺ reduces R–C≡N + 2 HCl → R–CH=NH·HCl; H2O hydrolyzes imine to RCHO.",
+    "intermediates": [
+      "Aldimine hydrochloride (RCH=NH·HCl)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Partial Reduction",
+        "description": "SnCl2/HCl reduces nitrile to crystalline imine salt.",
+        "electronMovement": "Sn²⁺ reduces R–C≡N + 2 HCl → R–CH=NH·HCl; H2O hydrolyzes imine to RCHO.",
+        "intermediate": "RCH=NH·HCl"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydrolysis",
+        "description": "Boiling with H2O converts imine salt to aldehyde.",
+        "electronMovement": "Sn²⁺ reduces R–C≡N + 2 HCl → R–CH=NH·HCl; H2O hydrolyzes imine to RCHO."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "stephen-reaction-ex-1",
+      "title": "Acetonitrile to Acetaldehyde",
+      "question": "Predict the major product when CH3CN undergoes this reaction with 1. SnCl2/HCl, 2. H3O+.",
+      "reactant": "CH3CN",
+      "reagent": "1. SnCl2/HCl, 2. H3O+",
+      "conditions": "1. SnCl2/HCl, 2. H3O+",
+      "expectedProduct": "CH3CHO",
+      "equation": "CH3CN --(1. SnCl2/HCl, 2. H3O+)--> CH3CHO",
+      "stepByStepSolution": [
+        "Treat CH3CN with 1. SnCl2/HCl, 2. H3O+.",
+        "Major product formed: CH3CHO."
+      ],
+      "explanation": "Classic NCERT aldehyde synthesis.",
+      "relevantConcept": "Acetonitrile to Acetaldehyde",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. SnCl2/HCl, 2. H3O+.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "stephen-reaction-ex-2",
+      "title": "Benzonitrile to Benzaldehyde",
+      "question": "Predict the major product when PhCN undergoes this reaction with 1. SnCl2/HCl, 2. H3O+.",
+      "reactant": "PhCN",
+      "reagent": "1. SnCl2/HCl, 2. H3O+",
+      "conditions": "1. SnCl2/HCl, 2. H3O+",
+      "expectedProduct": "PhCHO",
+      "equation": "PhCN --(1. SnCl2/HCl, 2. H3O+)--> PhCHO",
+      "stepByStepSolution": [
+        "Treat PhCN with 1. SnCl2/HCl, 2. H3O+.",
+        "Major product formed: PhCHO."
+      ],
+      "explanation": "Works for aromatic nitriles too.",
+      "relevantConcept": "Benzonitrile to Benzaldehyde",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. SnCl2/HCl, 2. H3O+.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "stephen-reaction-ex-3",
+      "title": "Contrast with LiAlH4",
+      "question": "Predict the major product when RCN + LiAlH4 vs SnCl2/HCl undergoes this reaction with 1. SnCl2/HCl, 2. H3O+.",
+      "reactant": "RCN + LiAlH4 vs SnCl2/HCl",
+      "reagent": "1. SnCl2/HCl, 2. H3O+",
+      "conditions": "1. SnCl2/HCl, 2. H3O+",
+      "expectedProduct": "RCH2NH2 (LiAlH4) vs RCHO (Stephen)",
+      "equation": "RCN + LiAlH4 vs SnCl2/HCl --(1. SnCl2/HCl, 2. H3O+)--> RCH2NH2 (LiAlH4) vs RCHO (Stephen)",
+      "stepByStepSolution": [
+        "Treat RCN + LiAlH4 vs SnCl2/HCl with 1. SnCl2/HCl, 2. H3O+.",
+        "Major product formed: RCH2NH2 (LiAlH4) vs RCHO (Stephen)."
+      ],
+      "explanation": "Stephen stops at aldehyde.",
+      "relevantConcept": "Contrast with LiAlH4",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. SnCl2/HCl, 2. H3O+.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Ketones CANNOT be prepared by Stephen reaction."
+  ],
+  "exceptions": [
+    "DIBAL-H (-78 °C) is a modern alternative for RCN -> RCHO."
+  ],
+  "importantObservations": [
+    "Same carbon count from nitrile to aldehyde."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

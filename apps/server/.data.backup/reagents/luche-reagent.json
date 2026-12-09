@@ -1,0 +1,121 @@
+{
+  "reagentId": "luche-reagent",
+  "name": "Luche Reagent (NaBH4 / CeCl3)",
+  "formula": "NaBH4 / CeCl3·7H2O",
+  "abbreviation": "NaBH4 / CeCl3",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Luche 1,2-Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "α,β-Unsaturated Ketone (Enone)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cyclic Enone",
+      "startingExample": "Cyclohex-2-en-1-one",
+      "product": "Allylic Alcohol (exclusive 1,2)",
+      "productExample": "Cyclohex-2-en-1-ol",
+      "conditions": "MeOH, 0–25 °C"
+    },
+    {
+      "startingGroup": "Enone + Saturated Ketone",
+      "startingExample": "Diketone",
+      "product": "Saturated ketone reduced faster (enone forms ketal)",
+      "productExample": "Chemoselective",
+      "conditions": "MeOH, CeCl3"
+    }
+  ],
+  "reactionConditions": [
+    "MeOH, 0–25 °C"
+  ],
+  "mechanismSummary": "Hard Lewis acid Ce(III) coordinates methanol and forms Ce-alkoxyborohydrides, hardening the hydride and activating C=O toward exclusive 1,2-attack.",
+  "selectivity": {
+    "chemoselectivity": "Suppresses 1,4-conjugate reduction completely.",
+    "regioselectivity": "100% 1,2-addition to C=O (vs 1,4-addition).",
+    "stereoselectivity": "Equatorial attack on cyclic enones."
+  },
+  "exceptions": [
+    "NaBH4 alone in MeOH often gives a mixture of 1,2- and 1,4-reduction on cyclic enones."
+  ],
+  "commonExamTraps": [
+    "Predicting saturated alcohol (1,4 + 1,2) instead of allylic alcohol."
+  ],
+  "examples": [
+    {
+      "exampleId": "luche-reagent-ex-1",
+      "title": "Cyclohexenone to Cyclohexenol",
+      "question": "Predict the product: Cyclohex-2-en-1-one + NaBH4 / CeCl3·7H2O in MeOH.",
+      "reactant": "Cyclohex-2-en-1-one",
+      "reagent": "NaBH4 / CeCl3",
+      "conditions": "MeOH, 25 °C",
+      "expectedProduct": "Cyclohex-2-en-1-ol",
+      "equation": "Cyclohex-2-en-1-one ──(NaBH4/CeCl3)──▶ Cyclohex-2-en-1-ol",
+      "stepByStepSolution": [
+        "Exclusive 1,2-reduction; C=C stays intact."
+      ],
+      "explanation": "Standard Luche reduction.",
+      "relevantConcept": "Luche 1,2-selectivity",
+      "commonMistake": "Reducing C=C as well.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "luche-reagent-ex-2",
+      "title": "HSAB Principle in Luche",
+      "question": "Why does CeCl3 enforce 1,2-reduction?",
+      "reactant": "Enone",
+      "reagent": "NaBH4 / CeCl3",
+      "conditions": "CeCl3 / MeOH",
+      "expectedProduct": "Hard-hard interaction at C=O",
+      "equation": "Ce³⁺ activates C=O and hardens BH4⁻",
+      "stepByStepSolution": [
+        "Hard C=O carbon is favoured over soft C-4 β-carbon."
+      ],
+      "explanation": "HSAB theory application.",
+      "relevantConcept": "HSAB 1,2 vs 1,4",
+      "commonMistake": "Thinking CeCl3 reduces the enone itself.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "luche-reagent-ex-3",
+      "title": "Benzylideneacetone Reduction",
+      "question": "Predict the product: PhCH=CHCOCH3 + NaBH4 / CeCl3.",
+      "reactant": "Benzylideneacetone",
+      "reagent": "NaBH4 / CeCl3",
+      "conditions": "MeOH, 0 °C",
+      "expectedProduct": "4-Phenylbut-3-en-2-ol",
+      "equation": "PhCH=CHCOCH3 ──(Luche)──▶ PhCH=CHCH(OH)CH3",
+      "stepByStepSolution": [
+        "Clean 1,2-reduction of the conjugated ketone."
+      ],
+      "explanation": "Avoids 1,4-saturated ketone.",
+      "relevantConcept": "Allylic alcohol synthesis",
+      "commonMistake": "Writing 4-phenylbutan-2-ol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 252,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

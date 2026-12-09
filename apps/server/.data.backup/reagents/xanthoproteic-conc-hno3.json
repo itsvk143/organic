@@ -1,0 +1,130 @@
+{
+  "reagentId": "xanthoproteic-conc-hno3",
+  "name": "Concentrated Nitric Acid (Xanthoproteic Test)",
+  "formula": "Conc. HNO3 (on Proteins)",
+  "abbreviation": "Conc. HNO3 (Xanthoproteic)",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Xanthoproteic Test",
+    "Aromatic Amino Acid Detection"
+  ],
+  "compatibleFunctionalGroups": [
+    "Tyrosine",
+    "Tryptophan",
+    "Phenylalanine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Protein with Tyr/Trp/Phe",
+      "startingExample": "Protein with Tyr/Trp/Phe",
+      "product": "Yellow color -> Deep orange on adding NH4OH/NaOH",
+      "productExample": "Yellow color -> Deep orange on adding NH4OH/NaOH",
+      "conditions": "Conc. HNO3, Δ, then NH4OH"
+    },
+    {
+      "startingGroup": "Gelatin (lacks Tyr/Trp)",
+      "startingExample": "Gelatin (lacks Tyr/Trp)",
+      "product": "Negative / very faint",
+      "productExample": "Negative / very faint",
+      "conditions": "Conc. HNO3"
+    }
+  ],
+  "reactionConditions": [
+    "Conc. HNO3, warm",
+    "Cool and add excess NH4OH or NaOH"
+  ],
+  "mechanismSummary": "Electrophilic aromatic nitration of the benzene/indole rings of tyrosine, tryptophan, (and slowly phenylalanine) produces yellow nitroaromatic derivatives, which turn deep orange upon deprotonation with base.",
+  "selectivity": {
+    "chemoselectivity": "Specific to proteins containing aromatic amino acids (especially Tyr and Trp).",
+    "regioselectivity": "Ortho to -OH on tyrosine.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Skin turns yellow on contact with conc. HNO3 due to the xanthoproteic reaction on keratin!"
+  ],
+  "commonExamTraps": [
+    "Thinking aliphatic amino acids (glycine, alanine) give the xanthoproteic test—an aromatic ring is required."
+  ],
+  "examples": [
+    {
+      "exampleId": "xanthoproteic-conc-hno3-ex-1",
+      "title": "Egg Albumin Test",
+      "question": "Predict the outcome when Egg albumin is treated with Conc. HNO3 (Xanthoproteic).",
+      "reactant": "Egg albumin",
+      "reagent": "Conc. HNO3 (Xanthoproteic)",
+      "conditions": "Conc. HNO3 (Xanthoproteic)",
+      "expectedProduct": "Yellow precipitate -> Orange with NH4OH",
+      "equation": "Egg albumin --(Conc. HNO3 (Xanthoproteic))--> Yellow precipitate -> Orange with NH4OH",
+      "stepByStepSolution": [
+        "Treat Egg albumin with Conc. HNO3 (Xanthoproteic).",
+        "Observe Yellow precipitate -> Orange with NH4OH."
+      ],
+      "explanation": "Contains tyrosine and tryptophan.",
+      "relevantConcept": "Egg Albumin Test",
+      "commonMistake": "Misidentifying product or test observation for Conc. HNO3 (Xanthoproteic).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "xanthoproteic-conc-hno3-ex-2",
+      "title": "Tyrosine vs Alanine",
+      "question": "Predict the outcome when Tyrosine vs Alanine is treated with Conc. HNO3 (Xanthoproteic).",
+      "reactant": "Tyrosine vs Alanine",
+      "reagent": "Conc. HNO3 (Xanthoproteic)",
+      "conditions": "Conc. HNO3 (Xanthoproteic)",
+      "expectedProduct": "Tyrosine turns yellow/orange; Alanine does not",
+      "equation": "Tyrosine vs Alanine --(Conc. HNO3 (Xanthoproteic))--> Tyrosine turns yellow/orange; Alanine does not",
+      "stepByStepSolution": [
+        "Treat Tyrosine vs Alanine with Conc. HNO3 (Xanthoproteic).",
+        "Observe Tyrosine turns yellow/orange; Alanine does not."
+      ],
+      "explanation": "Aromatic ring undergoes nitration.",
+      "relevantConcept": "Tyrosine vs Alanine",
+      "commonMistake": "Misidentifying product or test observation for Conc. HNO3 (Xanthoproteic).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "xanthoproteic-conc-hno3-ex-3",
+      "title": "Skin Staining",
+      "question": "Predict the outcome when Keratin + conc. HNO3 is treated with Conc. HNO3 (Xanthoproteic).",
+      "reactant": "Keratin + conc. HNO3",
+      "reagent": "Conc. HNO3 (Xanthoproteic)",
+      "conditions": "Conc. HNO3 (Xanthoproteic)",
+      "expectedProduct": "Yellow stain",
+      "equation": "Keratin + conc. HNO3 --(Conc. HNO3 (Xanthoproteic))--> Yellow stain",
+      "stepByStepSolution": [
+        "Treat Keratin + conc. HNO3 with Conc. HNO3 (Xanthoproteic).",
+        "Observe Yellow stain."
+      ],
+      "explanation": "Nitration of aromatic residues in skin protein.",
+      "relevantConcept": "Skin Staining",
+      "commonMistake": "Misidentifying product or test observation for Conc. HNO3 (Xanthoproteic).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Lab Manual"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 113,
+  "examTier": "NCERT_CORE"
+}

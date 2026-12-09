@@ -1,0 +1,124 @@
+{
+  "reagentId": "can",
+  "name": "Ceric Ammonium Nitrate",
+  "formula": "(NH4)2[Ce(NO3)6]",
+  "abbreviation": "CAN",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Single-Electron Oxidation",
+    "PMB Deprotection"
+  ],
+  "compatibleFunctionalGroups": [
+    "PMB Ether",
+    "1,4-Dimethoxybenzene",
+    "Benzylic Methyl"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "PMB Ether",
+      "startingExample": "R–O–CH2C6H4OCH3",
+      "product": "Alcohol + p-Methoxybenzaldehyde",
+      "productExample": "R–OH + p-MeOC6H4CHO",
+      "conditions": "MeCN / H2O, 25 °C"
+    },
+    {
+      "startingGroup": "1,4-Dimethoxybenzene",
+      "startingExample": "p-C6H4(OCH3)2",
+      "product": "p-Benzoquinone",
+      "productExample": "p-Benzoquinone",
+      "conditions": "CAN, MeCN/H2O"
+    }
+  ],
+  "reactionConditions": [
+    "CH3CN / H2O (4:1), 0–25 °C"
+  ],
+  "mechanismSummary": "Strong 1-electron oxidant (Ce⁴⁺ → Ce³⁺) forms radical cations on electron-rich aromatics, cleaving PMB ethers or forming quinones.",
+  "selectivity": {
+    "chemoselectivity": "Deprotects PMB ethers selectively in presence of benzyl (Bn) ethers!",
+    "regioselectivity": "Electron-rich aryl rings.",
+    "stereoselectivity": "Preserves stereocentres on R–OH."
+  },
+  "exceptions": [
+    "Simple benzyl ethers (OBn) are untouched by CAN."
+  ],
+  "commonExamTraps": [
+    "Thinking CAN cleaves simple benzyl ethers (only PMB!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "can-ex-1",
+      "title": "PMB Deprotection",
+      "question": "Predict the products: R–O–CH2(p-C6H4OCH3) + CAN in MeCN/H2O.",
+      "reactant": "PMB ether",
+      "reagent": "CAN",
+      "conditions": "MeCN/H2O, 25 °C",
+      "expectedProduct": "R–OH + p-Methoxybenzaldehyde",
+      "equation": "R–OPMB ──(CAN, H2O)──▶ R–OH + p-MeOC6H4CHO",
+      "stepByStepSolution": [
+        "SET oxidises electron-rich PMB ring; H2O hydrolyses to aldehyde + R–OH."
+      ],
+      "explanation": "Orthogonal protecting group cleavage.",
+      "relevantConcept": "PMB deprotection",
+      "commonMistake": "Leaving PMB attached.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "can-ex-2",
+      "title": "1,4-Dimethoxybenzene to Quinone",
+      "question": "Predict the product: 1,4-dimethoxybenzene + CAN / MeCN-H2O.",
+      "reactant": "1,4-Dimethoxybenzene",
+      "reagent": "CAN",
+      "conditions": "25 °C",
+      "expectedProduct": "p-Benzoquinone + 2 MeOH",
+      "equation": "p-C6H4(OMe)2 ──(CAN, H2O)──▶ p-Benzoquinone",
+      "stepByStepSolution": [
+        "Oxidative demethylation."
+      ],
+      "explanation": "Mild quinone synthesis.",
+      "relevantConcept": "Oxidative demethylation",
+      "commonMistake": "Writing hydroquinone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "can-ex-3",
+      "title": "PMB vs Bn Orthogonality",
+      "question": "In a diol protected as both Bn and PMB ethers, what does CAN cleave?",
+      "reactant": "BnO–R–OPMB",
+      "reagent": "CAN",
+      "conditions": "CAN, MeCN/H2O",
+      "expectedProduct": "BnO–R–OH (only PMB cleaved)",
+      "equation": "BnO–R–OPMB ──(CAN)──▶ BnO–R–OH",
+      "stepByStepSolution": [
+        "–OCH3 lowers oxidation potential of PMB so CAN attacks it selectively."
+      ],
+      "explanation": "Protecting group orthogonality.",
+      "relevantConcept": "Orthogonal deprotection",
+      "commonMistake": "Cleaving both ethers.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 157,
+  "examTier": "JEE_MAIN_ADV"
+}

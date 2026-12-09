@@ -1,0 +1,123 @@
+{
+  "reagentId": "hbr-peroxide",
+  "name": "Hydrogen Bromide with Peroxide (Kharasch)",
+  "formula": "HBr / R2O2",
+  "abbreviation": "HBr / Peroxide",
+  "category": "Addition Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Anti-Markovnikov Free-Radical Addition"
+  ],
+  "compatibleFunctionalGroups": [
+    "Unsymmetrical Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Propene",
+      "startingExample": "CH3CH=CH2",
+      "product": "1-Bromopropane (Anti-Markovnikov)",
+      "productExample": "CH3CH2CH2Br",
+      "conditions": "Benzoyl peroxide or hν"
+    },
+    {
+      "startingGroup": "1-Methylcyclohexene",
+      "startingExample": "1-Methylcyclohexene",
+      "product": "1-Bromo-2-methylcyclohexane (mixture)",
+      "productExample": "2-Bromo-1-methylcyclohexane",
+      "conditions": "HBr / R2O2"
+    }
+  ],
+  "reactionConditions": [
+    "Benzoyl peroxide (PhCOO)2 or UV light, 25 °C"
+  ],
+  "mechanismSummary": "Radical chain: Br• adds to the less substituted carbon to form the more stable carbon radical (3° > 2° > 1°), which abstracts H• from HBr.",
+  "selectivity": {
+    "chemoselectivity": "Works ONLY with HBr (both propagation steps are exothermic); FAILS with HCl and HI!",
+    "regioselectivity": "Anti-Markovnikov (Br on less substituted C).",
+    "stereoselectivity": "Non-stereospecific (planar radical)."
+  },
+  "exceptions": [
+    "HCl/R2O2 and HI/R2O2 still give Markovnikov ionic addition because one radical propagation step is endothermic!"
+  ],
+  "commonExamTraps": [
+    "Applying peroxide effect to HCl or HI!"
+  ],
+  "examples": [
+    {
+      "exampleId": "hbr-peroxide-ex-1",
+      "title": "Propene Anti-Markovnikov",
+      "question": "Predict the product: CH3CH=CH2 + HBr / (PhCOO)2.",
+      "reactant": "Propene",
+      "reagent": "HBr / Peroxide",
+      "conditions": "Peroxide",
+      "expectedProduct": "1-Bromopropane",
+      "equation": "CH3CH=CH2 + HBr ──(R2O2)──▶ CH3CH2CH2Br",
+      "stepByStepSolution": [
+        "Br• adds to CH2 to give 2° radical CH3CH•CH2Br."
+      ],
+      "explanation": "NCERT Unit 13 Kharasch effect.",
+      "relevantConcept": "Peroxide effect",
+      "commonMistake": "Writing 2-bromopropane.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hbr-peroxide-ex-2",
+      "title": "HCl / Peroxide Trap",
+      "question": "Predict the major product: CH3CH=CH2 + HCl / benzoyl peroxide.",
+      "reactant": "Propene",
+      "reagent": "HBr / Peroxide",
+      "conditions": "Peroxide",
+      "expectedProduct": "2-Chloropropane (Markovnikov!)",
+      "equation": "CH3CH=CH2 + HCl ──(R2O2)──▶ CH3CH(Cl)CH3",
+      "stepByStepSolution": [
+        "H–Cl bond is too strong for R• to abstract H• exothermically, so ionic Markovnikov wins."
+      ],
+      "explanation": "Classic NCERT/JEE trap.",
+      "relevantConcept": "Why HCl/HI fail peroxide effect",
+      "commonMistake": "Writing 1-chloropropane.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hbr-peroxide-ex-3",
+      "title": "No Rearrangement in Radical Addition",
+      "question": "Predict the product: (CH3)3CCH=CH2 + HBr / R2O2.",
+      "reactant": "3,3-Dimethylbut-1-ene",
+      "reagent": "HBr / Peroxide",
+      "conditions": "Peroxide",
+      "expectedProduct": "1-Bromo-3,3-dimethylbutane",
+      "equation": "(CH3)3CCH=CH2 ──(HBr/R2O2)──▶ (CH3)3CCH2CH2Br",
+      "stepByStepSolution": [
+        "Free radicals do not undergo 1,2-methyl shifts."
+      ],
+      "explanation": "No carbocation rearrangement.",
+      "relevantConcept": "No radical 1,2-alkyl shift",
+      "commonMistake": "Rearranging the methyl group.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 8,
+  "examTier": "NCERT_CORE"
+}

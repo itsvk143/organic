@@ -1,0 +1,132 @@
+{
+  "reagentId": "osazone-phnhnh2",
+  "name": "Excess Phenylhydrazine (Osazone Formation)",
+  "formula": "3 PhNHNH2 / AcOH",
+  "abbreviation": "3 PhNHNH2 (Osazone)",
+  "category": "Special Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Osazone Formation",
+    "C-2 Epimer Confirmation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldose",
+    "Ketose",
+    "α-Hydroxy Carbonyl"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "D-Glucose or D-Mannose or D-Fructose",
+      "startingExample": "D-Glucose or D-Mannose or D-Fructose",
+      "product": "Identical yellow needle glucosazone + PhNH2 + NH3",
+      "productExample": "Identical yellow needle glucosazone + PhNH2 + NH3",
+      "conditions": "3 equiv PhNHNH2, AcOH, Δ"
+    },
+    {
+      "startingGroup": "D-Galactose",
+      "startingExample": "D-Galactose",
+      "product": "Galactosazone (distinct C-4 epimer crystals)",
+      "productExample": "Galactosazone (distinct C-4 epimer crystals)",
+      "conditions": "3 equiv PhNHNH2, AcOH, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Excess (3 equiv) PhNHNH2",
+    "Acetic acid / NaOAc buffer, 100 °C"
+  ],
+  "mechanismSummary": "First PhNHNH2 forms phenylhydrazone at C-1 (or C-2); second equiv oxidizes C-2 -OH (or C-1 -CH2OH) to C=O (releasing PhNH2 + NH3); third equiv forms the bis-phenylhydrazone (osazone).",
+  "selectivity": {
+    "chemoselectivity": "Destroys chirality at C-2, proving D-glucose, D-mannose (C-2 epimers), and D-fructose have identical configurations at C-3, C-4, and C-5!",
+    "regioselectivity": "Stops at C-1 and C-2 (hydrogen-bonded 6-membered chelate prevents C-3 oxidation).",
+    "stereoselectivity": "C-3, C-4, C-5 stereocenters remain untouched."
+  },
+  "exceptions": [
+    "Sucrose does NOT form an osazone because it is a non-reducing sugar; maltose and lactose form sunflower/hedgehog crystals."
+  ],
+  "commonExamTraps": [
+    "Thinking 2 equiv PhNHNH2 suffice—3 equivalents are required (1 equiv is consumed as oxidant -> PhNH2 + NH3)!",
+    "Thinking D-galactose gives the same osazone as D-glucose—galactose is a C-4 epimer so it gives a DIFFERENT osazone!"
+  ],
+  "examples": [
+    {
+      "exampleId": "osazone-phnhnh2-ex-1",
+      "title": "Identical Osazone of Glucose, Mannose & Fructose",
+      "question": "Predict the outcome when D-Glucose / D-Mannose / D-Fructose is treated with 3 PhNHNH2 (Osazone).",
+      "reactant": "D-Glucose / D-Mannose / D-Fructose",
+      "reagent": "3 PhNHNH2 (Osazone)",
+      "conditions": "3 PhNHNH2 (Osazone)",
+      "expectedProduct": "Same yellow needle glucosazone",
+      "equation": "D-Glucose / D-Mannose / D-Fructose --(3 PhNHNH2 (Osazone))--> Same yellow needle glucosazone",
+      "stepByStepSolution": [
+        "Treat D-Glucose / D-Mannose / D-Fructose with 3 PhNHNH2 (Osazone).",
+        "Observe Same yellow needle glucosazone."
+      ],
+      "explanation": "Proves identical C-3, C-4, C-5 stereochemistry.",
+      "relevantConcept": "Identical Osazone of Glucose, Mannose & Fructose",
+      "commonMistake": "Misidentifying product or test observation for 3 PhNHNH2 (Osazone).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "osazone-phnhnh2-ex-2",
+      "title": "Stoichiometry of PhNHNH2",
+      "question": "Predict the outcome when 1 mol D-Glucose + excess PhNHNH2 is treated with 3 PhNHNH2 (Osazone).",
+      "reactant": "1 mol D-Glucose + excess PhNHNH2",
+      "reagent": "3 PhNHNH2 (Osazone)",
+      "conditions": "3 PhNHNH2 (Osazone)",
+      "expectedProduct": "Consumes 3 mol PhNHNH2 (byproducts: 1 PhNH2 + 1 NH3)",
+      "equation": "1 mol D-Glucose + excess PhNHNH2 --(3 PhNHNH2 (Osazone))--> Consumes 3 mol PhNHNH2 (byproducts: 1 PhNH2 + 1 NH3)",
+      "stepByStepSolution": [
+        "Treat 1 mol D-Glucose + excess PhNHNH2 with 3 PhNHNH2 (Osazone).",
+        "Observe Consumes 3 mol PhNHNH2 (byproducts: 1 PhNH2 + 1 NH3)."
+      ],
+      "explanation": "Middle equivalent oxidizes C-2.",
+      "relevantConcept": "Stoichiometry of PhNHNH2",
+      "commonMistake": "Misidentifying product or test observation for 3 PhNHNH2 (Osazone).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "osazone-phnhnh2-ex-3",
+      "title": "D-Galactose vs D-Glucose",
+      "question": "Predict the outcome when D-Galactose is treated with 3 PhNHNH2 (Osazone).",
+      "reactant": "D-Galactose",
+      "reagent": "3 PhNHNH2 (Osazone)",
+      "conditions": "3 PhNHNH2 (Osazone)",
+      "expectedProduct": "Different osazone (galactosazone)",
+      "equation": "D-Galactose --(3 PhNHNH2 (Osazone))--> Different osazone (galactosazone)",
+      "stepByStepSolution": [
+        "Treat D-Galactose with 3 PhNHNH2 (Osazone).",
+        "Observe Different osazone (galactosazone)."
+      ],
+      "explanation": "C-4 configuration differs.",
+      "relevantConcept": "D-Galactose vs D-Glucose",
+      "commonMistake": "Misidentifying product or test observation for 3 PhNHNH2 (Osazone).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 120,
+  "examTier": "NCERT_CORE"
+}

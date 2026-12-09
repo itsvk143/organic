@@ -1,0 +1,166 @@
+{
+  "reactionId": "reformatsky-reaction",
+  "name": "Reformatsky Reaction",
+  "aliases": [
+    "Organozinc β-Hydroxy Ester Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Aldehyde or Ketone",
+    "α-Bromo ester (BrCH2COOEt)"
+  ],
+  "reagents": [
+    "Zn dust",
+    "H3O+ workup"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Anhydrous Et2O, THF, or benzene, then H3O+"
+  ],
+  "products": [
+    "β-Hydroxy ester"
+  ],
+  "equation": "CH3CHO + BrCH2COOEt ──(1. Zn 2. H3O⁺)──▶ CH3CH(OH)CH2COOEt",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aldehyde or Ketone",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Aldehyde or Ketone",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "β-Hydroxy ester",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "β-Hydroxy ester",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Zn inserts into the C–Br bond of an α-bromo ester to give a mild zinc enolate (BrZnCH2COOEt) that selectively attacks aldehydes/ketones without attacking esters.",
+    "electronMovement": "Zn + BrCH2COOEt → BrZnCH2COOEt → attacks RCHO → H3O⁺.",
+    "intermediates": [
+      "Organozinc enolate (BrZnCH2COOEt)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Zinc Enolate Formation",
+        "description": "Oxidative insertion of Zn into C–Br.",
+        "electronMovement": "Zn + BrCH2COOEt → BrZnCH2COOEt → attacks RCHO → H3O⁺.",
+        "intermediate": "BrZnCH2COOEt"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Carbonyl Addition",
+        "description": "Enolate adds to aldehyde/ketone; workup gives β-hydroxy ester.",
+        "electronMovement": "Zn + BrCH2COOEt → BrZnCH2COOEt → attacks RCHO → H3O⁺."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "reformatsky-reaction-ex-1",
+      "title": "Acetaldehyde to Ethyl 3-Hydroxybutanoate",
+      "question": "Predict the major product when CH3CHO + BrCH2COOEt undergoes Reformatsky Reaction with Zn dust, H3O+ workup.",
+      "reactant": "CH3CHO + BrCH2COOEt",
+      "reagent": "Zn dust, H3O+ workup",
+      "conditions": "Anhydrous Et2O, THF, or benzene, then H3O+",
+      "expectedProduct": "CH3CH(OH)CH2COOEt",
+      "equation": "CH3CHO + BrCH2COOEt --(Zn dust, H3O+ workup)--> CH3CH(OH)CH2COOEt",
+      "stepByStepSolution": [
+        "Treat CH3CHO + BrCH2COOEt with Zn dust, H3O+ workup.",
+        "Major product: CH3CH(OH)CH2COOEt."
+      ],
+      "explanation": "Classic Reformatsky product.",
+      "relevantConcept": "Acetaldehyde to Ethyl 3-Hydroxybutanoate",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Reformatsky Reaction.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "reformatsky-reaction-ex-2",
+      "title": "Benzaldehyde + Methyl 2-Bromopropanoate",
+      "question": "Predict the major product when PhCHO + BrCH(Me)COOMe undergoes Reformatsky Reaction with Zn dust, H3O+ workup.",
+      "reactant": "PhCHO + BrCH(Me)COOMe",
+      "reagent": "Zn dust, H3O+ workup",
+      "conditions": "Anhydrous Et2O, THF, or benzene, then H3O+",
+      "expectedProduct": "PhCH(OH)CH(Me)COOMe",
+      "equation": "PhCHO + BrCH(Me)COOMe --(Zn dust, H3O+ workup)--> PhCH(OH)CH(Me)COOMe",
+      "stepByStepSolution": [
+        "Treat PhCHO + BrCH(Me)COOMe with Zn dust, H3O+ workup.",
+        "Major product: PhCH(OH)CH(Me)COOMe."
+      ],
+      "explanation": "Substituted α-bromo esters work cleanly.",
+      "relevantConcept": "Benzaldehyde + Methyl 2-Bromopropanoate",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Reformatsky Reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "reformatsky-reaction-ex-3",
+      "title": "Dehydration on Heating",
+      "question": "Predict the major product when PhCH(OH)CH2COOEt + H2SO4/Δ undergoes Reformatsky Reaction with Zn dust, H3O+ workup.",
+      "reactant": "PhCH(OH)CH2COOEt + H2SO4/Δ",
+      "reagent": "Zn dust, H3O+ workup",
+      "conditions": "Anhydrous Et2O, THF, or benzene, then H3O+",
+      "expectedProduct": "(E)-Ethyl cinnamate",
+      "equation": "PhCH(OH)CH2COOEt + H2SO4/Δ --(Zn dust, H3O+ workup)--> (E)-Ethyl cinnamate",
+      "stepByStepSolution": [
+        "Treat PhCH(OH)CH2COOEt + H2SO4/Δ with Zn dust, H3O+ workup.",
+        "Major product: (E)-Ethyl cinnamate."
+      ],
+      "explanation": "Conjugated α,β-unsaturated ester forms on acid heating.",
+      "relevantConcept": "Dehydration on Heating",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Reformatsky Reaction.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Requires activated Zn dust and anhydrous solvent."
+  ],
+  "exceptions": [
+    "Mg cannot replace Zn because Grignard from BrCH2COOEt self-condenses."
+  ],
+  "importantObservations": [
+    "Mildness of organozinc preserves the ester group."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

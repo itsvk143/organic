@@ -1,0 +1,350 @@
+{
+  "reactionId": "syn-addition-baeyers-kmno4",
+  "name": "Syn-Dihydroxylation (Baeyer's Reagent)",
+  "aliases": [
+    "Cold Dilute Alkaline KMnO4"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Alkene"
+  ],
+  "reagents": [
+    "Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "273 K (0–5 °C), dilute alkaline"
+  ],
+  "products": [
+    "cis-1,2-Diol + MnO2↓ (brown ppt)"
+  ],
+  "equation": "3 RCH=CHR + 2 KMnO4 + 4 H2O ──(cold, OH⁻)──▶ 3 cis-RCH(OH)CH(OH)R + 2 MnO2↓ + 2 KOH",
+  "structures": {
+    "reactantDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Cyclic Manganate(V) Ester",
+      "width": 145,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 46,
+          "y": 60
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 96,
+          "y": 60
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 46,
+          "y": 30
+        },
+        {
+          "id": "o2",
+          "label": "O",
+          "x": 96,
+          "y": 30
+        },
+        {
+          "id": "mn",
+          "label": "MnO2",
+          "x": 71,
+          "y": 14,
+          "charge": "-"
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "o1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o2",
+          "order": 1
+        },
+        {
+          "from": "o1",
+          "to": "mn",
+          "order": 1
+        },
+        {
+          "from": "o2",
+          "to": "mn",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "meso-Butane-2,3-diol",
+      "width": 155,
+      "height": 90,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 58,
+          "y": 44
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 98,
+          "y": 44
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 44
+        },
+        {
+          "id": "o1",
+          "label": "OH",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "o2",
+          "label": "OH",
+          "x": 100,
+          "y": 16
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o1",
+          "order": "wedge"
+        },
+        {
+          "from": "c3",
+          "to": "o2",
+          "order": "wedge"
+        }
+      ],
+      "annotations": [
+        {
+          "x": 78,
+          "y": 82,
+          "text": "CSM: Cis + Syn = MESO",
+          "color": "#047857"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Concerted [3+2] cycloaddition of MnO4- across the alkene forms a cyclic manganate(V) ester intermediate, which hydrolyzes with retention of C–O configuration to give a cis-1,2-diol.",
+    "electronMovement": "MnO4⁻ adds syn across C=C → Cyclic manganate ester → OH⁻ hydrolysis.",
+    "intermediates": [
+      "Cyclic manganate(V) ester"
+    ],
+    "stereochemistry": "100% stereospecific SYN-dihydroxylation (CSM: cis -> meso; TSR: trans -> (±) racemic).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Cyclic Manganate Ester",
+        "description": "MnO4⁻ adds syn to both alkene carbons.",
+        "electronMovement": "MnO4⁻ adds syn across C=C → Cyclic manganate ester → OH⁻ hydrolysis.",
+        "intermediate": "Cyclic manganate ester"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydrolysis",
+        "description": "Cleaves Mn–O bonds without breaking C–O bonds, giving cis-diol.",
+        "electronMovement": "MnO4⁻ adds syn across C=C → Cyclic manganate ester → OH⁻ hydrolysis."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "syn-addition-baeyers-kmno4-ex-1",
+      "title": "cis-But-2-ene (CSM)",
+      "question": "Predict the stereochemical and major product when cis-But-2-ene reacts with Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-).",
+      "reactant": "cis-But-2-ene",
+      "reagent": "Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-)",
+      "conditions": "273 K (0–5 °C), dilute alkaline",
+      "expectedProduct": "meso-Butane-2,3-diol",
+      "equation": "cis-But-2-ene --(Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-))--> meso-Butane-2,3-diol",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene with Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-).",
+        "Product: meso-Butane-2,3-diol."
+      ],
+      "explanation": "Cis + Syn = Meso (CSM).",
+      "relevantConcept": "cis-But-2-ene (CSM)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Syn-Dihydroxylation (Baeyer's Reagent).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "syn-addition-baeyers-kmno4-ex-2",
+      "title": "trans-But-2-ene (TSR)",
+      "question": "Predict the stereochemical and major product when trans-But-2-ene reacts with Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-).",
+      "reactant": "trans-But-2-ene",
+      "reagent": "Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-)",
+      "conditions": "273 K (0–5 °C), dilute alkaline",
+      "expectedProduct": "(±)-Butane-2,3-diol (Racemic)",
+      "equation": "trans-But-2-ene --(Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-))--> (±)-Butane-2,3-diol (Racemic)",
+      "stepByStepSolution": [
+        "Treat trans-But-2-ene with Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-).",
+        "Product: (±)-Butane-2,3-diol (Racemic)."
+      ],
+      "explanation": "Trans + Syn = Racemic (TSR).",
+      "relevantConcept": "trans-But-2-ene (TSR)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Syn-Dihydroxylation (Baeyer's Reagent).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "syn-addition-baeyers-kmno4-ex-3",
+      "title": "Baeyer’s Unsaturation Test",
+      "question": "Predict the stereochemical and major product when Cyclohexene reacts with Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-).",
+      "reactant": "Cyclohexene",
+      "reagent": "Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-)",
+      "conditions": "273 K (0–5 °C), dilute alkaline",
+      "expectedProduct": "cis-Cyclohexane-1,2-diol + brown MnO2↓",
+      "equation": "Cyclohexene --(Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-))--> cis-Cyclohexane-1,2-diol + brown MnO2↓",
+      "stepByStepSolution": [
+        "Treat Cyclohexene with Cold, dilute alkaline KMnO4 (1% aq. KMnO4, OH-).",
+        "Product: cis-Cyclohexane-1,2-diol + brown MnO2↓."
+      ],
+      "explanation": "Purple color discharges with brown MnO2 ppt.",
+      "relevantConcept": "Baeyer’s Unsaturation Test",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Syn-Dihydroxylation (Baeyer's Reagent).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Hot or acidic KMnO4 cleaves the diol further into carboxylic acids/ketones!"
+  ],
+  "exceptions": [
+    "Must be cold and dilute alkaline to stop at 1,2-diol."
+  ],
+  "importantObservations": [
+    "Classic NCERT Baeyer’s test for C=C/C≡C unsaturation."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

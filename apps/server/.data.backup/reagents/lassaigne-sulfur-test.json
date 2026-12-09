@@ -1,0 +1,127 @@
+{
+  "reagentId": "lassaigne-sulfur-test",
+  "name": "Lassaigne's Sulfur Test (Sodium Nitroprusside)",
+  "formula": "Na fusion + Na2[Fe(CN)5NO]",
+  "abbreviation": "Lassaigne's (S)",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Lassaigne Qualitative Test for Sulfur"
+  ],
+  "compatibleFunctionalGroups": [
+    "Organic Sulfur Compound"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "S-containing organic compound",
+      "startingExample": "S-containing organic compound",
+      "product": "Violet [Fe(CN)5NOS]4- complex",
+      "productExample": "Violet [Fe(CN)5NOS]4- complex",
+      "conditions": "Na fusion + Na2[Fe(CN)5NO]"
+    },
+    {
+      "startingGroup": "SFE + AcOH + Pb(OAc)2",
+      "startingExample": "SFE + AcOH + Pb(OAc)2",
+      "product": "Black ppt of PbS",
+      "productExample": "Black ppt of PbS",
+      "conditions": "Acetic acid + Lead acetate"
+    }
+  ],
+  "reactionConditions": [
+    "Sodium fusion extract (SFE)",
+    "Freshly prepared sodium nitroprusside"
+  ],
+  "mechanismSummary": "Sodium fusion converts organic sulfur into Na2S; sulfide ion S2- adds to the nitrosyl ligand of sodium nitroprusside (Na2[Fe(CN)5NO]) to produce violet Na4[Fe(CN)5NOS].",
+  "selectivity": {
+    "chemoselectivity": "Violet color (nitroprusside) and black PbS ppt (lead acetate) both confirm sulfur.",
+    "regioselectivity": "Elemental S detection.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Acidify SFE with acetic acid (not HNO3) before Pb(OAc)2 test."
+  ],
+  "commonExamTraps": [
+    "Writing the oxidation state of Fe in violet [Fe(CN)5NOS]4- incorrectly—Fe remains +2!"
+  ],
+  "examples": [
+    {
+      "exampleId": "lassaigne-sulfur-test-ex-1",
+      "title": "Sodium Nitroprusside Test",
+      "question": "Predict the outcome when Thiophene / Cysteine (SFE) is treated with Lassaigne's (S).",
+      "reactant": "Thiophene / Cysteine (SFE)",
+      "reagent": "Lassaigne's (S)",
+      "conditions": "Lassaigne's (S)",
+      "expectedProduct": "Violet Na4[Fe(CN)5NOS]",
+      "equation": "Thiophene / Cysteine (SFE) --(Lassaigne's (S))--> Violet Na4[Fe(CN)5NOS]",
+      "stepByStepSolution": [
+        "Treat Thiophene / Cysteine (SFE) with Lassaigne's (S).",
+        "Observe Violet Na4[Fe(CN)5NOS]."
+      ],
+      "explanation": "NCERT qualitative test for sulfur.",
+      "relevantConcept": "Sodium Nitroprusside Test",
+      "commonMistake": "Misidentifying product or test observation for Lassaigne's (S).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "lassaigne-sulfur-test-ex-2",
+      "title": "Lead Acetate Test",
+      "question": "Predict the outcome when SFE + AcOH + Pb(OAc)2 is treated with Lassaigne's (S).",
+      "reactant": "SFE + AcOH + Pb(OAc)2",
+      "reagent": "Lassaigne's (S)",
+      "conditions": "Lassaigne's (S)",
+      "expectedProduct": "Black PbS↓",
+      "equation": "SFE + AcOH + Pb(OAc)2 --(Lassaigne's (S))--> Black PbS↓",
+      "stepByStepSolution": [
+        "Treat SFE + AcOH + Pb(OAc)2 with Lassaigne's (S).",
+        "Observe Black PbS↓."
+      ],
+      "explanation": "Confirmatory test for sulfide.",
+      "relevantConcept": "Lead Acetate Test",
+      "commonMistake": "Misidentifying product or test observation for Lassaigne's (S).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "lassaigne-sulfur-test-ex-3",
+      "title": "Boiling SFE before Halogen Test",
+      "question": "Predict the outcome when SFE (with N & S) + conc. HNO3, Δ is treated with Lassaigne's (S).",
+      "reactant": "SFE (with N & S) + conc. HNO3, Δ",
+      "reagent": "Lassaigne's (S)",
+      "conditions": "Lassaigne's (S)",
+      "expectedProduct": "Expels HCN and H2S before AgNO3 test",
+      "equation": "SFE (with N & S) + conc. HNO3, Δ --(Lassaigne's (S))--> Expels HCN and H2S before AgNO3 test",
+      "stepByStepSolution": [
+        "Treat SFE (with N & S) + conc. HNO3, Δ with Lassaigne's (S).",
+        "Observe Expels HCN and H2S before AgNO3 test."
+      ],
+      "explanation": "Prevents black Ag2S or white AgCN interference.",
+      "relevantConcept": "Boiling SFE before Halogen Test",
+      "commonMistake": "Misidentifying product or test observation for Lassaigne's (S).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Organic Chemistry – Some Basic Principles"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 119,
+  "examTier": "NCERT_CORE"
+}

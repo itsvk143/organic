@@ -1,0 +1,146 @@
+{
+  "reagentId": "grignard-rmgx",
+  "name": "Grignard Reagent",
+  "formula": "RMgX (X = Cl, Br, I)",
+  "abbreviation": "RMgX",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Nucleophilic Addition",
+    "Nucleophilic Acyl Substitution",
+    "Acid-Base"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone",
+    "Ester",
+    "Epoxide",
+    "Nitrile",
+    "CO2"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde (R'CHO)",
+      "startingExample": "Aldehyde (R'CHO)",
+      "product": "2° Alcohol (R'CH(OH)R)",
+      "productExample": "2° Alcohol (R'CH(OH)R)",
+      "conditions": "1. Et2O/THF, 2. H3O+"
+    },
+    {
+      "startingGroup": "Ester (R'COOR'')",
+      "startingExample": "Ester (R'COOR'')",
+      "product": "3° Alcohol (R'C(OH)R2)",
+      "productExample": "3° Alcohol (R'C(OH)R2)",
+      "conditions": "1. 2 equiv RMgX / Et2O, 2. H3O+"
+    },
+    {
+      "startingGroup": "Epoxide",
+      "startingExample": "Epoxide",
+      "product": "Alcohol (attack at less hindered carbon)",
+      "productExample": "Alcohol (attack at less hindered carbon)",
+      "conditions": "1. THF, 2. H3O+"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous Et2O or THF",
+    "0 °C to RT",
+    "Aqueous acid workup (H3O+)"
+  ],
+  "mechanismSummary": "Polarized R(δ-)–MgX(δ+) bond acts as both a strong base and a hard carbanion-like nucleophile. Deprotonates any active H (-OH, -NH, -SH, -C≡CH) instantaneously; adds 1,2 to aldehydes, ketones, esters (twice), nitriles (to ketones), and CO2 (to carboxylic acids).",
+  "selectivity": {
+    "chemoselectivity": "Acid-base proton transfer with protic groups (-OH, -NH, -COOH) is faster than nucleophilic addition to carbonyls.",
+    "regioselectivity": "Opens unsymmetrical epoxides selectively at the less sterically hindered carbon via SN2; prefers 1,2-addition to α,β-unsaturated carbonyls unless Cu(I) is added.",
+    "stereoselectivity": "Additions to prochiral aldehydes/ketones give racemic mixtures unless chiral auxiliaries are present; epoxide opening proceeds with inversion at the attacked carbon."
+  },
+  "exceptions": [
+    "Very hindered ketones (e.g., diisopropyl ketone with t-BuMgBr) undergo β-hydride reduction or enolization instead of addition.",
+    "Cannot be prepared from substrates containing -OH, -NH2, -SH, or -NO2 groups without protection."
+  ],
+  "commonExamTraps": [
+    "Forgetting that 1 equiv RMgX with a carboxylic acid or alcohol is completely quenched to alkane RH.",
+    "Using 2 equiv RMgX on esters gives a 3° alcohol, not a ketone (use Gilman or Weinreb amide to stop at ketone)."
+  ],
+  "examples": [
+    {
+      "exampleId": "grignard-rmgx-ex-1",
+      "title": "Ester to 3° Alcohol with Excess PhMgBr",
+      "question": "Predict the major product when methyl acetate reacts with 2 equivalents of PhMgBr followed by H3O+.",
+      "reactant": "CH3COOCH3",
+      "reagent": "RMgX",
+      "conditions": "1. 2 PhMgBr / Et2O, 2. H3O+",
+      "expectedProduct": "1,1-Diphenylethanol (Ph2C(OH)CH3) + CH3OH",
+      "equation": "CH3COOCH3 + 2 PhMgBr -> Ph2C(OH)CH3 + CH3OH",
+      "stepByStepSolution": [
+        "First PhMgBr adds and eliminates CH3O- to form acetophenone.",
+        "Second PhMgBr adds rapidly to acetophenone to give 3° alkoxide.",
+        "Acid workup yields Ph2C(OH)CH3."
+      ],
+      "explanation": "Ketone intermediate is more electrophilic than the starting ester, so a second equivalent adds rapidly.",
+      "relevantConcept": "Nucleophilic acyl substitution + 1,2-addition of Grignards to esters.",
+      "commonMistake": "Stopping at acetophenone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "grignard-rmgx-ex-2",
+      "title": "Formaldehyde to 1° Alcohol",
+      "question": "What product forms when EtMgBr reacts with HCHO followed by H3O+?",
+      "reactant": "HCHO",
+      "reagent": "RMgX",
+      "conditions": "1. EtMgBr / Et2O, 2. H3O+",
+      "expectedProduct": "Propan-1-ol (CH3CH2CH2OH)",
+      "equation": "HCHO + EtMgBr -> CH3CH2CH2OH",
+      "stepByStepSolution": [
+        "Et- attacks formaldehyde carbonyl.",
+        "Workup protonates the primary alkoxide."
+      ],
+      "explanation": "Formaldehyde is the only aldehyde that yields a 1° alcohol with RMgX.",
+      "relevantConcept": "One-carbon homologation to 1° alcohols.",
+      "commonMistake": "Writing propan-2-ol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "grignard-rmgx-ex-3",
+      "title": "Active Hydrogen Quenching",
+      "question": "What is the organic product of CH3MgBr + CH3CH2OH?",
+      "reactant": "CH3CH2OH",
+      "reagent": "RMgX",
+      "conditions": "Et2O",
+      "expectedProduct": "Methane (CH4) + CH3CH2OMgBr",
+      "equation": "CH3MgBr + CH3CH2OH -> CH4 + CH3CH2OMgBr",
+      "stepByStepSolution": [
+        "CH3(δ-) abstracts acidic proton from ethanol.",
+        "Methane gas evolves quantitatively (Zerewitinoff determination)."
+      ],
+      "explanation": "Any active hydrogen destroys Grignard reagents.",
+      "relevantConcept": "Zerewitinoff active hydrogen test.",
+      "commonMistake": "Expecting nucleophilic substitution to form an ether.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 63,
+  "examTier": "NCERT_CORE"
+}

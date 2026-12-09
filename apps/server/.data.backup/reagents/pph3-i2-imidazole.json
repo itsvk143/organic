@@ -1,0 +1,123 @@
+{
+  "reagentId": "pph3-i2-imidazole",
+  "name": "Garegg-Samuelsson Iodination",
+  "formula": "PPh3 / I2, Imidazole",
+  "abbreviation": "PPh3 / I2, Imidazole",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Neutral Iodination"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Carbohydrate –OH"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "RCH2OH",
+      "product": "Alkyl Iodide",
+      "productExample": "RCH2I",
+      "conditions": "THF or toluene, 25 °C"
+    },
+    {
+      "startingGroup": "Chiral 2° Alcohol",
+      "startingExample": "(R)-R2CHOH",
+      "product": "(S)-R2CHI (Inversion)",
+      "productExample": "(S)-R2CHI",
+      "conditions": "PPh3, I2, Imidazole"
+    }
+  ],
+  "reactionConditions": [
+    "THF/toluene, imidazole base, 25 °C"
+  ],
+  "mechanismSummary": "Imidazole acts as a mild base and nucleophilic catalyst with PPh3 + I2 to convert alcohols into alkoxyphosphonium iodides, which undergo SN2 inversion by I⁻.",
+  "selectivity": {
+    "chemoselectivity": "Tolerates acetals, esters, and carbohydrate rings.",
+    "regioselectivity": "Carbinol carbon (1° faster than 2°).",
+    "stereoselectivity": "100% SN2 Inversion."
+  },
+  "exceptions": [
+    "Vicinal diols can undergo reductive elimination to alkenes!"
+  ],
+  "commonExamTraps": [
+    "Thinking 1,2-diols give 1,2-diiodides (they eliminate to alkenes!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "pph3-i2-imidazole-ex-1",
+      "title": "1° Alcohol to Iodide",
+      "question": "Predict the product: RCH2OH + PPh3 / I2 / Imidazole.",
+      "reactant": "1° Alcohol",
+      "reagent": "PPh3 / I2, Imidazole",
+      "conditions": "THF, 25 °C",
+      "expectedProduct": "RCH2I + Ph3P=O",
+      "equation": "RCH2OH ──(PPh3, I2, Imidazole)──▶ RCH2I",
+      "stepByStepSolution": [
+        "Mild neutral SN2 iodination."
+      ],
+      "explanation": "Garegg-Samuelsson reaction.",
+      "relevantConcept": "Neutral iodination",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pph3-i2-imidazole-ex-2",
+      "title": "1,2-Diol to Alkene",
+      "question": "What happens when a 1,2-diol is heated with PPh3 / I2 / Imidazole?",
+      "reactant": "RCH(OH)CH(OH)R′",
+      "reagent": "PPh3 / I2, Imidazole",
+      "conditions": "Toluene, Δ",
+      "expectedProduct": "Alkene (RCH=CHR′)",
+      "equation": "1,2-Diol ──(PPh3/I2/Imidazole)──▶ Alkene + I2 + 2 Ph3P=O",
+      "stepByStepSolution": [
+        "Vicinal iodo-alkoxyphosphonium eliminates I–OPPh3 to give C=C."
+      ],
+      "explanation": "Deoxygenation of vicinal diols.",
+      "relevantConcept": "Garegg-Samuelsson olefination",
+      "commonMistake": "Writing 1,2-diiodide.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "pph3-i2-imidazole-ex-3",
+      "title": "Selective 1° Iodination",
+      "question": "In a sugar with one 1° –OH and several 2° –OH groups, which is iodinated first?",
+      "reactant": "Protected glycoside",
+      "reagent": "PPh3 / I2, Imidazole",
+      "conditions": "1 eq I2/PPh3/Imidazole",
+      "expectedProduct": "1° –OH is selectively iodinated",
+      "equation": "1° –OH >> 2° –OH (SN2)",
+      "stepByStepSolution": [
+        "Steric hindrance slows 2° SN2."
+      ],
+      "explanation": "Carbohydrate functionalisation.",
+      "relevantConcept": "Steric SN2 selectivity",
+      "commonMistake": "Iodinating all –OH groups.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 223,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

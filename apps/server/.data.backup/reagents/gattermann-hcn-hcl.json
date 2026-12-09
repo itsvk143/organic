@@ -1,0 +1,131 @@
+{
+  "reagentId": "gattermann-hcn-hcl",
+  "name": "Gattermann Aldehyde Reagent",
+  "formula": "HCN + HCl / AlCl3",
+  "abbreviation": "HCN, HCl / AlCl3",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Gattermann Formylation",
+    "Electrophilic Aromatic Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenol",
+    "Phenolic Ether",
+    "Activated Arene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenol / Anisole",
+      "startingExample": "Phenol / Anisole",
+      "product": "p-Hydroxy/methoxybenzaldehyde",
+      "productExample": "p-Hydroxy/methoxybenzaldehyde",
+      "conditions": "1. HCN, HCl / AlCl3 (or ZnCl2), 2. H3O+"
+    },
+    {
+      "startingGroup": "Resorcinol + Zn(CN)2 / HCl",
+      "startingExample": "Resorcinol + Zn(CN)2 / HCl",
+      "product": "2,4-Dihydroxybenzaldehyde (Adams modification)",
+      "productExample": "2,4-Dihydroxybenzaldehyde (Adams modification)",
+      "conditions": "1. Zn(CN)2, HCl, Et2O, 2. H3O+"
+    }
+  ],
+  "reactionConditions": [
+    "HCN + HCl (or Zn(CN)2 + HCl)",
+    "AlCl3 or ZnCl2",
+    "Aqueous acid hydrolysis"
+  ],
+  "mechanismSummary": "HCN and HCl react to generate formimidoyl chloride (HN=CHCl) / chloromethyleneiminium ion ([HN=CH]+), which formylates activated aromatic rings such as phenols and phenolic ethers predominantly at the para position; hydrolysis yields hydroxy/alkoxybenzaldehydes.",
+  "selectivity": {
+    "chemoselectivity": "Works best on activated rings (phenols, resorcinol, anisole); benzene itself reacts poorly.",
+    "regioselectivity": "Predominantly para-selective (para to -OH or -OR).",
+    "stereoselectivity": "Planar sp2 aldehyde formed."
+  },
+  "exceptions": [
+    "Safe lab modification (Adams) uses Zn(CN)2 + HCl to generate HCN in situ."
+  ],
+  "commonExamTraps": [
+    "Confusing Gattermann aldehyde synthesis (HCN + HCl -> ArCHO) with Gattermann reaction of diazonium salts (Cu / HCl -> ArCl)."
+  ],
+  "examples": [
+    {
+      "exampleId": "gattermann-hcn-hcl-ex-1",
+      "title": "Anisole to p-Methoxybenzaldehyde",
+      "question": "Predict the major product of anisole + HCN, HCl / AlCl3 followed by H3O+.",
+      "reactant": "Anisole (PhOCH3)",
+      "reagent": "HCN, HCl / AlCl3",
+      "conditions": "1. HCN, HCl / AlCl3, 2. H3O+",
+      "expectedProduct": "p-Methoxybenzaldehyde (p-anisaldehyde)",
+      "equation": "PhOCH3 -> [p-MeOC6H4CH=NH] -> p-MeOC6H4CHO",
+      "stepByStepSolution": [
+        "Formimidoyl cation attacks para to -OCH3.",
+        "Aldimine intermediate hydrolyzes in H3O+ to aldehyde."
+      ],
+      "explanation": "Classic Gattermann formylation of phenolic ethers.",
+      "relevantConcept": "Gattermann aldehyde synthesis.",
+      "commonMistake": "Predicting ortho-methoxybenzaldehyde as major.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "gattermann-hcn-hcl-ex-2",
+      "title": "Phenol to p-Hydroxybenzaldehyde",
+      "question": "How does Gattermann formylation of phenol differ in regioselectivity from Reimer-Tiemann?",
+      "reactant": "Phenol",
+      "reagent": "HCN, HCl / AlCl3",
+      "conditions": "1. HCN, HCl / ZnCl2, 2. H3O+",
+      "expectedProduct": "p-Hydroxybenzaldehyde (major)",
+      "equation": "PhOH + HCN + HCl -> p-HOC6H4CHO",
+      "stepByStepSolution": [
+        "Gattermann gives para-major due to steric bulk.",
+        "Reimer-Tiemann gives ortho-major (salicylaldehyde) via phenoxide-Na+ chelation."
+      ],
+      "explanation": "Para vs ortho regioselectivity contrast.",
+      "relevantConcept": "Gattermann vs Reimer-Tiemann.",
+      "commonMistake": "Writing salicylaldehyde as major for Gattermann.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "gattermann-hcn-hcl-ex-3",
+      "title": "In Situ Zn(CN)2 Modification",
+      "question": "What is the role of Zn(CN)2 + HCl in the Adams modification of Gattermann reaction?",
+      "reactant": "Resorcinol",
+      "reagent": "HCN, HCl / AlCl3",
+      "conditions": "1. Zn(CN)2, HCl, 2. H3O+",
+      "expectedProduct": "2,4-Dihydroxybenzaldehyde",
+      "equation": "Resorcinol + Zn(CN)2/HCl -> 2,4-Dihydroxybenzaldehyde",
+      "stepByStepSolution": [
+        "Zn(CN)2 + 2 HCl generates both HCN and the Lewis acid ZnCl2 in situ."
+      ],
+      "explanation": "Avoids handling toxic liquid HCN directly.",
+      "relevantConcept": "Adams modification of Gattermann.",
+      "commonMistake": "Expecting cyanation (ArCN) instead of formylation.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 177,
+  "examTier": "JEE_MAIN_ADV"
+}

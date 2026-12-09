@@ -1,0 +1,123 @@
+{
+  "reagentId": "et3sih-tfa",
+  "name": "Triethylsilane & Trifluoroacetic Acid",
+  "formula": "Et3SiH / CF3COOH",
+  "abbreviation": "Et3SiH / TFA",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Ionic Hydrogenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "3° Alcohol",
+    "Benzylic Alcohol",
+    "Alkene (forming 3° carbocation)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Triphenylmethanol / 3° Alcohol",
+      "startingExample": "Ph3COH",
+      "product": "Alkane (Ph3CH)",
+      "productExample": "Ph3CH",
+      "conditions": "TFA, 25 °C"
+    },
+    {
+      "startingGroup": "Trisubstituted Alkene",
+      "startingExample": "R2C=CHR′",
+      "product": "Alkane",
+      "productExample": "R2CHCH2R′",
+      "conditions": "Et3SiH, TFA"
+    }
+  ],
+  "reactionConditions": [
+    "CF3COOH (TFA), 25 °C"
+  ],
+  "mechanismSummary": "TFA protonates a 3°/benzylic alcohol or alkene to form a stable carbocation, which abstracts a hydride (H⁻) from Et3SiH.",
+  "selectivity": {
+    "chemoselectivity": "Reduces only substrates that form stable carbocations (3°, benzylic); 1° alcohols do not react.",
+    "regioselectivity": "Hydride adds to the more stable carbocation site.",
+    "stereoselectivity": "Non-stereospecific (planar carbocation)."
+  },
+  "exceptions": [
+    "1° and simple 2° alcohols do not form carbocations in TFA and remain unreduced (form trifluoroacetate esters)."
+  ],
+  "commonExamTraps": [
+    "Reducing a 1° alcohol with Et3SiH/TFA."
+  ],
+  "examples": [
+    {
+      "exampleId": "et3sih-tfa-ex-1",
+      "title": "Triphenylmethanol to Triphenylmethane",
+      "question": "Predict the product: Ph3COH + Et3SiH / CF3COOH.",
+      "reactant": "Ph3COH",
+      "reagent": "Et3SiH / TFA",
+      "conditions": "25 °C",
+      "expectedProduct": "Triphenylmethane (Ph3CH)",
+      "equation": "Ph3COH ──(Et3SiH / TFA)──▶ Ph3CH + Et3SiOH",
+      "stepByStepSolution": [
+        "Ph3C⁺ forms and abstracts H⁻ from Et3SiH."
+      ],
+      "explanation": "Ionic hydrogenation.",
+      "relevantConcept": "Carbocation hydride trapping",
+      "commonMistake": "Writing Ph3COEt.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "et3sih-tfa-ex-2",
+      "title": "Selective Alkene Reduction",
+      "question": "Which alkene reduces faster with Et3SiH/TFA: 1-methylcyclohexene or cyclohexene?",
+      "reactant": "1-Methylcyclohexene vs Cyclohexene",
+      "reagent": "Et3SiH / TFA",
+      "conditions": "TFA",
+      "expectedProduct": "1-Methylcyclohexene (forms 3° carbocation)",
+      "equation": "1-Me-cyclohexene ──(Et3SiH/TFA)──▶ Methylcyclohexane",
+      "stepByStepSolution": [
+        "Rate depends on carbocation stability (3° >> 2°)."
+      ],
+      "explanation": "Opposite to catalytic hydrogenation steric order!",
+      "relevantConcept": "Ionic vs catalytic hydrogenation",
+      "commonMistake": "Picking cyclohexene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "et3sih-tfa-ex-3",
+      "title": "1° Alcohol Resistance",
+      "question": "What happens to CH3CH2CH2OH with Et3SiH/TFA?",
+      "reactant": "Propan-1-ol",
+      "reagent": "Et3SiH / TFA",
+      "conditions": "TFA, 25 °C",
+      "expectedProduct": "No reduction to propane",
+      "equation": "1° ROH does not form R⁺ in TFA",
+      "stepByStepSolution": [
+        "1° carbocation is too unstable."
+      ],
+      "explanation": "Allows selective reduction of benzylic OH over 1° OH.",
+      "relevantConcept": "Carbocation threshold",
+      "commonMistake": "Writing propane.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 255,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

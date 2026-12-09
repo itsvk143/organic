@@ -1,0 +1,128 @@
+{
+  "reagentId": "agno3-nh4oh-alkyne",
+  "name": "Ammoniacal Silver Nitrate (Terminal Alkyne Test)",
+  "formula": "AgNO3 + NH4OH",
+  "abbreviation": "AgNO3 / NH4OH (Alkynes)",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Terminal Alkyne Identification",
+    "Silver Acetylide Precipitation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Terminal alkyne (RC≡CH)",
+      "startingExample": "Terminal alkyne (RC≡CH)",
+      "product": "White ppt of silver acetylide (RC≡CAg↓)",
+      "productExample": "White ppt of silver acetylide (RC≡CAg↓)",
+      "conditions": "AgNO3 + NH4OH, RT"
+    },
+    {
+      "startingGroup": "Internal alkyne (RC≡CR')",
+      "startingExample": "Internal alkyne (RC≡CR')",
+      "product": "No precipitate",
+      "productExample": "No precipitate",
+      "conditions": "AgNO3 + NH4OH, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous [Ag(NH3)2]+OH-",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Weak base NH3 deprotonates the acidic terminal sp C–H (pKa ≈ 25), precipitating insoluble white silver acetylide (RC≡CAg); internal alkynes lack an sp C–H and do not react.",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes terminal alkynes (but-1-yne) from internal alkynes (but-2-yne) and alkenes.",
+    "regioselectivity": "Replaces terminal sp C-H with Ag.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Dry silver acetylide (Ag2C2) is shock-sensitive; regenerate alkyne with dilute HNO3/KCN."
+  ],
+  "commonExamTraps": [
+    "Confusing Tollens’ silver mirror (reduction of Ag+ -> Ag0 by aldehydes) with white silver acetylide precipitate (acid-base salt formation with terminal alkynes)!"
+  ],
+  "examples": [
+    {
+      "exampleId": "agno3-nh4oh-alkyne-ex-1",
+      "title": "But-1-yne vs But-2-yne",
+      "question": "Predict the outcome when But-1-yne vs But-2-yne is treated with AgNO3 / NH4OH.",
+      "reactant": "But-1-yne vs But-2-yne",
+      "reagent": "AgNO3 / NH4OH (Alkynes)",
+      "conditions": "AgNO3 / NH4OH",
+      "expectedProduct": "But-1-yne gives white ppt; But-2-yne gives no ppt",
+      "equation": "But-1-yne vs But-2-yne --(AgNO3 / NH4OH)--> But-1-yne gives white ppt; But-2-yne gives no ppt",
+      "stepByStepSolution": [
+        "Treat But-1-yne vs But-2-yne with AgNO3 / NH4OH.",
+        "Observe But-1-yne gives white ppt; But-2-yne gives no ppt."
+      ],
+      "explanation": "Diagnostic test for terminal alkynes.",
+      "relevantConcept": "But-1-yne vs But-2-yne",
+      "commonMistake": "Misidentifying product or test observation for AgNO3 / NH4OH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "agno3-nh4oh-alkyne-ex-2",
+      "title": "Regeneration of Terminal Alkyne",
+      "question": "Predict the outcome when RC≡CAg + dil. HNO3 is treated with AgNO3 / NH4OH.",
+      "reactant": "RC≡CAg + dil. HNO3",
+      "reagent": "AgNO3 / NH4OH (Alkynes)",
+      "conditions": "AgNO3 / NH4OH",
+      "expectedProduct": "RC≡CH + AgNO3",
+      "equation": "RC≡CAg + dil. HNO3 --(AgNO3 / NH4OH)--> RC≡CH + AgNO3",
+      "stepByStepSolution": [
+        "Treat RC≡CAg + dil. HNO3 with AgNO3 / NH4OH.",
+        "Observe RC≡CH + AgNO3."
+      ],
+      "explanation": "Acidification restores the terminal alkyne.",
+      "relevantConcept": "Regeneration of Terminal Alkyne",
+      "commonMistake": "Misidentifying product or test observation for AgNO3 / NH4OH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "agno3-nh4oh-alkyne-ex-3",
+      "title": "Acetylene Stoichiometry",
+      "question": "Predict the outcome when HC≡CH + 2 [Ag(NH3)2]+ is treated with AgNO3 / NH4OH.",
+      "reactant": "HC≡CH + 2 [Ag(NH3)2]+",
+      "reagent": "AgNO3 / NH4OH (Alkynes)",
+      "conditions": "AgNO3 / NH4OH",
+      "expectedProduct": "AgC≡CAg↓ (white ppt)",
+      "equation": "HC≡CH + 2 [Ag(NH3)2]+ --(AgNO3 / NH4OH)--> AgC≡CAg↓ (white ppt)",
+      "stepByStepSolution": [
+        "Treat HC≡CH + 2 [Ag(NH3)2]+ with AgNO3 / NH4OH.",
+        "Observe AgC≡CAg↓ (white ppt)."
+      ],
+      "explanation": "Both terminal hydrogens are replaced.",
+      "relevantConcept": "Acetylene Stoichiometry",
+      "commonMistake": "Misidentifying product or test observation for AgNO3 / NH4OH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 101,
+  "examTier": "NCERT_CORE"
+}

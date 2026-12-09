@@ -1,0 +1,124 @@
+{
+  "reagentId": "fehlings-solution",
+  "name": "Fehling's Solution",
+  "formula": "CuSO4 + Na-K Tartrate / NaOH",
+  "abbreviation": "Fehling's Solution",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Aliphatic Aldehyde Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aliphatic Aldehyde",
+    "Reducing Sugar"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aliphatic Aldehyde",
+      "startingExample": "CH3CHO",
+      "product": "Carboxylate + Cu2O↓ (Red)",
+      "productExample": "CH3COO⁻ + Cu2O↓",
+      "conditions": "Warm, aq. NaOH"
+    },
+    {
+      "startingGroup": "Aromatic Aldehyde (PhCHO)",
+      "startingExample": "C6H5CHO",
+      "product": "No Reaction",
+      "productExample": "No Reaction",
+      "conditions": "Warm"
+    }
+  ],
+  "reactionConditions": [
+    "Equal volumes Fehling A (aq. CuSO4) + Fehling B (alkaline Rochelle salt), warm"
+  ],
+  "mechanismSummary": "Tartrate-complexed Cu²⁺ oxidises aliphatic aldehydes to carboxylate ions and reduces to brick-red Cu2O precipitate; aromatic aldehydes are resonance-stabilised and do not react.",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes aliphatic aldehydes (+) from aromatic aldehydes (-) and ketones (-).",
+    "regioselectivity": "Aliphatic –CHO.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "α-Hydroxy ketones (like fructose) also give positive Fehling test."
+  ],
+  "commonExamTraps": [
+    "Saying benzaldehyde gives a positive Fehling test."
+  ],
+  "examples": [
+    {
+      "exampleId": "fehlings-solution-ex-1",
+      "title": "Ethanal vs Benzaldehyde",
+      "question": "Which gives a red precipitate with Fehling solution: CH3CHO or C6H5CHO?",
+      "reactant": "CH3CHO vs PhCHO",
+      "reagent": "Fehling's Solution",
+      "conditions": "Warm",
+      "expectedProduct": "CH3CHO gives red Cu2O↓; PhCHO does not react",
+      "equation": "CH3CHO + 2 Cu²⁺ + 5 OH⁻ ──▶ CH3COO⁻ + Cu2O↓ + 3 H2O",
+      "stepByStepSolution": [
+        "Aromatic –CHO is stabilised by +R resonance with phenyl ring."
+      ],
+      "explanation": "Direct NCERT Unit 12 fact.",
+      "relevantConcept": "Fehling selectivity",
+      "commonMistake": "Saying both give red ppt.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "fehlings-solution-ex-2",
+      "title": "Role of Rochelle Salt",
+      "question": "Why is sodium potassium tartrate added in Fehling B?",
+      "reactant": "CuSO4 + NaOH",
+      "reagent": "Fehling's Solution",
+      "conditions": "Alkaline",
+      "expectedProduct": "Complexes Cu²⁺ to prevent Cu(OH)2 precipitation",
+      "equation": "Cu²⁺ + 2 Tartrate ──▶ Soluble deep-blue complex",
+      "stepByStepSolution": [
+        "Keeps Cu²⁺ in solution in basic medium."
+      ],
+      "explanation": "Analytical reagent design.",
+      "relevantConcept": "Chelation in Fehling",
+      "commonMistake": "Saying tartrate is the reducing agent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fehlings-solution-ex-3",
+      "title": "Sucrose vs Maltose",
+      "question": "Which disaccharide fails Fehling test: Sucrose or Maltose?",
+      "reactant": "Sucrose vs Maltose",
+      "reagent": "Fehling's Solution",
+      "conditions": "Warm",
+      "expectedProduct": "Sucrose (non-reducing sugar)",
+      "equation": "Maltose → positive; Sucrose → negative",
+      "stepByStepSolution": [
+        "Sucrose has both anomeric carbons locked in glycosidic linkage."
+      ],
+      "explanation": "NCERT Biomolecules.",
+      "relevantConcept": "Reducing vs non-reducing sugars",
+      "commonMistake": "Calling sucrose reducing.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Units 12 & 14"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 32,
+  "examTier": "NCERT_CORE"
+}

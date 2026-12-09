@@ -1,0 +1,31 @@
+{
+  "name": "organic-chemistry-app",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace=apps/server run dev",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "dev:admin": "npm --workspace=apps/admin run dev",
+    "dev:mobile": "npm --workspace=apps/mobile run start",
+    "build:server": "npm --workspace=apps/server run build",
+    "build:web": "npm --workspace=apps/web run build",
+    "build:admin": "npm --workspace=apps/admin run build",
+    "build": "npm run build:server && npm run build:web && npm run build:admin",
+    "typecheck": "npm --workspace=packages/shared-types run typecheck && npm --workspace=packages/validation run typecheck && npm --workspace=packages/chemistry-data run typecheck && npm --workspace=packages/shared-utils run typecheck && npm --workspace=apps/server run typecheck && npm --workspace=apps/web run typecheck && npm --workspace=apps/admin run typecheck && npm --workspace=apps/mobile run typecheck",
+    "test": "vitest run",
+    "validate:chemistry": "npx tsx scripts/validate-reactions/index.ts",
+    "audit:db": "npx tsx scripts/database-audit/index.ts",
+    "seed:db": "npx tsx scripts/seed-database/index.ts"
+  },
+  "devDependencies": {
+    "@types/supertest": "^6.0.2",
+    "supertest": "^7.0.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.2"
+  }
+}

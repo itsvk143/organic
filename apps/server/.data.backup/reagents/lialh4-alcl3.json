@@ -1,0 +1,125 @@
+{
+  "reagentId": "lialh4-alcl3",
+  "name": "Mixed Hydride (LiAlH4 / AlCl3 1:3)",
+  "formula": "LiAlH4 + 3 AlCl3",
+  "abbreviation": "LiAlH4 / AlCl3",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Electrophilic Hydride Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Epoxide",
+    "Acetal/Ketal",
+    "Benzylic Alcohol/Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Unsymmetrical Epoxide",
+      "startingExample": "2-Methyloxirane",
+      "product": "Primary Alcohol (hydride at MORE substituted C)",
+      "productExample": "Propan-1-ol",
+      "conditions": "Et2O, 25 °C"
+    },
+    {
+      "startingGroup": "Acetal / Ketal",
+      "startingExample": "R2C(OR′)2",
+      "product": "Ether",
+      "productExample": "R2CH–OR′",
+      "conditions": "Et2O, reflux"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous Et2O, 25 °C"
+  ],
+  "mechanismSummary": "Generates electrophilic AlH3 / AlHCl2 in situ. Lewis-acidic Al coordinates epoxide oxygen, creating carbocationic character at the more substituted carbon, which captures hydride.",
+  "selectivity": {
+    "chemoselectivity": "Cleaves acetals (which LiAlH4 alone cannot!).",
+    "regioselectivity": "Opens epoxides at the MORE substituted carbon (opposite to LiAlH4 alone!).",
+    "stereoselectivity": "Partial inversion / carbocation-like."
+  },
+  "exceptions": [
+    "LiAlH4 alone opens 2-methyloxirane to propan-2-ol (SN2); LiAlH4/AlCl3 gives propan-1-ol!"
+  ],
+  "commonExamTraps": [
+    "Giving the LiAlH4 SN2 product instead of the Markovnikov-like AlCl3 product."
+  ],
+  "examples": [
+    {
+      "exampleId": "lialh4-alcl3-ex-1",
+      "title": "Epoxide Regioselectivity Flip",
+      "question": "Compare products of 2-methyloxirane with (a) LiAlH4 and (b) LiAlH4 / AlCl3 (1:3).",
+      "reactant": "2-Methyloxirane",
+      "reagent": "LiAlH4 / AlCl3",
+      "conditions": "Et2O",
+      "expectedProduct": "(a) Propan-2-ol; (b) Propan-1-ol",
+      "equation": "2-Methyloxirane ──(LiAlH4)──▶ CH3CH(OH)CH3; ──(LiAlH4/AlCl3)──▶ CH3CH2CH2OH",
+      "stepByStepSolution": [
+        "LiAlH4 = SN2 at less hindered C-3.",
+        "LiAlH4/AlCl3 = Lewis acid opens at more stable 2° C-2."
+      ],
+      "explanation": "Classic JEE Advanced regioselectivity flip.",
+      "relevantConcept": "Mixed hydride epoxide opening",
+      "commonMistake": "Writing propan-2-ol for both.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lialh4-alcl3-ex-2",
+      "title": "Acetal to Ether",
+      "question": "What does LiAlH4 / AlCl3 do to benzaldehyde diethyl acetal?",
+      "reactant": "PhCH(OEt)2",
+      "reagent": "LiAlH4 / AlCl3",
+      "conditions": "Et2O",
+      "expectedProduct": "Benzyl ethyl ether (PhCH2OEt)",
+      "equation": "PhCH(OEt)2 ──(LiAlH4/AlCl3)──▶ PhCH2OEt",
+      "stepByStepSolution": [
+        "AlCl3 generates oxocarbenium ion PhCH=OEt⁺, reduced by hydride."
+      ],
+      "explanation": "LiAlH4 alone does not react with acetals.",
+      "relevantConcept": "Acetal hydrogenolysis",
+      "commonMistake": "Predicting no reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lialh4-alcl3-ex-3",
+      "title": "Diarylmethane from Benzophenone",
+      "question": "What is formed from Ph2C=O + excess LiAlH4 / AlCl3?",
+      "reactant": "Ph2C=O",
+      "reagent": "LiAlH4 / AlCl3",
+      "conditions": "Et2O, reflux",
+      "expectedProduct": "Diphenylmethane (Ph2CH2)",
+      "equation": "Ph2C=O ──(LiAlH4/AlCl3)──▶ Ph2CH2",
+      "stepByStepSolution": [
+        "Benzylic alcohol intermediate is further deoxygenated via carbocation."
+      ],
+      "explanation": "Deoxygenation of aryl ketones.",
+      "relevantConcept": "Benzylic deoxygenation",
+      "commonMistake": "Stopping at Ph2CHOH.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Advanced",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 216,
+  "examTier": "JEE_MAIN_ADV"
+}

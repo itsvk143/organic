@@ -1,0 +1,147 @@
+{
+  "reactionId": "gabriel-phthalimide-synthesis",
+  "name": "Gabriel Phthalimide Synthesis",
+  "aliases": [
+    "Phthalimide Primary Amine Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Phthalimide",
+    "Primary alkyl halide (R–X)"
+  ],
+  "reagents": [
+    "1. Alc. KOH",
+    "2. R–X (1°)",
+    "3. aq. NaOH or NH2NH2"
+  ],
+  "catalysts": [
+    "None"
+  ],
+  "conditions": [
+    "Heating / reflux"
+  ],
+  "products": [
+    "Pure Primary Aliphatic Amine (R–NH2) + Phthalate salt"
+  ],
+  "equation": "Phthalimide ──(KOH)──▶ K⁺Phthalimide⁻ ──(R–X)──▶ N-Alkylphthalimide ──(aq. NaOH)──▶ R–NH2 + Sodium phthalate",
+  "structures": {},
+  "mechanism": {
+    "summary": "KOH deprotonates phthalimide to form nucleophilic potassium phthalimide, which undergoes SN2 with a 1° alkyl halide. Hydrolysis (or hydrazinolysis) cleaves the imide to release pure 1° amine without 2°/3° amine contamination.",
+    "electronMovement": "OH⁻ → N–H → N⁻ attacks R–X (SN2) → OH⁻ hydrolyses both C=O bonds.",
+    "intermediates": [
+      "Potassium phthalimide",
+      "N-Alkylphthalimide"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Imide Deprotonation",
+        "description": "KOH removes acidic imide N–H proton.",
+        "electronMovement": "HO⁻ → N–H"
+      },
+      {
+        "stepNumber": 2,
+        "title": "SN2 Alkylation",
+        "description": "Phthalimide anion attacks 1° alkyl halide.",
+        "electronMovement": "N⁻ → R–X"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Hydrolysis",
+        "description": "Alkaline hydrolysis liberates pure 1° aliphatic amine.",
+        "electronMovement": "OH⁻ → C=O (×2)"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "gab-ex-1",
+      "title": "Synthesis of Benzylamine",
+      "question": "Can benzylamine (C6H5CH2NH2) be prepared by Gabriel phthalimide synthesis?",
+      "reactant": "Phthalimide + Benzyl chloride (C6H5CH2Cl)",
+      "reagent": "KOH, then C6H5CH2Cl, then NaOH",
+      "conditions": "Reflux",
+      "expectedProduct": "Yes, Benzylamine is formed cleanly",
+      "equation": "K⁺Phthalimide⁻ + PhCH2Cl ──▶ N-Benzylphthalimide ──(NaOH)──▶ PhCH2NH2",
+      "stepByStepSolution": [
+        "Benzyl chloride is a primary benzylic halide and undergoes rapid SN2."
+      ],
+      "explanation": "Benzylamine is aliphatic at the C–N bond, so it works readily (unlike aniline!).",
+      "relevantConcept": "Benzylic vs Aryl halides in Gabriel synthesis",
+      "commonMistake": "Confusing benzylamine (works) with aniline (fails).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "gab-ex-2",
+      "title": "Why Aniline Cannot Be Prepared",
+      "question": "Why cannot aromatic primary amines like aniline be prepared by Gabriel phthalimide synthesis?",
+      "reactant": "Chlorobenzene / Bromobenzene",
+      "reagent": "Potassium phthalimide",
+      "conditions": "Reflux",
+      "expectedProduct": "No reaction",
+      "equation": "K⁺Phthalimide⁻ + C6H5Cl ──▶ No reaction",
+      "stepByStepSolution": [
+        "Aryl halides do not undergo nucleophilic substitution (SN2) with phthalimide anion due to sp² C–X partial double bond character."
+      ],
+      "explanation": "Most frequently asked NCERT conceptual question on Gabriel synthesis.",
+      "relevantConcept": "Inability of aryl halides to undergo SN2",
+      "commonMistake": "Writing aniline as the product.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "gab-ex-3",
+      "title": "Ing-Manske Hydrazinolysis",
+      "question": "Why is hydrazine (NH2NH2) often preferred over aq. NaOH for the final cleavage step?",
+      "reactant": "N-Alkylphthalimide",
+      "reagent": "NH2NH2 (Hydrazine)",
+      "conditions": "Ethanol, reflux",
+      "expectedProduct": "R–NH2 + Phthalhydrazide (insoluble precipitate)",
+      "equation": "N-Alkylphthalimide + NH2NH2 ──▶ R–NH2 + Phthalhydrazide ↓",
+      "stepByStepSolution": [
+        "Hydrazine cleaves the imide under milder conditions and precipitates phthalhydrazide, making amine isolation easier."
+      ],
+      "explanation": "Avoids harsh acid/base hydrolysis when sensitive groups are present.",
+      "relevantConcept": "Hydrazinolysis of N-alkylphthalimide",
+      "commonMistake": "Thinking hydrazine reduces the alkyl group.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Cannot prepare aromatic amines (ArNH2) or 2°/3° amines.",
+    "3° alkyl halides give elimination."
+  ],
+  "exceptions": [
+    "None for simple 1° aliphatic halides."
+  ],
+  "importantObservations": [
+    "Produces pure 1° amine free from 2°, 3°, and quaternary ammonium salts."
+  ],
+  "relatedReactions": [
+    "hofmann-bromamide-degradation",
+    "sn2-mechanism"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

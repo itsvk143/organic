@@ -1,0 +1,384 @@
+{
+  "reactionId": "anti-addition-prevost",
+  "name": "Prevost Reaction",
+  "aliases": [
+    "Anhydrous I2 / AgOCOPh Anti-Dihydroxylation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Anti-Addition Reagents",
+  "reactants": [
+    "Alkene"
+  ],
+  "reagents": [
+    "I2 + C6H5COOAg (or AgOAc), dry",
+    "followed by OH- / H2O"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Strictly anhydrous CCl4/benzene, then aq. NaOH"
+  ],
+  "products": [
+    "trans-1,2-Diol"
+  ],
+  "equation": "Alkene + I2 + 2 PhCOOAg (dry) ──▶ trans-Diester ──(OH⁻)──▶ trans-1,2-Diol",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Cyclohexene",
+      "width": 120,
+      "height": 95,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 60,
+          "y": 14
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 92,
+          "y": 32
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 92,
+          "y": 66
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 60,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 28,
+          "y": 66
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 28,
+          "y": 32
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Cyclic Acetoxonium (Dry)",
+      "width": 150,
+      "height": 90,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 46,
+          "y": 60
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 100,
+          "y": 60
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 46,
+          "y": 30
+        },
+        {
+          "id": "o2",
+          "label": "O",
+          "x": 100,
+          "y": 30
+        },
+        {
+          "id": "cc",
+          "label": "C-Ph",
+          "x": 73,
+          "y": 16,
+          "charge": "+"
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "o1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o2",
+          "order": 1
+        },
+        {
+          "from": "o1",
+          "to": "cc",
+          "order": 1
+        },
+        {
+          "from": "o2",
+          "to": "cc",
+          "order": 1
+        }
+      ],
+      "annotations": [
+        {
+          "x": 73,
+          "y": 82,
+          "text": "No H2O -> anti attack",
+          "color": "#B45309"
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "trans-1,2-Diol (±)",
+      "width": 140,
+      "height": 95,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 14
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 86,
+          "y": 32
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 86,
+          "y": 66
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26,
+          "y": 66
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26,
+          "y": 32
+        },
+        {
+          "id": "o1",
+          "label": "OH",
+          "x": 118,
+          "y": 24
+        },
+        {
+          "id": "o2",
+          "label": "OH",
+          "x": 118,
+          "y": 74
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o1",
+          "order": "wedge"
+        },
+        {
+          "from": "c3",
+          "to": "o2",
+          "order": "dashed"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "In the absence of water, iodonium opening + neighboring-group participation (NGP) forms a cyclic dioxolanium/acetoxonium ion, which is opened backside by a second carboxylate (two inversions = net retention? No: iodonium anti -> NGP anti -> 2nd carboxylate anti = net ANTI trans-diester!). Hydrolysis gives trans-1,2-diol.",
+    "electronMovement": "Iodonium (anti) → NGP cyclic acetoxonium → 2nd ArCOO⁻ backside attack → trans-diester → OH⁻.",
+    "intermediates": [
+      "Cyclic iodonium ion",
+      "Cyclic benzoxonium / acetoxonium ion"
+    ],
+    "stereochemistry": "100% net ANTI-dihydroxylation (CAR/TAM applies).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Cyclic Acetoxonium Formation",
+        "description": "In absence of water, carboxylate traps iodonium and closes cyclic acetoxonium ion.",
+        "electronMovement": "Iodonium (anti) → NGP cyclic acetoxonium → 2nd ArCOO⁻ backside attack → trans-diester → OH⁻."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Backside Opening & Hydrolysis",
+        "description": "2nd carboxylate attacks carbon from anti face; OH⁻ hydrolyzes to trans-diol.",
+        "electronMovement": "Iodonium (anti) → NGP cyclic acetoxonium → 2nd ArCOO⁻ backside attack → trans-diester → OH⁻."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "anti-addition-prevost-ex-1",
+      "title": "Cyclohexene Prevost",
+      "question": "Predict the stereochemical and major product when Cyclohexene reacts with I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O.",
+      "reactant": "Cyclohexene",
+      "reagent": "I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O",
+      "conditions": "Strictly anhydrous CCl4/benzene, then aq. NaOH",
+      "expectedProduct": "trans-Cyclohexane-1,2-diol (±)",
+      "equation": "Cyclohexene --(I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O)--> trans-Cyclohexane-1,2-diol (±)",
+      "stepByStepSolution": [
+        "Treat Cyclohexene with I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O.",
+        "Product: trans-Cyclohexane-1,2-diol (±)."
+      ],
+      "explanation": "Anhydrous conditions yield trans-diol.",
+      "relevantConcept": "Cyclohexene Prevost",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Prevost Reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "anti-addition-prevost-ex-2",
+      "title": "cis-But-2-ene (CAR)",
+      "question": "Predict the stereochemical and major product when cis-But-2-ene reacts with I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O.",
+      "reactant": "cis-But-2-ene",
+      "reagent": "I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O",
+      "conditions": "Strictly anhydrous CCl4/benzene, then aq. NaOH",
+      "expectedProduct": "(±)-Butane-2,3-diol",
+      "equation": "cis-But-2-ene --(I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O)--> (±)-Butane-2,3-diol",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene with I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O.",
+        "Product: (±)-Butane-2,3-diol."
+      ],
+      "explanation": "Cis + Anti = Racemic.",
+      "relevantConcept": "cis-But-2-ene (CAR)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Prevost Reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "anti-addition-prevost-ex-3",
+      "title": "Contrast with Woodward",
+      "question": "Predict the stereochemical and major product when Dry AgOBz/I2 vs Wet AgOAc/I2 reacts with I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O.",
+      "reactant": "Dry AgOBz/I2 vs Wet AgOAc/I2",
+      "reagent": "I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O",
+      "conditions": "Strictly anhydrous CCl4/benzene, then aq. NaOH",
+      "expectedProduct": "trans-Diol (Prevost) vs cis-Diol (Woodward)",
+      "equation": "Dry AgOBz/I2 vs Wet AgOAc/I2 --(I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O)--> trans-Diol (Prevost) vs cis-Diol (Woodward)",
+      "stepByStepSolution": [
+        "Treat Dry AgOBz/I2 vs Wet AgOAc/I2 with I2 + C6H5COOAg (or AgOAc), dry, followed by OH- / H2O.",
+        "Product: trans-Diol (Prevost) vs cis-Diol (Woodward)."
+      ],
+      "explanation": "Presence of water traps acetoxonium at carbon/carbonyl to invert outcome.",
+      "relevantConcept": "Contrast with Woodward",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Prevost Reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires strictly anhydrous conditions (trace water shifts to Woodward cis-diol)."
+  ],
+  "exceptions": [
+    "Adding H2O switches stereochemistry to syn (Woodward modification)."
+  ],
+  "importantObservations": [
+    "Cyclic acetoxonium intermediate in the absence of water."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

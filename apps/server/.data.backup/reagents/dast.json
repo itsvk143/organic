@@ -1,0 +1,123 @@
+{
+  "reagentId": "dast",
+  "name": "Diethylaminosulfur Trifluoride",
+  "formula": "Et2NSF3",
+  "abbreviation": "DAST",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Nucleophilic Deoxofluorination"
+  ],
+  "compatibleFunctionalGroups": [
+    "1°/2° Alcohol",
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "PhCHO",
+      "product": "gem-Difluoride",
+      "productExample": "PhCHF2",
+      "conditions": "CH2Cl2, 25 °C"
+    },
+    {
+      "startingGroup": "Chiral 2° Alcohol",
+      "startingExample": "(R)-R2CHOH",
+      "product": "Monofluoroalkane (Inversion)",
+      "productExample": "(S)-R2CHF",
+      "conditions": "CH2Cl2, -78 → 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous CH2Cl2, -78 °C to 25 °C"
+  ],
+  "mechanismSummary": "Sulfur(IV) fluorinating agent converts –OH → –F (SN2 inversion) and C=O → CF2 (gem-difluoride) under mild, neutral conditions.",
+  "selectivity": {
+    "chemoselectivity": "Tolerates esters, ethers, and amides.",
+    "regioselectivity": "Replaces O with F.",
+    "stereoselectivity": "SN2 Inversion for alcohols."
+  },
+  "exceptions": [
+    "Hindered 2° alcohols may give carbocation rearrangement or elimination."
+  ],
+  "commonExamTraps": [
+    "Stopping at monofluoro-alcohol for ketones (ketones give gem-difluorides –CF2–!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "dast-ex-1",
+      "title": "Benzaldehyde to Benzal Fluoride",
+      "question": "Predict the product: PhCHO + DAST / CH2Cl2.",
+      "reactant": "Benzaldehyde",
+      "reagent": "DAST",
+      "conditions": "CH2Cl2, 25 °C",
+      "expectedProduct": "(Difluoromethyl)benzene (PhCHF2)",
+      "equation": "PhCHO + Et2NSF3 ──▶ PhCHF2",
+      "stepByStepSolution": [
+        "C=O oxygen replaced by two fluorines."
+      ],
+      "explanation": "Mild gem-difluorination.",
+      "relevantConcept": "DAST deoxofluorination",
+      "commonMistake": "Writing PhCOF.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "dast-ex-2",
+      "title": "Alcohol to Fluoroalkane",
+      "question": "Predict configuration: (R)-octan-2-ol + DAST.",
+      "reactant": "(R)-Octan-2-ol",
+      "reagent": "DAST",
+      "conditions": "-78 °C",
+      "expectedProduct": "(S)-2-Fluorooctane",
+      "equation": "(R)-ROH ──(DAST)──▶ (S)-RF",
+      "stepByStepSolution": [
+        "SN2 displacement of Et2NS(=O)F."
+      ],
+      "explanation": "Inversion of configuration.",
+      "relevantConcept": "DAST alcohol fluorination",
+      "commonMistake": "Predicting retention.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "dast-ex-3",
+      "title": "Cyclohexanone to 1,1-Difluorocyclohexane",
+      "question": "Predict the product: Cyclohexanone + DAST.",
+      "reactant": "Cyclohexanone",
+      "reagent": "DAST",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "1,1-Difluorocyclohexane",
+      "equation": "C6H10O ──(DAST)──▶ C6H10F2",
+      "stepByStepSolution": [
+        "Ketone → gem-difluoride."
+      ],
+      "explanation": "Standard medicinal chemistry fluorination.",
+      "relevantConcept": "Ketone gem-difluorination",
+      "commonMistake": "Writing fluorocyclohexene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 224,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

@@ -1,0 +1,123 @@
+{
+  "reagentId": "v2o5-o2",
+  "name": "Vanadium(V) Oxide & Oxygen",
+  "formula": "O2 / V2O5 (450 °C)",
+  "abbreviation": "O2 / V2O5",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Industrial Aromatic Ring Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Naphthalene",
+    "Benzene",
+    "o-Xylene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Naphthalene",
+      "startingExample": "C10H8",
+      "product": "Phthalic Anhydride",
+      "productExample": "Phthalic anhydride",
+      "conditions": "O2, V2O5, 450 °C"
+    },
+    {
+      "startingGroup": "Benzene",
+      "startingExample": "C6H6",
+      "product": "Maleic Anhydride",
+      "productExample": "Maleic anhydride",
+      "conditions": "O2, V2O5, 450 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Vapor phase, 450 °C (723 K), V2O5 catalyst"
+  ],
+  "mechanismSummary": "High-temperature heterogeneous V2O5 catalysis cleaves one aromatic ring oxidatively to form cyclic dicarboxylic anhydrides.",
+  "selectivity": {
+    "chemoselectivity": "Industrial synthesis of phthalic and maleic anhydrides.",
+    "regioselectivity": "Cleaves aromatic rings.",
+    "stereoselectivity": "cis-Anhydride."
+  },
+  "exceptions": [
+    "o-Xylene also gives phthalic anhydride cleanly over V2O5."
+  ],
+  "commonExamTraps": [
+    "Confusing naphthalene → phthalic anhydride with benzene → maleic anhydride."
+  ],
+  "examples": [
+    {
+      "exampleId": "v2o5-o2-ex-1",
+      "title": "Naphthalene to Phthalic Anhydride",
+      "question": "Predict the product: Naphthalene + O2 / V2O5 at 450 °C.",
+      "reactant": "Naphthalene",
+      "reagent": "O2 / V2O5",
+      "conditions": "450 °C",
+      "expectedProduct": "Phthalic anhydride + 2 CO2 + 2 H2O",
+      "equation": "C10H8 + 4.5 O2 ──(V2O5, 450°C)──▶ Phthalic anhydride + 2 CO2 + 2 H2O",
+      "stepByStepSolution": [
+        "One ring cleaves while the second remains aromatic."
+      ],
+      "explanation": "Major polymer/plasticiser precursor.",
+      "relevantConcept": "V2O5 ring cleavage",
+      "commonMistake": "Writing naphthoquinone.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "v2o5-o2-ex-2",
+      "title": "Benzene to Maleic Anhydride",
+      "question": "What is formed when benzene vapour + O2 pass over V2O5 at 450 °C?",
+      "reactant": "Benzene",
+      "reagent": "O2 / V2O5",
+      "conditions": "450 °C",
+      "expectedProduct": "Maleic anhydride + 2 CO2",
+      "equation": "C6H6 + 4.5 O2 ──(V2O5)──▶ Maleic anhydride + 2 CO2 + 2 H2O",
+      "stepByStepSolution": [
+        "Two carbons lost as CO2; remaining 4 form maleic anhydride."
+      ],
+      "explanation": "Classic industrial reaction.",
+      "relevantConcept": "Benzene oxidative cleavage",
+      "commonMistake": "Writing phthalic anhydride.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "v2o5-o2-ex-3",
+      "title": "o-Xylene Oxidation",
+      "question": "Predict the product: o-Xylene + O2 / V2O5.",
+      "reactant": "o-Xylene",
+      "reagent": "O2 / V2O5",
+      "conditions": "400 °C",
+      "expectedProduct": "Phthalic anhydride",
+      "equation": "o-C6H4(CH3)2 + 3 O2 ──(V2O5)──▶ Phthalic anhydride + 3 H2O",
+      "stepByStepSolution": [
+        "Both methyls oxidise and cyclodehydrate."
+      ],
+      "explanation": "Atom-economical alternative to naphthalene.",
+      "relevantConcept": "o-Xylene oxidation",
+      "commonMistake": "Writing phthalaldehyde.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": false,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 40,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,129 @@
+{
+  "reagentId": "iodine-ki-starch-test",
+  "name": "Iodine–Potassium Iodide Solution",
+  "formula": "I2 / KI (aq.)",
+  "abbreviation": "I2 / KI (aq.)",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Polysaccharide Identification Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Amylose (Starch)",
+    "Amylopectin",
+    "Glycogen"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Amylose (starch)",
+      "startingExample": "Amylose (starch)",
+      "product": "Deep blue-black helical inclusion complex",
+      "productExample": "Deep blue-black helical inclusion complex",
+      "conditions": "Aq. I2/KI, RT (fades on heating, returns on cooling)"
+    },
+    {
+      "startingGroup": "Glycogen / Amylopectin",
+      "startingExample": "Glycogen / Amylopectin",
+      "product": "Reddish-brown / purple-red complex",
+      "productExample": "Reddish-brown / purple-red complex",
+      "conditions": "Aq. I2/KI, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Dilute aqueous I2 in KI (I3-)",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Linear α-(1→4) helical amylose coils trap polyiodide chains (I3- / I5-) inside their hydrophobic cavity to give a deep blue-black charge-transfer complex; branched glycogen/amylopectin have shorter helices and give reddish-brown.",
+  "selectivity": {
+    "chemoselectivity": "Cellulose (β-1,4 linear sheets, no helix) gives NO blue color.",
+    "regioselectivity": "Helical cavity inclusion.",
+    "stereoselectivity": "Requires α-(1→4) glycosidic helix."
+  },
+  "exceptions": [
+    "Heating uncoils the amylose helix (color disappears), and cooling restores the blue-black color!"
+  ],
+  "commonExamTraps": [
+    "Thinking cellulose gives blue color with I2/KI—only α-linked amylose forms the helix!"
+  ],
+  "examples": [
+    {
+      "exampleId": "iodine-ki-starch-test-ex-1",
+      "title": "Starch vs Cellulose",
+      "question": "Predict the outcome when Amylose vs Cellulose is treated with I2 / KI (aq.).",
+      "reactant": "Amylose vs Cellulose",
+      "reagent": "I2 / KI (aq.)",
+      "conditions": "I2 / KI (aq.)",
+      "expectedProduct": "Amylose gives blue-black; Cellulose gives no color",
+      "equation": "Amylose vs Cellulose --(I2 / KI (aq.))--> Amylose gives blue-black; Cellulose gives no color",
+      "stepByStepSolution": [
+        "Treat Amylose vs Cellulose with I2 / KI (aq.).",
+        "Observe Amylose gives blue-black; Cellulose gives no color."
+      ],
+      "explanation": "α-(1→4) helix traps I3-.",
+      "relevantConcept": "Starch vs Cellulose",
+      "commonMistake": "Misidentifying product or test observation for I2 / KI (aq.).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "iodine-ki-starch-test-ex-2",
+      "title": "Glycogen Color",
+      "question": "Predict the outcome when Glycogen is treated with I2 / KI (aq.).",
+      "reactant": "Glycogen",
+      "reagent": "I2 / KI (aq.)",
+      "conditions": "I2 / KI (aq.)",
+      "expectedProduct": "Reddish-brown color",
+      "equation": "Glycogen --(I2 / KI (aq.))--> Reddish-brown color",
+      "stepByStepSolution": [
+        "Treat Glycogen with I2 / KI (aq.).",
+        "Observe Reddish-brown color."
+      ],
+      "explanation": "Highly branched α-(1→6) chains form shorter helices.",
+      "relevantConcept": "Glycogen Color",
+      "commonMistake": "Misidentifying product or test observation for I2 / KI (aq.).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "iodine-ki-starch-test-ex-3",
+      "title": "Effect of Heating",
+      "question": "Predict the outcome when Starch-I2 complex heated to 80 °C is treated with I2 / KI (aq.).",
+      "reactant": "Starch-I2 complex heated to 80 °C",
+      "reagent": "I2 / KI (aq.)",
+      "conditions": "I2 / KI (aq.)",
+      "expectedProduct": "Blue color disappears; returns on cooling",
+      "equation": "Starch-I2 complex heated to 80 °C --(I2 / KI (aq.))--> Blue color disappears; returns on cooling",
+      "stepByStepSolution": [
+        "Treat Starch-I2 complex heated to 80 °C with I2 / KI (aq.).",
+        "Observe Blue color disappears; returns on cooling."
+      ],
+      "explanation": "Reversible thermal uncoiling of helix.",
+      "relevantConcept": "Effect of Heating",
+      "commonMistake": "Misidentifying product or test observation for I2 / KI (aq.).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 115,
+  "examTier": "NCERT_CORE"
+}

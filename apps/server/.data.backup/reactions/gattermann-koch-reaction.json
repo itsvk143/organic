@@ -1,0 +1,167 @@
+{
+  "reactionId": "gattermann-koch-reaction",
+  "name": "Gattermann–Koch Reaction",
+  "aliases": [
+    "Formylation of Benzene"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "Benzene or Alkylbenzene"
+  ],
+  "reagents": [
+    "CO + HCl gas"
+  ],
+  "catalysts": [
+    "Anhydrous AlCl3 / CuCl"
+  ],
+  "conditions": [
+    "High pressure or atmospheric with CuCl"
+  ],
+  "products": [
+    "Benzaldehyde (C6H5CHO)"
+  ],
+  "equation": "C6H6 + CO + HCl ──(anhyd. AlCl3 / CuCl)──▶ C6H5CHO",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzene or Alkylbenzene",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Benzene or Alkylbenzene",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Benzaldehyde (C6H5CHO)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Benzaldehyde (C6H5CHO)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "CO + HCl + AlCl3 generates the formyl cation equivalent [HCO+ AlCl4-], which undergoes EAS on benzene to yield benzaldehyde directly.",
+    "electronMovement": "CO + HCl + AlCl3 → HCO⁺ AlCl4⁻; Benzene π-bond attacks HCO⁺ → PhCHO.",
+    "intermediates": [
+      "Formyl cation (HCO+)",
+      "Arenium σ-complex"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Formyl Cation Generation",
+        "description": "CO + HCl + AlCl3/CuCl forms HCO+.",
+        "electronMovement": "CO + HCl + AlCl3 → HCO⁺ AlCl4⁻; Benzene π-bond attacks HCO⁺ → PhCHO.",
+        "intermediate": "HCO+ AlCl4-"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Aromatic Formylation",
+        "description": "Benzene attacks HCO+ and rearomatizes to benzaldehyde.",
+        "electronMovement": "CO + HCl + AlCl3 → HCO⁺ AlCl4⁻; Benzene π-bond attacks HCO⁺ → PhCHO."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "gattermann-koch-reaction-ex-1",
+      "title": "Benzene to Benzaldehyde",
+      "question": "Predict the major product when C6H6 undergoes this reaction with CO, HCl / AlCl3, CuCl.",
+      "reactant": "C6H6",
+      "reagent": "CO, HCl / AlCl3, CuCl",
+      "conditions": "CO, HCl / AlCl3, CuCl",
+      "expectedProduct": "C6H5CHO",
+      "equation": "C6H6 --(CO, HCl / AlCl3, CuCl)--> C6H5CHO",
+      "stepByStepSolution": [
+        "Treat C6H6 with CO, HCl / AlCl3, CuCl.",
+        "Major product formed: C6H5CHO."
+      ],
+      "explanation": "Direct one-step NCERT synthesis.",
+      "relevantConcept": "Benzene to Benzaldehyde",
+      "commonMistake": "Misidentifying product or stereochemistry for CO, HCl / AlCl3, CuCl.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "gattermann-koch-reaction-ex-2",
+      "title": "Toluene to p-Tolualdehyde",
+      "question": "Predict the major product when PhCH3 undergoes this reaction with CO, HCl / AlCl3, CuCl.",
+      "reactant": "PhCH3",
+      "reagent": "CO, HCl / AlCl3, CuCl",
+      "conditions": "CO, HCl / AlCl3, CuCl",
+      "expectedProduct": "p-CH3C6H4CHO (major)",
+      "equation": "PhCH3 --(CO, HCl / AlCl3, CuCl)--> p-CH3C6H4CHO (major)",
+      "stepByStepSolution": [
+        "Treat PhCH3 with CO, HCl / AlCl3, CuCl.",
+        "Major product formed: p-CH3C6H4CHO (major)."
+      ],
+      "explanation": "Para-selective EAS.",
+      "relevantConcept": "Toluene to p-Tolualdehyde",
+      "commonMistake": "Misidentifying product or stereochemistry for CO, HCl / AlCl3, CuCl.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "gattermann-koch-reaction-ex-3",
+      "title": "Failure on Phenol/Aniline",
+      "question": "Predict the major product when Phenol or Aniline undergoes this reaction with CO, HCl / AlCl3, CuCl.",
+      "reactant": "Phenol or Aniline",
+      "reagent": "CO, HCl / AlCl3, CuCl",
+      "conditions": "CO, HCl / AlCl3, CuCl",
+      "expectedProduct": "Fails (salts with AlCl3)",
+      "equation": "Phenol or Aniline --(CO, HCl / AlCl3, CuCl)--> Fails (salts with AlCl3)",
+      "stepByStepSolution": [
+        "Treat Phenol or Aniline with CO, HCl / AlCl3, CuCl.",
+        "Major product formed: Fails (salts with AlCl3)."
+      ],
+      "explanation": "Use Reimer-Tiemann for phenol instead.",
+      "relevantConcept": "Failure on Phenol/Aniline",
+      "commonMistake": "Misidentifying product or stereochemistry for CO, HCl / AlCl3, CuCl.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Fails on phenols and anilines because they complex with AlCl3."
+  ],
+  "exceptions": [
+    "Formyl chloride (HCOCl) is unstable, so CO + HCl is used in situ."
+  ],
+  "importantObservations": [
+    "Direct introduction of -CHO onto benzene."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

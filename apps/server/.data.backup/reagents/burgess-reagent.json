@@ -1,0 +1,130 @@
+{
+  "reagentId": "burgess-reagent",
+  "name": "Burgess Reagent",
+  "formula": "MeO2CNSO2NEt3+",
+  "abbreviation": "Burgess Reagent",
+  "category": "Dehydrating Agents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Syn-Elimination",
+    "Alcohol Dehydration"
+  ],
+  "compatibleFunctionalGroups": [
+    "2° Alcohol",
+    "3° Alcohol",
+    "Primary Amide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2° or 3° Alcohol",
+      "startingExample": "2° or 3° Alcohol",
+      "product": "Alkene (syn-elimination, no rearrangement)",
+      "productExample": "Alkene (syn-elimination, no rearrangement)",
+      "conditions": "Burgess reagent, THF/benzene, 50 °C"
+    },
+    {
+      "startingGroup": "Primary amide (RCONH2)",
+      "startingExample": "Primary amide (RCONH2)",
+      "product": "Nitrile (RCN)",
+      "productExample": "Nitrile (RCN)",
+      "conditions": "Burgess reagent, CH2Cl2, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF or CH2Cl2",
+    "25–60 °C"
+  ],
+  "mechanismSummary": "Inner-salt sulfamate ester forms with -OH, followed by intramolecular 6-membered syn-elimination (Ei) at mild temperatures without carbocation formation.",
+  "selectivity": {
+    "chemoselectivity": "Neutral/mild conditions tolerate acid- and base-sensitive groups.",
+    "regioselectivity": "Forms Zaitsev alkene when a syn-β-H is available.",
+    "stereoselectivity": "100% syn-elimination (opposite to anti-E2 of POCl3/Py!)."
+  },
+  "exceptions": [
+    "1° alcohols often give carbamate substitution products instead of elimination."
+  ],
+  "commonExamTraps": [
+    "Confusing Burgess (syn-Ei elimination) with POCl3/Py (anti-E2 elimination)."
+  ],
+  "examples": [
+    {
+      "exampleId": "burgess-reagent-ex-1",
+      "title": "Syn-Dehydration of 2° Alcohol",
+      "question": "Predict the major product when trans-2-Methylcyclohexanol is treated with Burgess Reagent.",
+      "reactant": "trans-2-Methylcyclohexanol",
+      "reagent": "Burgess Reagent",
+      "conditions": "Burgess Reagent",
+      "expectedProduct": "1-Methylcyclohexene",
+      "equation": "trans-2-Methylcyclohexanol --(Burgess Reagent)--> 1-Methylcyclohexene",
+      "stepByStepSolution": [
+        "Apply Burgess Reagent under standard conditions to trans-2-Methylcyclohexanol.",
+        "Obtain 1-Methylcyclohexene."
+      ],
+      "explanation": "C-2 H is cis (syn) to -OH, enabling Ei syn-elimination.",
+      "relevantConcept": "Syn-Dehydration of 2° Alcohol",
+      "commonMistake": "Confusing selectivity or stoichiometry of Burgess Reagent.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "burgess-reagent-ex-2",
+      "title": "Mild Amide Dehydration",
+      "question": "Predict the major product when RCONH2 is treated with Burgess Reagent.",
+      "reactant": "RCONH2",
+      "reagent": "Burgess Reagent",
+      "conditions": "Burgess Reagent",
+      "expectedProduct": "RCN",
+      "equation": "RCONH2 --(Burgess Reagent)--> RCN",
+      "stepByStepSolution": [
+        "Apply Burgess Reagent under standard conditions to RCONH2.",
+        "Obtain RCN."
+      ],
+      "explanation": "Converts 1° amides to nitriles at room temperature.",
+      "relevantConcept": "Mild Amide Dehydration",
+      "commonMistake": "Confusing selectivity or stoichiometry of Burgess Reagent.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "burgess-reagent-ex-3",
+      "title": "β-Hydroxy Ester Dehydration",
+      "question": "Predict the major product when Ethyl 3-hydroxybutanoate is treated with Burgess Reagent.",
+      "reactant": "Ethyl 3-hydroxybutanoate",
+      "reagent": "Burgess Reagent",
+      "conditions": "Burgess Reagent",
+      "expectedProduct": "(E)-Ethyl but-2-enoate",
+      "equation": "Ethyl 3-hydroxybutanoate --(Burgess Reagent)--> (E)-Ethyl but-2-enoate",
+      "stepByStepSolution": [
+        "Apply Burgess Reagent under standard conditions to Ethyl 3-hydroxybutanoate.",
+        "Obtain (E)-Ethyl but-2-enoate."
+      ],
+      "explanation": "Clean dehydration under neutral conditions.",
+      "relevantConcept": "β-Hydroxy Ester Dehydration",
+      "commonMistake": "Confusing selectivity or stoichiometry of Burgess Reagent.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 277,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

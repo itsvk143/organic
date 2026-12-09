@@ -1,0 +1,166 @@
+{
+  "reactionId": "cope-elimination",
+  "name": "Cope Elimination",
+  "aliases": [
+    "Amine Oxide Syn-Elimination"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "3° Amine bearing β-H"
+  ],
+  "reagents": [
+    "1. H2O2",
+    "2. Heat (Δ, 100–150 °C)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "H2O2 oxidation, then thermal pyrolysis"
+  ],
+  "products": [
+    "Alkene (Hofmann) + N,N-Dialkylhydroxylamine (R2NOH)"
+  ],
+  "equation": "R-CH2CH2N(O)(CH3)2 ──(Δ)──▶ R-CH=CH2 + (CH3)2NOH",
+  "structures": {
+    "reactantDiagram": {
+      "title": "3° Amine bearing β-H",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "3° Amine bearing β-H",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Alkene (Hofmann) + N,N-Dialkylhydroxylamine (R2NOH)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Alkene (Hofmann) + N,N-Dialk",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "H2O2 oxidizes 3° amine to amine N-oxide, which undergoes an intramolecular 5-membered cyclic Ei syn-elimination on heating to give the less substituted Hofmann alkene.",
+    "electronMovement": "Cyclic 5-membered syn-proton transfer from β-C to N–O⁻.",
+    "intermediates": [
+      "Tertiary amine N-oxide (R3N+-O-)"
+    ],
+    "stereochemistry": "100% intramolecular SYN-elimination.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "N-Oxide Formation",
+        "description": "H2O2 oxidizes 3° amine to R3N+-O-.",
+        "electronMovement": "Cyclic 5-membered syn-proton transfer from β-C to N–O⁻.",
+        "intermediate": "R3N+-O-"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Syn-Ei Pyrolysis",
+        "description": "5-membered cyclic TS eliminates R2NOH.",
+        "electronMovement": "Cyclic 5-membered syn-proton transfer from β-C to N–O⁻."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "cope-elimination-ex-1",
+      "title": "Acyclic Amine Oxide",
+      "question": "Predict the major product when CH3CH2CH2N(O)Me2 undergoes Cope Elimination with 1. H2O2, 2. Heat (Δ, 100–150 °C).",
+      "reactant": "CH3CH2CH2N(O)Me2",
+      "reagent": "1. H2O2, 2. Heat (Δ, 100–150 °C)",
+      "conditions": "H2O2 oxidation, then thermal pyrolysis",
+      "expectedProduct": "Propene + Me2NOH",
+      "equation": "CH3CH2CH2N(O)Me2 --(1. H2O2, 2. Heat (Δ, 100–150 °C))--> Propene + Me2NOH",
+      "stepByStepSolution": [
+        "Treat CH3CH2CH2N(O)Me2 with 1. H2O2, 2. Heat (Δ, 100–150 °C).",
+        "Major product: Propene + Me2NOH."
+      ],
+      "explanation": "Clean intramolecular syn-elimination.",
+      "relevantConcept": "Acyclic Amine Oxide",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cope Elimination.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "cope-elimination-ex-2",
+      "title": "Syn-Geometry Requirement",
+      "question": "Predict the major product when cis-2-Phenylcyclohexyl-N(O)Me2 undergoes Cope Elimination with 1. H2O2, 2. Heat (Δ, 100–150 °C).",
+      "reactant": "cis-2-Phenylcyclohexyl-N(O)Me2",
+      "reagent": "1. H2O2, 2. Heat (Δ, 100–150 °C)",
+      "conditions": "H2O2 oxidation, then thermal pyrolysis",
+      "expectedProduct": "3-Phenylcyclohexene (abstracts C-6 syn-H)",
+      "equation": "cis-2-Phenylcyclohexyl-N(O)Me2 --(1. H2O2, 2. Heat (Δ, 100–150 °C))--> 3-Phenylcyclohexene (abstracts C-6 syn-H)",
+      "stepByStepSolution": [
+        "Treat cis-2-Phenylcyclohexyl-N(O)Me2 with 1. H2O2, 2. Heat (Δ, 100–150 °C).",
+        "Major product: 3-Phenylcyclohexene (abstracts C-6 syn-H)."
+      ],
+      "explanation": "Requires cis-β-H relative to N-oxide.",
+      "relevantConcept": "Syn-Geometry Requirement",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cope Elimination.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cope-elimination-ex-3",
+      "title": "Hofmann Selectivity",
+      "question": "Predict the major product when 2-Butyl-N(O)Me2 undergoes Cope Elimination with 1. H2O2, 2. Heat (Δ, 100–150 °C).",
+      "reactant": "2-Butyl-N(O)Me2",
+      "reagent": "1. H2O2, 2. Heat (Δ, 100–150 °C)",
+      "conditions": "H2O2 oxidation, then thermal pyrolysis",
+      "expectedProduct": "But-1-ene (major)",
+      "equation": "2-Butyl-N(O)Me2 --(1. H2O2, 2. Heat (Δ, 100–150 °C))--> But-1-ene (major)",
+      "stepByStepSolution": [
+        "Treat 2-Butyl-N(O)Me2 with 1. H2O2, 2. Heat (Δ, 100–150 °C).",
+        "Major product: But-1-ene (major)."
+      ],
+      "explanation": "Statistical/steric preference gives 1-alkene.",
+      "relevantConcept": "Hofmann Selectivity",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cope Elimination.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Fails if no syn-coplanar β-H is geometrically accessible."
+  ],
+  "exceptions": [
+    "Contrast with Cope rearrangement ([3,3] shift of 1,5-dienes)."
+  ],
+  "importantObservations": [
+    "Syn-Ei counterpart to anti-E2 Hofmann elimination."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

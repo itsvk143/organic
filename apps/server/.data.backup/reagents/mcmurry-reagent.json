@@ -1,0 +1,123 @@
+{
+  "reagentId": "mcmurry-reagent",
+  "name": "McMurry Reagent",
+  "formula": "TiCl3 or TiCl4 / Zn",
+  "abbreviation": "TiCl4 / Zn",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Reductive Carbonyl Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone (2 eq)",
+      "startingExample": "2 Ph2C=O",
+      "product": "Tetrasubstituted Alkene",
+      "productExample": "Ph2C=CPh2",
+      "conditions": "TiCl4 / Zn, THF, reflux"
+    },
+    {
+      "startingGroup": "Dicarbonyl (Intramolecular)",
+      "startingExample": "1,6-Diketone",
+      "product": "Cycloalkene",
+      "productExample": "Cyclohexene derivative",
+      "conditions": "TiCl3 / Zn-Cu, DME"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF or DME, reflux under N2"
+  ],
+  "mechanismSummary": "Low-valent Ti(0) mediates pinacol-type C–C coupling of two carbonyls followed by deoxygenation on the titanium surface to yield an alkene.",
+  "selectivity": {
+    "chemoselectivity": "Couples aldehydes and ketones to alkenes; tolerates ethers and aromatic rings.",
+    "regioselectivity": "Forms C=C between the two carbonyl carbons.",
+    "stereoselectivity": "Usually favours trans (E) alkene unless sterically strained."
+  },
+  "exceptions": [
+    "At 0 °C, coupling can stop at the 1,2-diol (pinacol) before deoxygenation."
+  ],
+  "commonExamTraps": [
+    "Stopping at the diol when heated under reflux (heat completes deoxygenation to alkene)."
+  ],
+  "examples": [
+    {
+      "exampleId": "mcmurry-reagent-ex-1",
+      "title": "Benzophenone to Tetraphenylethene",
+      "question": "Predict the product: 2 Ph2C=O + TiCl4 / Zn in THF (reflux).",
+      "reactant": "Benzophenone",
+      "reagent": "TiCl4 / Zn",
+      "conditions": "THF reflux",
+      "expectedProduct": "Tetraphenylethene (Ph2C=CPh2)",
+      "equation": "2 Ph2C=O ──(TiCl4/Zn, Δ)──▶ Ph2C=CPh2",
+      "stepByStepSolution": [
+        "Reductive C=C coupling with loss of 2 O atoms as TiO2."
+      ],
+      "explanation": "Direct synthesis of hindered alkenes.",
+      "relevantConcept": "McMurry coupling",
+      "commonMistake": "Writing benzopinacol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mcmurry-reagent-ex-2",
+      "title": "Intramolecular Cyclisation",
+      "question": "What is formed when octane-2,7-dione is heated with TiCl3 / Zn-Cu?",
+      "reactant": "CH3CO(CH2)4COCH3",
+      "reagent": "TiCl4 / Zn",
+      "conditions": "DME, reflux",
+      "expectedProduct": "1,2-Dimethylcyclohexene",
+      "equation": "Octane-2,7-dione ──(TiCl3/Zn-Cu)──▶ 1,2-Dimethylcyclohexene",
+      "stepByStepSolution": [
+        "Intramolecular coupling closes a 6-membered ring."
+      ],
+      "explanation": "Works even for strained/large rings.",
+      "relevantConcept": "Intramolecular McMurry",
+      "commonMistake": "Predicting aldol product.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mcmurry-reagent-ex-3",
+      "title": "Low-Temp Pinacol Stop",
+      "question": "What is isolated if McMurry coupling is run at 0 °C?",
+      "reactant": "Aldehyde / Ketone",
+      "reagent": "TiCl4 / Zn",
+      "conditions": "0 °C",
+      "expectedProduct": "1,2-Diol (Pinacol)",
+      "equation": "2 R2C=O ──(Ti, 0°C)──▶ R2C(OH)C(OH)R2",
+      "stepByStepSolution": [
+        "Deoxygenation requires heating."
+      ],
+      "explanation": "Stepwise mechanism proof.",
+      "relevantConcept": "McMurry mechanism",
+      "commonMistake": "Assuming alkene forms instantaneously at 0 °C.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 247,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

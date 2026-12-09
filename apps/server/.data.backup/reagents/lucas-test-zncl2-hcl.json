@@ -1,0 +1,138 @@
+{
+  "reagentId": "lucas-test-zncl2-hcl",
+  "name": "Lucas Reagent (1°/2°/3° Alcohol Test)",
+  "formula": "Conc. HCl + Anhyd. ZnCl2",
+  "abbreviation": "Lucas Reagent (Test)",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Lucas Test",
+    "SN1 Carbocation Rate Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "3° Alcohol",
+    "Allylic/Benzylic Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "3° / Allylic / Benzylic alcohol",
+      "startingExample": "3° / Allylic / Benzylic alcohol",
+      "product": "Immediate turbidity (insoluble RCl)",
+      "productExample": "Immediate turbidity (insoluble RCl)",
+      "conditions": "Conc. HCl + anhyd. ZnCl2, RT"
+    },
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "2° Alcohol",
+      "product": "Turbidity in ~5 minutes",
+      "productExample": "Turbidity in ~5 minutes",
+      "conditions": "Conc. HCl + anhyd. ZnCl2, RT"
+    },
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "1° Alcohol",
+      "product": "No turbidity at RT (needs heating)",
+      "productExample": "No turbidity at RT (needs heating)",
+      "conditions": "Conc. HCl + anhyd. ZnCl2, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Equimolar conc. HCl + anhyd. ZnCl2",
+    "Room temperature (25 °C)"
+  ],
+  "mechanismSummary": "ZnCl2 coordinates -OH to make it a better leaving group, forming a carbocation (SN1). Rate of turbidity (insoluble RCl) mirrors carbocation stability: benzylic/allylic ≈ 3° > 2° >> 1°.",
+  "selectivity": {
+    "chemoselectivity": "Only applies to water-soluble alcohols (≤ 6 carbons).",
+    "regioselectivity": "Carbinol carbon (rearrangement possible).",
+    "stereoselectivity": "SN1 racemization."
+  },
+  "exceptions": [
+    "1° allylic (CH2=CHCH2OH) and 1° benzylic (PhCH2OH) alcohols form resonance-stabilized cations and give IMMEDIATE turbidity like 3° alcohols!"
+  ],
+  "commonExamTraps": [
+    "Assuming benzyl alcohol gives no turbidity at RT because it is a 1° alcohol—PhCH2OH gives IMMEDIATE turbidity!"
+  ],
+  "examples": [
+    {
+      "exampleId": "lucas-test-zncl2-hcl-ex-1",
+      "title": "Propan-1-ol vs Propan-2-ol vs 2-Methylpropan-2-ol",
+      "question": "Predict the outcome when 1° vs 2° vs 3° alcohol is treated with Lucas Reagent.",
+      "reactant": "1° vs 2° vs 3° alcohol",
+      "reagent": "Lucas Reagent (Test)",
+      "conditions": "Lucas Reagent",
+      "expectedProduct": "3°: immediate; 2°: 5 min; 1°: no turbidity at RT",
+      "equation": "1° vs 2° vs 3° alcohol --(Lucas Reagent)--> 3°: immediate; 2°: 5 min; 1°: no turbidity at RT",
+      "stepByStepSolution": [
+        "Treat 1° vs 2° vs 3° alcohol with Lucas Reagent.",
+        "Observe 3°: immediate; 2°: 5 min; 1°: no turbidity at RT."
+      ],
+      "explanation": "Classic NCERT differentiation test.",
+      "relevantConcept": "Propan-1-ol vs Propan-2-ol vs 2-Methylpropan-2-ol",
+      "commonMistake": "Misidentifying product or test observation for Lucas Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "lucas-test-zncl2-hcl-ex-2",
+      "title": "Benzyl Alcohol Exception",
+      "question": "Predict the outcome when PhCH2OH is treated with Lucas Reagent.",
+      "reactant": "PhCH2OH",
+      "reagent": "Lucas Reagent (Test)",
+      "conditions": "Lucas Reagent",
+      "expectedProduct": "Immediate turbidity",
+      "equation": "PhCH2OH --(Lucas Reagent)--> Immediate turbidity",
+      "stepByStepSolution": [
+        "Treat PhCH2OH with Lucas Reagent.",
+        "Observe Immediate turbidity."
+      ],
+      "explanation": "Resonance-stabilized benzyl carbocation forms rapidly.",
+      "relevantConcept": "Benzyl Alcohol Exception",
+      "commonMistake": "Misidentifying product or test observation for Lucas Reagent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "lucas-test-zncl2-hcl-ex-3",
+      "title": "Methanol / Ethanol",
+      "question": "Predict the outcome when CH3CH2OH is treated with Lucas Reagent.",
+      "reactant": "CH3CH2OH",
+      "reagent": "Lucas Reagent (Test)",
+      "conditions": "Lucas Reagent",
+      "expectedProduct": "Clear solution at RT",
+      "equation": "CH3CH2OH --(Lucas Reagent)--> Clear solution at RT",
+      "stepByStepSolution": [
+        "Treat CH3CH2OH with Lucas Reagent.",
+        "Observe Clear solution at RT."
+      ],
+      "explanation": "Primary carbocation does not form at RT.",
+      "relevantConcept": "Methanol / Ethanol",
+      "commonMistake": "Misidentifying product or test observation for Lucas Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 97,
+  "examTier": "NCERT_CORE"
+}

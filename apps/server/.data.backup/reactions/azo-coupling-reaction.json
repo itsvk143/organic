@@ -1,0 +1,167 @@
+{
+  "reactionId": "azo-coupling-reaction",
+  "name": "Azo Coupling Reaction",
+  "aliases": [
+    "Diazo Coupling",
+    "Azo Dye Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Arenediazonium salt (ArN2+Cl-)",
+    "Phenol or Aniline"
+  ],
+  "reagents": [
+    "Mildly basic NaOH (pH 9–10 for phenol)",
+    "Mildly acidic AcOH (pH 4–5 for aniline)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "273–278 K (ice-cold)"
+  ],
+  "products": [
+    "p-Hydroxyazobenzene (orange dye)",
+    "p-Aminoazobenzene (yellow dye)"
+  ],
+  "equation": "C6H5N2+Cl- + C6H5OH ──(OH⁻, 273 K)──▶ p-HO-C6H4-N=N-C6H5 (Orange dye)",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Arenediazonium salt (ArN2+Cl-)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Arenediazonium salt (ArN2+Cl",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "p-Hydroxyazobenzene (orange dye)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "p-Hydroxyazobenzene (orange ",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Weak electrophile ArN2+ attacks highly activated phenoxide (pH 9–10) or aniline (pH 4–5) at the para position via EAS, retaining both nitrogens as an extended conjugated –N=N– azo dye.",
+    "electronMovement": "Phenoxide/Aniline π-electrons attack terminal N of Ar–N≡N⁺ → Rearomatization.",
+    "intermediates": [
+      "Arenium σ-complex"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Electrophilic Attack",
+        "description": "Activated ring attacks terminal N of ArN2+ at para site.",
+        "electronMovement": "Phenoxide/Aniline π-electrons attack terminal N of Ar–N≡N⁺ → Rearomatization."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Rearomatization",
+        "description": "Loss of H+ forms brightly colored azo dye.",
+        "electronMovement": "Phenoxide/Aniline π-electrons attack terminal N of Ar–N≡N⁺ → Rearomatization."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "azo-coupling-reaction-ex-1",
+      "title": "Phenol Orange Dye",
+      "question": "Predict the major product when PhN2+Cl- + Phenol (OH⁻) undergoes this reaction with pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+      "reactant": "PhN2+Cl- + Phenol (OH⁻)",
+      "reagent": "pH 9–10 (Phenol) / pH 4–5 (Aniline)",
+      "conditions": "pH 9–10 (Phenol) / pH 4–5 (Aniline)",
+      "expectedProduct": "p-Hydroxyazobenzene (orange dye)",
+      "equation": "PhN2+Cl- + Phenol (OH⁻) --(pH 9–10 (Phenol) / pH 4–5 (Aniline))--> p-Hydroxyazobenzene (orange dye)",
+      "stepByStepSolution": [
+        "Treat PhN2+Cl- + Phenol (OH⁻) with pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+        "Major product formed: p-Hydroxyazobenzene (orange dye)."
+      ],
+      "explanation": "pH 9–10 forms reactive phenoxide without turning PhN2+ to diazotate.",
+      "relevantConcept": "Phenol Orange Dye",
+      "commonMistake": "Misidentifying product or stereochemistry for pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "azo-coupling-reaction-ex-2",
+      "title": "Aniline Yellow Dye",
+      "question": "Predict the major product when PhN2+Cl- + Aniline (H⁺, pH 4–5) undergoes this reaction with pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+      "reactant": "PhN2+Cl- + Aniline (H⁺, pH 4–5)",
+      "reagent": "pH 9–10 (Phenol) / pH 4–5 (Aniline)",
+      "conditions": "pH 9–10 (Phenol) / pH 4–5 (Aniline)",
+      "expectedProduct": "p-Aminoazobenzene (yellow dye)",
+      "equation": "PhN2+Cl- + Aniline (H⁺, pH 4–5) --(pH 9–10 (Phenol) / pH 4–5 (Aniline))--> p-Aminoazobenzene (yellow dye)",
+      "stepByStepSolution": [
+        "Treat PhN2+Cl- + Aniline (H⁺, pH 4–5) with pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+        "Major product formed: p-Aminoazobenzene (yellow dye)."
+      ],
+      "explanation": "pH 4–5 keeps aniline unprotonated and reactive.",
+      "relevantConcept": "Aniline Yellow Dye",
+      "commonMistake": "Misidentifying product or stereochemistry for pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "azo-coupling-reaction-ex-3",
+      "title": "β-Naphthol Coupling Test",
+      "question": "Predict the major product when PhN2+Cl- + 2-Naphthol (NaOH) undergoes this reaction with pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+      "reactant": "PhN2+Cl- + 2-Naphthol (NaOH)",
+      "reagent": "pH 9–10 (Phenol) / pH 4–5 (Aniline)",
+      "conditions": "pH 9–10 (Phenol) / pH 4–5 (Aniline)",
+      "expectedProduct": "Scarlet-red dye (Sudan I)",
+      "equation": "PhN2+Cl- + 2-Naphthol (NaOH) --(pH 9–10 (Phenol) / pH 4–5 (Aniline))--> Scarlet-red dye (Sudan I)",
+      "stepByStepSolution": [
+        "Treat PhN2+Cl- + 2-Naphthol (NaOH) with pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+        "Major product formed: Scarlet-red dye (Sudan I)."
+      ],
+      "explanation": "Diagnostic confirmatory test for 1° aromatic amines.",
+      "relevantConcept": "β-Naphthol Coupling Test",
+      "commonMistake": "Misidentifying product or stereochemistry for pH 9–10 (Phenol) / pH 4–5 (Aniline).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Fails on deactivated rings or benzene itself because ArN2+ is a weak electrophile."
+  ],
+  "exceptions": [
+    "If para position is blocked (e.g., p-cresol), coupling occurs ortho."
+  ],
+  "importantObservations": [
+    "Notice the opposite pH requirements: basic for phenol, mildly acidic for aniline!"
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,134 @@
+{
+  "reagentId": "organolithium-rli",
+  "name": "Organolithium Reagent",
+  "formula": "RLi",
+  "abbreviation": "RLi",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Nucleophilic Addition",
+    "Carboxylic Acid to Ketone"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone",
+    "Carboxylic Acid",
+    "Ester",
+    "Imine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Carboxylic acid (R'COOH)",
+      "startingExample": "Carboxylic acid (R'COOH)",
+      "product": "Ketone (R'COR)",
+      "productExample": "Ketone (R'COR)",
+      "conditions": "1. 2 equiv RLi / Et2O, 2. H3O+"
+    },
+    {
+      "startingGroup": "Hindered ketone",
+      "startingExample": "Hindered ketone",
+      "product": "3° Alcohol",
+      "productExample": "3° Alcohol",
+      "conditions": "1. RLi / THF, 2. H3O+"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous Et2O or THF",
+    "-78 °C to 0 °C",
+    "Aqueous acid workup"
+  ],
+  "mechanismSummary": "More ionic and reactive than Grignard reagents. Adds cleanly to sterically hindered ketones where Grignards fail via enolization/reduction, and converts carboxylic acids directly into ketones via a stable dilithium diolate intermediate that resists further attack until workup.",
+  "selectivity": {
+    "chemoselectivity": "Converts RCOOH cleanly to ketones with 2 equiv RLi without over-addition to 3° alcohol.",
+    "regioselectivity": "Strongly favors 1,2-addition over 1,4-addition on α,β-unsaturated carbonyls.",
+    "stereoselectivity": "Adds to carbonyls from the less hindered face; retains configuration of vinyllithiums."
+  },
+  "exceptions": [
+    "Excess RLi with esters still gives 3° alcohols, just like RMgX."
+  ],
+  "commonExamTraps": [
+    "Assuming 2 equiv RLi with RCOOH gives a 3° alcohol—the dilithium diolate intermediate prevents second addition until H3O+ workup."
+  ],
+  "examples": [
+    {
+      "exampleId": "organolithium-rli-ex-1",
+      "title": "Carboxylic Acid Directly to Ketone",
+      "question": "What is the major product when acetic acid reacts with 2 equivalents of PhLi followed by H3O+?",
+      "reactant": "CH3COOH",
+      "reagent": "RLi",
+      "conditions": "1. 2 PhLi / Et2O, 2. H3O+",
+      "expectedProduct": "Acetophenone (PhCOCH3)",
+      "equation": "CH3COOH + 2 PhLi -> [CH3C(OLi)2Ph] -> PhCOCH3",
+      "stepByStepSolution": [
+        "First PhLi deprotonates CH3COOH to CH3COOLi.",
+        "Second PhLi adds to form stable tetrahedral dilithium diolate.",
+        "H3O+ workup collapses the diolate hydrate to PhCOCH3."
+      ],
+      "explanation": "Dilithium diolate does not expel Li2O in ether, preventing over-addition.",
+      "relevantConcept": "Carboxylic acid to ketone synthesis via organolithiums.",
+      "commonMistake": "Predicting 1,1-diphenylethanol.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "organolithium-rli-ex-2",
+      "title": "1,2-Addition to Enone",
+      "question": "Predict the major product of cyclohex-2-en-1-one + MeLi followed by H3O+.",
+      "reactant": "Cyclohex-2-en-1-one",
+      "reagent": "RLi",
+      "conditions": "1. MeLi / Et2O, 2. H3O+",
+      "expectedProduct": "1-Methylcyclohex-2-en-1-ol",
+      "equation": "Cyclohex-2-en-1-one + MeLi -> 1-Methylcyclohex-2-en-1-ol",
+      "stepByStepSolution": [
+        "Hard nucleophile MeLi attacks hard C=O carbon (1,2-addition).",
+        "Workup gives allylic 3° alcohol."
+      ],
+      "explanation": "Hard RLi favors kinetic 1,2-addition whereas R2CuLi gives 1,4-addition.",
+      "relevantConcept": "HSAB principle in α,β-unsaturated carbonyl additions.",
+      "commonMistake": "Drawing 3-methylcyclohexanone (that requires Gilman reagent).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "organolithium-rli-ex-3",
+      "title": "Addition to Hindered Ketone",
+      "question": "Why does t-BuLi add to diisopropyl ketone better than t-BuMgBr?",
+      "reactant": "(i-Pr)2C=O",
+      "reagent": "RLi",
+      "conditions": "t-BuLi / Et2O, -78 °C",
+      "expectedProduct": "3-tert-Butyl-2,4-dimethylpentan-3-ol",
+      "equation": "(i-Pr)2C=O + t-BuLi -> (i-Pr)2C(OH)(t-Bu)",
+      "stepByStepSolution": [
+        "Higher nucleophilicity and smaller aggregation at low temperature favor 1,2-addition over β-hydride reduction."
+      ],
+      "explanation": "Organolithiums minimize β-hydride transfer compared to bulky Grignards.",
+      "relevantConcept": "RLi vs RMgX reactivity with hindered ketones.",
+      "commonMistake": "Predicting reduction product instead of addition.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carruthers Modern Methods of Organic Synthesis"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 169,
+  "examTier": "JEE_MAIN_ADV"
+}

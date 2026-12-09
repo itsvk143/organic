@@ -1,0 +1,126 @@
+{
+  "reagentId": "br2-ch3cooh",
+  "name": "Bromine in Acetic Acid",
+  "formula": "Br2 / CH3COOH",
+  "abbreviation": "Br2 / AcOH",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Acid-Catalysed α-Monobromination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ketone (unsymmetrical)",
+    "Acetanilide",
+    "Anisole"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Unsymmetrical Ketone",
+      "startingExample": "CH3COCH(CH3)2",
+      "product": "More Substituted α-Bromoketone (mono)",
+      "productExample": "CH3COC(Br)(CH3)2",
+      "conditions": "CH3COOH, 25 °C"
+    },
+    {
+      "startingGroup": "Acetanilide",
+      "startingExample": "PhNHCOCH3",
+      "product": "4-Bromoacetanilide (major)",
+      "productExample": "p-BrC6H4NHCOCH3",
+      "conditions": "Br2 / CH3COOH"
+    }
+  ],
+  "reactionConditions": [
+    "Glacial CH3COOH, 25 °C"
+  ],
+  "mechanismSummary": "Acid-catalysed enolisation is rate-determining and forms the MORE substituted (thermodynamic) enol, giving selective monobromination at the more substituted α-carbon (no polybromination!).",
+  "selectivity": {
+    "chemoselectivity": "Stops at monobromination (unlike Br2/OH⁻ which gives haloform!).",
+    "regioselectivity": "More substituted α-carbon of ketones; para position of acetanilide.",
+    "stereoselectivity": "Racemic."
+  },
+  "exceptions": [
+    "Base-promoted bromination gives polybromination at the less hindered CH3!"
+  ],
+  "commonExamTraps": [
+    "Brominating the –CH3 group instead of the more substituted α-carbon in Br2/AcOH."
+  ],
+  "examples": [
+    {
+      "exampleId": "br2-ch3cooh-ex-1",
+      "title": "3-Methylbutan-2-one Bromination",
+      "question": "Predict the major product: CH3COCH(CH3)2 + Br2 / CH3COOH.",
+      "reactant": "3-Methylbutan-2-one",
+      "reagent": "Br2 / AcOH",
+      "conditions": "AcOH, 25 °C",
+      "expectedProduct": "3-Bromo-3-methylbutan-2-one",
+      "equation": "CH3COCH(CH3)2 + Br2 ──(AcOH)──▶ CH3COC(Br)(CH3)2 + HBr",
+      "stepByStepSolution": [
+        "Thermodynamic trisubstituted enol forms at C-3 and reacts with Br2."
+      ],
+      "explanation": "Acidic α-monobromination.",
+      "relevantConcept": "Thermodynamic enol bromination",
+      "commonMistake": "Writing 1-bromo-3-methylbutan-2-one.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "br2-ch3cooh-ex-2",
+      "title": "Acetanilide Monobromination",
+      "question": "Predict the major product: PhNHCOCH3 + Br2 / CH3COOH.",
+      "reactant": "Acetanilide",
+      "reagent": "Br2 / AcOH",
+      "conditions": "AcOH, 25 °C",
+      "expectedProduct": "4-Bromoacetanilide",
+      "equation": "PhNHAc + Br2 ──(AcOH)──▶ p-BrC6H4NHAc",
+      "stepByStepSolution": [
+        "–NHAc moderates ring activation so EAS stops at para-monobromination."
+      ],
+      "explanation": "NCERT Unit 13 aniline protection.",
+      "relevantConcept": "Aniline protection",
+      "commonMistake": "Writing 2,4,6-tribromoacetanilide.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-ch3cooh-ex-3",
+      "title": "Acidity vs Basicity in Ketone Halogenation",
+      "question": "Compare CH3COCH2CH3 + Br2 in (a) AcOH and (b) excess NaOH.",
+      "reactant": "Butan-2-one",
+      "reagent": "Br2 / AcOH",
+      "conditions": "AcOH vs NaOH",
+      "expectedProduct": "(a) 3-Bromobutan-2-one (mono); (b) CHBr3 + CH3CH2COONa (haloform)",
+      "equation": "Acid = mono at C-3; Base = haloform cleavage at C-1",
+      "stepByStepSolution": [
+        "Acid stops at 1 Br; base accelerates further bromination at CH3."
+      ],
+      "explanation": "Fundamental carbonyl halogenation contrast.",
+      "relevantConcept": "Acid vs base α-halogenation",
+      "commonMistake": "Predicting haloform in AcOH.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 13",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 132,
+  "examTier": "JEE_MAIN_ADV"
+}

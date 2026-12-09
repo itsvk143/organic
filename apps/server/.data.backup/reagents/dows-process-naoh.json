@@ -1,0 +1,129 @@
+{
+  "reagentId": "dows-process-naoh",
+  "name": "Dow's Process Reagent",
+  "formula": "NaOH / 623 K, 300 atm",
+  "abbreviation": "NaOH, 623 K, 300 atm",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Dow's Process",
+    "Nucleophilic Aromatic Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Chlorobenzene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Chlorobenzene (C6H5Cl)",
+      "startingExample": "Chlorobenzene (C6H5Cl)",
+      "product": "Phenol (after H+)",
+      "productExample": "Phenol (after H+)",
+      "conditions": "1. 10% NaOH, 623 K, 300 atm, 2. HCl"
+    },
+    {
+      "startingGroup": "2,4-Dinitrochlorobenzene",
+      "startingExample": "2,4-Dinitrochlorobenzene",
+      "product": "2,4-Dinitrophenol",
+      "productExample": "2,4-Dinitrophenol",
+      "conditions": "Aq. NaOH, 368 K (milder SNAr)"
+    }
+  ],
+  "reactionConditions": [
+    "Aq. NaOH",
+    "623 K (350 °C), 300 atm",
+    "Acidification (HCl)"
+  ],
+  "mechanismSummary": "Harsh industrial hydrolysis of unactivated chlorobenzene via benzyne / SNAr pathway to sodium phenoxide, followed by acidification to phenol.",
+  "selectivity": {
+    "chemoselectivity": "Requires extreme T & P unless EWG (-NO2) is ortho/para to -Cl.",
+    "regioselectivity": "Substitution at C-Cl (or cine via benzyne).",
+    "stereoselectivity": "Planar sp2 carbon."
+  },
+  "exceptions": [
+    "2,4,6-Trinitrochlorobenzene hydrolyzes with warm water alone at 25–50 °C!"
+  ],
+  "commonExamTraps": [
+    "Forgetting that acidification (HCl/H3O+) is needed after NaOH to isolate free phenol."
+  ],
+  "examples": [
+    {
+      "exampleId": "dows-process-naoh-ex-1",
+      "title": "Dow's Phenol Synthesis",
+      "question": "Predict the major product when Chlorobenzene is treated with NaOH / 623 K, 300 atm.",
+      "reactant": "Chlorobenzene",
+      "reagent": "NaOH, 623 K, 300 atm",
+      "conditions": "NaOH / 623 K, 300 atm",
+      "expectedProduct": "Phenol (after HCl)",
+      "equation": "Chlorobenzene --(NaOH / 623 K, 300 atm)--> Phenol (after HCl)",
+      "stepByStepSolution": [
+        "Apply NaOH / 623 K, 300 atm under standard conditions to Chlorobenzene.",
+        "Obtain Phenol (after HCl)."
+      ],
+      "explanation": "Classic NCERT industrial preparation of phenol.",
+      "relevantConcept": "Dow's Phenol Synthesis",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOH / 623 K, 300 atm.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "dows-process-naoh-ex-2",
+      "title": "Effect of Nitro Groups",
+      "question": "Predict the major product when 2,4-Dinitrochlorobenzene is treated with NaOH / 623 K, 300 atm.",
+      "reactant": "2,4-Dinitrochlorobenzene",
+      "reagent": "NaOH, 623 K, 300 atm",
+      "conditions": "NaOH / 623 K, 300 atm",
+      "expectedProduct": "2,4-Dinitrophenol (at 368 K, much milder)",
+      "equation": "2,4-Dinitrochlorobenzene --(NaOH / 623 K, 300 atm)--> 2,4-Dinitrophenol (at 368 K, much milder)",
+      "stepByStepSolution": [
+        "Apply NaOH / 623 K, 300 atm under standard conditions to 2,4-Dinitrochlorobenzene.",
+        "Obtain 2,4-Dinitrophenol (at 368 K, much milder)."
+      ],
+      "explanation": "o/p-NO2 stabilizes Meisenheimer intermediate.",
+      "relevantConcept": "Effect of Nitro Groups",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOH / 623 K, 300 atm.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "dows-process-naoh-ex-3",
+      "title": "Picryl Chloride Hydrolysis",
+      "question": "Predict the major product when 2,4,6-Trinitrochlorobenzene is treated with NaOH / 623 K, 300 atm.",
+      "reactant": "2,4,6-Trinitrochlorobenzene",
+      "reagent": "NaOH, 623 K, 300 atm",
+      "conditions": "NaOH / 623 K, 300 atm",
+      "expectedProduct": "Picric acid (with warm H2O)",
+      "equation": "2,4,6-Trinitrochlorobenzene --(NaOH / 623 K, 300 atm)--> Picric acid (with warm H2O)",
+      "stepByStepSolution": [
+        "Apply NaOH / 623 K, 300 atm under standard conditions to 2,4,6-Trinitrochlorobenzene.",
+        "Obtain Picric acid (with warm H2O)."
+      ],
+      "explanation": "Three -NO2 groups allow hydrolysis without strong base.",
+      "relevantConcept": "Picryl Chloride Hydrolysis",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaOH / 623 K, 300 atm.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 76,
+  "examTier": "NCERT_CORE"
+}

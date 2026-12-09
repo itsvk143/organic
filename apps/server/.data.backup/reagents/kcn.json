@@ -1,0 +1,124 @@
+{
+  "reagentId": "kcn",
+  "name": "Potassium Cyanide (Ethanolic)",
+  "formula": "KCN / EtOH-H2O",
+  "abbreviation": "KCN (alc.)",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "SN2 Cyanation (Ambident Nucleophile)"
+  ],
+  "compatibleFunctionalGroups": [
+    "1°/2° Alkyl Halide",
+    "Aldehyde/Ketone (with H+ → Cyanohydrin)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkyl Halide",
+      "startingExample": "CH3CH2Br",
+      "product": "Alkyl Nitrile (C-attack)",
+      "productExample": "CH3CH2C≡N",
+      "conditions": "EtOH-H2O, Δ"
+    },
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "CH3CHO",
+      "product": "Cyanohydrin (with HCN/cat. KCN)",
+      "productExample": "CH3CH(OH)CN",
+      "conditions": "pH 9–10"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous ethanol, reflux"
+  ],
+  "mechanismSummary": "Ionic KCN dissociates completely to free ambident CN⁻, which attacks via the softer, more nucleophilic carbon atom (SN2) to form nitriles (R–CN).",
+  "selectivity": {
+    "chemoselectivity": "C-attack exclusively on 1°/2° halides.",
+    "regioselectivity": "Forms C–C bond (increases carbon chain by 1!).",
+    "stereoselectivity": "SN2 Inversion."
+  },
+  "exceptions": [
+    "Compare with AgCN which gives isocyanide (R–NC)!"
+  ],
+  "commonExamTraps": [
+    "Writing R–NC instead of R–CN for KCN."
+  ],
+  "examples": [
+    {
+      "exampleId": "kcn-ex-1",
+      "title": "Bromoethane to Propanenitrile",
+      "question": "Predict the product: CH3CH2Br + KCN / EtOH-H2O.",
+      "reactant": "Bromoethane",
+      "reagent": "KCN (alc.)",
+      "conditions": "Reflux",
+      "expectedProduct": "Propanenitrile (CH3CH2CN)",
+      "equation": "CH3CH2Br + KCN ──▶ CH3CH2CN + KBr",
+      "stepByStepSolution": [
+        "Free CN⁻ attacks via C-atom."
+      ],
+      "explanation": "NCERT Unit 10 step-up reaction.",
+      "relevantConcept": "Ambident nucleophile (KCN)",
+      "commonMistake": "Writing ethyl isocyanide.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kcn-ex-2",
+      "title": "Step-Up Carboxylic Acid Synthesis",
+      "question": "How is propanoic acid prepared from bromoethane?",
+      "reactant": "CH3CH2Br",
+      "reagent": "KCN (alc.)",
+      "conditions": "1. KCN, 2. H3O⁺/Δ",
+      "expectedProduct": "Propanoic acid",
+      "equation": "CH3CH2Br ──(KCN)──▶ CH3CH2CN ──(H3O⁺)──▶ CH3CH2COOH",
+      "stepByStepSolution": [
+        "Cyanation adds 1 C; hydrolysis converts –CN to –COOH."
+      ],
+      "explanation": "Classic NCERT step-up.",
+      "relevantConcept": "Chain elongation via KCN",
+      "commonMistake": "Writing ethanoic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kcn-ex-3",
+      "title": "KCN vs AgCN",
+      "question": "Why does KCN give R–CN while AgCN gives R–NC?",
+      "reactant": "R–Br",
+      "reagent": "KCN (alc.)",
+      "conditions": "KCN vs AgCN",
+      "expectedProduct": "KCN is ionic (C-lone pair free); AgCN is covalent (N-lone pair attacks)",
+      "equation": "KCN → RCN; AgCN → RNC",
+      "stepByStepSolution": [
+        "Covalent Ag–C bond blocks C-attack."
+      ],
+      "explanation": "Direct NCERT Unit 10 explanation.",
+      "relevantConcept": "Ambident nucleophile control",
+      "commonMistake": "Reversing the two.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 19,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,127 @@
+{
+  "reagentId": "pcl5",
+  "name": "Phosphorus Pentachloride",
+  "formula": "PCl5",
+  "abbreviation": "PCl5",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Chlorination",
+    "gem-Dichlorination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alcohol",
+    "Carboxylic Acid",
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alcohol / Carboxylic Acid",
+      "startingExample": "R–OH / RCOOH",
+      "product": "R–Cl / RCOCl + POCl3 + HCl",
+      "productExample": "R–Cl / RCOCl",
+      "conditions": "25–60 °C"
+    },
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "CH3COCH3",
+      "product": "gem-Dichloride",
+      "productExample": "CH3CCl2CH3 + POCl3",
+      "conditions": "PCl5, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous, 25–80 °C"
+  ],
+  "mechanismSummary": "Converts –OH to –Cl (inversion) and exchanges carbonyl oxygen (=O) for two chlorines (=Cl2) with POCl3 as byproduct.",
+  "selectivity": {
+    "chemoselectivity": "Reacts with any –OH or C=O group.",
+    "regioselectivity": "Replaces O with Cl.",
+    "stereoselectivity": "Inversion for chiral 2° alcohols."
+  },
+  "exceptions": [
+    "With amides (RCONH2), PCl5 dehydrates them to nitriles (RCN) via imidoyl chloride!"
+  ],
+  "commonExamTraps": [
+    "Forgetting that PCl5 converts ketones/aldehydes into gem-dichlorides."
+  ],
+  "examples": [
+    {
+      "exampleId": "pcl5-ex-1",
+      "title": "Acetone to 2,2-Dichloropropane",
+      "question": "Predict the product: CH3COCH3 + PCl5.",
+      "reactant": "Propanone",
+      "reagent": "PCl5",
+      "conditions": "Anhydrous",
+      "expectedProduct": "2,2-Dichloropropane + POCl3",
+      "equation": "CH3COCH3 + PCl5 ──▶ CH3CCl2CH3 + POCl3",
+      "stepByStepSolution": [
+        "Oxygen-chlorine exchange at C=O."
+      ],
+      "explanation": "gem-Dichloride synthesis.",
+      "relevantConcept": "Carbonyl chlorination",
+      "commonMistake": "Writing chloroacetone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pcl5-ex-2",
+      "title": "Alcohol to Alkyl Chloride",
+      "question": "Predict the products: C2H5OH + PCl5.",
+      "reactant": "Ethanol",
+      "reagent": "PCl5",
+      "conditions": "25 °C",
+      "expectedProduct": "Chloroethane + POCl3 + HCl↑",
+      "equation": "C2H5OH + PCl5 ──▶ C2H5Cl + POCl3 + HCl",
+      "stepByStepSolution": [
+        "1 mol PCl5 per mol alcohol."
+      ],
+      "explanation": "NCERT Unit 10.",
+      "relevantConcept": "PCl5 alcohol chlorination",
+      "commonMistake": "Writing H3PO3 as byproduct (that is PCl3!).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "pcl5-ex-3",
+      "title": "Benzaldehyde to Benzal Chloride",
+      "question": "Predict the product: PhCHO + PCl5.",
+      "reactant": "Benzaldehyde",
+      "reagent": "PCl5",
+      "conditions": "Warm",
+      "expectedProduct": "Benzal chloride (PhCHCl2) + POCl3",
+      "equation": "PhCHO + PCl5 ──▶ PhCHCl2 + POCl3",
+      "stepByStepSolution": [
+        "–CHO converts to –CHCl2."
+      ],
+      "explanation": "gem-Dihalide from aldehyde.",
+      "relevantConcept": "Aldehyde gem-dichlorination",
+      "commonMistake": "Writing benzoyl chloride.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Units 10 & 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 2,
+  "examTier": "NCERT_CORE"
+}

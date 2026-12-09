@@ -1,0 +1,167 @@
+{
+  "reactionId": "baeyer-villiger-oxidation",
+  "name": "Baeyer–Villiger Oxidation",
+  "aliases": [
+    "Peracid Ketone-to-Ester Oxidation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Ketone or Aldehyde"
+  ],
+  "reagents": [
+    "m-CPBA, CF3CO3H, or RCO3H"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "CH2Cl2, 0–25 °C"
+  ],
+  "products": [
+    "Ester (from acyclic ketone)",
+    "Lactone (from cyclic ketone)"
+  ],
+  "equation": "C6H5COCH3 + m-CPBA ──▶ C6H5OCOCH3 + m-CBA",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Ketone or Aldehyde",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Ketone or Aldehyde",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "Ester (from acyclic ketone)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Ester (from acyclic ketone)",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Peracid adds to C=O to form a Criegee intermediate; concerted 1,2-migration of the group with higher migratory aptitude (H > 3° > 2° ≈ Ph > 1° > Me) onto the peroxy oxygen expels carboxylate to give an ester/lactone.",
+    "electronMovement": "RCO3H adds to C=O → Criegee intermediate → 1,2-shift to O with RCOO⁻ departure.",
+    "intermediates": [
+      "Criegee tetrahedral intermediate"
+    ],
+    "rateDeterminingStep": "Concerted migration and O–O bond cleavage",
+    "stereochemistry": "100% retention of configuration at the migrating chiral carbon.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Criegee Intermediate",
+        "description": "Peracid attacks C=O.",
+        "electronMovement": "RCO3H adds to C=O → Criegee intermediate → 1,2-shift to O with RCOO⁻ departure.",
+        "intermediate": "RC(OH)(R')OOCOR''"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Stereoretentive 1,2-Shift",
+        "description": "More electron-rich group migrates to O, yielding ester/lactone.",
+        "electronMovement": "RCO3H adds to C=O → Criegee intermediate → 1,2-shift to O with RCOO⁻ departure."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "baeyer-villiger-oxidation-ex-1",
+      "title": "Acetophenone to Phenyl Acetate",
+      "question": "Predict the major product when PhCOCH3 undergoes Baeyer–Villiger Oxidation with m-CPBA, CF3CO3H, or RCO3H.",
+      "reactant": "PhCOCH3",
+      "reagent": "m-CPBA, CF3CO3H, or RCO3H",
+      "conditions": "CH2Cl2, 0–25 °C",
+      "expectedProduct": "PhOCOCH3",
+      "equation": "PhCOCH3 --(m-CPBA, CF3CO3H, or RCO3H)--> PhOCOCH3",
+      "stepByStepSolution": [
+        "Treat PhCOCH3 with m-CPBA, CF3CO3H, or RCO3H.",
+        "Major product: PhOCOCH3."
+      ],
+      "explanation": "Phenyl migrates preferentially over methyl.",
+      "relevantConcept": "Acetophenone to Phenyl Acetate",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Baeyer–Villiger Oxidation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "baeyer-villiger-oxidation-ex-2",
+      "title": "Cyclohexanone to ε-Caprolactone",
+      "question": "Predict the major product when Cyclohexanone undergoes Baeyer–Villiger Oxidation with m-CPBA, CF3CO3H, or RCO3H.",
+      "reactant": "Cyclohexanone",
+      "reagent": "m-CPBA, CF3CO3H, or RCO3H",
+      "conditions": "CH2Cl2, 0–25 °C",
+      "expectedProduct": "ε-Caprolactone (7-membered lactone)",
+      "equation": "Cyclohexanone --(m-CPBA, CF3CO3H, or RCO3H)--> ε-Caprolactone (7-membered lactone)",
+      "stepByStepSolution": [
+        "Treat Cyclohexanone with m-CPBA, CF3CO3H, or RCO3H.",
+        "Major product: ε-Caprolactone (7-membered lactone)."
+      ],
+      "explanation": "Ring expansion by oxygen insertion.",
+      "relevantConcept": "Cyclohexanone to ε-Caprolactone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Baeyer–Villiger Oxidation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "baeyer-villiger-oxidation-ex-3",
+      "title": "Unsymmetrical Cyclic Ketone",
+      "question": "Predict the major product when 2-Methylcyclopentanone undergoes Baeyer–Villiger Oxidation with m-CPBA, CF3CO3H, or RCO3H.",
+      "reactant": "2-Methylcyclopentanone",
+      "reagent": "m-CPBA, CF3CO3H, or RCO3H",
+      "conditions": "CH2Cl2, 0–25 °C",
+      "expectedProduct": "6-Methyltetrahydro-2H-pyran-2-one (δ-valerolactone)",
+      "equation": "2-Methylcyclopentanone --(m-CPBA, CF3CO3H, or RCO3H)--> 6-Methyltetrahydro-2H-pyran-2-one (δ-valerolactone)",
+      "stepByStepSolution": [
+        "Treat 2-Methylcyclopentanone with m-CPBA, CF3CO3H, or RCO3H.",
+        "Major product: 6-Methyltetrahydro-2H-pyran-2-one (δ-valerolactone)."
+      ],
+      "explanation": "2° carbon migrates preferentially over 1° CH2.",
+      "relevantConcept": "Unsymmetrical Cyclic Ketone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Baeyer–Villiger Oxidation.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Aryl aldehydes with o/p-OH/OMe give phenols via formate hydrolysis (Dakin-like)."
+  ],
+  "exceptions": [
+    "Migratory aptitude: H > 3° > 2° ≈ Ph > 1° > Me."
+  ],
+  "importantObservations": [
+    "Always inserts oxygen on the side of the group with higher migratory aptitude."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

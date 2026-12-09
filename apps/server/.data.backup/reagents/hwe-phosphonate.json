@@ -1,0 +1,129 @@
+{
+  "reagentId": "hwe-phosphonate",
+  "name": "Horner-Wadsworth-Emmons (HWE) Reagent",
+  "formula": "(EtO)2P(O)CH2COOR / NaH",
+  "abbreviation": "HWE Reagent",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Olefination",
+    "HWE Reaction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "Aldehyde / Ketone",
+      "product": "(E)-α,β-Unsaturated ester",
+      "productExample": "(E)-α,β-Unsaturated ester",
+      "conditions": "(EtO)2P(O)CH2COOEt, NaH / THF"
+    },
+    {
+      "startingGroup": "Aldehyde + (CF3CH2O)2P(O)CH2COOR",
+      "startingExample": "Aldehyde + (CF3CH2O)2P(O)CH2COOR",
+      "product": "(Z)-α,β-Unsaturated ester (Still-Gennari)",
+      "productExample": "(Z)-α,β-Unsaturated ester (Still-Gennari)",
+      "conditions": "KHMDS, 18-crown-6, THF, -78 °C"
+    }
+  ],
+  "reactionConditions": [
+    "NaH or t-BuOK in THF",
+    "0 °C to RT"
+  ],
+  "mechanismSummary": "Deprotonation of a phosphonate ester generates a stabilized phosphonate carbanion that is more nucleophilic than stabilized Wittig ylides. Reversible addition to aldehydes/ketones followed by syn-elimination of water-soluble (EtO)2PO2- gives predominantly (E)-α,β-unsaturated esters.",
+  "selectivity": {
+    "chemoselectivity": "Reacts with aldehydes and ketones (including hindered ketones where stabilized Wittig ylides fail).",
+    "regioselectivity": "Forms C=C strictly at the carbonyl site.",
+    "stereoselectivity": "Strongly favors (E)-alkenes under standard NaH/THF conditions (Still-Gennari modification uses CF3CH2O- phosphonate for Z-selectivity)."
+  },
+  "exceptions": [
+    "Requires an electron-withdrawing group (-COOR, -CN, -COR) on the phosphonate; unstabilized phosphonates do not eliminate readily."
+  ],
+  "commonExamTraps": [
+    "Confusing the water-soluble phosphate byproduct (EtO)2PO2- Na+ with insoluble Ph3P=O from Wittig."
+  ],
+  "examples": [
+    {
+      "exampleId": "hwe-phosphonate-ex-1",
+      "title": "Synthesis of (E)-Ethyl Cinnamate",
+      "question": "Predict the major product of PhCHO + (EtO)2P(O)CH2COOEt with NaH in THF.",
+      "reactant": "PhCHO",
+      "reagent": "HWE Reagent",
+      "conditions": "NaH / THF",
+      "expectedProduct": "(E)-Ethyl cinnamate",
+      "equation": "PhCHO + (EtO)2P(O)CH2COOEt -> (E)-PhCH=CHCOOEt + (EtO)2PO2-Na+",
+      "stepByStepSolution": [
+        "NaH deprotonates phosphonate.",
+        "Addition to PhCHO and syn-elimination of phosphate gives (E)-cinnamate."
+      ],
+      "explanation": "High (E)-selectivity and easy aqueous removal of phosphate byproduct.",
+      "relevantConcept": "Horner-Wadsworth-Emmons olefination.",
+      "commonMistake": "Predicting (Z)-ethyl cinnamate.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hwe-phosphonate-ex-2",
+      "title": "Ketone Olefination Advantage over Wittig",
+      "question": "Why is HWE preferred over Ph3P=CHCOOEt for converting cyclohexanone to ethyl cyclohexylideneacetate?",
+      "reactant": "Cyclohexanone",
+      "reagent": "HWE Reagent",
+      "conditions": "(EtO)2P(O)CH2COOEt, NaH / THF",
+      "expectedProduct": "Ethyl 2-cyclohexylideneacetate",
+      "equation": "Cyclohexanone + (EtO)2P(O)CH2COOEt -> Ethyl 2-cyclohexylideneacetate",
+      "stepByStepSolution": [
+        "Phosphonate carbanion is less delocalized and more nucleophilic than Ph3P=CHCOOEt.",
+        "Reacts smoothly even with ketones."
+      ],
+      "explanation": "Higher reactivity of phosphonate anions.",
+      "relevantConcept": "HWE vs stabilized Wittig.",
+      "commonMistake": "Assuming Wittig and HWE have identical reactivity.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "hwe-phosphonate-ex-3",
+      "title": "Aldehyde Selectivity over Ester",
+      "question": "Predict the product of OHC-(CH2)3-COOMe + (EtO)2P(O)CH2CN / NaH.",
+      "reactant": "OHC-(CH2)3-COOMe",
+      "reagent": "HWE Reagent",
+      "conditions": "NaH / THF",
+      "expectedProduct": "(E)-NC-CH=CH-(CH2)3-COOMe",
+      "equation": "OHC(CH2)3COOMe + (EtO)2P(O)CH2CN -> (E)-NCCH=CH(CH2)3COOMe",
+      "stepByStepSolution": [
+        "Carbanion selectively olefinates the aldehyde while leaving the methyl ester intact."
+      ],
+      "explanation": "Aldehydes are far more electrophilic than esters.",
+      "relevantConcept": "Chemoselective HWE.",
+      "commonMistake": "Expecting attack at the ester.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 259,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

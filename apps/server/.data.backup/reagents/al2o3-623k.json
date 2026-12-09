@@ -1,0 +1,127 @@
+{
+  "reagentId": "al2o3-623k",
+  "name": "Alumina (Vapor-Phase Dehydration)",
+  "formula": "Al2O3 / 623 K",
+  "abbreviation": "Al2O3 / 623 K",
+  "category": "Dehydrating Agents",
+  "redoxProperty": "Lewis Acid",
+  "reactionType": [
+    "Vapor-Phase Dehydration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ethanol",
+      "startingExample": "Ethanol",
+      "product": "Ethene (at 623 K)",
+      "productExample": "Ethene (at 623 K)",
+      "conditions": "Al2O3, 623 K"
+    },
+    {
+      "startingGroup": "2 Ethanol",
+      "startingExample": "2 Ethanol",
+      "product": "Diethyl ether (at 523 K)",
+      "productExample": "Diethyl ether (at 523 K)",
+      "conditions": "Al2O3, 523 K"
+    }
+  ],
+  "reactionConditions": [
+    "Al2O3 catalyst",
+    "623 K (alkene) or 523 K (ether)"
+  ],
+  "mechanismSummary": "Lewis-acidic Al2O3 surface coordinates -OH and promotes vapor-phase dehydration to alkenes at 623 K or ethers at 523 K, generally minimizing carbocation rearrangement compared to strong protic acids.",
+  "selectivity": {
+    "chemoselectivity": "Clean industrial vapor-phase dehydration.",
+    "regioselectivity": "Often gives less rearrangement than H2SO4.",
+    "stereoselectivity": "Surface-mediated elimination."
+  },
+  "exceptions": [
+    "Temperature-dependent: 523 K gives ether, 623 K gives alkene."
+  ],
+  "commonExamTraps": [
+    "Confusing Al2O3/623 K (dehydration -> alkene) with Cu/573 K (dehydrogenation -> aldehyde/ketone)."
+  ],
+  "examples": [
+    {
+      "exampleId": "al2o3-623k-ex-1",
+      "title": "Ethanol to Ethene",
+      "question": "Predict the major product when CH3CH2OH is treated with Al2O3 / 623 K.",
+      "reactant": "CH3CH2OH",
+      "reagent": "Al2O3 / 623 K",
+      "conditions": "Al2O3 / 623 K",
+      "expectedProduct": "CH2=CH2 + H2O",
+      "equation": "CH3CH2OH --(Al2O3 / 623 K)--> CH2=CH2 + H2O",
+      "stepByStepSolution": [
+        "Apply Al2O3 / 623 K under standard conditions to CH3CH2OH.",
+        "Obtain CH2=CH2 + H2O."
+      ],
+      "explanation": "Vapor-phase dehydration at 623 K.",
+      "relevantConcept": "Ethanol to Ethene",
+      "commonMistake": "Confusing selectivity or stoichiometry of Al2O3 / 623 K.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "al2o3-623k-ex-2",
+      "title": "Ethanol to Diethyl Ether at 523 K",
+      "question": "Predict the major product when 2 CH3CH2OH is treated with Al2O3 / 623 K.",
+      "reactant": "2 CH3CH2OH",
+      "reagent": "Al2O3 / 623 K",
+      "conditions": "Al2O3 / 623 K",
+      "expectedProduct": "CH3CH2OCH2CH3 + H2O",
+      "equation": "2 CH3CH2OH --(Al2O3 / 623 K)--> CH3CH2OCH2CH3 + H2O",
+      "stepByStepSolution": [
+        "Apply Al2O3 / 623 K under standard conditions to 2 CH3CH2OH.",
+        "Obtain CH3CH2OCH2CH3 + H2O."
+      ],
+      "explanation": "Lower temperature gives ether.",
+      "relevantConcept": "Ethanol to Diethyl Ether at 523 K",
+      "commonMistake": "Confusing selectivity or stoichiometry of Al2O3 / 623 K.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "al2o3-623k-ex-3",
+      "title": "Contrast with Cu / 573 K",
+      "question": "Predict the major product when Propan-1-ol is treated with Al2O3 / 623 K.",
+      "reactant": "Propan-1-ol",
+      "reagent": "Al2O3 / 623 K",
+      "conditions": "Al2O3 / 623 K",
+      "expectedProduct": "Propene (with Al2O3) vs Propanal (with Cu)",
+      "equation": "Propan-1-ol --(Al2O3 / 623 K)--> Propene (with Al2O3) vs Propanal (with Cu)",
+      "stepByStepSolution": [
+        "Apply Al2O3 / 623 K under standard conditions to Propan-1-ol.",
+        "Obtain Propene (with Al2O3) vs Propanal (with Cu)."
+      ],
+      "explanation": "Al2O3 dehydrates; Cu dehydrogenates.",
+      "relevantConcept": "Contrast with Cu / 573 K",
+      "commonMistake": "Confusing selectivity or stoichiometry of Al2O3 / 623 K.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 86,
+  "examTier": "NCERT_CORE"
+}

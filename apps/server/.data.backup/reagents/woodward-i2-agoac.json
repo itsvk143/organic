@@ -1,0 +1,122 @@
+{
+  "reagentId": "woodward-i2-agoac",
+  "name": "Iodine & Silver Acetate (Wet Woodward)",
+  "formula": "1. I2, AgOAc, wet AcOH, 2. OH⁻",
+  "abbreviation": "I2 / AgOAc (wet - Woodward)",
+  "category": "Special Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Woodward Syn-Dihydroxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cyclohexene",
+      "startingExample": "C6H10",
+      "product": "cis-Cyclohexane-1,2-diol",
+      "productExample": "cis-1,2-Cyclohexanediol",
+      "conditions": "Wet AcOH, then OH⁻/H2O"
+    },
+    {
+      "startingGroup": "Steroid Alkene",
+      "startingExample": "Cholesterol derivative",
+      "product": "cis-Diol (from more hindered/less hindered face)",
+      "productExample": "cis-Diol",
+      "conditions": "Wet I2/AgOAc"
+    }
+  ],
+  "reactionConditions": [
+    "Wet acetic acid (AcOH + H2O), followed by OH⁻"
+  ],
+  "mechanismSummary": "Water intercepts the cyclic acetoxonium ion at the central C⁺ carbon (ortho-ester hydrolysis), retaining both C–O bonds on the same face to yield a cis-hydroxyacetate → cis-1,2-diol.",
+  "selectivity": {
+    "chemoselectivity": "Stereospecific syn-dihydroxylation without OsO4.",
+    "regioselectivity": "Alkene carbons.",
+    "stereoselectivity": "100% SYN-dihydroxylation → cis-diol from cyclohexene."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Writing trans-diol when wet AcOH is specified."
+  ],
+  "examples": [
+    {
+      "exampleId": "woodward-i2-agoac-ex-1",
+      "title": "Cyclohexene Woodward",
+      "question": "Predict the stereoisomer: Cyclohexene + 1. I2, AgOAc, wet AcOH, 2. OH⁻.",
+      "reactant": "Cyclohexene",
+      "reagent": "I2 / AgOAc (wet - Woodward)",
+      "conditions": "Wet AcOH",
+      "expectedProduct": "cis-Cyclohexane-1,2-diol",
+      "equation": "Cyclohexene ──(wet I2/AgOAc, OH⁻)──▶ cis-1,2-Cyclohexanediol",
+      "stepByStepSolution": [
+        "Water hydrolyses cyclic acetoxonium without C–O cleavage."
+      ],
+      "explanation": "Syn-dihydroxylation.",
+      "relevantConcept": "Woodward modification",
+      "commonMistake": "Writing trans-diol.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "woodward-i2-agoac-ex-2",
+      "title": "Comparison with OsO4",
+      "question": "On a chiral bridged alkene, how can Woodward syn-diol differ from OsO4 syn-diol?",
+      "reactant": "Hindered alkene",
+      "reagent": "I2 / AgOAc (wet - Woodward)",
+      "conditions": "OsO4 vs Woodward",
+      "expectedProduct": "OsO4 attacks less hindered face; Woodward puts OH on MORE hindered face (via iodonium on less hindered face)",
+      "equation": "Opposite facial syn-diols!",
+      "stepByStepSolution": [
+        "I2 attacks less hindered face first, so AcO⁻ opens from the more hindered face!"
+      ],
+      "explanation": "Classic steroid chemistry trick.",
+      "relevantConcept": "Opposite facial syn-dihydroxylation",
+      "commonMistake": "Assuming both always give the same diastereomer.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "woodward-i2-agoac-ex-3",
+      "title": "cis-But-2-ene Woodward",
+      "question": "Predict the stereoisomer: cis-but-2-ene + Woodward reagent.",
+      "reactant": "cis-But-2-ene",
+      "reagent": "I2 / AgOAc (wet - Woodward)",
+      "conditions": "Wet AcOH, OH⁻",
+      "expectedProduct": "meso-Butane-2,3-diol",
+      "equation": "cis-But-2-ene ──(Woodward)──▶ meso-2,3-Butanediol",
+      "stepByStepSolution": [
+        "cis + syn = meso."
+      ],
+      "explanation": "Same net stereochemistry as OsO4 on simple alkenes.",
+      "relevantConcept": "Syn addition",
+      "commonMistake": "Writing racemic.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Advanced",
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 135,
+  "examTier": "JEE_MAIN_ADV"
+}

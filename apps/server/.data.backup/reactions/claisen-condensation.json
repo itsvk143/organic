@@ -1,0 +1,167 @@
+{
+  "reactionId": "claisen-condensation",
+  "name": "Claisen Condensation",
+  "aliases": [
+    "Ester Self-Condensation",
+    "Dieckmann Cyclization (intramolecular)"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Ester with at least 2 α-hydrogens (RCH2COOEt)"
+  ],
+  "reagents": [
+    "Stoichiometric NaOEt / EtOH",
+    "H3O+ workup"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "1. NaOEt/EtOH, 60–80 °C, 2. H3O+"
+  ],
+  "products": [
+    "β-Keto ester (RCH2COCH(R)COOEt) + EtOH"
+  ],
+  "equation": "2 CH3COOC2H5 ──(1. NaOEt 2. H⁺)──▶ CH3COCH2COOC2H5 + C2H5OH",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Ester with at least 2 α-hydrogens (RCH2COOEt)",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "Ester with at least 2 α-hydr",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    },
+    "productDiagram": {
+      "title": "β-Keto ester (RCH2COCH(R)COOEt) + EtOH",
+      "width": 240,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "β-Keto ester (RCH2COCH(R)COO",
+          "x": 120,
+          "y": 40
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Ester enolate attacks a second ester via nucleophilic acyl substitution, expelling EtO-. Irreversible deprotonation of the doubly α-CH2 of the β-keto ester drives the equilibrium forward; H3O+ restores the neutral product.",
+    "electronMovement": "Enolate attacks C=O of 2nd ester → -EtO⁻ → Deprotonates β-keto ester → H3O⁺.",
+    "intermediates": [
+      "Ester enolate",
+      "Tetrahedral intermediate",
+      "β-Keto ester enolate"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Acyl Substitution",
+        "description": "Enolate attacks 2nd ester and expels EtO⁻.",
+        "electronMovement": "Enolate attacks C=O of 2nd ester → -EtO⁻ → Deprotonates β-keto ester → H3O⁺."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Thermodynamic Trap & Workup",
+        "description": "EtO⁻ deprotonates β-keto ester; H3O+ isolates product.",
+        "electronMovement": "Enolate attacks C=O of 2nd ester → -EtO⁻ → Deprotonates β-keto ester → H3O⁺."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "claisen-condensation-ex-1",
+      "title": "Ethyl Acetate to Ethyl Acetoacetate",
+      "question": "Predict the major product when 2 CH3COOEt undergoes this reaction with 1. NaOEt / EtOH, 2. H+.",
+      "reactant": "2 CH3COOEt",
+      "reagent": "1. NaOEt / EtOH, 2. H+",
+      "conditions": "1. NaOEt / EtOH, 2. H+",
+      "expectedProduct": "CH3COCH2COOEt + EtOH",
+      "equation": "2 CH3COOEt --(1. NaOEt / EtOH, 2. H+)--> CH3COCH2COOEt + EtOH",
+      "stepByStepSolution": [
+        "Treat 2 CH3COOEt with 1. NaOEt / EtOH, 2. H+.",
+        "Major product formed: CH3COCH2COOEt + EtOH."
+      ],
+      "explanation": "Classic β-keto ester synthesis.",
+      "relevantConcept": "Ethyl Acetate to Ethyl Acetoacetate",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. NaOEt / EtOH, 2. H+.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "claisen-condensation-ex-2",
+      "title": "Dieckmann Cyclization",
+      "question": "Predict the major product when Diethyl adipate undergoes this reaction with 1. NaOEt / EtOH, 2. H+.",
+      "reactant": "Diethyl adipate",
+      "reagent": "1. NaOEt / EtOH, 2. H+",
+      "conditions": "1. NaOEt / EtOH, 2. H+",
+      "expectedProduct": "2-(Ethoxycarbonyl)cyclopentanone",
+      "equation": "Diethyl adipate --(1. NaOEt / EtOH, 2. H+)--> 2-(Ethoxycarbonyl)cyclopentanone",
+      "stepByStepSolution": [
+        "Treat Diethyl adipate with 1. NaOEt / EtOH, 2. H+.",
+        "Major product formed: 2-(Ethoxycarbonyl)cyclopentanone."
+      ],
+      "explanation": "Intramolecular 1,6-diester cyclization.",
+      "relevantConcept": "Dieckmann Cyclization",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. NaOEt / EtOH, 2. H+.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "claisen-condensation-ex-3",
+      "title": "Crossed Claisen with Ethyl Benzoate",
+      "question": "Predict the major product when PhCOOEt + CH3COOEt undergoes this reaction with 1. NaOEt / EtOH, 2. H+.",
+      "reactant": "PhCOOEt + CH3COOEt",
+      "reagent": "1. NaOEt / EtOH, 2. H+",
+      "conditions": "1. NaOEt / EtOH, 2. H+",
+      "expectedProduct": "Ethyl benzoylacetate",
+      "equation": "PhCOOEt + CH3COOEt --(1. NaOEt / EtOH, 2. H+)--> Ethyl benzoylacetate",
+      "stepByStepSolution": [
+        "Treat PhCOOEt + CH3COOEt with 1. NaOEt / EtOH, 2. H+.",
+        "Major product formed: Ethyl benzoylacetate."
+      ],
+      "explanation": "Non-enolizable PhCOOEt acts as electrophile.",
+      "relevantConcept": "Crossed Claisen with Ethyl Benzoate",
+      "commonMistake": "Misidentifying product or stereochemistry for 1. NaOEt / EtOH, 2. H+.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Esters with only 1 α-H fail with NaOEt."
+  ],
+  "exceptions": [
+    "Always match alkoxide base to ester alkoxy group (NaOEt for ethyl esters)."
+  ],
+  "importantObservations": [
+    "Stoichiometric (not catalytic) base is required."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

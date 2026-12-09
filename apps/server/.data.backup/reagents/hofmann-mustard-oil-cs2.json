@@ -1,0 +1,128 @@
+{
+  "reagentId": "hofmann-mustard-oil-cs2",
+  "name": "Carbon Disulfide + Mercuric Chloride (Mustard Oil)",
+  "formula": "CS2 + HgCl2",
+  "abbreviation": "CS2 / HgCl2",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Hofmann Mustard Oil Reaction",
+    "Amine Differentiation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Amine",
+    "2° Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Amine (RNH2)",
+      "startingExample": "1° Amine (RNH2)",
+      "product": "Alkyl isothiocyanate (R-N=C=S, mustard oil smell) + HgS↓",
+      "productExample": "Alkyl isothiocyanate (R-N=C=S, mustard oil smell) + HgS↓",
+      "conditions": "1. CS2, 2. HgCl2, Δ"
+    },
+    {
+      "startingGroup": "2° Amine (R2NH)",
+      "startingExample": "2° Amine (R2NH)",
+      "product": "Dithiocarbamic acid salt (no mustard oil smell)",
+      "productExample": "Dithiocarbamic acid salt (no mustard oil smell)",
+      "conditions": "CS2 + HgCl2"
+    }
+  ],
+  "reactionConditions": [
+    "CS2, then aq. HgCl2, warm"
+  ],
+  "mechanismSummary": "1° amine adds to CS2 to form a dithiocarbamic acid (RNHCS2H); HgCl2 precipitates black HgS and eliminates H2S to yield pungent alkyl isothiocyanate (R–N=C=S).",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes 1° amines (mustard oil odor + black HgS) from 2° (no R-NCS) and 3° (no reaction).",
+    "regioselectivity": "Reacts at -NH2.",
+    "stereoselectivity": "Retains chirality on R."
+  },
+  "exceptions": [
+    "Aniline reacts slowly with CS2 alone (needs NH3 or base to form diphenylthiourea first)."
+  ],
+  "commonExamTraps": [
+    "Confusing isothiocyanate (R-N=C=S, mustard oil) with isocyanide (R-NC, carbylamine)."
+  ],
+  "examples": [
+    {
+      "exampleId": "hofmann-mustard-oil-cs2-ex-1",
+      "title": "Ethylamine Mustard Oil Test",
+      "question": "Predict the major product when CH3CH2NH2 is treated with CS2 / HgCl2.",
+      "reactant": "CH3CH2NH2",
+      "reagent": "CS2 / HgCl2",
+      "conditions": "CS2 / HgCl2",
+      "expectedProduct": "CH3CH2-N=C=S + HgS↓ + 2 HCl",
+      "equation": "CH3CH2NH2 --(CS2 / HgCl2)--> CH3CH2-N=C=S + HgS↓ + 2 HCl",
+      "stepByStepSolution": [
+        "Apply CS2 / HgCl2 under standard conditions to CH3CH2NH2.",
+        "Obtain CH3CH2-N=C=S + HgS↓ + 2 HCl."
+      ],
+      "explanation": "Pungent mustard-oil odor confirms 1° amine.",
+      "relevantConcept": "Ethylamine Mustard Oil Test",
+      "commonMistake": "Confusing selectivity or stoichiometry of CS2 / HgCl2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hofmann-mustard-oil-cs2-ex-2",
+      "title": "Diethylamine Differentiation",
+      "question": "Predict the major product when (CH3CH2)2NH is treated with CS2 / HgCl2.",
+      "reactant": "(CH3CH2)2NH",
+      "reagent": "CS2 / HgCl2",
+      "conditions": "CS2 / HgCl2",
+      "expectedProduct": "No isothiocyanate formed",
+      "equation": "(CH3CH2)2NH --(CS2 / HgCl2)--> No isothiocyanate formed",
+      "stepByStepSolution": [
+        "Apply CS2 / HgCl2 under standard conditions to (CH3CH2)2NH.",
+        "Obtain No isothiocyanate formed."
+      ],
+      "explanation": "2° amine lacks second N-H for elimination.",
+      "relevantConcept": "Diethylamine Differentiation",
+      "commonMistake": "Confusing selectivity or stoichiometry of CS2 / HgCl2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hofmann-mustard-oil-cs2-ex-3",
+      "title": "Triethylamine Differentiation",
+      "question": "Predict the major product when (CH3CH2)3N is treated with CS2 / HgCl2.",
+      "reactant": "(CH3CH2)3N",
+      "reagent": "CS2 / HgCl2",
+      "conditions": "CS2 / HgCl2",
+      "expectedProduct": "No reaction",
+      "equation": "(CH3CH2)3N --(CS2 / HgCl2)--> No reaction",
+      "stepByStepSolution": [
+        "Apply CS2 / HgCl2 under standard conditions to (CH3CH2)3N.",
+        "Obtain No reaction."
+      ],
+      "explanation": "3° amine has no N-H.",
+      "relevantConcept": "Triethylamine Differentiation",
+      "commonMistake": "Confusing selectivity or stoichiometry of CS2 / HgCl2.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 196,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,127 @@
+{
+  "reagentId": "br2-h2o",
+  "name": "Bromine Water",
+  "formula": "Br2 / H2O",
+  "abbreviation": "Br2 / H2O",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Mild Aldose Oxidation",
+    "Electrophilic Bromination (Phenol/Aniline)"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldose / Aldehyde",
+    "Phenol",
+    "Aniline",
+    "Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "D-Glucose (Aldose)",
+      "startingExample": "D-Glucose",
+      "product": "D-Gluconic Acid (only –CHO oxidised)",
+      "productExample": "D-Gluconic acid",
+      "conditions": "aq. Br2, 25 °C"
+    },
+    {
+      "startingGroup": "Phenol / Aniline",
+      "startingExample": "C6H5OH",
+      "product": "2,4,6-Tribromophenol (white ppt)",
+      "productExample": "2,4,6-Br3C6H2OH",
+      "conditions": "aq. Br2"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous Br2, room temperature"
+  ],
+  "mechanismSummary": "Mild HOBr/Br2 oxidises –CHO of aldoses to –COOH without touching –CH2OH or 2° –OH, and does not oxidise ketoses (distinguishes aldose vs ketose).",
+  "selectivity": {
+    "chemoselectivity": "Oxidises aldoses (+) but NOT ketoses (-).",
+    "regioselectivity": "C-1 aldehyde of aldoses; 2,4,6-positions of phenol/aniline.",
+    "stereoselectivity": "Preserves C-2..C-5 stereocentres in sugars."
+  },
+  "exceptions": [
+    "Fructose (a ketose) does NOT decolourise Br2/H2O!"
+  ],
+  "commonExamTraps": [
+    "Thinking fructose reacts with Br2/H2O (it does NOT, unlike Tollens/Fehling!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "br2-h2o-ex-1",
+      "title": "Glucose to Gluconic Acid",
+      "question": "Predict the product: D-Glucose + Br2 / H2O.",
+      "reactant": "D-Glucose",
+      "reagent": "Br2 / H2O",
+      "conditions": "25 °C",
+      "expectedProduct": "D-Gluconic acid",
+      "equation": "D-Glucose + Br2 + H2O ──▶ D-Gluconic acid + 2 HBr",
+      "stepByStepSolution": [
+        "Mild oxidant selectively oxidises –CHO to –COOH."
+      ],
+      "explanation": "NCERT Unit 14 proof of –CHO group in glucose.",
+      "relevantConcept": "Aldose oxidation",
+      "commonMistake": "Writing glucaric acid (needs conc. HNO3).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-h2o-ex-2",
+      "title": "Glucose vs Fructose Distinction",
+      "question": "Which reagent distinguishes D-glucose from D-fructose: Tollens, Fehling, or Br2/H2O?",
+      "reactant": "Glucose vs Fructose",
+      "reagent": "Br2 / H2O",
+      "conditions": "25 °C",
+      "expectedProduct": "Br2/H2O (Glucose decolourises it; Fructose does not)",
+      "equation": "Glucose + Br2/H2O → Gluconic acid; Fructose + Br2/H2O → No reaction",
+      "stepByStepSolution": [
+        "Br2/H2O is acidic/neutral, so fructose cannot tautomerise to glucose."
+      ],
+      "explanation": "Classic Biomolecules distinction.",
+      "relevantConcept": "Aldose vs ketose test",
+      "commonMistake": "Picking Tollens or Fehling.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "br2-h2o-ex-3",
+      "title": "Phenol Tribromination",
+      "question": "Predict the product: Phenol + Br2 / H2O.",
+      "reactant": "C6H5OH",
+      "reagent": "Br2 / H2O",
+      "conditions": "H2O",
+      "expectedProduct": "2,4,6-Tribromophenol (white ppt)",
+      "equation": "PhOH + 3 Br2 ──(H2O)──▶ 2,4,6-Br3C6H2OH↓ + 3 HBr",
+      "stepByStepSolution": [
+        "Phenoxide ion in water strongly activates all ortho/para positions."
+      ],
+      "explanation": "NCERT Unit 11.",
+      "relevantConcept": "Aqueous EAS activation",
+      "commonMistake": "Writing 4-bromophenol (that needs Br2/CS2 at 273 K).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Units 11 & 14"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 35,
+  "examTier": "NCERT_CORE"
+}

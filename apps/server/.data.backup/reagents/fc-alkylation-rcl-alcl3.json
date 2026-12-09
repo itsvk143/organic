@@ -1,0 +1,134 @@
+{
+  "reagentId": "fc-alkylation-rcl-alcl3",
+  "name": "Friedel-Crafts Alkylation System",
+  "formula": "RCl / Anhyd. AlCl3",
+  "abbreviation": "RCl / AlCl3",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Lewis Acid",
+  "reactionType": [
+    "Electrophilic Aromatic Substitution",
+    "Friedel-Crafts Alkylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arene",
+    "Alkyl Halide",
+    "Alkene",
+    "Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzene + n-PrCl",
+      "startingExample": "Benzene + n-PrCl",
+      "product": "Cumene (isopropylbenzene, major via rearrangement)",
+      "productExample": "Cumene (isopropylbenzene, major via rearrangement)",
+      "conditions": "Anhyd. AlCl3"
+    },
+    {
+      "startingGroup": "Benzene + MeCl",
+      "startingExample": "Benzene + MeCl",
+      "product": "Toluene (+ polyalkylated xylenes)",
+      "productExample": "Toluene (+ polyalkylated xylenes)",
+      "conditions": "Anhyd. AlCl3"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous AlCl3 (catalytic)",
+    "RT to 60 °C"
+  ],
+  "mechanismSummary": "Lewis acid AlCl3 abstracts Cl- to generate a carbocation (R+) or polarized complex that undergoes EAS with activated or moderately deactivated arenes. Carbocations rearrange to more stable 2°/3° isomers before attacking.",
+  "selectivity": {
+    "chemoselectivity": "Fails on strongly deactivated rings (-NO2, -CN, -COR, -SO3H) AND on anilines/phenols (which complex irreversibly with AlCl3).",
+    "regioselectivity": "Ortho/para directing for activating groups; polyalkylation occurs because the introduced alkyl group activates the ring.",
+    "stereoselectivity": "Chiral alkyl halides racemize via planar carbocation intermediates."
+  },
+  "exceptions": [
+    "1° halides ≥ 3 carbons rearrange (e.g., n-PrCl -> isopropylbenzene).",
+    "Vinyl and aryl halides (PhCl, CH2=CHCl) do NOT undergo Friedel-Crafts alkylation.",
+    "Nitrobenzene is so unreactive it is used as a solvent for Friedel-Crafts!"
+  ],
+  "commonExamTraps": [
+    "Drawing n-propylbenzene instead of isopropylbenzene (cumene) from benzene + n-PrCl/AlCl3.",
+    "Attempting Friedel-Crafts alkylation on aniline or nitrobenzene."
+  ],
+  "examples": [
+    {
+      "exampleId": "fc-alkylation-rcl-alcl3-ex-1",
+      "title": "Carbocation Rearrangement to Cumene",
+      "question": "Predict the major product of benzene + 1-chloropropane with anhydrous AlCl3.",
+      "reactant": "C6H6 + CH3CH2CH2Cl",
+      "reagent": "RCl / AlCl3",
+      "conditions": "Anhyd. AlCl3",
+      "expectedProduct": "Isopropylbenzene (Cumene)",
+      "equation": "C6H6 + CH3CH2CH2Cl -> C6H5CH(CH3)2 + HCl",
+      "stepByStepSolution": [
+        "AlCl3 generates primary-like carbocation.",
+        "1,2-Hydride shift gives more stable 2° isopropyl carbocation.",
+        "Benzene attacks 2° carbocation to yield cumene."
+      ],
+      "explanation": "Carbocation rearrangement is the hallmark limitation of FC alkylation.",
+      "relevantConcept": "Friedel-Crafts rearrangement.",
+      "commonMistake": "Writing n-propylbenzene.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "fc-alkylation-rcl-alcl3-ex-2",
+      "title": "Failure on Aniline and Nitrobenzene",
+      "question": "Why does aniline fail to undergo Friedel-Crafts alkylation with CH3Cl/AlCl3?",
+      "reactant": "PhNH2",
+      "reagent": "RCl / AlCl3",
+      "conditions": "CH3Cl / Anhyd. AlCl3",
+      "expectedProduct": "No alkylation (forms PhNH2+–AlCl3- salt)",
+      "equation": "PhNH2 + AlCl3 -> [PhNH2-AlCl3] (deactivated)",
+      "stepByStepSolution": [
+        "Basic -NH2 coordinates to Lewis acid AlCl3.",
+        "The resulting ammonium-like group is strongly deactivating and meta-directing."
+      ],
+      "explanation": "Lewis acid-base salt formation deactivates the ring.",
+      "relevantConcept": "Limitations of Friedel-Crafts reaction.",
+      "commonMistake": "Predicting o/p-toluidine.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fc-alkylation-rcl-alcl3-ex-3",
+      "title": "Polyalkylation Problem",
+      "question": "Why does benzene + excess EtCl/AlCl3 give diethyl- and triethylbenzenes?",
+      "reactant": "C6H6 + EtCl",
+      "reagent": "RCl / AlCl3",
+      "conditions": "Anhyd. AlCl3",
+      "expectedProduct": "Mixture of ethylbenzene and polyethylbenzenes",
+      "equation": "C6H6 + EtCl -> C6H5Et + C6H4Et2",
+      "stepByStepSolution": [
+        "Ethyl group is electron-donating (+I / hyperconjugation), making ethylbenzene more reactive than benzene."
+      ],
+      "explanation": "Product is more activated than starting material.",
+      "relevantConcept": "Polyalkylation in FC alkylation.",
+      "commonMistake": "Assuming monoalkylation stops cleanly.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 66,
+  "examTier": "NCERT_CORE"
+}
