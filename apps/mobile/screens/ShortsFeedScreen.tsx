@@ -1,12 +1,12 @@
 import React, { useMemo } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { LEARNING_CATEGORIES } from '@organic/chemistry-data';
 import { buildFlashcardsFromData } from '@organic/shared-utils';
 import type { LearningCategoryId } from '@organic/shared-types';
 import { useAppStore } from '../store/useAppStore';
 import { DARK_THEME, LIGHT_THEME } from '../theme/colors';
 import { ReactionProgressBar } from '../components/ReactionProgressBar';
+import { BottomCategoryNavigation, type Category } from '../components/BottomCategoryNavigation';
 import { ShortsSwipeEngine } from '../components/ShortsSwipeEngine';
 import { ReactionCard } from '../components/cards/ReactionCard';
 import { ReagentCard } from '../components/cards/ReagentCard';
@@ -21,6 +21,27 @@ interface Props {
     goBack: () => void;
     navigate: (screen: string, params?: Record<string, unknown>) => void;
   };
+}
+
+const BOTTOM_CATEGORIES: ReadonlyArray<{ navId: Category; storeId: LearningCategoryId }> = [
+  { navId: 'reactions', storeId: 'named_reactions' },
+  { navId: 'reagents', storeId: 'reagents' },
+  { navId: 'conversions', storeId: 'conversions' },
+  { navId: 'mechanisms', storeId: 'mechanisms' },
+];
+
+function toBottomCategory(storeCategory: LearningCategoryId): Category {
+  if (storeCategory === 'reagents') return 'reagents';
+  if (storeCategory === 'conversions') return 'conversions';
+  if (storeCategory === 'mechanisms') return 'mechanisms';
+  return 'reactions';
+}
+
+function toStoreCategory(navCategory: Category): LearningCategoryId {
+  if (navCategory === 'reagents') return 'reagents';
+  if (navCategory === 'conversions') return 'conversions';
+  if (navCategory === 'mechanisms') return 'mechanisms';
+  return 'named_reactions';
 }
 
 export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
@@ -46,7 +67,8 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
   } = useAppStore();
 
   const theme = themeMode === 'dark' ? DARK_THEME : LIGHT_THEME;
-  const catIndex = LEARNING_CATEGORIES.findIndex((c) => c.categoryId === currentCategory);
+  const activeBottomCategory = toBottomCategory(currentCategory);
+  const catIndex = BOTTOM_CATEGORIES.findIndex((c) => c.navId === activeBottomCategory);
 
   const matchesExam = (m: { neet: boolean; jeeMain: boolean; jeeAdvanced: boolean }) => {
     if (examFilter === 'ALL') return true;
@@ -89,43 +111,24 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
   const activeIndex = items.length > 0 ? Math.min(rawIndex, items.length - 1) : 0;
 
   const handleNextCategory = () => {
-    if (catIndex < LEARNING_CATEGORIES.length - 1) {
-      setCurrentCategory(LEARNING_CATEGORIES[catIndex + 1].categoryId);
+    if (catIndex < BOTTOM_CATEGORIES.length - 1) {
+      setCurrentCategory(BOTTOM_CATEGORIES[catIndex + 1].storeId);
     }
   };
 
   const handlePrevCategory = () => {
     if (catIndex > 0) {
-      setCurrentCategory(LEARNING_CATEGORIES[catIndex - 1].categoryId);
+      setCurrentCategory(BOTTOM_CATEGORIES[catIndex - 1].storeId);
     }
   };
 
-  return (
-    <SafeAreaView style={[styles.safe, { backgroundColor: theme.background }]}>
-      <ReactionProgressBar currentCardIndex={activeIndex} totalCards={items.length} />
+  const handleSelectBottomCategory = (cat: Category) => {
+    setCurrentCategory(toStoreCategory(cat));
+  };
 
-      {/* Horizontal Category Pills */}
-      <View style={[styles.catStrip, { backgroundColor: theme.surface, borderBottomColor: theme.border }]}>
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.catScroll}>
-          {LEARNING_CATEGORIES.map((c) => {
-            const active = c.categoryId === currentCategory;
-            return (
-              <Pressable
-                key={c.categoryId}
-                onPress={() => setCurrentCategory(c.categoryId as LearningCategoryId)}
-                style={[
-                  styles.catPill,
-                  { backgroundColor: active ? theme.royalBlue : theme.surfaceAlt },
-                ]}
-              >
-                <Text style={[styles.catPillText, { color: active ? '#FFFFFF' : theme.textSecondary }]}>
-                  {c.shortName}
-                </Text>
-              </Pressable>
-            );
-          })}
-        </ScrollView>
-      </View>
+  return (
+    <SafeAreaView edges={['top', 'left', 'right']} style={[styles.safe, { backgroundColor: theme.background }]}>
+      <ReactionProgressBar currentCardIndex={activeIndex} totalCards={items.length} />
 
       {/* 4-Directional Shorts Swipe Feed */}
       <View style={styles.feedWrap}>
@@ -135,7 +138,7 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
           onIndexChange={(next) => setCardIndexForCategory(currentCategory, next)}
           onNextCategory={handleNextCategory}
           onPrevCategory={handlePrevCategory}
-          canGoNextCategory={catIndex < LEARNING_CATEGORIES.length - 1}
+          canGoNextCategory={catIndex < BOTTOM_CATEGORIES.length - 1}
           canGoPrevCategory={catIndex > 0}
           renderCard={(item) => {
             if (currentCategory === 'named_reactions' || currentCategory === 'important_reactions') {
@@ -191,23 +194,16 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
         />
       </View>
 
-      {/* Subtle Swipe Hint Footer */}
-      <View style={styles.hintBar}>
-        <Text style={[styles.hintText, { color: theme.textMuted }]}>
-          ↑ Next  •  ↓ Previous  •  ←→ Switch Category
-        </Text>
-      </View>
+      <BottomCategoryNavigation
+        activeCategory={activeBottomCategory}
+        onCategoryChange={handleSelectBottomCategory}
+        theme={theme}
+      />
     </SafeAreaView>
   );
 };
 
 const styles = StyleSheet.create({
   safe: { flex: 1 },
-  catStrip: { borderBottomWidth: 1, paddingVertical: 8 },
-  catScroll: { paddingHorizontal: 12, gap: 8 },
-  catPill: { borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6 },
-  catPillText: { fontSize: 12, fontWeight: '700' },
-  feedWrap: { flex: 1, padding: 12 },
-  hintBar: { alignItems: 'center', paddingBottom: 6 },
-  hintText: { fontSize: 11, fontWeight: '600' },
+  feedWrap: { flex: 1, paddingHorizontal: 12, paddingTop: 10, paddingBottom: 8 },
 });
