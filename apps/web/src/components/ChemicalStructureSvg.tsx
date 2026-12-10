@@ -205,12 +205,7 @@ export const ChemicalStructureSvg = React.memo(function ChemicalStructureSvg({
   const effectiveFontSize = fontSize ?? (compact ? 11 : 12);
 
   return (
-    <div className="inline-flex flex-col items-center">
-      {spec.title && (
-        <span className="mb-1 text-center text-[10px] font-semibold leading-tight text-slate-600">
-          {spec.title}
-        </span>
-      )}
+    <div className="inline-flex min-w-0 max-w-full flex-col items-center">
       <svg
         viewBox={`0 0 ${width} ${height}`}
         width={Math.round(width * effectiveScale)}
@@ -218,7 +213,7 @@ export const ChemicalStructureSvg = React.memo(function ChemicalStructureSvg({
         preserveAspectRatio="xMidYMid meet"
         role="img"
         aria-label={spec.title ?? 'Chemical structure diagram'}
-        className="max-w-full overflow-visible"
+        className="h-auto max-w-full overflow-visible"
       >
         {spec.bonds.map((bond, idx) => renderBond(bond, nodeMap, idx, strokeWidth, ringCenter))}
 
@@ -313,6 +308,11 @@ export const ChemicalStructureSvg = React.memo(function ChemicalStructureSvg({
           </text>
         ))}
       </svg>
+      {spec.title && (
+        <span className="mt-1.5 block w-full break-words text-center text-[11px] font-semibold leading-snug text-slate-700">
+          {spec.title}
+        </span>
+      )}
     </div>
   );
 });

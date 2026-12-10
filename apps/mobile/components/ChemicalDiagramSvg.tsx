@@ -64,11 +64,6 @@ export const ChemicalDiagramSvg: React.FC<Props> = React.memo(({ spec: rawSpec, 
 
   return (
     <View style={[styles.container, compact && styles.compactContainer, { backgroundColor: theme.surface, borderColor: theme.border }]}>
-      {spec.title ? (
-        <Text style={[styles.title, { color: theme.textSecondary }]} numberOfLines={2}>
-          {spec.title}
-        </Text>
-      ) : null}
       <Svg width={svgW} height={svgH} viewBox={`0 0 ${spec.width} ${spec.height}`}>
         {/* Bonds */}
         {spec.bonds.map((b, idx) => {
@@ -205,6 +200,11 @@ export const ChemicalDiagramSvg: React.FC<Props> = React.memo(({ spec: rawSpec, 
           </SvgText>
         ))}
       </Svg>
+      {spec.title ? (
+        <Text style={[styles.title, { color: theme.textSecondary }]} numberOfLines={2}>
+          {spec.title}
+        </Text>
+      ) : null}
     </View>
   );
 });

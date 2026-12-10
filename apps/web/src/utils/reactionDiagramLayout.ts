@@ -284,8 +284,13 @@ export function buildArrowSteps(
 
   const above1 = step1Reagents.length > 0 ? step1Reagents : reagents.slice(0, 1);
   const below1 = conditions.slice(0, 1);
-  const above2 = step2Reagents.length > 0 ? step2Reagents : ['Workup / Step 2'];
   const below2 = conditions.slice(1, 2);
+  const above2 =
+    step2Reagents.length > 0
+      ? step2Reagents
+      : below2.some((c) => /Δ|heat|dehydrat/i.test(c))
+        ? ['Heat / Δ (−H2O)']
+        : ['Workup / Step 2'];
 
   return [
     {
@@ -307,14 +312,16 @@ export function selectDiagramLayoutMode(
   totalContentWidth: number,
   containerWidth: number,
   hasIntermediate: boolean,
-  hasMultipleSpecies = false,
+  _hasMultipleSpecies = false,
   isPortraitNarrow = false
 ): DiagramLayoutMode {
+  if (isPortraitNarrow && totalContentWidth > containerWidth) {
+    return 'stacked';
+  }
   if (hasIntermediate) {
     return totalContentWidth > containerWidth ? 'scrollable' : 'multistep';
   }
   if (totalContentWidth <= containerWidth) return 'inline';
   if (totalContentWidth <= containerWidth * 1.15) return 'scaled';
-  if (isPortraitNarrow && hasMultipleSpecies) return 'stacked';
   return 'scrollable';
 }

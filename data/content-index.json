@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:45:17.910Z",
+  "generatedAt": "2026-12-10T14:35:36.912Z",
   "storageMode": "static-fixed-json",
   "counts": {
     "reactions": 101,
@@ -78,31 +78,31 @@
     {
       "collection": "reactions",
       "version": 1,
-      "lastUpdatedAt": "2026-12-10T11:45:17.910Z",
+      "lastUpdatedAt": "2026-12-10T14:35:36.912Z",
       "recordCount": 101
     },
     {
       "collection": "reagents",
       "version": 1,
-      "lastUpdatedAt": "2026-12-10T11:45:17.910Z",
+      "lastUpdatedAt": "2026-12-10T14:35:36.912Z",
       "recordCount": 300
     },
     {
       "collection": "mechanisms",
       "version": 1,
-      "lastUpdatedAt": "2026-12-10T11:45:17.910Z",
+      "lastUpdatedAt": "2026-12-10T14:35:36.912Z",
       "recordCount": 5
     },
     {
       "collection": "conversions",
       "version": 1,
-      "lastUpdatedAt": "2026-12-10T11:45:17.910Z",
+      "lastUpdatedAt": "2026-12-10T14:35:36.912Z",
       "recordCount": 5
     },
     {
       "collection": "questions",
       "version": 1,
-      "lastUpdatedAt": "2026-12-10T11:45:17.910Z",
+      "lastUpdatedAt": "2026-12-10T14:35:36.912Z",
       "recordCount": 10
     }
   ],
@@ -178,6 +178,99 @@
               "y": 90,
               "text": "α-carbon (has α-H)",
               "color": "#1D4ED8"
+            }
+          ]
+        },
+        "intermediateDiagram": {
+          "title": "3-Hydroxybutanal (Aldol)",
+          "width": 265,
+          "height": 112,
+          "nodes": [
+            {
+              "id": "c1",
+              "label": "CH3",
+              "x": 26,
+              "y": 66
+            },
+            {
+              "id": "c2",
+              "label": "C",
+              "x": 82,
+              "y": 66
+            },
+            {
+              "id": "oh",
+              "label": "OH",
+              "x": 82,
+              "y": 22
+            },
+            {
+              "id": "h2",
+              "label": "H",
+              "x": 82,
+              "y": 98
+            },
+            {
+              "id": "c3",
+              "label": "CH2",
+              "x": 140,
+              "y": 66
+            },
+            {
+              "id": "c4",
+              "label": "C",
+              "x": 198,
+              "y": 66
+            },
+            {
+              "id": "o4",
+              "label": "O",
+              "x": 198,
+              "y": 22,
+              "lonePairs": 2
+            },
+            {
+              "id": "h4",
+              "label": "H",
+              "x": 244,
+              "y": 66
+            }
+          ],
+          "bonds": [
+            {
+              "from": "c1",
+              "to": "c2",
+              "order": 1
+            },
+            {
+              "from": "c2",
+              "to": "oh",
+              "order": 1
+            },
+            {
+              "from": "c2",
+              "to": "h2",
+              "order": 1
+            },
+            {
+              "from": "c2",
+              "to": "c3",
+              "order": 1
+            },
+            {
+              "from": "c3",
+              "to": "c4",
+              "order": 1
+            },
+            {
+              "from": "c4",
+              "to": "o4",
+              "order": 2
+            },
+            {
+              "from": "c4",
+              "to": "h4",
+              "order": 1
             }
           ]
         },

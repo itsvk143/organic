@@ -83,6 +83,99 @@
           }
         ]
       },
+      "intermediateDiagram": {
+        "title": "3-Hydroxybutanal (Aldol)",
+        "width": 265,
+        "height": 112,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "CH3",
+            "x": 26,
+            "y": 66
+          },
+          {
+            "id": "c2",
+            "label": "C",
+            "x": 82,
+            "y": 66
+          },
+          {
+            "id": "oh",
+            "label": "OH",
+            "x": 82,
+            "y": 22
+          },
+          {
+            "id": "h2",
+            "label": "H",
+            "x": 82,
+            "y": 98
+          },
+          {
+            "id": "c3",
+            "label": "CH2",
+            "x": 140,
+            "y": 66
+          },
+          {
+            "id": "c4",
+            "label": "C",
+            "x": 198,
+            "y": 66
+          },
+          {
+            "id": "o4",
+            "label": "O",
+            "x": 198,
+            "y": 22,
+            "lonePairs": 2
+          },
+          {
+            "id": "h4",
+            "label": "H",
+            "x": 244,
+            "y": 66
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "oh",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "h2",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": 1
+          },
+          {
+            "from": "c4",
+            "to": "o4",
+            "order": 2
+          },
+          {
+            "from": "c4",
+            "to": "h4",
+            "order": 1
+          }
+        ]
+      },
       "productDiagram": {
         "title": "But-2-enal (Crotonaldehyde)",
         "width": 280,

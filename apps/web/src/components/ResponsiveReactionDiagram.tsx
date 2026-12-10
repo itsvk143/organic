@@ -45,7 +45,7 @@ const DynamicReactionArrow = React.memo(function DynamicReactionArrow({
             {spec.belowLines.map((line, i) => (
               <span
                 key={`vbl-${i}`}
-                className="text-[9.5px] leading-tight text-slate-600"
+                className="text-[9.5px] font-medium leading-tight text-purple-700"
               >
                 {formatChem(line)}
               </span>
@@ -102,7 +102,7 @@ const DynamicReactionArrow = React.memo(function DynamicReactionArrow({
           {spec.belowLines.map((line, i) => (
             <span
               key={`bl-${i}`}
-              className="break-words text-[9.5px] leading-tight text-slate-600"
+              className="break-words text-[9.5px] font-medium leading-tight text-purple-700"
             >
               {formatChem(line)}
             </span>
@@ -266,7 +266,7 @@ export const ResponsiveReactionDiagram = React.memo(function ResponsiveReactionD
   }
 
   const renderReactants = () => (
-    <div className="flex shrink-0 flex-wrap items-center justify-center gap-2" data-testid="diagram-reactants">
+    <div className="flex min-w-0 max-w-full flex-wrap items-center justify-center gap-2" data-testid="diagram-reactants">
       {reactantsList.map((spec, idx) => (
         <React.Fragment key={`r-${idx}`}>
           {idx > 0 && (
@@ -274,7 +274,7 @@ export const ResponsiveReactionDiagram = React.memo(function ResponsiveReactionD
               +
             </span>
           )}
-          <div className="shrink-0 rounded-lg bg-slate-50/80 px-2 py-1.5">
+          <div className="min-w-0 max-w-full rounded-lg bg-slate-50/80 px-2 py-1.5">
             <ChemicalStructureSvg
               spec={spec}
               scale={effectiveScale}
@@ -288,7 +288,7 @@ export const ResponsiveReactionDiagram = React.memo(function ResponsiveReactionD
   );
 
   const renderProducts = () => (
-    <div className="flex shrink-0 flex-wrap items-center justify-center gap-2" data-testid="diagram-products">
+    <div className="flex min-w-0 max-w-full flex-wrap items-center justify-center gap-2" data-testid="diagram-products">
       {productsList.map((spec, idx) => (
         <React.Fragment key={`p-${idx}`}>
           {idx > 0 && (
@@ -296,7 +296,7 @@ export const ResponsiveReactionDiagram = React.memo(function ResponsiveReactionD
               +
             </span>
           )}
-          <div className="shrink-0 rounded-lg bg-emerald-50/50 px-2 py-1.5">
+          <div className="min-w-0 max-w-full rounded-lg bg-emerald-50/50 px-2 py-1.5">
             <ChemicalStructureSvg
               spec={spec}
               scale={effectiveScale}
@@ -315,15 +315,30 @@ export const ResponsiveReactionDiagram = React.memo(function ResponsiveReactionD
       data-testid="responsive-reaction-diagram"
       data-layout-mode={layoutMode}
       data-breakpoint={metrics.breakpoint}
-      className="mt-2 w-full overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs"
+      className={`mt-2 w-full min-w-0 max-w-full box-border rounded-xl border border-slate-200 bg-white shadow-xs ${
+        layoutMode === 'scrollable' ? 'overflow-x-auto' : 'overflow-visible'
+      }`}
       style={{ padding: `${compact ? 8 : 12}px ${metrics.paddingX}px` }}
     >
       {!visible ? (
         <div className="h-24 animate-pulse rounded-lg bg-slate-100" />
       ) : layoutMode === 'stacked' ? (
-        <div className="flex w-full flex-col items-center gap-1.5">
+        <div className="flex w-full min-w-0 flex-col items-center gap-2">
           {hasReactant && renderReactants()}
           <DynamicReactionArrow spec={arrowSteps[0]} vertical />
+          {hasIntermediate && structures?.intermediateDiagram && (
+            <>
+              <div className="min-w-0 max-w-full rounded-lg border border-dashed border-amber-300 bg-amber-50/60 px-2 py-1.5">
+                <ChemicalStructureSvg
+                  spec={structures.intermediateDiagram}
+                  scale={effectiveScale}
+                  fontSize={metrics.fontSize}
+                  strokeWidth={metrics.strokeWidth}
+                />
+              </div>
+              {arrowSteps[1] && <DynamicReactionArrow spec={arrowSteps[1]} vertical />}
+            </>
+          )}
           {hasProduct && renderProducts()}
         </div>
       ) : (
