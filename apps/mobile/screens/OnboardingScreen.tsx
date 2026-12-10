@@ -1,60 +1,100 @@
-import React from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import React, { useEffect, useRef, useState } from 'react';
+import { AccessibilityInfo, Animated, AppState, Easing, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Ionicons } from '@expo/vector-icons';
 import { useAppStore } from '../store/useAppStore';
+import { AnimatedMolecularBackground } from '../components/welcome/AnimatedMolecularBackground';
+import { AnimatedMolecule } from '../components/welcome/AnimatedMolecule';
+import { AnimatedWelcomeHeading } from '../components/welcome/AnimatedWelcomeHeading';
+import { AnimatedTagline } from '../components/welcome/AnimatedTagline';
+import { AnimatedStartButton } from '../components/welcome/AnimatedStartButton';
 
 export const OnboardingScreen: React.FC = () => {
   const { completeOnboarding } = useAppStore();
+  const [reduceMotion, setReduceMotion] = useState(false);
+  const [isActive, setIsActive] = useState(AppState.currentState === 'active');
+  const [isLeaving, setIsLeaving] = useState(false);
+
+  const screenOpacity = useRef(new Animated.Value(1)).current;
+
+  useEffect(() => {
+    let mounted = true;
+    void AccessibilityInfo.isReduceMotionEnabled().then((enabled) => {
+      if (mounted) setReduceMotion(enabled);
+    });
+
+    const motionSub = AccessibilityInfo.addEventListener('reduceMotionChanged', (enabled) => {
+      setReduceMotion(enabled);
+    });
+
+    const appStateSub = AppState.addEventListener('change', (nextState) => {
+      setIsActive(nextState === 'active');
+    });
+
+    return () => {
+      mounted = false;
+      motionSub.remove();
+      appStateSub.remove();
+    };
+  }, []);
+
+  const handleStartLearning = () => {
+    if (isLeaving) return;
+    setIsLeaving(true);
+
+    if (reduceMotion) {
+      void completeOnboarding();
+      return;
+    }
+
+    Animated.timing(screenOpacity, {
+      toValue: 0,
+      duration: 280,
+      easing: Easing.out(Easing.cubic),
+      useNativeDriver: true,
+    }).start(() => {
+      void completeOnboarding();
+    });
+  };
 
   return (
-    <SafeAreaView style={styles.safe}>
-      <View style={styles.hero}>
-        <Ionicons name="flask" size={56} color="#93C5FD" />
-        <Text style={styles.title}>Organic Chemistry</Text>
-        <Text style={styles.subtitle}>Reactions, Reagents & Mechanisms for NEET & JEE</Text>
-      </View>
+    <Animated.View style={[styles.root, { opacity: screenOpacity }]}>
+      <AnimatedMolecularBackground active={isActive && !isLeaving} reduceMotion={reduceMotion} />
+      <SafeAreaView style={styles.safe}>
+        <View style={styles.centerBlock}>
+          <AnimatedMolecule active={isActive && !isLeaving} reduceMotion={reduceMotion} />
+          <AnimatedWelcomeHeading active={isActive && !isLeaving} reduceMotion={reduceMotion} />
+          <AnimatedTagline reduceMotion={reduceMotion} />
+        </View>
 
-      <View style={styles.guide}>
-        <View style={styles.guideItem}>
-          <Ionicons name="swap-vertical" size={24} color="#60A5FA" />
-          <View style={{ flex: 1 }}>
-            <Text style={styles.guideTitle}>Swipe UP / DOWN</Text>
-            <Text style={styles.guideText}>Move through reactions, reagents & examples like Shorts.</Text>
-          </View>
+        <View style={styles.footer}>
+          <AnimatedStartButton
+            onPress={handleStartLearning}
+            reduceMotion={reduceMotion}
+            disabled={isLeaving}
+          />
         </View>
-        <View style={styles.guideItem}>
-          <Ionicons name="swap-horizontal" size={24} color="#34D399" />
-          <View style={{ flex: 1 }}>
-            <Text style={styles.guideTitle}>Swipe LEFT / RIGHT</Text>
-            <Text style={styles.guideText}>Switch categories while keeping your exact card position.</Text>
-          </View>
-        </View>
-        <View style={styles.guideItem}>
-          <Ionicons name="cloud-offline" size={24} color="#FBBF24" />
-          <View style={{ flex: 1 }}>
-            <Text style={styles.guideTitle}>100% Offline-First</Text>
-            <Text style={styles.guideText}>SQLite-backed reactions, search & quizzes work anywhere.</Text>
-          </View>
-        </View>
-      </View>
-
-      <Pressable onPress={completeOnboarding} style={styles.cta}>
-        <Text style={styles.ctaText}>Get Started</Text>
-      </Pressable>
-    </SafeAreaView>
+      </SafeAreaView>
+    </Animated.View>
   );
 };
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: '#0F2557', padding: 24, justifyContent: 'space-between' },
-  hero: { alignItems: 'center', marginTop: 40, gap: 10 },
-  title: { color: '#FFFFFF', fontSize: 30, fontWeight: '900' },
-  subtitle: { color: '#BFDBFE', fontSize: 14, textAlign: 'center' },
-  guide: { gap: 18 },
-  guideItem: { flexDirection: 'row', alignItems: 'center', gap: 14, backgroundColor: 'rgba(255,255,255,0.08)', padding: 14, borderRadius: 14 },
-  guideTitle: { color: '#FFFFFF', fontSize: 15, fontWeight: '800' },
-  guideText: { color: '#CBD5E1', fontSize: 12, marginTop: 2 },
-  cta: { backgroundColor: '#1D4ED8', borderRadius: 14, paddingVertical: 16, alignItems: 'center', marginBottom: 16 },
-  ctaText: { color: '#FFFFFF', fontSize: 16, fontWeight: '800' },
+  root: {
+    flex: 1,
+    backgroundColor: '#0F2557',
+  },
+  safe: {
+    flex: 1,
+    paddingHorizontal: 24,
+    paddingVertical: 20,
+    justifyContent: 'space-between',
+  },
+  centerBlock: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  footer: {
+    paddingBottom: 16,
+  },
 });

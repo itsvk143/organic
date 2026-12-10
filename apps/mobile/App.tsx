@@ -1,5 +1,5 @@
-import React, { useEffect } from 'react';
-import { ActivityIndicator, View } from 'react-native';
+import React, { useEffect, useRef } from 'react';
+import { ActivityIndicator, Animated, Easing, View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { NavigationContainer } from '@react-navigation/native';
@@ -21,10 +21,25 @@ const Stack = createNativeStackNavigator();
 
 export default function App() {
   const { isHydrated, hydrateApp, hasSeenOnboarding, themeMode } = useAppStore();
+  const mainOpacity = useRef(new Animated.Value(1)).current;
+  const prevOnboarded = useRef(hasSeenOnboarding);
 
   useEffect(() => {
     void hydrateApp();
   }, [hydrateApp]);
+
+  useEffect(() => {
+    if (!prevOnboarded.current && hasSeenOnboarding) {
+      mainOpacity.setValue(0);
+      Animated.timing(mainOpacity, {
+        toValue: 1,
+        duration: 300,
+        easing: Easing.out(Easing.cubic),
+        useNativeDriver: true,
+      }).start();
+    }
+    prevOnboarded.current = hasSeenOnboarding;
+  }, [hasSeenOnboarding, mainOpacity]);
 
   if (!isHydrated) {
     return (
@@ -35,25 +50,27 @@ export default function App() {
   }
 
   return (
-    <GestureHandlerRootView style={{ flex: 1 }}>
+    <GestureHandlerRootView style={{ flex: 1, backgroundColor: '#0F2557' }}>
       <SafeAreaProvider>
         <StatusBar style={themeMode === 'dark' ? 'light' : 'auto'} />
         {!hasSeenOnboarding ? (
           <OnboardingScreen />
         ) : (
-          <NavigationContainer>
-            <Stack.Navigator screenOptions={{ headerShown: false }}>
-              <Stack.Screen name="Home" component={HomeDashboardScreen} />
-              <Stack.Screen name="ShortsFeed" component={ShortsFeedScreen} />
-              <Stack.Screen name="Search" component={SearchFinderScreen} />
-              <Stack.Screen name="Conversions" component={ConversionExplorerScreen} />
-              <Stack.Screen name="Quiz" component={QuizScreen} />
-              <Stack.Screen name="Revision" component={RevisionCentreScreen} />
-              <Stack.Screen name="BookmarksProgress" component={BookmarksAndProgressScreen} />
-              <Stack.Screen name="ListBrowse" component={ListBrowseScreen} />
-              <Stack.Screen name="Settings" component={SettingsAndAuthScreen} />
-            </Stack.Navigator>
-          </NavigationContainer>
+          <Animated.View style={{ flex: 1, opacity: mainOpacity }}>
+            <NavigationContainer>
+              <Stack.Navigator screenOptions={{ headerShown: false }}>
+                <Stack.Screen name="Home" component={HomeDashboardScreen} />
+                <Stack.Screen name="ShortsFeed" component={ShortsFeedScreen} />
+                <Stack.Screen name="Search" component={SearchFinderScreen} />
+                <Stack.Screen name="Conversions" component={ConversionExplorerScreen} />
+                <Stack.Screen name="Quiz" component={QuizScreen} />
+                <Stack.Screen name="Revision" component={RevisionCentreScreen} />
+                <Stack.Screen name="BookmarksProgress" component={BookmarksAndProgressScreen} />
+                <Stack.Screen name="ListBrowse" component={ListBrowseScreen} />
+                <Stack.Screen name="Settings" component={SettingsAndAuthScreen} />
+              </Stack.Navigator>
+            </NavigationContainer>
+          </Animated.View>
         )}
       </SafeAreaProvider>
     </GestureHandlerRootView>
