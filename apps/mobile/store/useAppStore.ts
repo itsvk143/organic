@@ -109,12 +109,8 @@ export const useAppStore = create<AppState>((set, get) => ({
   syncStatus: 'idle',
 
   hydrateApp: async () => {
-    await initOfflineDatabase();
-    const content = await loadOfflineContent();
-    set({
-      ...content,
-      isHydrated: true,
-    });
+    // Bundled @organic/chemistry-data is already loaded in memory; avoid heavy SQLite bulk-seeding on cold start in Expo Go.
+    set({ isHydrated: true });
   },
 
   setThemeMode: (mode) => {

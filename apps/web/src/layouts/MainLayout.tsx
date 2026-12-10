@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { ChevronDown, FlaskConical, Menu, X } from 'lucide-react';
+import { ChevronDown, FlaskConical, Menu, Monitor, Smartphone, X } from 'lucide-react';
 import { webApi } from '../services/api';
 
 const OTHER_NAV_ITEMS = [
@@ -14,7 +14,9 @@ export function MainLayout() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [desktopReactionsOpen, setDesktopReactionsOpen] = useState(false);
   const [mobileReactionsOpen, setMobileReactionsOpen] = useState(false);
+  const [mobilePreviewOpen, setMobilePreviewOpen] = useState(false);
   const [reactionCounts, setReactionCounts] = useState({ all: 86, syn: 12, anti: 10 });
+  const isInsideMobilePreview = new URLSearchParams(location.search).get('mobilePreview') === '1';
 
   const headerRef = useRef<HTMLElement>(null);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -171,6 +173,23 @@ export function MainLayout() {
                 {item.label}
               </NavLink>
             ))}
+
+            {!isInsideMobilePreview && (
+              <button
+                type="button"
+                onClick={() => setMobilePreviewOpen((prev) => !prev)}
+                aria-pressed={mobilePreviewOpen}
+                title="Preview how this page looks on mobile (390×844)"
+                className={`ml-2 inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${
+                  mobilePreviewOpen
+                    ? 'border-blue-400 bg-blue-600 text-white'
+                    : 'border-blue-700/80 bg-blue-900/50 text-blue-100 hover:bg-blue-800/70'
+                }`}
+              >
+                <Smartphone className="h-3.5 w-3.5" />
+                <span>Mobile</span>
+              </button>
+            )}
           </nav>
 
           <button
@@ -267,7 +286,33 @@ export function MainLayout() {
       </header>
 
       <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
-        <Outlet />
+        {mobilePreviewOpen && !isInsideMobilePreview ? (
+          <div className="flex flex-col items-center py-2">
+            <div className="mb-4 flex items-center gap-3 rounded-full border border-slate-200 bg-white px-4 py-2 shadow-sm">
+              <span className="text-xs font-semibold text-slate-700">
+                Mobile Preview (390 × 844)
+              </span>
+              <button
+                type="button"
+                onClick={() => setMobilePreviewOpen(false)}
+                className="inline-flex items-center gap-1.5 rounded-full bg-[#0F2557] px-3 py-1 text-xs font-semibold text-white hover:bg-blue-900"
+              >
+                <Monitor className="h-3.5 w-3.5" />
+                Back to Desktop
+              </button>
+            </div>
+            <div className="overflow-hidden rounded-[36px] border-[10px] border-slate-900 bg-slate-900 shadow-2xl">
+              <div className="mx-auto mb-1.5 mt-1 h-1.5 w-20 rounded-full bg-slate-700" />
+              <iframe
+                title="Mobile View Preview"
+                src={`${location.pathname}${location.search ? `${location.search}&mobilePreview=1` : '?mobilePreview=1'}`}
+                className="h-[780px] w-[390px] rounded-[24px] bg-white"
+              />
+            </div>
+          </div>
+        ) : (
+          <Outlet />
+        )}
       </main>
     </div>
   );

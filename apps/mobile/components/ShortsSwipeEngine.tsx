@@ -1,13 +1,5 @@
-import React, { useCallback, useEffect } from 'react';
-import { Dimensions, StyleSheet, View } from 'react-native';
-import { Gesture, GestureDetector } from 'react-native-gesture-handler';
-import Animated, {
-  runOnJS,
-  useAnimatedStyle,
-  useSharedValue,
-  withSpring,
-  withTiming,
-} from 'react-native-reanimated';
+import React, { useCallback, useEffect, useRef } from 'react';
+import { Animated, Dimensions, PanResponder, StyleSheet, View } from 'react-native';
 import { resolveSwipeDirection } from '../utils/gestureMath';
 
 const { width: SCREEN_WIDTH, height: SCREEN_HEIGHT } = Dimensions.get('window');
@@ -35,16 +27,16 @@ export function ShortsSwipeEngine<T>({
   disabled = false,
   renderCard,
 }: ShortsSwipeEngineProps<T>) {
-  const translateX = useSharedValue(0);
-  const translateY = useSharedValue(0);
-  const lockedAxis = useSharedValue<'none' | 'x' | 'y'>('none');
+  const translateX = useRef(new Animated.Value(0)).current;
+  const translateY = useRef(new Animated.Value(0)).current;
+  const lockedAxis = useRef<'none' | 'x' | 'y'>('none');
 
   // Reset offsets when index or category changes
   useEffect(() => {
-    translateX.value = 0;
-    translateY.value = 0;
-    lockedAxis.value = 'none';
-  }, [currentIndex, items, translateX, translateY, lockedAxis]);
+    translateX.setValue(0);
+    translateY.setValue(0);
+    lockedAxis.current = 'none';
+  }, [currentIndex, items, translateX, translateY]);
 
   const handleSwipeResult = useCallback(
     (dir: 'UP' | 'DOWN' | 'LEFT' | 'RIGHT' | 'NONE') => {
@@ -58,84 +50,134 @@ export function ShortsSwipeEngine<T>({
         onPrevCategory();
       }
     },
-    [currentIndex, items.length, onIndexChange, onNextCategory, onPrevCategory, canGoNextCategory, canGoPrevCategory]
+    [
+      currentIndex,
+      items.length,
+      onIndexChange,
+      onNextCategory,
+      onPrevCategory,
+      canGoNextCategory,
+      canGoPrevCategory,
+    ]
   );
 
-  const panGesture = Gesture.Pan()
-    .enabled(!disabled)
-    .minDistance(14)
-    .onUpdate((e) => {
-      if (lockedAxis.value === 'none') {
-        if (Math.abs(e.translationY) > Math.abs(e.translationX) * 1.15) {
-          lockedAxis.value = 'y';
-        } else if (Math.abs(e.translationX) > Math.abs(e.translationY) * 1.15) {
-          lockedAxis.value = 'x';
+  const latestRef = useRef({
+    disabled,
+    currentIndex,
+    itemsLength: items.length,
+    canGoNextCategory,
+    canGoPrevCategory,
+    handleSwipeResult,
+  });
+  latestRef.current = {
+    disabled,
+    currentIndex,
+    itemsLength: items.length,
+    canGoNextCategory,
+    canGoPrevCategory,
+    handleSwipeResult,
+  };
+
+  const panResponder = useRef(
+    PanResponder.create({
+      onMoveShouldSetPanResponder: (_evt, g) => {
+        if (latestRef.current.disabled) return false;
+        return Math.abs(g.dx) > 14 || Math.abs(g.dy) > 14;
+      },
+      onPanResponderMove: (_evt, g) => {
+        const state = latestRef.current;
+        if (lockedAxis.current === 'none') {
+          if (Math.abs(g.dy) > Math.abs(g.dx) * 1.15) {
+            lockedAxis.current = 'y';
+          } else if (Math.abs(g.dx) > Math.abs(g.dy) * 1.15) {
+            lockedAxis.current = 'x';
+          }
         }
-      }
 
-      if (lockedAxis.value === 'y') {
-        const atTopEdge = currentIndex === 0 && e.translationY > 0;
-        const atBottomEdge = currentIndex >= items.length - 1 && e.translationY < 0;
-        translateY.value = atTopEdge || atBottomEdge ? e.translationY * 0.25 : e.translationY;
-        translateX.value = 0;
-      } else if (lockedAxis.value === 'x') {
-        const atLeftEdge = !canGoPrevCategory && e.translationX > 0;
-        const atRightEdge = !canGoNextCategory && e.translationX < 0;
-        translateX.value = atLeftEdge || atRightEdge ? e.translationX * 0.25 : e.translationX;
-        translateY.value = 0;
-      }
+        if (lockedAxis.current === 'y') {
+          const atTopEdge = state.currentIndex === 0 && g.dy > 0;
+          const atBottomEdge = state.currentIndex >= state.itemsLength - 1 && g.dy < 0;
+          translateY.setValue(atTopEdge || atBottomEdge ? g.dy * 0.25 : g.dy);
+          translateX.setValue(0);
+        } else if (lockedAxis.current === 'x') {
+          const atLeftEdge = !state.canGoPrevCategory && g.dx > 0;
+          const atRightEdge = !state.canGoNextCategory && g.dx < 0;
+          translateX.setValue(atLeftEdge || atRightEdge ? g.dx * 0.25 : g.dx);
+          translateY.setValue(0);
+        }
+      },
+      onPanResponderRelease: (_evt, g) => {
+        const state = latestRef.current;
+        const dir = resolveSwipeDirection(g.dx, g.dy, g.vx * 1000, g.vy * 1000);
+
+        if (dir === 'UP' && state.currentIndex < state.itemsLength - 1) {
+          Animated.timing(translateY, {
+            toValue: -SCREEN_HEIGHT * 0.35,
+            duration: 150,
+            useNativeDriver: true,
+          }).start(({ finished }) => {
+            if (finished) state.handleSwipeResult('UP');
+          });
+        } else if (dir === 'DOWN' && state.currentIndex > 0) {
+          Animated.timing(translateY, {
+            toValue: SCREEN_HEIGHT * 0.35,
+            duration: 150,
+            useNativeDriver: true,
+          }).start(({ finished }) => {
+            if (finished) state.handleSwipeResult('DOWN');
+          });
+        } else if (dir === 'LEFT' && state.canGoNextCategory) {
+          Animated.timing(translateX, {
+            toValue: -SCREEN_WIDTH * 0.35,
+            duration: 150,
+            useNativeDriver: true,
+          }).start(({ finished }) => {
+            if (finished) state.handleSwipeResult('LEFT');
+          });
+        } else if (dir === 'RIGHT' && state.canGoPrevCategory) {
+          Animated.timing(translateX, {
+            toValue: SCREEN_WIDTH * 0.35,
+            duration: 150,
+            useNativeDriver: true,
+          }).start(({ finished }) => {
+            if (finished) state.handleSwipeResult('RIGHT');
+          });
+        } else {
+          Animated.parallel([
+            Animated.spring(translateX, { toValue: 0, useNativeDriver: true }),
+            Animated.spring(translateY, { toValue: 0, useNativeDriver: true }),
+          ]).start();
+        }
+        lockedAxis.current = 'none';
+      },
+      onPanResponderTerminate: () => {
+        lockedAxis.current = 'none';
+        Animated.parallel([
+          Animated.spring(translateX, { toValue: 0, useNativeDriver: true }),
+          Animated.spring(translateY, { toValue: 0, useNativeDriver: true }),
+        ]).start();
+      },
     })
-    .onEnd((e) => {
-      const dir = resolveSwipeDirection(
-        e.translationX,
-        e.translationY,
-        e.velocityX,
-        e.velocityY
-      );
-
-      if (dir === 'UP' && currentIndex < items.length - 1) {
-        translateY.value = withTiming(-SCREEN_HEIGHT * 0.35, { duration: 150 }, () => {
-          runOnJS(handleSwipeResult)('UP');
-        });
-      } else if (dir === 'DOWN' && currentIndex > 0) {
-        translateY.value = withTiming(SCREEN_HEIGHT * 0.35, { duration: 150 }, () => {
-          runOnJS(handleSwipeResult)('DOWN');
-        });
-      } else if (dir === 'LEFT' && canGoNextCategory) {
-        translateX.value = withTiming(-SCREEN_WIDTH * 0.35, { duration: 150 }, () => {
-          runOnJS(handleSwipeResult)('LEFT');
-        });
-      } else if (dir === 'RIGHT' && canGoPrevCategory) {
-        translateX.value = withTiming(SCREEN_WIDTH * 0.35, { duration: 150 }, () => {
-          runOnJS(handleSwipeResult)('RIGHT');
-        });
-      } else {
-        translateX.value = withSpring(0, { damping: 18, stiffness: 220 });
-        translateY.value = withSpring(0, { damping: 18, stiffness: 220 });
-      }
-      lockedAxis.value = 'none';
-    })
-    .onFinalize(() => {
-      lockedAxis.value = 'none';
-    });
-
-  const animatedStyle = useAnimatedStyle(() => ({
-    transform: [{ translateX: translateX.value }, { translateY: translateY.value }],
-  }));
+  ).current;
 
   if (items.length === 0) {
     return <View style={styles.empty} />;
   }
 
-  // Only mount current card (preloading logic hooks into store/memoized data)
   const currentItem = items[currentIndex];
 
   return (
-    <GestureDetector gesture={panGesture}>
-      <Animated.View style={[styles.container, animatedStyle]}>
-        {currentItem ? renderCard(currentItem, currentIndex, true) : null}
-      </Animated.View>
-    </GestureDetector>
+    <Animated.View
+      {...panResponder.panHandlers}
+      style={[
+        styles.container,
+        {
+          transform: [{ translateX }, { translateY }],
+        },
+      ]}
+    >
+      {currentItem ? renderCard(currentItem, currentIndex, true) : null}
+    </Animated.View>
   );
 }
 

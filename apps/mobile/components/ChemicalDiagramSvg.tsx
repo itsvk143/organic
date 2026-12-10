@@ -130,7 +130,7 @@ export const ChemicalDiagramSvg: React.FC<Props> = React.memo(({ spec: rawSpec, 
               y2={to.y}
               stroke={theme.textPrimary}
               strokeWidth={2}
-              strokeDasharray={b.order === 'dashed' ? '4 4' : undefined}
+              strokeDasharray={b.order === 'dashed' ? [4, 4] : undefined}
             />
           );
         })}
