@@ -423,3 +423,54 @@ export const REAGENT_COMPARISONS: ReagentComparison[] = [
     examTip: 'Check the second step after O3: Zn/H2O or Me2S gives aldehydes; H2O2 gives carboxylic acids (and CO2 from =CH2).',
   },
 ];
+
+export const UNIFIED_COLORS = {
+  primaryNavy: '#122957',
+  primaryBlue: '#245BEA',
+  pageBackground: '#F3F6FC',
+  cardBackground: '#FFFFFF',
+  primaryText: '#17233D',
+  secondaryText: '#64748B',
+  success: '#15956B',
+  border: '#DCE3EC',
+} as const;
+
+export interface UnifiedModuleSpec {
+  id: 'named_reactions' | 'reagent_handbook' | 'mechanisms' | 'conversion_explorer';
+  title: string;
+  description: string;
+  webRoute: string;
+  iconName: 'book' | 'beaker' | 'git-branch' | 'git-compare';
+}
+
+export const UNIFIED_MODULES: readonly UnifiedModuleSpec[] = [
+  {
+    id: 'named_reactions',
+    title: 'Named Reactions',
+    description:
+      'NCERT, JEE Main, JEE Advanced and NEET named reactions with mechanisms, exceptions and solved examples.',
+    webRoute: '/reactions',
+    iconName: 'book',
+  },
+  {
+    id: 'reagent_handbook',
+    title: 'Reagent Handbook',
+    description: '300 sequenced reagents with chemoselectivity and transformation matrices.',
+    webRoute: '/reagents',
+    iconName: 'beaker',
+  },
+  {
+    id: 'mechanisms',
+    title: 'Mechanisms',
+    description: 'Organic reaction mechanisms with detailed stepwise explanations.',
+    webRoute: '/mechanisms',
+    iconName: 'git-branch',
+  },
+  {
+    id: 'conversion_explorer',
+    title: 'Conversion Explorer',
+    description: 'Multi-step organic synthesis pathways across functional groups.',
+    webRoute: '/conversions',
+    iconName: 'git-compare',
+  },
+] as const;

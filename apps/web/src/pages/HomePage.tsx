@@ -1,7 +1,28 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Beaker, BookOpen, GitCompareArrows, HelpCircle, Search } from 'lucide-react';
+import { Beaker, BookOpen, GitBranch, GitCompareArrows, Search } from 'lucide-react';
+import { UNIFIED_MODULES, type UnifiedModuleSpec } from '@organic/shared-utils';
 import { webApi } from '../services/api';
+
+function ModuleIcon({ iconName }: { iconName: UnifiedModuleSpec['iconName'] }) {
+  switch (iconName) {
+    case 'book':
+      return <BookOpen className="h-6 w-6 text-[#245BEA]" />;
+    case 'beaker':
+      return <Beaker className="h-6 w-6 text-[#245BEA]" />;
+    case 'git-branch':
+      return <GitBranch className="h-6 w-6 text-[#245BEA]" />;
+    case 'git-compare':
+      return <GitCompareArrows className="h-6 w-6 text-[#15956B]" />;
+  }
+}
+
+function getSearchResultPath(type: string, id: string): string {
+  if (type === 'reagent') return `/reagents/${id}`;
+  if (type === 'reaction') return `/reactions/${id}`;
+  if (type === 'mechanism') return '/mechanisms';
+  return '/conversions';
+}
 
 export default function HomePage() {
   const [query, setQuery] = useState('');
@@ -19,7 +40,10 @@ export default function HomePage() {
 
   const handleSearch = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!query.trim()) return;
+    if (!query.trim()) {
+      setResults([]);
+      return;
+    }
     setSearching(true);
     try {
       const data = await webApi.searchAll(query);
@@ -31,29 +55,33 @@ export default function HomePage() {
 
   return (
     <div className="space-y-6">
-      <section className="rounded-2xl bg-[#0F2557] p-8 text-white shadow-lg">
-        <h1 className="text-3xl font-extrabold tracking-tight">
-          Organic Chemistry – Reactions, Reagents &amp; Examples
+      <section className="rounded-2xl bg-[#122957] p-6 text-white shadow-lg sm:p-8">
+        <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">
+          Organic Chemistry
         </h1>
-        <p className="mt-2 max-w-2xl text-sm text-blue-200">
-          Master NCERT &amp; JEE/NEET Named Reactions, 300 Sequenced Reagents with Transformation
-          Matrices, Multi-Step Conversions, and Practice Questions.
+        <p className="mt-1 text-sm font-semibold text-blue-200">
+          Reactions, Reagents &amp; Mechanisms
+        </p>
+        <p className="mt-2 max-w-2xl text-sm text-blue-100/90">
+          Master 101 NCERT &amp; JEE/NEET Named Reactions, 300 Sequenced Reagents, Stepwise
+          Reaction Mechanisms, and Multi-Step Synthetic Conversions.
         </p>
 
         <form onSubmit={handleSearch} className="mt-5 flex max-w-xl gap-2">
           <div className="relative flex-1">
-            <Search className="absolute left-3 top-3 h-4 w-4 text-slate-400" />
+            <Search className="absolute left-3 top-3 h-4 w-4 text-[#64748B]" />
             <input
+              type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search e.g. 'What does PCC do?', 'Cannizzaro', 'LiAlH4'..."
-              className="w-full rounded-xl bg-white py-2.5 pl-9 pr-3 text-sm text-slate-900 focus:outline-none"
+              placeholder="Search reactions, reagents, mechanisms, conversions..."
+              className="w-full rounded-xl bg-white py-2.5 pl-9 pr-3 text-sm text-[#17233D] placeholder:text-[#64748B] focus:outline-none"
             />
           </div>
           <button
             type="submit"
             disabled={searching}
-            className="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700"
+            className="rounded-xl bg-[#245BEA] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-600"
           >
             {searching ? 'Searching...' : 'Search'}
           </button>
@@ -61,68 +89,46 @@ export default function HomePage() {
       </section>
 
       {results.length > 0 && (
-        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-          <h2 className="text-sm font-bold uppercase tracking-wide text-slate-500">
+        <section className="rounded-2xl border border-[#DCE3EC] bg-white p-5 shadow-sm">
+          <h2 className="text-xs font-bold uppercase tracking-wide text-[#64748B]">
             Search Results ({results.length})
           </h2>
           <div className="mt-3 grid gap-3 md:grid-cols-2">
             {results.map((r) => (
               <Link
                 key={`${r.type}-${r.id}`}
-                to={r.type === 'reagent' ? `/reagents/${r.id}` : r.type === 'reaction' ? `/reactions/${r.id}` : '/conversions'}
-                className="rounded-lg border border-slate-200 p-3.5 hover:border-blue-400 hover:bg-blue-50/40"
+                to={getSearchResultPath(r.type, r.id)}
+                className="rounded-xl border border-[#DCE3EC] bg-white p-3.5 transition hover:border-[#245BEA] hover:bg-[#F3F6FC]"
               >
-                <span className="text-[10px] font-bold uppercase text-blue-700">{r.type}</span>
-                <p className="font-bold text-[#0F2557]">{r.title}</p>
-                <p className="text-xs text-slate-500">{r.subtitle}</p>
-                <p className="mt-1 font-mono text-xs text-slate-700">{r.equationOrFormula}</p>
+                <span className="text-[10px] font-bold uppercase text-[#245BEA]">{r.type}</span>
+                <p className="font-bold text-[#17233D]">{r.title}</p>
+                <p className="text-xs text-[#64748B]">{r.subtitle}</p>
+                <p className="mt-1 font-mono text-xs text-[#17233D]">{r.equationOrFormula}</p>
               </Link>
             ))}
           </div>
         </section>
       )}
 
-      <section className="grid gap-4 md:grid-cols-4">
-        <Link
-          to="/reactions"
-          className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-blue-400"
-        >
-          <BookOpen className="h-6 w-6 text-blue-600" />
-          <h3 className="mt-3 font-bold text-[#0F2557]">Named Reactions</h3>
-          <p className="mt-1 text-xs text-slate-600">
-            Mechanisms, exceptions &amp; 3 solved examples each.
-          </p>
-        </Link>
-        <Link
-          to="/reagents"
-          className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-blue-400"
-        >
-          <Beaker className="h-6 w-6 text-indigo-600" />
-          <h3 className="mt-3 font-bold text-[#0F2557]">Reagents Handbook</h3>
-          <p className="mt-1 text-xs text-slate-600">
-            300 sequenced reagents with chemoselectivity &amp; transformation matrices.
-          </p>
-        </Link>
-        <Link
-          to="/conversions"
-          className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-blue-400"
-        >
-          <GitCompareArrows className="h-6 w-6 text-emerald-600" />
-          <h3 className="mt-3 font-bold text-[#0F2557]">Conversions</h3>
-          <p className="mt-1 text-xs text-slate-600">
-            Multi-step synthetic pathways across functional groups.
-          </p>
-        </Link>
-        <Link
-          to="/practice"
-          className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-blue-400"
-        >
-          <HelpCircle className="h-6 w-6 text-amber-600" />
-          <h3 className="mt-3 font-bold text-[#0F2557]">Practice Quiz</h3>
-          <p className="mt-1 text-xs text-slate-600">
-            JEE Main, JEE Advanced &amp; NEET MCQs with explanations.
-          </p>
-        </Link>
+      <section className="space-y-3">
+        <h2 className="text-lg font-extrabold tracking-tight text-[#17233D]">
+          Learning Modules
+        </h2>
+        <div className="grid grid-cols-1 gap-4 min-[420px]:grid-cols-2 xl:grid-cols-4">
+          {UNIFIED_MODULES.map((mod) => (
+            <Link
+              key={mod.id}
+              to={mod.webRoute}
+              className="flex h-full flex-col rounded-2xl border border-[#DCE3EC] bg-white p-5 shadow-sm transition hover:border-[#245BEA] hover:shadow-md"
+            >
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F3F6FC]">
+                <ModuleIcon iconName={mod.iconName} />
+              </div>
+              <h3 className="mt-4 text-base font-bold text-[#17233D]">{mod.title}</h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">{mod.description}</p>
+            </Link>
+          ))}
+        </div>
       </section>
     </div>
   );

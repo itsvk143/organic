@@ -11,7 +11,7 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 import type { NamedReaction } from '@organic/shared-types';
 import type { AppTheme } from '../../theme/colors';
-import { ChemicalDiagramSvg } from '../ChemicalDiagramSvg';
+import { formatChemNotation, ReactionSchemePanel } from '../ReactionSchemePanel';
 
 interface Props {
   reaction: NamedReaction;
@@ -49,100 +49,122 @@ export const ReactionCard: React.FC<Props> = React.memo(
 
     return (
       <View style={[styles.card, { backgroundColor: theme.card, borderColor: theme.border }]}>
-        {/* Header Badges */}
-        <View style={styles.badgeRow}>
-          <View style={[styles.catBadge, { backgroundColor: theme.royalBlue }]}>
-            <Text style={styles.catBadgeText}>{reaction.category}</Text>
+        <ScrollView
+          style={styles.cardScroll}
+          contentContainerStyle={styles.cardScrollContent}
+          showsVerticalScrollIndicator={false}
+          nestedScrollEnabled
+        >
+          {/* A. Compact Header */}
+          <View style={styles.badgeRow}>
+            <View style={[styles.catBadge, { backgroundColor: theme.royalBlue }]}>
+              <Text style={styles.catBadgeText}>{reaction.category}</Text>
+            </View>
+            {reaction.verificationStatus === 'VERIFIED' && (
+              <View style={[styles.verifiedBadge, { backgroundColor: theme.successBg }]}>
+                <Ionicons name="checkmark-circle" size={11} color={theme.success} />
+                <Text style={[styles.verifiedText, { color: theme.success }]}>VERIFIED</Text>
+              </View>
+            )}
+            <Text style={[styles.diffText, { color: theme.textMuted }]}>{reaction.difficulty}</Text>
           </View>
-          {reaction.verificationStatus === 'VERIFIED' && (
-            <View style={[styles.verifiedBadge, { backgroundColor: theme.successBg }]}>
-              <Ionicons name="checkmark-circle" size={12} color={theme.success} />
-              <Text style={[styles.verifiedText, { color: theme.success }]}>VERIFIED</Text>
+
+          <Text style={[styles.title, { color: theme.textPrimary }]}>{reaction.name}</Text>
+          {reaction.aliases.length > 0 && (
+            <Text style={[styles.alias, { color: theme.textMuted }]}>
+              Also: {reaction.aliases.join(', ')}
+            </Text>
+          )}
+
+          {/* B. Main Reaction Panel (Largest, Prominent Complete Reaction) */}
+          <ReactionSchemePanel reaction={reaction} theme={theme} />
+
+          {/* C. Compact Colour-Coded Reaction Information */}
+          <View style={styles.infoGrid}>
+            <View style={[styles.infoRow, { borderColor: theme.border, backgroundColor: theme.background }]}>
+              <Text style={[styles.infoKey, { color: theme.textPrimary }]}>Reactants</Text>
+              <Text style={[styles.infoVal, { color: theme.textPrimary }]}>
+                {formatChemNotation(reaction.reactants.join(' + '))}
+              </Text>
+            </View>
+            <View style={[styles.infoRow, { borderColor: theme.border, backgroundColor: theme.background }]}>
+              <Text style={[styles.infoKey, { color: theme.royalBlue }]}>Reagents</Text>
+              <Text style={[styles.infoVal, { color: theme.royalBlue }]}>
+                {formatChemNotation(reaction.reagents.join(', '))}
+              </Text>
+            </View>
+            <View style={[styles.infoRow, { borderColor: theme.border, backgroundColor: theme.background }]}>
+              <Text style={[styles.infoKey, { color: '#7C3AED' }]}>Conditions</Text>
+              <Text style={[styles.infoVal, { color: '#7C3AED' }]}>
+                {formatChemNotation(reaction.conditions.join(' • '))}
+              </Text>
+            </View>
+            <View style={[styles.infoRow, { borderColor: theme.border, backgroundColor: theme.background }]}>
+              <Text style={[styles.infoKey, { color: theme.success }]}>Products</Text>
+              <Text style={[styles.infoVal, { color: theme.success }]}>
+                {formatChemNotation(reaction.products.join(', '))}
+              </Text>
+            </View>
+          </View>
+
+          {reaction.importantObservations.length > 0 && (
+            <View style={[styles.obsBox, { backgroundColor: theme.warningBg, borderColor: '#FDE68A' }]}>
+              <Text style={[styles.sectionLabel, { color: theme.warning }]}>IMPORTANT OBSERVATIONS</Text>
+              <Text style={[styles.obsText, { color: theme.textPrimary }]}>
+                • {formatChemNotation(reaction.importantObservations[0])}
+              </Text>
             </View>
           )}
-          <Text style={[styles.diffText, { color: theme.textMuted }]}>{reaction.difficulty}</Text>
-        </View>
 
-        {/* Title & Equation */}
-        <Text style={[styles.title, { color: theme.textPrimary }]}>{reaction.name}</Text>
-        {reaction.aliases.length > 0 && (
-          <Text style={[styles.alias, { color: theme.textMuted }]}>
-            Also: {reaction.aliases.join(', ')}
-          </Text>
-        )}
-
-        <View style={[styles.equationBox, { backgroundColor: theme.navy }]}>
-          <Text style={styles.equationLabel}>GENERAL EQUATION</Text>
-          <Text style={styles.equationText}>{reaction.equation}</Text>
-        </View>
-
-        {/* Optional SVG Structure */}
-        {reaction.structures.reactantDiagram && (
-          <ChemicalDiagramSvg spec={reaction.structures.reactantDiagram} theme={theme} />
-        )}
-
-        {/* Core Info Grid */}
-        <View style={[styles.infoBox, { backgroundColor: theme.surfaceAlt }]}>
-          <Text style={[styles.infoLine, { color: theme.textPrimary }]}>
-            <Text style={styles.bold}>Reactants: </Text>
-            {reaction.reactants.join(' + ')}
-          </Text>
-          <Text style={[styles.infoLine, { color: theme.royalBlue }]}>
-            <Text style={styles.bold}>Reagents: </Text>
-            {reaction.reagents.join(', ')}
-          </Text>
-          <Text style={[styles.infoLine, { color: theme.textSecondary }]}>
-            <Text style={styles.bold}>Conditions: </Text>
-            {reaction.conditions.join(' • ')}
-          </Text>
-          <Text style={[styles.infoLine, { color: theme.success }]}>
-            <Text style={styles.bold}>Products: </Text>
-            {reaction.products.join(', ')}
-          </Text>
-        </View>
-
-        {/* Mechanism Summary */}
-        <View style={styles.mechPreview}>
-          <Text style={[styles.sectionLabel, { color: theme.textMuted }]}>MECHANISM SUMMARY</Text>
-          <Text numberOfLines={3} style={[styles.mechText, { color: theme.textSecondary }]}>
-            {reaction.mechanism.summary}
-          </Text>
-        </View>
-
-        {/* Syllabus Mapping */}
-        <View style={styles.examRow}>
-          {reaction.syllabusMapping.neet && (
-            <View style={[styles.examChip, { borderColor: theme.success }]}>
-              <Text style={[styles.examChipText, { color: theme.success }]}>NEET</Text>
+          {/* D. Mechanism Preview */}
+          <View style={[styles.mechPreview, { borderColor: theme.border }]}>
+            <View style={styles.mechHeaderRow}>
+              <Text style={[styles.sectionLabel, { color: theme.textMuted }]}>MECHANISM PREVIEW</Text>
+              <Pressable onPress={() => setDetailOpen(true)}>
+                <Text style={[styles.mechLink, { color: theme.royalBlue }]}>View Full Mechanism →</Text>
+              </Pressable>
             </View>
-          )}
-          {reaction.syllabusMapping.jeeMain && (
-            <View style={[styles.examChip, { borderColor: theme.royalBlue }]}>
-              <Text style={[styles.examChipText, { color: theme.royalBlue }]}>JEE Main</Text>
-            </View>
-          )}
-          {reaction.syllabusMapping.jeeAdvanced && (
-            <View style={[styles.examChip, { borderColor: theme.warning }]}>
-              <Text style={[styles.examChipText, { color: theme.warning }]}>JEE Adv</Text>
-            </View>
-          )}
-        </View>
+            <Text numberOfLines={2} style={[styles.mechText, { color: theme.textSecondary }]}>
+              {formatChemNotation(reaction.mechanism.summary)}
+            </Text>
+          </View>
 
-        {/* Bottom Action Bar */}
-        <View style={styles.actionsRow}>
+          {/* E. Exam Relevance */}
+          <View style={styles.examRow}>
+            {reaction.syllabusMapping.neet && (
+              <View style={[styles.examChip, { borderColor: theme.success }]}>
+                <Text style={[styles.examChipText, { color: theme.success }]}>NEET</Text>
+              </View>
+            )}
+            {reaction.syllabusMapping.jeeMain && (
+              <View style={[styles.examChip, { borderColor: theme.royalBlue }]}>
+                <Text style={[styles.examChipText, { color: theme.royalBlue }]}>JEE Main</Text>
+              </View>
+            )}
+            {reaction.syllabusMapping.jeeAdvanced && (
+              <View style={[styles.examChip, { borderColor: theme.warning }]}>
+                <Text style={[styles.examChipText, { color: theme.warning }]}>JEE Adv</Text>
+              </View>
+            )}
+          </View>
+        </ScrollView>
+
+        {/* F. Clean Single-Row Bottom Action Bar */}
+        <View style={[styles.actionsRow, { borderTopColor: theme.border }]}>
           <Pressable
             onPress={onToggleCompleted}
             style={[
               styles.actionBtn,
-              { backgroundColor: isCompleted ? theme.successBg : theme.surfaceAlt },
+              { backgroundColor: isCompleted ? theme.successBg : theme.background },
             ]}
           >
             <Ionicons
               name={isCompleted ? 'checkmark-done-circle' : 'checkmark-circle-outline'}
-              size={18}
+              size={16}
               color={isCompleted ? theme.success : theme.textSecondary}
             />
             <Text
+              numberOfLines={1}
               style={[
                 styles.actionLabel,
                 { color: isCompleted ? theme.success : theme.textSecondary },
@@ -156,19 +178,21 @@ export const ReactionCard: React.FC<Props> = React.memo(
             onPress={() => setDetailOpen(true)}
             style={[styles.primaryBtn, { backgroundColor: theme.royalBlue }]}
           >
-            <Text style={styles.primaryBtnText}>Detailed Explanation</Text>
+            <Text numberOfLines={1} style={styles.primaryBtnText}>
+              Full Details
+            </Text>
           </Pressable>
 
-          <Pressable onPress={onToggleBookmark} style={styles.iconBtn}>
+          <Pressable onPress={onToggleBookmark} style={styles.iconBtn} hitSlop={6}>
             <Ionicons
               name={isBookmarked ? 'bookmark' : 'bookmark-outline'}
-              size={20}
+              size={19}
               color={isBookmarked ? theme.royalBlue : theme.textSecondary}
             />
           </Pressable>
 
-          <Pressable onPress={handleShare} style={styles.iconBtn}>
-            <Ionicons name="share-social-outline" size={20} color={theme.textSecondary} />
+          <Pressable onPress={handleShare} style={styles.iconBtn} hitSlop={6}>
+            <Ionicons name="share-social-outline" size={19} color={theme.textSecondary} />
           </Pressable>
         </View>
 
@@ -275,84 +299,105 @@ export const ReactionCard: React.FC<Props> = React.memo(
 const styles = StyleSheet.create({
   card: {
     flex: 1,
-    borderRadius: 20,
+    borderRadius: 18,
     borderWidth: 1,
-    padding: 16,
-    justifyContent: 'space-between',
+    overflow: 'hidden',
+  },
+  cardScroll: {
+    flex: 1,
+  },
+  cardScrollContent: {
+    padding: 14,
+    paddingBottom: 10,
   },
   badgeRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    flexWrap: 'wrap',
+    gap: 6,
   },
   catBadge: {
     borderRadius: 999,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
+    paddingHorizontal: 9,
+    paddingVertical: 3,
   },
   catBadgeText: {
     color: '#FFFFFF',
-    fontSize: 11,
+    fontSize: 10.5,
     fontWeight: '700',
   },
   verifiedBadge: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 4,
+    gap: 3,
     borderRadius: 999,
-    paddingHorizontal: 8,
-    paddingVertical: 3,
+    paddingHorizontal: 7,
+    paddingVertical: 2.5,
   },
   verifiedText: {
-    fontSize: 10,
+    fontSize: 9.5,
     fontWeight: '700',
   },
   diffText: {
     marginLeft: 'auto',
-    fontSize: 12,
+    fontSize: 11.5,
     fontWeight: '600',
   },
   title: {
-    fontSize: 22,
+    fontSize: 20,
     fontWeight: '800',
     marginTop: 6,
   },
   alias: {
-    fontSize: 12,
+    fontSize: 11.5,
     marginTop: 2,
   },
-  equationBox: {
-    borderRadius: 14,
-    padding: 12,
-    marginVertical: 8,
+  infoGrid: {
+    gap: 5,
+    marginTop: 2,
   },
-  equationLabel: {
-    color: '#93C5FD',
+  infoRow: {
+    borderRadius: 10,
+    borderWidth: 1,
+    paddingHorizontal: 10,
+    paddingVertical: 7,
+  },
+  infoKey: {
     fontSize: 10,
-    fontWeight: '700',
-    letterSpacing: 0.8,
-    marginBottom: 4,
+    fontWeight: '800',
+    textTransform: 'uppercase',
+    letterSpacing: 0.5,
   },
-  equationText: {
-    color: '#FFFFFF',
-    fontSize: 14,
-    fontWeight: '700',
-    lineHeight: 20,
+  infoVal: {
+    fontSize: 12.5,
+    fontWeight: '600',
+    marginTop: 1,
+    lineHeight: 17,
   },
-  infoBox: {
-    borderRadius: 12,
-    padding: 10,
-    gap: 4,
+  obsBox: {
+    borderRadius: 10,
+    borderWidth: 1,
+    padding: 9,
+    marginTop: 6,
   },
-  infoLine: {
-    fontSize: 13,
-    lineHeight: 18,
-  },
-  bold: {
-    fontWeight: '700',
+  obsText: {
+    fontSize: 12,
+    lineHeight: 17,
   },
   mechPreview: {
-    marginTop: 6,
+    marginTop: 8,
+    paddingTop: 8,
+    borderTopWidth: 1,
+  },
+  mechHeaderRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 3,
+  },
+  mechLink: {
+    fontSize: 11,
+    fontWeight: '700',
   },
   sectionLabel: {
     fontSize: 10,
@@ -361,13 +406,13 @@ const styles = StyleSheet.create({
     marginBottom: 2,
   },
   mechText: {
-    fontSize: 13,
-    lineHeight: 18,
+    fontSize: 12.5,
+    lineHeight: 17,
   },
   examRow: {
     flexDirection: 'row',
     gap: 6,
-    marginTop: 6,
+    marginTop: 8,
   },
   examChip: {
     borderWidth: 1,
@@ -376,41 +421,44 @@ const styles = StyleSheet.create({
     paddingVertical: 2,
   },
   examChipText: {
-    fontSize: 11,
+    fontSize: 10.5,
     fontWeight: '700',
   },
   actionsRow: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
-    marginTop: 10,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    borderTopWidth: 1,
   },
   actionBtn: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
-    borderRadius: 10,
+    borderRadius: 9,
     paddingHorizontal: 10,
     paddingVertical: 8,
   },
   actionLabel: {
-    fontSize: 12,
+    fontSize: 11.5,
     fontWeight: '700',
   },
   primaryBtn: {
     flex: 1,
-    borderRadius: 10,
-    paddingVertical: 10,
-    paddingHorizontal: 12,
+    borderRadius: 9,
+    paddingVertical: 9,
+    paddingHorizontal: 10,
     alignItems: 'center',
+    justifyContent: 'center',
   },
   primaryBtnText: {
     color: '#FFFFFF',
-    fontSize: 13,
+    fontSize: 12.5,
     fontWeight: '700',
   },
   iconBtn: {
-    padding: 8,
+    padding: 7,
   },
   modalContainer: {
     flex: 1,

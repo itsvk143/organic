@@ -2,7 +2,7 @@ import React, { useMemo } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { getReactionOfTheDay } from '@organic/shared-utils';
+import { getReactionOfTheDay, UNIFIED_MODULES, type UnifiedModuleSpec } from '@organic/shared-utils';
 import { useAppStore } from '../store/useAppStore';
 import { DARK_THEME, LIGHT_THEME } from '../theme/colors';
 
@@ -12,12 +12,24 @@ interface Props {
   };
 }
 
+function getMobileIcon(iconName: UnifiedModuleSpec['iconName']): keyof typeof Ionicons.glyphMap {
+  switch (iconName) {
+    case 'book':
+      return 'book-outline';
+    case 'beaker':
+      return 'flask-outline';
+    case 'git-branch':
+      return 'git-branch-outline';
+    case 'git-compare':
+      return 'git-compare-outline';
+  }
+}
+
 export const HomeDashboardScreen: React.FC<Props> = ({ navigation }) => {
   const {
     themeMode,
     examFilter,
     reactions,
-    reagents,
     bookmarks,
     completedTopics,
     currentCategory,
@@ -35,33 +47,53 @@ export const HomeDashboardScreen: React.FC<Props> = ({ navigation }) => {
     navigation.navigate('ShortsFeed');
   };
 
+  const handleOpenModule = (id: UnifiedModuleSpec['id']) => {
+    switch (id) {
+      case 'named_reactions':
+        navigation.navigate('ListBrowse', { mode: 'reactions' });
+        break;
+      case 'reagent_handbook':
+        navigation.navigate('ListBrowse', { mode: 'reagents' });
+        break;
+      case 'mechanisms':
+        openCategoryInShorts('mechanisms');
+        break;
+      case 'conversion_explorer':
+        navigation.navigate('Conversions');
+        break;
+    }
+  };
+
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: theme.background }]}>
       <ScrollView contentContainerStyle={styles.scroll}>
-        {/* Header */}
+        {/* Header + Hero Search */}
         <View style={[styles.headerCard, { backgroundColor: theme.navy }]}>
           <View style={styles.headerTop}>
-            <View>
-              <Text style={styles.appTitle}>Organic Chemistry</Text>
-              <Text style={styles.appSub}>Reactions, Reagents & Mechanisms • {examFilter}</Text>
+            <View style={styles.brandRow}>
+              <Ionicons name="flask" size={24} color="#93C5FD" />
+              <View style={styles.brandTextWrap}>
+                <View style={styles.titleBadgeRow}>
+                  <Text style={styles.appTitle}>Organic Chemistry</Text>
+                  <View style={styles.examBadge}>
+                    <Text style={styles.examBadgeText}>NEET &amp; JEE</Text>
+                  </View>
+                </View>
+                <Text style={styles.appSub}>Reactions, Reagents &amp; Mechanisms • {examFilter}</Text>
+              </View>
             </View>
             <Pressable onPress={() => navigation.navigate('Settings')} style={styles.settingsBtn}>
               <Ionicons name="settings-outline" size={22} color="#FFFFFF" />
             </Pressable>
           </View>
 
-          {/* Search Bar */}
-          <Pressable
-            onPress={() => navigation.navigate('Search')}
-            style={styles.searchBar}
-          >
+          <Pressable onPress={() => navigation.navigate('Search')} style={styles.searchBar}>
             <Ionicons name="search" size={18} color="#64748B" />
-            <Text style={styles.searchPlaceholder}>
-              Search reactions, reagents or conversions...
+            <Text style={styles.searchPlaceholder} numberOfLines={1}>
+              Search reactions, reagents, mechanisms, conversions...
             </Text>
           </Pressable>
 
-          {/* Primary CTA */}
           <Pressable
             onPress={() => navigation.navigate('ShortsFeed')}
             style={[styles.shortsCta, { backgroundColor: theme.royalBlue }]}
@@ -116,27 +148,26 @@ export const HomeDashboardScreen: React.FC<Props> = ({ navigation }) => {
           </Pressable>
         )}
 
-        {/* Learning Modules Grid */}
+        {/* Exactly Four Learning Modules (2x2 Grid) */}
         <Text style={[styles.sectionHeading, { color: theme.textPrimary }]}>Learning Modules</Text>
         <View style={styles.grid}>
-          {[
-            { title: 'Named Reactions', sub: `${reactions.length} verified`, icon: 'flask', onPress: () => navigation.navigate('ListBrowse', { mode: 'reactions' }) },
-            { title: 'Reagent Handbook', sub: `${reagents.length} matrices`, icon: 'beaker', onPress: () => navigation.navigate('ListBrowse', { mode: 'reagents' }) },
-            { title: 'Mechanisms', sub: 'Animated steps', icon: 'git-branch', onPress: () => openCategoryInShorts('mechanisms') },
-            { title: 'Conversion Explorer', sub: 'Flowcharts', icon: 'swap-horizontal', onPress: () => navigation.navigate('Conversions') },
-            { title: 'Practice & Daily 20', sub: 'Timed MCQs', icon: 'help-circle', onPress: () => navigation.navigate('Quiz') },
-            { title: 'Flashcards', sub: 'Spaced repetition', icon: 'layers', onPress: () => openCategoryInShorts('flashcards') },
-            { title: 'Revision Centre', sub: 'Confused reagents', icon: 'sparkles', onPress: () => navigation.navigate('Revision') },
-            { title: 'Solved Examples', sub: 'JEE & NEET', icon: 'document-text', onPress: () => openCategoryInShorts('solved_examples') },
-          ].map((item) => (
+          {UNIFIED_MODULES.map((mod) => (
             <Pressable
-              key={item.title}
-              onPress={item.onPress}
+              key={mod.id}
+              onPress={() => handleOpenModule(mod.id)}
               style={[styles.gridTile, { backgroundColor: theme.card, borderColor: theme.border }]}
             >
-              <Ionicons name={item.icon as keyof typeof Ionicons.glyphMap} size={22} color={theme.royalBlue} />
-              <Text style={[styles.tileTitle, { color: theme.textPrimary }]}>{item.title}</Text>
-              <Text style={[styles.tileSub, { color: theme.textMuted }]}>{item.sub}</Text>
+              <View style={[styles.iconWrap, { backgroundColor: theme.background }]}>
+                <Ionicons
+                  name={getMobileIcon(mod.iconName)}
+                  size={20}
+                  color={mod.id === 'conversion_explorer' ? theme.success : theme.royalBlue}
+                />
+              </View>
+              <Text style={[styles.tileTitle, { color: theme.textPrimary }]}>{mod.title}</Text>
+              <Text style={[styles.tileSub, { color: theme.textSecondary }]} numberOfLines={4}>
+                {mod.description}
+              </Text>
             </Pressable>
           ))}
         </View>
@@ -149,9 +180,14 @@ const styles = StyleSheet.create({
   safe: { flex: 1 },
   scroll: { padding: 14, paddingBottom: 32 },
   headerCard: { borderRadius: 20, padding: 16, marginBottom: 14 },
-  headerTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  appTitle: { color: '#FFFFFF', fontSize: 22, fontWeight: '800' },
-  appSub: { color: '#93C5FD', fontSize: 12, marginTop: 2 },
+  headerTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' },
+  brandRow: { flexDirection: 'row', alignItems: 'center', gap: 10, flex: 1 },
+  brandTextWrap: { flex: 1 },
+  titleBadgeRow: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },
+  appTitle: { color: '#FFFFFF', fontSize: 20, fontWeight: '800' },
+  examBadge: { backgroundColor: '#1E3A8A', borderRadius: 6, paddingHorizontal: 6, paddingVertical: 2 },
+  examBadgeText: { color: '#BFDBFE', fontSize: 10, fontWeight: '700' },
+  appSub: { color: '#BFDBFE', fontSize: 12, marginTop: 2 },
   settingsBtn: { padding: 6 },
   searchBar: {
     flexDirection: 'row',
@@ -163,7 +199,7 @@ const styles = StyleSheet.create({
     gap: 8,
     marginTop: 14,
   },
-  searchPlaceholder: { color: '#64748B', fontSize: 13 },
+  searchPlaceholder: { color: '#64748B', fontSize: 13, flex: 1 },
   shortsCta: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -185,14 +221,28 @@ const styles = StyleSheet.create({
   dailyName: { fontSize: 17, fontWeight: '800' },
   dailyEq: { fontSize: 12, marginTop: 4 },
   sectionHeading: { fontSize: 17, fontWeight: '800', marginBottom: 10 },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
+  grid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+    gap: 10,
+  },
   gridTile: {
-    width: '48.5%',
+    width: '48.2%',
+    minHeight: 156,
     borderRadius: 16,
     borderWidth: 1,
     padding: 14,
     gap: 6,
   },
-  tileTitle: { fontSize: 14, fontWeight: '700' },
-  tileSub: { fontSize: 11 },
+  iconWrap: {
+    width: 36,
+    height: 36,
+    borderRadius: 10,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 2,
+  },
+  tileTitle: { fontSize: 14, fontWeight: '800' },
+  tileSub: { fontSize: 11, lineHeight: 16 },
 });

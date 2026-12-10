@@ -1,3 +1,5 @@
+import { UNIFIED_COLORS } from '@organic/shared-utils';
+
 export interface AppTheme {
   mode: 'light' | 'dark';
   navy: string;
@@ -21,18 +23,18 @@ export interface AppTheme {
 
 export const LIGHT_THEME: AppTheme = {
   mode: 'light',
-  navy: '#0F2557',
-  royalBlue: '#1D4ED8',
+  navy: UNIFIED_COLORS.primaryNavy,
+  royalBlue: UNIFIED_COLORS.primaryBlue,
   accentBlue: '#3B82F6',
-  background: '#F1F5F9',
-  surface: '#FFFFFF',
+  background: UNIFIED_COLORS.pageBackground,
+  surface: UNIFIED_COLORS.cardBackground,
   surfaceAlt: '#E2E8F0',
-  card: '#FFFFFF',
-  textPrimary: '#0F172A',
-  textSecondary: '#334155',
-  textMuted: '#64748B',
-  border: '#CBD5E1',
-  success: '#059669',
+  card: UNIFIED_COLORS.cardBackground,
+  textPrimary: UNIFIED_COLORS.primaryText,
+  textSecondary: UNIFIED_COLORS.secondaryText,
+  textMuted: UNIFIED_COLORS.secondaryText,
+  border: UNIFIED_COLORS.border,
+  success: UNIFIED_COLORS.success,
   successBg: '#ECFDF5',
   warning: '#D97706',
   warningBg: '#FFFBEB',

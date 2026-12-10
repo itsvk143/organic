@@ -24,14 +24,14 @@ function scaleSpecBondLength(raw: ChemicalDiagramSpec): ChemicalDiagramSpec {
   const cy = (minY + maxY) / 2;
   const sx = (x: number) => cx + (x - cx) * BOND_LENGTH_SCALE;
   const sy = (y: number) => cy + (y - cy) * BOND_LENGTH_SCALE;
-  const padX = 28;
-  const padY = 22;
+  const padX = 22;
+  const padY = 18;
   const offX = padX - sx(minX);
   const offY = padY - sy(minY);
   return {
     ...raw,
-    width: Math.max(84, Math.round(sx(maxX) - sx(minX) + padX * 2)),
-    height: Math.max(54, Math.round(sy(maxY) - sy(minY) + padY * 2)),
+    width: Math.max(76, Math.round(sx(maxX) - sx(minX) + padX * 2)),
+    height: Math.max(48, Math.round(sy(maxY) - sy(minY) + padY * 2)),
     nodes: raw.nodes.map((n) => ({ ...n, x: sx(n.x) + offX, y: sy(n.y) + offY })),
     curvedArrows: raw.curvedArrows?.map((a) => ({
       ...a,
@@ -50,16 +50,26 @@ function scaleSpecBondLength(raw: ChemicalDiagramSpec): ChemicalDiagramSpec {
   };
 }
 
-export const ChemicalDiagramSvg: React.FC<Props> = React.memo(({ spec: rawSpec, theme }) => {
+interface Props {
+  spec: ChemicalDiagramSpec;
+  theme: AppTheme;
+  compact?: boolean;
+}
+
+export const ChemicalDiagramSvg: React.FC<Props> = React.memo(({ spec: rawSpec, theme, compact = false }) => {
   const spec = React.useMemo(() => scaleSpecBondLength(rawSpec), [rawSpec]);
   const nodeMap = new Map(spec.nodes.map((n) => [n.id, n]));
+  const svgW = compact ? Math.min(132, Math.max(78, spec.width)) : spec.width;
+  const svgH = compact ? Math.min(82, Math.max(48, spec.height)) : spec.height;
 
   return (
-    <View style={[styles.container, { backgroundColor: theme.surfaceAlt, borderColor: theme.border }]}>
+    <View style={[styles.container, compact && styles.compactContainer, { backgroundColor: theme.surface, borderColor: theme.border }]}>
       {spec.title ? (
-        <Text style={[styles.title, { color: theme.textSecondary }]}>{spec.title}</Text>
+        <Text style={[styles.title, { color: theme.textSecondary }]} numberOfLines={2}>
+          {spec.title}
+        </Text>
       ) : null}
-      <Svg width="100%" height={spec.height} viewBox={`0 0 ${spec.width} ${spec.height}`}>
+      <Svg width={svgW} height={svgH} viewBox={`0 0 ${spec.width} ${spec.height}`}>
         {/* Bonds */}
         {spec.bonds.map((b, idx) => {
           const from = nodeMap.get(b.from);
@@ -149,21 +159,37 @@ export const ChemicalDiagramSvg: React.FC<Props> = React.memo(({ spec: rawSpec, 
         })}
 
         {/* Atom Nodes */}
-        {spec.nodes.map((node) => (
-          <React.Fragment key={node.id}>
-            <Circle cx={node.x} cy={node.y} r={14} fill={theme.surface} />
-            <SvgText
-              x={node.x}
-              y={node.y + 4}
-              fill={theme.textPrimary}
-              fontSize={12}
-              fontWeight="700"
-              textAnchor="middle"
-            >
-              {node.label}
-            </SvgText>
-          </React.Fragment>
-        ))}
+        {spec.nodes.map((node) => {
+          const isVertexDot = node.label === '•';
+          if (isVertexDot) return null;
+          const haloR = node.label.length > 2 ? 10 : 7.5;
+          return (
+            <React.Fragment key={node.id}>
+              <Circle cx={node.x} cy={node.y} r={haloR} fill={theme.surface} />
+              <SvgText
+                x={node.x}
+                y={node.y + 3.5}
+                fill={theme.textPrimary}
+                fontSize={10.5}
+                fontWeight="700"
+                textAnchor="middle"
+              >
+                {node.label}
+              </SvgText>
+              {node.charge ? (
+                <SvgText
+                  x={node.x + 8}
+                  y={node.y - 4}
+                  fill={theme.royalBlue}
+                  fontSize={8.5}
+                  fontWeight="800"
+                >
+                  {node.charge}
+                </SvgText>
+              ) : null}
+            </React.Fragment>
+          );
+        })}
 
         {/* Annotations */}
         {(spec.annotations ?? []).map((ann, idx) => (
@@ -185,15 +211,19 @@ export const ChemicalDiagramSvg: React.FC<Props> = React.memo(({ spec: rawSpec, 
 
 const styles = StyleSheet.create({
   container: {
-    borderRadius: 12,
+    borderRadius: 10,
     borderWidth: 1,
-    padding: 8,
-    marginVertical: 6,
+    padding: 6,
+    alignItems: 'center',
+  },
+  compactContainer: {
+    paddingVertical: 5,
+    paddingHorizontal: 6,
   },
   title: {
-    fontSize: 11,
-    fontWeight: '600',
-    marginBottom: 4,
+    fontSize: 10,
+    fontWeight: '700',
+    marginBottom: 2,
     textAlign: 'center',
   },
 });

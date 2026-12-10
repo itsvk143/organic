@@ -1,5 +1,6 @@
 import type {
   Conversion,
+  Mechanism,
   NamedReaction,
   PracticeQuestion,
   Reagent,
@@ -102,6 +103,10 @@ export const webApi = {
   prefetchReagentById: (id: string) => {
     void fetchJsonCached<Reagent>(`/data/reagents/${encodeURIComponent(id)}.json`).catch(() => {});
   },
+  getMechanisms: async () => {
+    const items = await fetchJsonCached<Mechanism[]>('/data/mechanisms.json');
+    return { items };
+  },
   getConversions: async () => {
     const items = await fetchJsonCached<Conversion[]>('/data/conversions.json');
     return { items };
@@ -115,11 +120,13 @@ export const webApi = {
   },
   searchAll: async (q: string) => {
     const term = q.trim().toLowerCase();
-    const [idx, conversions] = await Promise.all([
+    const [idx, mechanisms, conversions] = await Promise.all([
       fetchJsonCached<ContentIndexJson>('/data/content-index.json'),
+      fetchJsonCached<Mechanism[]>('/data/mechanisms.json'),
       fetchJsonCached<Conversion[]>('/data/conversions.json'),
     ]);
 
+    const seenKeys = new Set<string>();
     const results: Array<{
       id: string;
       type: string;
@@ -127,6 +134,19 @@ export const webApi = {
       subtitle: string;
       equationOrFormula: string;
     }> = [];
+
+    const pushUnique = (item: {
+      id: string;
+      type: string;
+      title: string;
+      subtitle: string;
+      equationOrFormula: string;
+    }) => {
+      const key = `${item.type}:${item.id}`;
+      if (seenKeys.has(key)) return;
+      seenKeys.add(key);
+      results.push(item);
+    };
 
     for (const r of idx.reactionSummaries) {
       if (
@@ -138,7 +158,7 @@ export const webApi = {
         r.reagents.some((rg) => rg.toLowerCase().includes(term)) ||
         r.aliases.some((a) => a.toLowerCase().includes(term))
       ) {
-        results.push({
+        pushUnique({
           id: r.reactionId,
           type: 'reaction',
           title: r.name,
@@ -156,12 +176,30 @@ export const webApi = {
         rg.formula.toLowerCase().includes(term) ||
         rg.category.toLowerCase().includes(term)
       ) {
-        results.push({
+        pushUnique({
           id: rg.reagentId,
           type: 'reagent',
           title: rg.name,
           subtitle: rg.category,
           equationOrFormula: rg.formula,
+        });
+      }
+    }
+
+    for (const m of mechanisms) {
+      if (
+        !term ||
+        m.name.toLowerCase().includes(term) ||
+        m.category.toLowerCase().includes(term) ||
+        m.summary.toLowerCase().includes(term) ||
+        m.intermediates.some((i) => i.toLowerCase().includes(term))
+      ) {
+        pushUnique({
+          id: m.mechanismId,
+          type: 'mechanism',
+          title: m.name,
+          subtitle: `${m.category} • ${m.kinetics}`,
+          equationOrFormula: m.electronMovement,
         });
       }
     }
@@ -173,7 +211,7 @@ export const webApi = {
         c.startingGroup.toLowerCase().includes(term) ||
         c.targetGroup.toLowerCase().includes(term)
       ) {
-        results.push({
+        pushUnique({
           id: c.conversionId,
           type: 'conversion',
           title: c.title,

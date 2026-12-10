@@ -5,8 +5,8 @@ import { webApi } from '../services/api';
 
 const OTHER_NAV_ITEMS = [
   { to: '/reagents', label: 'Reagents (300)' },
+  { to: '/mechanisms', label: 'Mechanisms' },
   { to: '/conversions', label: 'Conversions' },
-  { to: '/practice', label: 'Practice Quiz' },
 ] as const;
 
 export function MainLayout() {
@@ -96,27 +96,32 @@ export function MainLayout() {
 
   const navClass = ({ isActive }: { isActive: boolean }) =>
     `rounded-lg px-3 py-1.5 text-sm font-medium transition ${
-      isActive ? 'bg-blue-600 text-white' : 'text-blue-100 hover:bg-blue-900/50'
+      isActive ? 'bg-[#245BEA] text-white' : 'text-blue-100 hover:bg-blue-900/50'
     }`;
 
   const mobileNavClass = ({ isActive }: { isActive: boolean }) =>
     `flex min-h-[44px] items-center rounded-lg px-3 py-2 text-sm font-medium transition ${
-      isActive ? 'bg-blue-600 text-white' : 'text-blue-100 hover:bg-blue-900/50'
+      isActive ? 'bg-[#245BEA] text-white' : 'text-blue-100 hover:bg-blue-900/50'
     }`;
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-slate-50 text-slate-900">
-      <header ref={headerRef} className="relative z-30 bg-[#0F2557] text-white shadow-md">
+    <div className="min-h-screen overflow-x-hidden bg-[#F3F6FC] text-[#17233D]">
+      <header ref={headerRef} className="relative z-30 bg-[#122957] text-white shadow-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3 md:px-6 md:py-3.5">
           <Link to="/" className="flex min-w-0 items-center gap-2 sm:gap-2.5">
             <FlaskConical className="h-6 w-6 shrink-0 text-blue-300" />
-            <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
-              <span className="truncate text-sm font-bold tracking-tight sm:text-base">
-                Organic Chemistry
-              </span>
-              <span className="shrink-0 rounded bg-blue-800 px-1.5 py-0.5 text-[10px] font-semibold text-blue-200 sm:px-2">
-                NEET &amp; JEE
-              </span>
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <span className="truncate text-sm font-bold tracking-tight sm:text-base">
+                  Organic Chemistry
+                </span>
+                <span className="shrink-0 rounded bg-blue-800 px-1.5 py-0.5 text-[10px] font-semibold text-blue-200 sm:px-2">
+                  NEET &amp; JEE
+                </span>
+              </div>
+              <p className="hidden truncate text-[11px] text-blue-200 sm:block">
+                Reactions, Reagents &amp; Mechanisms
+              </p>
             </div>
           </Link>
 

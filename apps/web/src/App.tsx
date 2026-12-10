@@ -6,8 +6,8 @@ import { MainLayout } from './layouts/MainLayout';
 const HomePage = React.lazy(() => import('./pages/HomePage'));
 const ReactionsPage = React.lazy(() => import('./pages/ReactionsPage'));
 const ReagentsPage = React.lazy(() => import('./pages/ReagentsPage'));
+const MechanismsPage = React.lazy(() => import('./pages/MechanismsPage'));
 const ConversionsPage = React.lazy(() => import('./pages/ConversionsPage'));
-const PracticePage = React.lazy(() => import('./pages/PracticePage'));
 const NotFoundPage = React.lazy(() => import('./pages/NotFoundPage'));
 
 function PageSkeleton() {
@@ -28,8 +28,9 @@ export function App() {
               <Route path="/reactions/:id" element={<ReactionsPage />} />
               <Route path="/reagents" element={<ReagentsPage />} />
               <Route path="/reagents/:id" element={<ReagentsPage />} />
+              <Route path="/mechanisms" element={<MechanismsPage />} />
               <Route path="/conversions" element={<ConversionsPage />} />
-              <Route path="/practice" element={<PracticePage />} />
+              <Route path="/practice" element={<Navigate to="/" replace />} />
               <Route path="/login" element={<Navigate to="/" replace />} />
               <Route path="*" element={<NotFoundPage />} />
             </Route>
