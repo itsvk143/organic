@@ -6,8 +6,6 @@ import type {
   SyllabusMapping,
 } from '@organic/shared-types';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL ?? '';
-
 const inflight = new Map<string, Promise<unknown>>();
 const cache = new Map<string, unknown>();
 
@@ -24,10 +22,10 @@ async function fetchJsonCached<T>(path: string): Promise<T> {
     return existing as Promise<T>;
   }
 
-  const promise = fetch(`${API_BASE}${path}`)
+  const promise = fetch(path)
     .then(async (res) => {
       if (!res.ok) {
-        throw new Error(`API ${res.status}: ${res.statusText}`);
+        throw new Error(`Static data ${res.status}: ${res.statusText}`);
       }
       const data = (await res.json()) as T;
       cache.set(path, data);
@@ -68,39 +66,123 @@ export interface ReactionSummaryItem {
   difficulty: string;
 }
 
+interface ContentIndexJson {
+  reactionSummaries: ReactionSummaryItem[];
+  reagentSummaries: ReagentSummaryItem[];
+}
+
 export const webApi = {
-  getReactions: () => fetchJsonCached<{ items: ReactionSummaryItem[] }>('/api/reactions?limit=200'),
-  getCachedReactions: () => getCachedSync<{ items: ReactionSummaryItem[] }>('/api/reactions?limit=200'),
-  getReactionById: (id: string) => fetchJsonCached<NamedReaction>(`/api/reactions/${id}`),
-  getCachedReactionById: (id: string) => getCachedSync<NamedReaction>(`/api/reactions/${id}`),
+  getReactions: async () => {
+    const idx = await fetchJsonCached<ContentIndexJson>('/data/content-index.json');
+    return { items: idx.reactionSummaries };
+  },
+  getCachedReactions: () => {
+    const idx = getCachedSync<ContentIndexJson>('/data/content-index.json');
+    return idx ? { items: idx.reactionSummaries } : undefined;
+  },
+  getReactionById: (id: string) =>
+    fetchJsonCached<NamedReaction>(`/data/reactions/${encodeURIComponent(id)}.json`),
+  getCachedReactionById: (id: string) =>
+    getCachedSync<NamedReaction>(`/data/reactions/${encodeURIComponent(id)}.json`),
   prefetchReactionById: (id: string) => {
-    void fetchJsonCached<NamedReaction>(`/api/reactions/${id}`).catch(() => {});
+    void fetchJsonCached<NamedReaction>(`/data/reactions/${encodeURIComponent(id)}.json`).catch(() => {});
   },
-  getReagents: () => fetchJsonCached<{ items: ReagentSummaryItem[] }>('/api/reagents'),
-  getCachedReagents: () => getCachedSync<{ items: ReagentSummaryItem[] }>('/api/reagents'),
-  getReagentById: (id: string) => fetchJsonCached<Reagent>(`/api/reagents/${id}`),
-  getCachedReagentById: (id: string) => getCachedSync<Reagent>(`/api/reagents/${id}`),
+  getReagents: async () => {
+    const idx = await fetchJsonCached<ContentIndexJson>('/data/content-index.json');
+    return { items: idx.reagentSummaries };
+  },
+  getCachedReagents: () => {
+    const idx = getCachedSync<ContentIndexJson>('/data/content-index.json');
+    return idx ? { items: idx.reagentSummaries } : undefined;
+  },
+  getReagentById: (id: string) =>
+    fetchJsonCached<Reagent>(`/data/reagents/${encodeURIComponent(id)}.json`),
+  getCachedReagentById: (id: string) =>
+    getCachedSync<Reagent>(`/data/reagents/${encodeURIComponent(id)}.json`),
   prefetchReagentById: (id: string) => {
-    void fetchJsonCached<Reagent>(`/api/reagents/${id}`).catch(() => {});
+    void fetchJsonCached<Reagent>(`/data/reagents/${encodeURIComponent(id)}.json`).catch(() => {});
   },
-  getConversions: () => fetchJsonCached<{ items: Conversion[] }>('/api/conversions'),
-  getQuestions: () => fetchJsonCached<{ items: PracticeQuestion[] }>('/api/questions'),
+  getConversions: async () => {
+    const items = await fetchJsonCached<Conversion[]>('/data/conversions.json');
+    return { items };
+  },
+  getQuestions: async () => {
+    const items = await fetchJsonCached<PracticeQuestion[]>('/data/questions.json');
+    return { items };
+  },
   prefetchCore: () => {
-    void fetchJsonCached('/api/reactions?limit=200').catch(() => {});
-    void fetchJsonCached('/api/reagents').catch(() => {});
-    void fetchJsonCached('/api/conversions').catch(() => {});
+    void fetchJsonCached<ContentIndexJson>('/data/content-index.json').catch(() => {});
   },
   searchAll: async (q: string) => {
-    const res = await fetch(`${API_BASE}/api/reactions/search?q=${encodeURIComponent(q)}`);
-    if (!res.ok) throw new Error('Search failed');
-    return res.json() as Promise<{
-      results: Array<{
-        id: string;
-        type: string;
-        title: string;
-        subtitle: string;
-        equationOrFormula: string;
-      }>;
-    }>;
+    const term = q.trim().toLowerCase();
+    const [idx, conversions] = await Promise.all([
+      fetchJsonCached<ContentIndexJson>('/data/content-index.json'),
+      fetchJsonCached<Conversion[]>('/data/conversions.json'),
+    ]);
+
+    const results: Array<{
+      id: string;
+      type: string;
+      title: string;
+      subtitle: string;
+      equationOrFormula: string;
+    }> = [];
+
+    for (const r of idx.reactionSummaries) {
+      if (
+        !term ||
+        r.name.toLowerCase().includes(term) ||
+        r.reactionId.toLowerCase().includes(term) ||
+        r.chapter.toLowerCase().includes(term) ||
+        r.category.toLowerCase().includes(term) ||
+        r.reagents.some((rg) => rg.toLowerCase().includes(term)) ||
+        r.aliases.some((a) => a.toLowerCase().includes(term))
+      ) {
+        results.push({
+          id: r.reactionId,
+          type: 'reaction',
+          title: r.name,
+          subtitle: `${r.chapter} • ${r.category}`,
+          equationOrFormula: r.equation,
+        });
+      }
+    }
+
+    for (const rg of idx.reagentSummaries) {
+      if (
+        !term ||
+        rg.name.toLowerCase().includes(term) ||
+        rg.abbreviation.toLowerCase().includes(term) ||
+        rg.formula.toLowerCase().includes(term) ||
+        rg.category.toLowerCase().includes(term)
+      ) {
+        results.push({
+          id: rg.reagentId,
+          type: 'reagent',
+          title: rg.name,
+          subtitle: rg.category,
+          equationOrFormula: rg.formula,
+        });
+      }
+    }
+
+    for (const c of conversions) {
+      if (
+        !term ||
+        c.title.toLowerCase().includes(term) ||
+        c.startingGroup.toLowerCase().includes(term) ||
+        c.targetGroup.toLowerCase().includes(term)
+      ) {
+        results.push({
+          id: c.conversionId,
+          type: 'conversion',
+          title: c.title,
+          subtitle: `${c.startingGroup} → ${c.targetGroup}`,
+          equationOrFormula: c.pathway.map((p) => p.reagent).join(' → '),
+        });
+      }
+    }
+
+    return { results: results.slice(0, 50) };
   },
 };

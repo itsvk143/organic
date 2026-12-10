@@ -1,0 +1,125 @@
+{
+  "reagentId": "nbs-hv",
+  "name": "N-Bromosuccinimide (Wohl-Ziegler)",
+  "formula": "C4H4BrNO2 / hν or Peroxide",
+  "abbreviation": "NBS / hν",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Wohl-Ziegler Allylic/Benzylic Bromination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Allylic C–H",
+    "Benzylic C–H"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cyclohexene",
+      "startingExample": "C6H10",
+      "product": "3-Bromocyclohexene",
+      "productExample": "3-Bromocyclohexene",
+      "conditions": "CCl4, hν or AIBN/peroxide"
+    },
+    {
+      "startingGroup": "Alkylbenzene (with α-H)",
+      "startingExample": "PhCH2CH3",
+      "product": "1-Bromo-1-phenylethane",
+      "productExample": "PhCH(Br)CH3",
+      "conditions": "NBS / CCl4, hν"
+    }
+  ],
+  "reactionConditions": [
+    "CCl4 (non-polar), hν or peroxide initiator"
+  ],
+  "mechanismSummary": "NBS reacts with trace HBr to maintain a very low steady concentration of Br2, avoiding ionic addition to C=C and selectively abstracting allylic/benzylic H• (3° > 2° > 1°).",
+  "selectivity": {
+    "chemoselectivity": "Leaves C=C double bond intact while brominating allylic C–H.",
+    "regioselectivity": "Allylic/benzylic position; resonance delocalisation can give allylic isomer mixtures.",
+    "stereoselectivity": "Planar radical → racemic mixture."
+  },
+  "exceptions": [
+    "In unsymmetrical alkenes, the allylic radical can delocalise to give two constitutional isomers (major has more substituted C=C)."
+  ],
+  "commonExamTraps": [
+    "Adding Br2 across C=C (forming 1,2-dibromide) instead of allylic substitution!"
+  ],
+  "examples": [
+    {
+      "exampleId": "nbs-hv-ex-1",
+      "title": "Cyclohexene Allylic Bromination",
+      "question": "Predict the product: Cyclohexene + NBS / CCl4, hν.",
+      "reactant": "Cyclohexene",
+      "reagent": "NBS / hν",
+      "conditions": "CCl4, hν",
+      "expectedProduct": "3-Bromocyclohexene",
+      "equation": "Cyclohexene + NBS ──(CCl4, hν)──▶ 3-Bromocyclohexene + Succinimide",
+      "stepByStepSolution": [
+        "H• abstracted at allylic C-3; Br• trapped."
+      ],
+      "explanation": "NCERT Unit 10/13.",
+      "relevantConcept": "Wohl-Ziegler bromination",
+      "commonMistake": "Writing 1,2-dibromocyclohexane.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nbs-hv-ex-2",
+      "title": "Resonance-Shifted Allylic Product",
+      "question": "Predict the major product: 1-butene + NBS / hν.",
+      "reactant": "CH2=CHCH2CH3",
+      "reagent": "NBS / hν",
+      "conditions": "CCl4, hν",
+      "expectedProduct": "1-Bromobut-2-ene (major, more substituted C=C) + 3-bromobut-1-ene",
+      "equation": "CH2=CHCH2CH3 ──(NBS/hν)──▶ BrCH2CH=CHCH3 (major)",
+      "stepByStepSolution": [
+        "Allylic radical [CH2···CH···CHCH3]• reacts at terminal C to give thermodynamic internal alkene."
+      ],
+      "explanation": "Allylic radical delocalisation.",
+      "relevantConcept": "Allylic radical resonance",
+      "commonMistake": "Ignoring the rearranged 1-bromobut-2-ene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nbs-hv-ex-3",
+      "title": "Ethylbenzene Benzylic Bromination",
+      "question": "Predict the product: PhCH2CH3 + NBS / hν.",
+      "reactant": "Ethylbenzene",
+      "reagent": "NBS / hν",
+      "conditions": "CCl4, hν",
+      "expectedProduct": "(1-Bromoethyl)benzene",
+      "equation": "PhCH2CH3 ──(NBS/hν)──▶ PhCH(Br)CH3",
+      "stepByStepSolution": [
+        "2° benzylic radical is far more stable than 1° methyl radical."
+      ],
+      "explanation": "Benzylic > 1° selectivity.",
+      "relevantConcept": "Benzylic radical stability",
+      "commonMistake": "Brominating the terminal CH3.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 123,
+  "examTier": "JEE_MAIN_ADV"
+}

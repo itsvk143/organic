@@ -1,0 +1,129 @@
+{
+  "reagentId": "hydroboration-bh3-h2o2",
+  "name": "Hydroboration–Oxidation System",
+  "formula": "1. BH3·THF, 2. H2O2 / NaOH",
+  "abbreviation": "BH3·THF / H2O2, OH-",
+  "category": "Addition Reagents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Hydroboration-Oxidation",
+    "Anti-Markovnikov Syn-Hydration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Propene",
+      "startingExample": "Propene",
+      "product": "Propan-1-ol (anti-Markovnikov)",
+      "productExample": "Propan-1-ol (anti-Markovnikov)",
+      "conditions": "1. BH3·THF, 2. H2O2 / OH-"
+    },
+    {
+      "startingGroup": "1-Methylcyclopentene",
+      "startingExample": "1-Methylcyclopentene",
+      "product": "trans-2-Methylcyclopentan-1-ol (syn-addition of H & OH)",
+      "productExample": "trans-2-Methylcyclopentan-1-ol (syn-addition of H & OH)",
+      "conditions": "1. BH3·THF, 2. H2O2 / OH-"
+    }
+  ],
+  "reactionConditions": [
+    "1. BH3·THF, 0–25 °C",
+    "2. 30% H2O2 / aq. NaOH"
+  ],
+  "mechanismSummary": "Concerted 4-centered syn-addition of B–H across C=C places boron at the less sterically hindered carbon (anti-Markovnikov, no carbocation rearrangement); H2O2/OH- oxidizes C–B to C–OH with 100% RETENTION of configuration.",
+  "selectivity": {
+    "chemoselectivity": "Clean anti-Markovnikov hydration without rearrangement.",
+    "regioselectivity": "Anti-Markovnikov (-OH at less substituted carbon).",
+    "stereoselectivity": "100% net SYN-addition of H and OH across the double bond."
+  },
+  "exceptions": [
+    "Terminal alkynes with BH3·THF alone can dihydroborate; use bulky R2BH (Sia2BH or 9-BBN) for clean conversion to aldehydes."
+  ],
+  "commonExamTraps": [
+    "Drawing cis-2-methylcyclopentanol from 1-methylcyclopentene—syn-addition of H and OH puts H and CH3 cis, so -OH and CH3 are TRANS!"
+  ],
+  "examples": [
+    {
+      "exampleId": "hydroboration-bh3-h2o2-ex-1",
+      "title": "Propene to Propan-1-ol",
+      "question": "Predict the outcome when CH3CH=CH2 is treated with BH3·THF / H2O2, OH-.",
+      "reactant": "CH3CH=CH2",
+      "reagent": "BH3·THF / H2O2, OH-",
+      "conditions": "BH3·THF / H2O2, OH-",
+      "expectedProduct": "CH3CH2CH2OH",
+      "equation": "CH3CH=CH2 --(BH3·THF / H2O2, OH-)--> CH3CH2CH2OH",
+      "stepByStepSolution": [
+        "Treat CH3CH=CH2 with BH3·THF / H2O2, OH-.",
+        "Observe CH3CH2CH2OH."
+      ],
+      "explanation": "Classic NCERT anti-Markovnikov hydration.",
+      "relevantConcept": "Propene to Propan-1-ol",
+      "commonMistake": "Misidentifying product or test observation for BH3·THF / H2O2, OH-.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hydroboration-bh3-h2o2-ex-2",
+      "title": "Syn-Stereospecificity",
+      "question": "Predict the outcome when 1-Methylcyclohexene is treated with BH3·THF / H2O2, OH-.",
+      "reactant": "1-Methylcyclohexene",
+      "reagent": "BH3·THF / H2O2, OH-",
+      "conditions": "BH3·THF / H2O2, OH-",
+      "expectedProduct": "trans-2-Methylcyclohexanol",
+      "equation": "1-Methylcyclohexene --(BH3·THF / H2O2, OH-)--> trans-2-Methylcyclohexanol",
+      "stepByStepSolution": [
+        "Treat 1-Methylcyclohexene with BH3·THF / H2O2, OH-.",
+        "Observe trans-2-Methylcyclohexanol."
+      ],
+      "explanation": "H and OH add to the same face, placing OH trans to Me.",
+      "relevantConcept": "Syn-Stereospecificity",
+      "commonMistake": "Misidentifying product or test observation for BH3·THF / H2O2, OH-.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hydroboration-bh3-h2o2-ex-3",
+      "title": "No Rearrangement",
+      "question": "Predict the outcome when 3,3-Dimethylbut-1-ene is treated with BH3·THF / H2O2, OH-.",
+      "reactant": "3,3-Dimethylbut-1-ene",
+      "reagent": "BH3·THF / H2O2, OH-",
+      "conditions": "BH3·THF / H2O2, OH-",
+      "expectedProduct": "3,3-Dimethylbutan-1-ol",
+      "equation": "3,3-Dimethylbut-1-ene --(BH3·THF / H2O2, OH-)--> 3,3-Dimethylbutan-1-ol",
+      "stepByStepSolution": [
+        "Treat 3,3-Dimethylbut-1-ene with BH3·THF / H2O2, OH-.",
+        "Observe 3,3-Dimethylbutan-1-ol."
+      ],
+      "explanation": "Concerted mechanism avoids carbocation shifts.",
+      "relevantConcept": "No Rearrangement",
+      "commonMistake": "Misidentifying product or test observation for BH3·THF / H2O2, OH-.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 145,
+  "examTier": "JEE_MAIN_ADV"
+}

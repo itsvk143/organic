@@ -1,0 +1,128 @@
+{
+  "reagentId": "gattermann-koch-co-hcl",
+  "name": "Gattermann-Koch Reagent",
+  "formula": "CO + HCl / Anhyd. AlCl3, CuCl",
+  "abbreviation": "CO, HCl / AlCl3, CuCl",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Gattermann-Koch Formylation",
+    "Electrophilic Aromatic Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Benzene",
+    "Alkylbenzene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzene",
+      "startingExample": "Benzene",
+      "product": "Benzaldehyde (C6H5CHO)",
+      "productExample": "Benzaldehyde (C6H5CHO)",
+      "conditions": "CO, HCl, Anhyd. AlCl3 / CuCl"
+    },
+    {
+      "startingGroup": "Toluene",
+      "startingExample": "Toluene",
+      "product": "p-Tolualdehyde (major)",
+      "productExample": "p-Tolualdehyde (major)",
+      "conditions": "CO, HCl, AlCl3 / CuCl"
+    }
+  ],
+  "reactionConditions": [
+    "CO + HCl gas",
+    "Anhydrous AlCl3 + CuCl co-catalyst",
+    "High pressure or atmospheric with CuCl"
+  ],
+  "mechanismSummary": "Generates the unstable formyl cation equivalent ([H–C≡O]+) in situ from CO + HCl + AlCl3 (stabilized/assisted by CuCl), which formylates benzene and alkylbenzenes directly into aromatic aldehydes.",
+  "selectivity": {
+    "chemoselectivity": "Works on benzene and alkylbenzenes; FAILS on phenols and anilines (because they complex with AlCl3).",
+    "regioselectivity": "Strongly para-selective on alkylbenzenes (toluene -> p-tolualdehyde).",
+    "stereoselectivity": "Planar sp2 -CHO formed."
+  },
+  "exceptions": [
+    "Cannot formylate phenol or aniline—use Reimer-Tiemann, Gattermann, or Vilsmeier-Haack instead."
+  ],
+  "commonExamTraps": [
+    "Applying Gattermann-Koch to phenol or aniline—it fails on both!"
+  ],
+  "examples": [
+    {
+      "exampleId": "gattermann-koch-co-hcl-ex-1",
+      "title": "Benzene to Benzaldehyde",
+      "question": "Convert benzene directly to benzaldehyde in one step.",
+      "reactant": "C6H6",
+      "reagent": "CO, HCl / AlCl3, CuCl",
+      "conditions": "CO, HCl / Anhyd. AlCl3, CuCl",
+      "expectedProduct": "Benzaldehyde (C6H5CHO)",
+      "equation": "C6H6 + CO + HCl -> C6H5CHO",
+      "stepByStepSolution": [
+        "CO + HCl + AlCl3 generates HCO+ AlCl4-.",
+        "Benzene undergoes EAS to yield benzaldehyde."
+      ],
+      "explanation": "Direct NCERT synthesis of benzaldehyde from benzene.",
+      "relevantConcept": "Gattermann-Koch reaction.",
+      "commonMistake": "Using HCOCl (formyl chloride is unstable at RT).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "gattermann-koch-co-hcl-ex-2",
+      "title": "Toluene Formylation",
+      "question": "What is the major product of toluene + CO + HCl / AlCl3, CuCl?",
+      "reactant": "Toluene",
+      "reagent": "CO, HCl / AlCl3, CuCl",
+      "conditions": "CO, HCl / AlCl3, CuCl",
+      "expectedProduct": "p-Tolualdehyde (4-methylbenzaldehyde)",
+      "equation": "PhCH3 + CO + HCl -> p-CH3C6H4CHO",
+      "stepByStepSolution": [
+        "Methyl is o/p-directing; steric bulk of [HCO+ AlCl4-] favors para attack."
+      ],
+      "explanation": "Para-selective formylation of alkylbenzenes.",
+      "relevantConcept": "Regioselectivity in Gattermann-Koch.",
+      "commonMistake": "Predicting meta-tolualdehyde.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "gattermann-koch-co-hcl-ex-3",
+      "title": "Failure on Phenol",
+      "question": "Does phenol give salicylaldehyde with CO + HCl / AlCl3, CuCl?",
+      "reactant": "Phenol",
+      "reagent": "CO, HCl / AlCl3, CuCl",
+      "conditions": "CO, HCl / AlCl3, CuCl",
+      "expectedProduct": "Fails (complexes with AlCl3)",
+      "equation": "PhOH + CO/HCl/AlCl3 -> No aldehyde",
+      "stepByStepSolution": [
+        "Phenol coordinates strongly to AlCl3, preventing formylation."
+      ],
+      "explanation": "Use Reimer-Tiemann or Duff reaction for phenol.",
+      "relevantConcept": "Scope limitation of Gattermann-Koch.",
+      "commonMistake": "Treating Gattermann-Koch and Gattermann as identical for phenols.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 68,
+  "examTier": "NCERT_CORE"
+}

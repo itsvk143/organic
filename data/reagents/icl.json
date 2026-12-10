@@ -1,0 +1,123 @@
+{
+  "reagentId": "icl",
+  "name": "Iodine Monochloride",
+  "formula": "I–Cl",
+  "abbreviation": "ICl",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Interhalogen Electrophilic Addition"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Aromatic Ring (activated)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Propene",
+      "startingExample": "CH3CH=CH2",
+      "product": "2-Chloro-1-iodopropane",
+      "productExample": "CH3CH(Cl)CH2I",
+      "conditions": "CCl4 or AcOH, 25 °C"
+    },
+    {
+      "startingGroup": "2-Methylpropene",
+      "startingExample": "(CH3)2C=CH2",
+      "product": "2-Chloro-1-iodo-2-methylpropane",
+      "productExample": "(CH3)2C(Cl)CH2I",
+      "conditions": "CCl4"
+    }
+  ],
+  "reactionConditions": [
+    "CCl4 or AcOH, 25 °C"
+  ],
+  "mechanismSummary": "Polarised I(δ+)–Cl(δ−) delivers electrophilic I⁺ to form a cyclic iodonium ion; Cl⁻ attacks anti at the MORE substituted carbon (Markovnikov).",
+  "selectivity": {
+    "chemoselectivity": "Adds I and Cl across C=C.",
+    "regioselectivity": "I attaches to less substituted C; Cl attaches to more substituted C.",
+    "stereoselectivity": "100% Anti-addition."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Attaching Cl to the terminal carbon and I to the internal carbon (I is less electronegative, so I⁺ is the electrophile!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "icl-ex-1",
+      "title": "Propene + ICl",
+      "question": "Predict the major product: CH3CH=CH2 + ICl.",
+      "reactant": "Propene",
+      "reagent": "ICl",
+      "conditions": "CCl4",
+      "expectedProduct": "2-Chloro-1-iodopropane",
+      "equation": "CH3CH=CH2 + ICl ──▶ CH3CH(Cl)CH2I",
+      "stepByStepSolution": [
+        "I⁺ forms iodonium; Cl⁻ opens at C-2."
+      ],
+      "explanation": "Electronegativity: Cl > I → Iδ+–Clδ−.",
+      "relevantConcept": "Interhalogen regioselectivity",
+      "commonMistake": "Writing 1-chloro-2-iodopropane.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "icl-ex-2",
+      "title": "trans-But-2-ene + ICl",
+      "question": "What stereoisomer forms from trans-but-2-ene + ICl?",
+      "reactant": "trans-But-2-ene",
+      "reagent": "ICl",
+      "conditions": "CCl4",
+      "expectedProduct": "(2R,3S)/(2S,3R) racemic 2-chloro-3-iodobutane (erythro)",
+      "equation": "trans-But-2-ene + ICl ──▶ (±)-erythro-2-Chloro-3-iodobutane",
+      "stepByStepSolution": [
+        "Anti-addition; not meso because Cl ≠ I!"
+      ],
+      "explanation": "Two different halogens break symmetry.",
+      "relevantConcept": "Unsymmetrical anti-addition",
+      "commonMistake": "Calling it meso.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "icl-ex-3",
+      "title": "Wijs Reagent (Iodine Value)",
+      "question": "What is the analytical use of ICl in AcOH (Wijs solution)?",
+      "reactant": "Unsaturated fats/oils",
+      "reagent": "ICl",
+      "conditions": "AcOH",
+      "expectedProduct": "Determines Iodine Number (degree of unsaturation)",
+      "equation": "C=C + ICl ──▶ C(I)–C(Cl)",
+      "stepByStepSolution": [
+        "Measures C=C bonds in triglycerides."
+      ],
+      "explanation": "Biomolecules analytical test.",
+      "relevantConcept": "Iodine value",
+      "commonMistake": "Using I2 alone (too slow).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "NCERT"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 136,
+  "examTier": "JEE_MAIN_ADV"
+}

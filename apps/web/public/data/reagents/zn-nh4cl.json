@@ -1,0 +1,122 @@
+{
+  "reagentId": "zn-nh4cl",
+  "name": "Zinc in Neutral Ammonium Chloride",
+  "formula": "Zn / NH4Cl (aq.)",
+  "abbreviation": "Zn / NH4Cl",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Neutral Partial Nitro Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aromatic Nitro"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Nitrobenzene",
+      "startingExample": "PhNO2",
+      "product": "N-Phenylhydroxylamine",
+      "productExample": "PhNHOH",
+      "conditions": "aq. NH4Cl, 60 °C"
+    },
+    {
+      "startingGroup": "Substituted Nitroarene",
+      "startingExample": "ArNO2",
+      "product": "Arylhydroxylamine",
+      "productExample": "ArNHOH",
+      "conditions": "Zn / NH4Cl"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous NH4Cl (neutral), 60 °C"
+  ],
+  "mechanismSummary": "4-electron reduction in neutral medium stops cleanly at the hydroxylamine stage without over-reducing to aniline.",
+  "selectivity": {
+    "chemoselectivity": "Stops at –NHOH.",
+    "regioselectivity": "Nitro group.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Treatment of PhNHOH with dil. H2SO4 triggers Bamberger rearrangement to p-aminophenol!"
+  ],
+  "commonExamTraps": [
+    "Writing aniline (PhNH2) instead of PhNHOH for Zn/NH4Cl."
+  ],
+  "examples": [
+    {
+      "exampleId": "zn-nh4cl-ex-1",
+      "title": "Nitrobenzene to Phenylhydroxylamine",
+      "question": "Predict the product: PhNO2 + Zn / aq. NH4Cl.",
+      "reactant": "PhNO2",
+      "reagent": "Zn / NH4Cl",
+      "conditions": "Neutral, 60 °C",
+      "expectedProduct": "N-Phenylhydroxylamine (PhNHOH)",
+      "equation": "PhNO2 + 4 [H] ──(Zn/NH4Cl)──▶ PhNHOH + H2O",
+      "stepByStepSolution": [
+        "4e⁻ reduction in neutral medium stops at PhNHOH."
+      ],
+      "explanation": "Classic pH-dependent nitro reduction.",
+      "relevantConcept": "Neutral nitro reduction",
+      "commonMistake": "Writing aniline.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "zn-nh4cl-ex-2",
+      "title": "Bamberger Rearrangement Follow-up",
+      "question": "What is formed when PhNHOH is warmed with dil. H2SO4?",
+      "reactant": "PhNHOH",
+      "reagent": "Zn / NH4Cl",
+      "conditions": "dil. H2SO4",
+      "expectedProduct": "p-Aminophenol",
+      "equation": "PhNHOH ──(H2SO4)──▶ p-HO–C6H4–NH2",
+      "stepByStepSolution": [
+        "Protonation + loss of H2O gives nitrenium ion, attacked by H2O at para position."
+      ],
+      "explanation": "Classic JEE Advanced sequence.",
+      "relevantConcept": "Bamberger rearrangement",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "zn-nh4cl-ex-3",
+      "title": "Tollens Test for Nitrobenzene",
+      "question": "Why does nitrobenzene give a silver mirror with Tollens reagent ONLY after boiling with Zn/NH4Cl?",
+      "reactant": "PhNO2",
+      "reagent": "Zn / NH4Cl",
+      "conditions": "1. Zn/NH4Cl, 2. Tollens",
+      "expectedProduct": "PhNHOH reduces Ag⁺ to Ag↓ (forming PhNO)",
+      "equation": "PhNHOH + 2 [Ag(NH3)2]⁺ + 2 OH⁻ ──▶ PhNO + 2 Ag↓ + 4 NH3 + 2 H2O",
+      "stepByStepSolution": [
+        "Mulliken-Barker test: PhNHOH is a strong reductant for Ag⁺."
+      ],
+      "explanation": "Analytical test for –NO2.",
+      "relevantConcept": "Mulliken-Barker test",
+      "commonMistake": "Thinking PhNO2 reacts directly with Tollens.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 58,
+  "examTier": "NCERT_CORE"
+}

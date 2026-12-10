@@ -1,0 +1,124 @@
+{
+  "reagentId": "disiamylborane",
+  "name": "Disiamylborane",
+  "formula": "((CH3)2CHCH(CH3))2BH",
+  "abbreviation": "Sia2BH",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Alkyne Hydroboration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Terminal Alkyne",
+    "Internal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Terminal Alkyne",
+      "startingExample": "CH3CH2C≡CH",
+      "product": "Aldehyde (after H2O2/OH⁻)",
+      "productExample": "CH3CH2CH2CHO",
+      "conditions": "THF, 0 °C, then H2O2/OH⁻"
+    },
+    {
+      "startingGroup": "Internal Alkyne",
+      "startingExample": "RC≡CR′",
+      "product": "Ketone (after H2O2/OH⁻)",
+      "productExample": "RCH2COR′",
+      "conditions": "THF, then H2O2/OH⁻"
+    }
+  ],
+  "reactionConditions": [
+    "THF, 0 °C, followed by H2O2 / NaOH (or AcOH for cis-alkene)"
+  ],
+  "mechanismSummary": "Bis(1,2-dimethylpropyl)borane is bulky enough to stop alkyne hydroboration cleanly at the monohydroborated vinylborane stage, preventing double addition.",
+  "selectivity": {
+    "chemoselectivity": "Hydroborates alkynes cleanly without over-reduction.",
+    "regioselectivity": "Boron attaches strictly to the terminal carbon of 1-alkynes.",
+    "stereoselectivity": "Syn-addition; protonolysis with AcOH gives cis-alkene."
+  },
+  "exceptions": [
+    "BH3·THF often adds twice to terminal alkynes unless controlled; Sia2BH solves this."
+  ],
+  "commonExamTraps": [
+    "Predicting a ketone instead of an aldehyde from a terminal alkyne + Sia2BH / H2O2."
+  ],
+  "examples": [
+    {
+      "exampleId": "disiamylborane-ex-1",
+      "title": "Terminal Alkyne to Aldehyde",
+      "question": "Predict the product: But-1-yne + 1. Sia2BH, 2. H2O2/OH⁻.",
+      "reactant": "CH3CH2C≡CH",
+      "reagent": "Sia2BH",
+      "conditions": "THF, then H2O2/OH⁻",
+      "expectedProduct": "Butanal (CH3CH2CH2CHO)",
+      "equation": "CH3CH2C≡CH ──(1. Sia2BH, 2. H2O2/OH⁻)──▶ CH3CH2CH2CHO",
+      "stepByStepSolution": [
+        "Boron adds to terminal C-1.",
+        "Oxidation gives enol, which tautomerises to butanal."
+      ],
+      "explanation": "Anti-Markovnikov hydration of terminal alkynes.",
+      "relevantConcept": "Alkyne to aldehyde",
+      "commonMistake": "Writing butan-2-one (that is HgSO4/H2SO4).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "disiamylborane-ex-2",
+      "title": "Terminal Alkyne to cis-Alkene",
+      "question": "What is formed if the vinylborane from hex-1-yne + Sia2BH is treated with CH3COOH instead of H2O2?",
+      "reactant": "Hex-1-yne",
+      "reagent": "Sia2BH",
+      "conditions": "1. Sia2BH, 2. AcOH",
+      "expectedProduct": "Hex-1-ene (or cis-alkene for internal alkyne)",
+      "equation": "RC≡CR′ ──(1. Sia2BH, 2. AcOH)──▶ cis-RCH=CHR′",
+      "stepByStepSolution": [
+        "Protonolysis replaces C–B with C–H with retention of configuration."
+      ],
+      "explanation": "Non-catalytic cis-alkene synthesis.",
+      "relevantConcept": "Hydroboration-protonolysis",
+      "commonMistake": "Writing trans-alkene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "disiamylborane-ex-3",
+      "title": "Kucherov vs Sia2BH",
+      "question": "Compare products of propyne with (a) Hg2+/H3O+ and (b) Sia2BH, H2O2/OH⁻.",
+      "reactant": "CH3C≡CH",
+      "reagent": "Sia2BH",
+      "conditions": "Acidic Hg2+ vs Sia2BH",
+      "expectedProduct": "(a) Propanone; (b) Propanal",
+      "equation": "CH3C≡CH ──(Hg2+/H+)──▶ CH3COCH3; ──(Sia2BH, H2O2)──▶ CH3CH2CHO",
+      "stepByStepSolution": [
+        "Hg2+ gives Markovnikov ketone; Sia2BH gives anti-Markovnikov aldehyde."
+      ],
+      "explanation": "Complementary alkyne hydration.",
+      "relevantConcept": "Regioselective alkyne hydration",
+      "commonMistake": "Mixing up the two products.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Solomons & Fryhle"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 163,
+  "examTier": "JEE_MAIN_ADV"
+}

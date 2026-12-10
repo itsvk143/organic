@@ -1,0 +1,131 @@
+{
+  "reagentId": "fc-acylation-rcocl-alcl3",
+  "name": "Friedel-Crafts Acylation System",
+  "formula": "RCOCl / Anhyd. AlCl3",
+  "abbreviation": "RCOCl / AlCl3",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Lewis Acid",
+  "reactionType": [
+    "Electrophilic Aromatic Substitution",
+    "Friedel-Crafts Acylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arene",
+    "Acid Chloride",
+    "Acid Anhydride"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzene + RCOCl",
+      "startingExample": "Benzene + RCOCl",
+      "product": "Aryl ketone (ArCOR, no rearrangement)",
+      "productExample": "Aryl ketone (ArCOR, no rearrangement)",
+      "conditions": "1. >1 equiv Anhyd. AlCl3, 2. H2O"
+    },
+    {
+      "startingGroup": "ArCOR (followed by Clemmensen/Wolff-Kishner)",
+      "startingExample": "ArCOR (followed by Clemmensen/Wolff-Kishner)",
+      "product": "Unrearranged n-alkylbenzene",
+      "productExample": "Unrearranged n-alkylbenzene",
+      "conditions": "2-step alkylation workaround"
+    }
+  ],
+  "reactionConditions": [
+    ">1.1 equiv Anhydrous AlCl3 (stoichiometric)",
+    "CH2Cl2 or CS2",
+    "Aqueous workup"
+  ],
+  "mechanismSummary": "AlCl3 abstracts Cl- from RCOCl (or anhydride) to generate a resonance-stabilized acylium ion (R–C≡O+), which NEVER rearranges and introduces a deactivating acyl group, cleanly stopping at monoacylation.",
+  "selectivity": {
+    "chemoselectivity": "Fails on strongly deactivated rings (-NO2, -CN, -COR) and free anilines (protect aniline as acetanilide first).",
+    "regioselectivity": "Strongly para-selective on substituted benzenes (e.g., anisole, chlorobenzene) due to steric bulk of the acylium-AlCl3 complex.",
+    "stereoselectivity": "Planar sp2 carbonyl carbon formed."
+  },
+  "exceptions": [
+    "Requires >1 equiv of AlCl3 (and >2 equiv for anhydrides) because the ketone product complexes tightly with AlCl3 until aqueous workup."
+  ],
+  "commonExamTraps": [
+    "Saying AlCl3 is only catalytic in FC acylation—it must be stoichiometric (>1 equiv) due to ketone-AlCl3 complexation."
+  ],
+  "examples": [
+    {
+      "exampleId": "fc-acylation-rcocl-alcl3-ex-1",
+      "title": "Synthesis of n-Propylbenzene via Acylation-Reduction",
+      "question": "How do you convert benzene to unrearranged n-propylbenzene cleanly?",
+      "reactant": "C6H6",
+      "reagent": "RCOCl / AlCl3",
+      "conditions": "1. CH3CH2COCl / AlCl3; 2. Zn-Hg / HCl",
+      "expectedProduct": "n-Propylbenzene",
+      "equation": "C6H6 -> PhCOCH2CH3 -> PhCH2CH2CH3",
+      "stepByStepSolution": [
+        "FC acylation with propanoyl chloride gives propiophenone without rearrangement.",
+        "Clemmensen reduction converts C=O to CH2."
+      ],
+      "explanation": "Standard workaround to avoid FC alkylation rearrangement.",
+      "relevantConcept": "Acylation + reduction for primary alkylbenzenes.",
+      "commonMistake": "Using n-PrCl / AlCl3 directly (which gives cumene).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fc-acylation-rcocl-alcl3-ex-2",
+      "title": "Stoichiometry of AlCl3 in Acylation",
+      "question": "Why is >1 equivalent of AlCl3 needed for C6H6 + CH3COCl?",
+      "reactant": "C6H6 + CH3COCl",
+      "reagent": "RCOCl / AlCl3",
+      "conditions": "Anhyd. AlCl3, then H2O",
+      "expectedProduct": "Acetophenone (PhCOCH3)",
+      "equation": "C6H6 + CH3COCl + AlCl3 -> [PhC(=O-AlCl3)CH3] -> PhCOCH3",
+      "stepByStepSolution": [
+        "Product acetophenone is a stronger Lewis base than CH3COCl and traps 1 equiv of AlCl3.",
+        "H2O workup releases the free ketone."
+      ],
+      "explanation": "Product inhibition consumes stoichiometric AlCl3.",
+      "relevantConcept": "Stoichiometric AlCl3 requirement.",
+      "commonMistake": "Assuming 5 mol% AlCl3 gives 100% yield.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "fc-acylation-rcocl-alcl3-ex-3",
+      "title": "Acylation of Acetanilide",
+      "question": "Predict the major product of acetanilide + CH3COCl / AlCl3 followed by H2O.",
+      "reactant": "PhNHCOCH3",
+      "reagent": "RCOCl / AlCl3",
+      "conditions": "1. CH3COCl / AlCl3, 2. H2O",
+      "expectedProduct": "4-Acetamidoacetophenone (para-major)",
+      "equation": "PhNHCOCH3 + CH3COCl -> p-CH3CONHC6H4COCH3",
+      "stepByStepSolution": [
+        "Amide protection reduces basicity of N so it does not salt out with AlCl3.",
+        "Bulky acylium attacks predominantly para."
+      ],
+      "explanation": "Amide protection enables FC acylation of aniline derivatives.",
+      "relevantConcept": "Para-selective FC acylation.",
+      "commonMistake": "Expecting ortho isomer to dominate.",
+      "difficulty": "Moderate",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 67,
+  "examTier": "NCERT_CORE"
+}

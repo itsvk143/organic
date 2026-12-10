@@ -1,0 +1,123 @@
+{
+  "reagentId": "cf3co3h",
+  "name": "Peroxytrifluoroacetic Acid",
+  "formula": "CF3CO3H",
+  "abbreviation": "CF3CO3H",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Vigorous Baeyer-Villiger",
+    "Epoxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Hindered/Electron-Poor Ketone",
+    "Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Sterically Hindered Ketone",
+      "startingExample": "Adamantan-2-one",
+      "product": "Lactone",
+      "productExample": "4-Oxahomoadamantan-5-one",
+      "conditions": "Na2HPO4 buffer, CH2Cl2"
+    },
+    {
+      "startingGroup": "Cyclobutanone / Cyclopentanone",
+      "startingExample": "Cyclopentanone",
+      "product": "δ-Valerolactone",
+      "productExample": "δ-Valerolactone",
+      "conditions": "CF3CO3H, Na2HPO4"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2 buffered with Na2HPO4 (prevents transesterification)"
+  ],
+  "mechanismSummary": "Strongly electron-withdrawing CF3 makes CF3COO⁻ an excellent leaving group, dramatically accelerating Baeyer-Villiger migration even on electron-poor or hindered ketones.",
+  "selectivity": {
+    "chemoselectivity": "Stronger than mCPBA.",
+    "regioselectivity": "Standard BV migratory aptitude.",
+    "stereoselectivity": "100% Retention at migrating centre."
+  },
+  "exceptions": [
+    "Must buffer with Na2HPO4 to avoid acid-catalysed ring-opening of lactones/epoxides."
+  ],
+  "commonExamTraps": [
+    "Forgetting why Na2HPO4 buffer is added (to neutralise strong CF3COOH byproduct)."
+  ],
+  "examples": [
+    {
+      "exampleId": "cf3co3h-ex-1",
+      "title": "Adamantanone Lactonisation",
+      "question": "Predict the product: Adamantan-2-one + CF3CO3H / Na2HPO4.",
+      "reactant": "Adamantan-2-one",
+      "reagent": "CF3CO3H",
+      "conditions": "CH2Cl2, buffer",
+      "expectedProduct": "4-Oxahomoadamantan-5-one (7-membered lactone)",
+      "equation": "Adamantan-2-one ──(CF3CO3H)──▶ 4-Oxahomoadamantan-5-one",
+      "stepByStepSolution": [
+        "Bridgehead 2°/3°-like carbon migrates cleanly."
+      ],
+      "explanation": "Clean BV ring expansion.",
+      "relevantConcept": "Ring-expanding BV",
+      "commonMistake": "Predicting no reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cf3co3h-ex-2",
+      "title": "Why Buffer is Required",
+      "question": "Why is Na2HPO4 added with CF3CO3H?",
+      "reactant": "Ketone + CF3CO3H",
+      "reagent": "CF3CO3H",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "Scavenges CF3COOH to prevent ester/lactone hydrolysis",
+      "equation": "CF3COOH + HPO4²⁻ ──▶ CF3COO⁻ + H2PO4⁻",
+      "stepByStepSolution": [
+        "TFA is a strong acid that would open epoxides or transesterify products."
+      ],
+      "explanation": "Buffer protection.",
+      "relevantConcept": "Buffered peracid oxidation",
+      "commonMistake": "Calling Na2HPO4 an oxidant.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "cf3co3h-ex-3",
+      "title": "Electron-Poor Ketone",
+      "question": "Why is CF3CO3H faster than mCPBA in Baeyer-Villiger?",
+      "reactant": "Ketone",
+      "reagent": "CF3CO3H",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "Better leaving group CF3COO⁻",
+      "equation": "pKa(TFA) ≈ 0.2 vs pKa(mCBA) ≈ 3.8",
+      "stepByStepSolution": [
+        "Lower pKa of leaving carboxylate speeds up rate-determining migration."
+      ],
+      "explanation": "Leaving group ability.",
+      "relevantConcept": "Peracid reactivity order",
+      "commonMistake": "Saying CF3CO3H is more basic.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 151,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,401 @@
+{
+  "reactionId": "anti-addition-dihydroxylation",
+  "name": "Anti-Dihydroxylation (Epoxidation + Ring Opening)",
+  "aliases": [
+    "Trans-1,2-Diol Synthesis via Epoxide"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Anti-Addition Reagents",
+  "reactants": [
+    "Alkene"
+  ],
+  "reagents": [
+    "1. m-CPBA (or RCO3H)",
+    "2. H3O+ or OH- / H2O"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "CH2Cl2, then aqueous acid/base hydrolysis"
+  ],
+  "products": [
+    "trans-1,2-Diol"
+  ],
+  "equation": "Cyclohexene ──(1. m-CPBA 2. H3O⁺)──▶ trans-Cyclohexane-1,2-diol (±)",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Cyclohexene",
+      "width": 120,
+      "height": 95,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 60,
+          "y": 14
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 92,
+          "y": 32
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 92,
+          "y": 66
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 60,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 28,
+          "y": 66
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 28,
+          "y": 32
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Epoxide Intermediate",
+      "width": 125,
+      "height": 95,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 14
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 86,
+          "y": 32
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 86,
+          "y": 66
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26,
+          "y": 66
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26,
+          "y": 32
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 112,
+          "y": 49
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o",
+          "order": "wedge"
+        },
+        {
+          "from": "c3",
+          "to": "o",
+          "order": "wedge"
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "trans-1,2-Diol (±)",
+      "width": 140,
+      "height": 95,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 14
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 86,
+          "y": 32
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 86,
+          "y": 66
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26,
+          "y": 66
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26,
+          "y": 32
+        },
+        {
+          "id": "o1",
+          "label": "OH",
+          "x": 118,
+          "y": 24
+        },
+        {
+          "id": "o2",
+          "label": "OH",
+          "x": 118,
+          "y": 74
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o1",
+          "order": "wedge"
+        },
+        {
+          "from": "c3",
+          "to": "o2",
+          "order": "dashed"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Peracid performs syn-epoxidation, followed by SN2 anti ring opening by water at the opposite face to yield a net anti-1,2-diol.",
+    "electronMovement": "Epoxidation → Protonation of epoxide O → Backside H2O attack (SN2 inversion).",
+    "intermediates": [
+      "Epoxide (oxirane)",
+      "Protonated epoxide"
+    ],
+    "stereochemistry": "100% net ANTI-dihydroxylation (CAR: cis-alkene -> (±) racemic; TAM: trans-alkene -> meso).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Epoxidation",
+        "description": "m-CPBA forms cis/trans epoxide stereospecifically.",
+        "electronMovement": "Epoxidation → Protonation of epoxide O → Backside H2O attack (SN2 inversion)."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Anti Ring Opening",
+        "description": "H2O attacks from opposite face with inversion.",
+        "electronMovement": "Epoxidation → Protonation of epoxide O → Backside H2O attack (SN2 inversion)."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "anti-addition-dihydroxylation-ex-1",
+      "title": "cis-But-2-ene (CAR)",
+      "question": "Predict the stereochemical and major product when cis-But-2-ene reacts with 1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O.",
+      "reactant": "cis-But-2-ene",
+      "reagent": "1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O",
+      "conditions": "CH2Cl2, then aqueous acid/base hydrolysis",
+      "expectedProduct": "(±)-Butane-2,3-diol (Racemic)",
+      "equation": "cis-But-2-ene --(1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O)--> (±)-Butane-2,3-diol (Racemic)",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene with 1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O.",
+        "Product: (±)-Butane-2,3-diol (Racemic)."
+      ],
+      "explanation": "Cis + Anti = Racemic.",
+      "relevantConcept": "cis-But-2-ene (CAR)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Anti-Dihydroxylation (Epoxidation + Ring Opening).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "anti-addition-dihydroxylation-ex-2",
+      "title": "trans-But-2-ene (TAM)",
+      "question": "Predict the stereochemical and major product when trans-But-2-ene reacts with 1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O.",
+      "reactant": "trans-But-2-ene",
+      "reagent": "1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O",
+      "conditions": "CH2Cl2, then aqueous acid/base hydrolysis",
+      "expectedProduct": "meso-Butane-2,3-diol",
+      "equation": "trans-But-2-ene --(1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O)--> meso-Butane-2,3-diol",
+      "stepByStepSolution": [
+        "Treat trans-But-2-ene with 1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O.",
+        "Product: meso-Butane-2,3-diol."
+      ],
+      "explanation": "Trans + Anti = Meso.",
+      "relevantConcept": "trans-But-2-ene (TAM)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Anti-Dihydroxylation (Epoxidation + Ring Opening).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "anti-addition-dihydroxylation-ex-3",
+      "title": "Cyclopentene",
+      "question": "Predict the stereochemical and major product when Cyclopentene reacts with 1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O.",
+      "reactant": "Cyclopentene",
+      "reagent": "1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O",
+      "conditions": "CH2Cl2, then aqueous acid/base hydrolysis",
+      "expectedProduct": "trans-Cyclopentane-1,2-diol (±)",
+      "equation": "Cyclopentene --(1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O)--> trans-Cyclopentane-1,2-diol (±)",
+      "stepByStepSolution": [
+        "Treat Cyclopentene with 1. m-CPBA (or RCO3H), 2. H3O+ or OH- / H2O.",
+        "Product: trans-Cyclopentane-1,2-diol (±)."
+      ],
+      "explanation": "Trans ring diol.",
+      "relevantConcept": "Cyclopentene",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Anti-Dihydroxylation (Epoxidation + Ring Opening).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Acid-sensitive groups may not tolerate H3O+ workup (use OH-/H2O)."
+  ],
+  "exceptions": [
+    "Contrast with OsO4 / cold KMnO4 which give cis-1,2-diols (syn)."
+  ],
+  "importantObservations": [
+    "Two-step epoxidation + anti opening is the standard anti-dihydroxylation route."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

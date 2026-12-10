@@ -1,0 +1,320 @@
+{
+  "reactionId": "claisen-rearrangement",
+  "name": "Claisen Rearrangement",
+  "aliases": [
+    "[3,3]-Sigmatropic Allyl Aryl Ether Rearrangement"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "Allyl phenyl ether (C6H5–O–CH2–CH=CH2)"
+  ],
+  "reagents": [
+    "Heat (Δ, ~473 K)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Thermal [3,3]-sigmatropic rearrangement"
+  ],
+  "products": [
+    "o-Allylphenol (or p-allylphenol if both ortho sites blocked)"
+  ],
+  "equation": "C6H5–O–CH2–CH=CH2 ──(Δ)──▶ o-(HO)C6H4–CH2–CH=CH2",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Allyl Phenyl Ether",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "O-CH2-CH=CH2",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "o-Allylphenol",
+      "width": 160,
+      "height": 118,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 34
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 51
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 85
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 102
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 85
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 51
+        },
+        {
+          "id": "sub",
+          "label": "OH",
+          "x": 117.44,
+          "y": 51
+        },
+        {
+          "id": "sub2",
+          "label": "CH2-CH=CH2",
+          "x": 56,
+          "y": 6
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "sub2",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Concerted [3,3]-sigmatropic shift forms an ortho-cyclohexadienone intermediate, which rapidly tautomerizes to restore aromaticity giving o-allylphenol. If both ortho positions are blocked, a second [3,3]-Cope shift gives p-allylphenol.",
+    "electronMovement": "6-electron concerted [3,3]-pericyclic shift → Keto-enol tautomerization.",
+    "intermediates": [
+      "ortho-Cyclohexadienone"
+    ],
+    "stereochemistry": "Chair-like 6-membered transition state; stereospecific allylic inversion.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "[3,3]-Sigmatropic Shift",
+        "description": "Forms C–C bond at ortho position with allylic inversion.",
+        "electronMovement": "6-electron concerted [3,3]-pericyclic shift → Keto-enol tautomerization.",
+        "intermediate": "o-Dienone"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Tautomerization",
+        "description": "Rapid rearomatization gives o-allylphenol.",
+        "electronMovement": "6-electron concerted [3,3]-pericyclic shift → Keto-enol tautomerization."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "claisen-rearrangement-ex-1",
+      "title": "Allyl Phenyl Ether",
+      "question": "Predict the major product when Ph–O–CH2–CH=CH2 undergoes Claisen Rearrangement with Heat (Δ, ~473 K).",
+      "reactant": "Ph–O–CH2–CH=CH2",
+      "reagent": "Heat (Δ, ~473 K)",
+      "conditions": "Thermal [3,3]-sigmatropic rearrangement",
+      "expectedProduct": "2-Allylphenol",
+      "equation": "Ph–O–CH2–CH=CH2 --(Heat (Δ, ~473 K))--> 2-Allylphenol",
+      "stepByStepSolution": [
+        "Treat Ph–O–CH2–CH=CH2 with Heat (Δ, ~473 K).",
+        "Major product: 2-Allylphenol."
+      ],
+      "explanation": "Terminal γ-carbon of the allyl group bonds to the ortho carbon.",
+      "relevantConcept": "Allyl Phenyl Ether",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Claisen Rearrangement.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "claisen-rearrangement-ex-2",
+      "title": "2,6-Dimethylphenyl Allyl Ether",
+      "question": "Predict the major product when 2,6-Me2C6H3–O–CH2–CH=CH2 undergoes Claisen Rearrangement with Heat (Δ, ~473 K).",
+      "reactant": "2,6-Me2C6H3–O–CH2–CH=CH2",
+      "reagent": "Heat (Δ, ~473 K)",
+      "conditions": "Thermal [3,3]-sigmatropic rearrangement",
+      "expectedProduct": "4-Allyl-2,6-dimethylphenol",
+      "equation": "2,6-Me2C6H3–O–CH2–CH=CH2 --(Heat (Δ, ~473 K))--> 4-Allyl-2,6-dimethylphenol",
+      "stepByStepSolution": [
+        "Treat 2,6-Me2C6H3–O–CH2–CH=CH2 with Heat (Δ, ~473 K).",
+        "Major product: 4-Allyl-2,6-dimethylphenol."
+      ],
+      "explanation": "Blocked ortho sites trigger a second [3,3]-shift to the para position (without allylic inversion overall!).",
+      "relevantConcept": "2,6-Dimethylphenyl Allyl Ether",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Claisen Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "claisen-rearrangement-ex-3",
+      "title": "14C-Labeled Allyl Shift",
+      "question": "Predict the major product when Ph–O–CH2–CH=14CH2 undergoes Claisen Rearrangement with Heat (Δ, ~473 K).",
+      "reactant": "Ph–O–CH2–CH=14CH2",
+      "reagent": "Heat (Δ, ~473 K)",
+      "conditions": "Thermal [3,3]-sigmatropic rearrangement",
+      "expectedProduct": "o-(HO)C6H4–14CH2–CH=CH2",
+      "equation": "Ph–O–CH2–CH=14CH2 --(Heat (Δ, ~473 K))--> o-(HO)C6H4–14CH2–CH=CH2",
+      "stepByStepSolution": [
+        "Treat Ph–O–CH2–CH=14CH2 with Heat (Δ, ~473 K).",
+        "Major product: o-(HO)C6H4–14CH2–CH=CH2."
+      ],
+      "explanation": "Proves allylic inversion in the [3,3]-sigmatropic Claisen shift.",
+      "relevantConcept": "14C-Labeled Allyl Shift",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Claisen Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires high thermal activation (~200 °C)."
+  ],
+  "exceptions": [
+    "Ortho-blocked substrates give para-product via tandem Claisen + Cope shifts!"
+  ],
+  "importantObservations": [
+    "Classic JEE Advanced pericyclic [3,3]-sigmatropic rearrangement."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

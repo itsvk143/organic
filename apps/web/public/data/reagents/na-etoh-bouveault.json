@@ -1,0 +1,124 @@
+{
+  "reagentId": "na-etoh-bouveault",
+  "name": "Sodium in Ethanol (Bouveault-Blanc)",
+  "formula": "Na / C2H5OH",
+  "abbreviation": "Na / EtOH",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Bouveault-Blanc Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ester",
+    "Aldehyde",
+    "Ketone",
+    "Nitrile (Mendius)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ester",
+      "startingExample": "RCOOR′",
+      "product": "Two Alcohols (1° + R′OH)",
+      "productExample": "RCH2OH + R′OH",
+      "conditions": "Na / EtOH, reflux"
+    },
+    {
+      "startingGroup": "Nitrile (Mendius)",
+      "startingExample": "R–CN",
+      "product": "Primary Amine",
+      "productExample": "RCH2NH2",
+      "conditions": "Na / EtOH"
+    }
+  ],
+  "reactionConditions": [
+    "Dry ethanol, reflux"
+  ],
+  "mechanismSummary": "Sequential single-electron transfers from Na and protonations from EtOH convert esters into aldehydes and then primary alcohols.",
+  "selectivity": {
+    "chemoselectivity": "Reduces esters, ketones, and nitriles; isolated C=C bonds are untouched.",
+    "regioselectivity": "Acyl carbon reduced to –CH2OH.",
+    "stereoselectivity": "Thermodynamic alcohol (equatorial OH in cyclohexanones)."
+  },
+  "exceptions": [
+    "Largely replaced by LiAlH4 in labs, but tested heavily as a named reaction."
+  ],
+  "commonExamTraps": [
+    "Confusing Na/EtOH (reduces esters) with Na/liq. NH3 (reduces alkynes/arenes)."
+  ],
+  "examples": [
+    {
+      "exampleId": "na-etoh-bouveault-ex-1",
+      "title": "Ethyl Acetate Reduction",
+      "question": "Predict the product: CH3COOC2H5 + Na / EtOH.",
+      "reactant": "Ethyl acetate",
+      "reagent": "Na / EtOH",
+      "conditions": "Reflux",
+      "expectedProduct": "Ethanol (2 eq)",
+      "equation": "CH3COOC2H5 + 4 [H] ──(Na/EtOH)──▶ 2 CH3CH2OH",
+      "stepByStepSolution": [
+        "Acyl part gives ethanol; alkoxy part leaves as ethanol."
+      ],
+      "explanation": "Bouveault-Blanc ester reduction.",
+      "relevantConcept": "Bouveault-Blanc reduction",
+      "commonMistake": "Stopping at acetaldehyde.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "na-etoh-bouveault-ex-2",
+      "title": "Mendius Nitrile Reduction",
+      "question": "What is formed when CH3CH2CN reacts with Na / EtOH?",
+      "reactant": "Propanenitrile",
+      "reagent": "Na / EtOH",
+      "conditions": "EtOH, Δ",
+      "expectedProduct": "Propan-1-amine",
+      "equation": "CH3CH2CN + 4 [H] ──(Na/EtOH)──▶ CH3CH2CH2NH2",
+      "stepByStepSolution": [
+        "4e⁻ reduction of C≡N."
+      ],
+      "explanation": "Mendius reaction.",
+      "relevantConcept": "Mendius reduction",
+      "commonMistake": "Writing propanal.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "na-etoh-bouveault-ex-3",
+      "title": "Cyclic Ketone Stereochemistry",
+      "question": "What is the major alcohol from 4-tert-butylcyclohexanone + Na / EtOH?",
+      "reactant": "4-tert-Butylcyclohexanone",
+      "reagent": "Na / EtOH",
+      "conditions": "Na / EtOH",
+      "expectedProduct": "trans-4-tert-Butylcyclohexanol (equatorial OH)",
+      "equation": "4-t-Bu-cyclohexanone ──(Na/EtOH)──▶ trans-4-t-Bu-cyclohexanol",
+      "stepByStepSolution": [
+        "Protonation of radical anion/carbanion gives more stable equatorial –OH."
+      ],
+      "explanation": "Thermodynamic control in dissolving metal reduction.",
+      "relevantConcept": "Thermodynamic stereocontrol",
+      "commonMistake": "Writing cis-isomer (that is L-Selectride).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 61,
+  "examTier": "NCERT_CORE"
+}

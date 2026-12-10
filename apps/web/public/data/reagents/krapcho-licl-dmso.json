@@ -1,0 +1,130 @@
+{
+  "reagentId": "krapcho-licl-dmso",
+  "name": "Krapcho Decarboxylation Reagent",
+  "formula": "LiCl / DMSO, H2O, Δ",
+  "abbreviation": "LiCl / DMSO, Δ",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Krapcho Decarboxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "β-Keto Ester",
+    "Malonate Diester",
+    "α-Cyano Ester"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Substituted malonate (RCH(COOMe)2)",
+      "startingExample": "Substituted malonate (RCH(COOMe)2)",
+      "product": "Monoester (RCH2COOMe) + CO2 + MeCl",
+      "productExample": "Monoester (RCH2COOMe) + CO2 + MeCl",
+      "conditions": "LiCl, DMSO/H2O, 150 °C"
+    },
+    {
+      "startingGroup": "β-Keto ester (RCOCH(R')COOEt)",
+      "startingExample": "β-Keto ester (RCOCH(R')COOEt)",
+      "product": "Ketone (RCOCH2R') + CO2",
+      "productExample": "Ketone (RCOCH2R') + CO2",
+      "conditions": "LiCl, DMSO/H2O, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "LiCl or NaCN",
+    "Wet DMSO",
+    "140–160 °C"
+  ],
+  "mechanismSummary": "Neutral SN2 dealkylation of methyl/ethyl esters activated by an adjacent β-EWG (ester, ketone, nitrile): Cl- attacks the alkyl carbon of -COOMe, expelling CO2 and generating a stabilized enolate that is protonated by trace H2O.",
+  "selectivity": {
+    "chemoselectivity": "Avoids harsh acid/base hydrolysis, preserving acid- or base-sensitive functional groups.",
+    "regioselectivity": "Selectively removes one ester group from gem-diesters or β-keto esters; methyl esters react much faster than ethyl/tert-butyl esters.",
+    "stereoselectivity": "Protonation gives thermodynamic diastereomer."
+  },
+  "exceptions": [
+    "Simple monoesters (no β-EWG) do NOT undergo Krapcho decarboxylation."
+  ],
+  "commonExamTraps": [
+    "Thinking LiCl/DMSO works on simple esters like ethyl acetate—a β-ketone, β-ester, or β-nitrile is required!"
+  ],
+  "examples": [
+    {
+      "exampleId": "krapcho-licl-dmso-ex-1",
+      "title": "Malonate to Monoester",
+      "question": "Predict the major product when PhCH2CH(COOMe)2 is treated with LiCl / DMSO, Δ.",
+      "reactant": "PhCH2CH(COOMe)2",
+      "reagent": "LiCl / DMSO, Δ",
+      "conditions": "LiCl / DMSO, Δ",
+      "expectedProduct": "PhCH2CH2COOMe + CO2 + MeCl",
+      "equation": "PhCH2CH(COOMe)2 --(LiCl / DMSO, Δ)--> PhCH2CH2COOMe + CO2 + MeCl",
+      "stepByStepSolution": [
+        "Apply LiCl / DMSO, Δ under standard conditions to PhCH2CH(COOMe)2.",
+        "Obtain PhCH2CH2COOMe + CO2 + MeCl."
+      ],
+      "explanation": "Removes one carbomethoxy group under neutral conditions.",
+      "relevantConcept": "Malonate to Monoester",
+      "commonMistake": "Confusing selectivity or stoichiometry of LiCl / DMSO, Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "krapcho-licl-dmso-ex-2",
+      "title": "β-Keto Ester Decarboxylation",
+      "question": "Predict the major product when 2-(Ethoxycarbonyl)cyclopentanone is treated with LiCl / DMSO, Δ.",
+      "reactant": "2-(Ethoxycarbonyl)cyclopentanone",
+      "reagent": "LiCl / DMSO, Δ",
+      "conditions": "LiCl / DMSO, Δ",
+      "expectedProduct": "Cyclopentanone",
+      "equation": "2-(Ethoxycarbonyl)cyclopentanone --(LiCl / DMSO, Δ)--> Cyclopentanone",
+      "stepByStepSolution": [
+        "Apply LiCl / DMSO, Δ under standard conditions to 2-(Ethoxycarbonyl)cyclopentanone.",
+        "Obtain Cyclopentanone."
+      ],
+      "explanation": "Clean decarboxylation without ring opening.",
+      "relevantConcept": "β-Keto Ester Decarboxylation",
+      "commonMistake": "Confusing selectivity or stoichiometry of LiCl / DMSO, Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "krapcho-licl-dmso-ex-3",
+      "title": "Methyl vs tert-Butyl Ester Selectivity",
+      "question": "Predict the major product when MeOOC-CH(R)-COO-t-Bu is treated with LiCl / DMSO, Δ.",
+      "reactant": "MeOOC-CH(R)-COO-t-Bu",
+      "reagent": "LiCl / DMSO, Δ",
+      "conditions": "LiCl / DMSO, Δ",
+      "expectedProduct": "RCH2COO-t-Bu",
+      "equation": "MeOOC-CH(R)-COO-t-Bu --(LiCl / DMSO, Δ)--> RCH2COO-t-Bu",
+      "stepByStepSolution": [
+        "Apply LiCl / DMSO, Δ under standard conditions to MeOOC-CH(R)-COO-t-Bu.",
+        "Obtain RCH2COO-t-Bu."
+      ],
+      "explanation": "SN2 by Cl- occurs selectively at unhindered methyl group.",
+      "relevantConcept": "Methyl vs tert-Butyl Ester Selectivity",
+      "commonMistake": "Confusing selectivity or stoichiometry of LiCl / DMSO, Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 281,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

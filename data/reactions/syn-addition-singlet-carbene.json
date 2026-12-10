@@ -1,0 +1,308 @@
+{
+  "reactionId": "syn-addition-singlet-carbene",
+  "name": "Singlet Carbene Cyclopropanation",
+  "aliases": [
+    "Dichlorocarbene / Methylene Addition"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Alkene"
+  ],
+  "reagents": [
+    "CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Aqueous/phase-transfer KOH (for CHCl3) or UV/Et2O"
+  ],
+  "products": [
+    "Cyclopropane derivative"
+  ],
+  "equation": "cis-But-2-ene + CHCl3 / KOH ──▶ cis-1,1-Dichloro-2,3-dimethylcyclopropane",
+  "structures": {
+    "reactantDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Singlet :CCl2 Carbene",
+      "width": 120,
+      "height": 75,
+      "nodes": [
+        {
+          "id": "c",
+          "label": ":C",
+          "x": 60,
+          "y": 24
+        },
+        {
+          "id": "cl1",
+          "label": "Cl",
+          "x": 34,
+          "y": 58
+        },
+        {
+          "id": "cl2",
+          "label": "Cl",
+          "x": 86,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c",
+          "to": "cl1",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "cl2",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "cis-1,1-Dichloro-2,3-dimethylcyclopropane",
+      "width": 155,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 52,
+          "y": 54
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 98,
+          "y": 54
+        },
+        {
+          "id": "c3",
+          "label": "CCl2",
+          "x": 75,
+          "y": 18
+        },
+        {
+          "id": "m1",
+          "label": "CH3",
+          "x": 24,
+          "y": 68
+        },
+        {
+          "id": "m2",
+          "label": "CH3",
+          "x": 126,
+          "y": 68
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "m1",
+          "order": "wedge"
+        },
+        {
+          "from": "c2",
+          "to": "m2",
+          "order": "wedge"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "α-Elimination generates singlet carbene (:CCl2 or singlet :CH2) with a filled sp2 orbital and empty p orbital; concerted [2+1] cheletropic cycloaddition delivers the carbene to one face of the alkene (syn-addition).",
+    "electronMovement": "Concerted [2+1] syn-cycloaddition of singlet carbene across C=C.",
+    "intermediates": [
+      "Singlet carbene (:CCl2 or :CH2)"
+    ],
+    "stereochemistry": "100% stereospecific SYN-addition (cis -> cis; trans -> trans). Triplet carbenes give non-stereospecific mixtures!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Singlet Carbene Generation",
+        "description": "Base/light generates neutral 6-electron singlet carbene.",
+        "electronMovement": "Concerted [2+1] syn-cycloaddition of singlet carbene across C=C.",
+        "intermediate": ":CCl2"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Concerted Cyclopropanation",
+        "description": "Simultaneous bond formation retains alkene geometry.",
+        "electronMovement": "Concerted [2+1] syn-cycloaddition of singlet carbene across C=C."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "syn-addition-singlet-carbene-ex-1",
+      "title": "cis-But-2-ene + :CCl2",
+      "question": "Predict the stereochemical and major product when cis-But-2-ene reacts with CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2).",
+      "reactant": "cis-But-2-ene",
+      "reagent": "CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2)",
+      "conditions": "Aqueous/phase-transfer KOH (for CHCl3) or UV/Et2O",
+      "expectedProduct": "cis-1,1-Dichloro-2,3-dimethylcyclopropane",
+      "equation": "cis-But-2-ene --(CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2))--> cis-1,1-Dichloro-2,3-dimethylcyclopropane",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene with CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2).",
+        "Product: cis-1,1-Dichloro-2,3-dimethylcyclopropane."
+      ],
+      "explanation": "Singlet carbene adds stereospecifically syn.",
+      "relevantConcept": "cis-But-2-ene + :CCl2",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Singlet Carbene Cyclopropanation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-singlet-carbene-ex-2",
+      "title": "trans-But-2-ene + :CCl2",
+      "question": "Predict the stereochemical and major product when trans-But-2-ene reacts with CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2).",
+      "reactant": "trans-But-2-ene",
+      "reagent": "CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2)",
+      "conditions": "Aqueous/phase-transfer KOH (for CHCl3) or UV/Et2O",
+      "expectedProduct": "trans-1,1-Dichloro-2,3-dimethylcyclopropane (±)",
+      "equation": "trans-But-2-ene --(CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2))--> trans-1,1-Dichloro-2,3-dimethylcyclopropane (±)",
+      "stepByStepSolution": [
+        "Treat trans-But-2-ene with CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2).",
+        "Product: trans-1,1-Dichloro-2,3-dimethylcyclopropane (±)."
+      ],
+      "explanation": "Retains trans relationship.",
+      "relevantConcept": "trans-But-2-ene + :CCl2",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Singlet Carbene Cyclopropanation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-singlet-carbene-ex-3",
+      "title": "Singlet vs Triplet Carbene",
+      "question": "Predict the stereochemical and major product when cis-But-2-ene + Triplet :CH2 (sensitized) reacts with CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2).",
+      "reactant": "cis-But-2-ene + Triplet :CH2 (sensitized)",
+      "reagent": "CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2)",
+      "conditions": "Aqueous/phase-transfer KOH (for CHCl3) or UV/Et2O",
+      "expectedProduct": "Mixture of cis- and trans-1,2-dimethylcyclopropane",
+      "equation": "cis-But-2-ene + Triplet :CH2 (sensitized) --(CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2))--> Mixture of cis- and trans-1,2-dimethylcyclopropane",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene + Triplet :CH2 (sensitized) with CHCl3 + KOH (for :CCl2) or CH2N2, hν (for :CH2).",
+        "Product: Mixture of cis- and trans-1,2-dimethylcyclopropane."
+      ],
+      "explanation": "Triplet diradical allows C–C rotation before ring closure.",
+      "relevantConcept": "Singlet vs Triplet Carbene",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Singlet Carbene Cyclopropanation.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Free :CH2 from CH2N2/hν also inserts into C–H bonds unselectively (use Simmons-Smith instead)."
+  ],
+  "exceptions": [
+    "Triplet carbenes are NOT stereospecific."
+  ],
+  "importantObservations": [
+    "Concerted cyclopropanation preserves cis/trans alkene stereochemistry."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

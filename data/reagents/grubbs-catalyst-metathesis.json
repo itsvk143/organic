@@ -1,0 +1,130 @@
+{
+  "reagentId": "grubbs-catalyst-metathesis",
+  "name": "Grubbs' Catalyst",
+  "formula": "Cl2(PCy3)2Ru=CHPh",
+  "abbreviation": "Grubbs' Catalyst",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Olefin Metathesis",
+    "Ring-Closing Metathesis (RCM)"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Terminal Diene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Terminal α,ω-diene (e.g. hepta-1,6-diene)",
+      "startingExample": "Terminal α,ω-diene (e.g. hepta-1,6-diene)",
+      "product": "Cycloalkene (cyclopentene) + CH2=CH2↑",
+      "productExample": "Cycloalkene (cyclopentene) + CH2=CH2↑",
+      "conditions": "Grubbs' catalyst (1–5 mol%), CH2Cl2, RT"
+    },
+    {
+      "startingGroup": "Cross-metathesis alkenes",
+      "startingExample": "Cross-metathesis alkenes",
+      "product": "Substituted internal alkene",
+      "productExample": "Substituted internal alkene",
+      "conditions": "Grubbs' II catalyst, CH2Cl2"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous CH2Cl2 or toluene",
+    "RT to 40 °C",
+    "Inert atmosphere"
+  ],
+  "mechanismSummary": "Ruthenium alkylidene complex that catalyzes reversible [2+2] cycloaddition and cycloreversion between alkenes via a metallacyclobutane intermediate (Chauvin mechanism). Ring-closing metathesis (RCM) of terminal dienes is driven forward by loss of volatile ethylene gas.",
+  "selectivity": {
+    "chemoselectivity": "Tolerates alcohols, esters, amides, aldehydes, and carboxylic acids (unlike early Schrock Mo catalysts).",
+    "regioselectivity": "Favors formation of unstrained 5-, 6-, and 7-membered rings in RCM.",
+    "stereoselectivity": "Small/medium rings give exclusively cis-alkenes; macrocycles give E/Z mixtures."
+  },
+  "exceptions": [
+    "Basic amines and phosphines can poison 1st-generation Grubbs’ catalyst."
+  ],
+  "commonExamTraps": [
+    "Miscounting ring size in RCM—two carbons are lost as ethylene (CH2=CH2), so hepta-1,6-diene (7 C) gives cyclopentene (5 C), NOT cycloheptene!"
+  ],
+  "examples": [
+    {
+      "exampleId": "grubbs-catalyst-metathesis-ex-1",
+      "title": "Ring-Closing Metathesis of Hepta-1,6-diene",
+      "question": "Predict the cyclic product when hepta-1,6-diene is treated with Grubbs' catalyst.",
+      "reactant": "Hepta-1,6-diene",
+      "reagent": "Grubbs' Catalyst",
+      "conditions": "Grubbs' catalyst, CH2Cl2, RT",
+      "expectedProduct": "Cyclopentene + CH2=CH2↑",
+      "equation": "CH2=CH-(CH2)3-CH=CH2 -> Cyclopentene + CH2=CH2",
+      "stepByStepSolution": [
+        "Ru=CHR initiates metathesis at one terminal alkene.",
+        "Intramolecular [2+2]/retro-[2+2] closes the 5-membered ring and expels ethylene."
+      ],
+      "explanation": "Loss of two terminal =CH2 carbons as ethylene leaves a 5-membered ring.",
+      "relevantConcept": "Ring-closing metathesis (RCM).",
+      "commonMistake": "Drawing cycloheptene (forgetting 2 carbons leave as C2H4).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "grubbs-catalyst-metathesis-ex-2",
+      "title": "Diallyl Ether to 2,5-Dihydrofuran",
+      "question": "What heterocycle forms from diallyl ether (CH2=CHCH2OCH2CH=CH2) with Grubbs' catalyst?",
+      "reactant": "Diallyl ether",
+      "reagent": "Grubbs' Catalyst",
+      "conditions": "Grubbs' catalyst, CH2Cl2",
+      "expectedProduct": "2,5-Dihydrofuran + CH2=CH2",
+      "equation": "(CH2=CHCH2)2O -> 2,5-Dihydrofuran + C2H4",
+      "stepByStepSolution": [
+        "The two terminal =CH2 groups are lost as ethylene.",
+        "Remaining 5-atom chain (C-C-O-C-C) forms 2,5-dihydrofuran."
+      ],
+      "explanation": "Oxygen ethers are completely tolerated by Ru-carbenes.",
+      "relevantConcept": "Heterocyclic RCM.",
+      "commonMistake": "Expecting ether cleavage.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "grubbs-catalyst-metathesis-ex-3",
+      "title": "Ring-Opening Metathesis Polymerization (ROMP)",
+      "question": "What drives polymerization of norbornene with Grubbs' catalyst?",
+      "reactant": "Norbornene (bicyclo[2.2.1]hept-2-ene)",
+      "reagent": "Grubbs' Catalyst",
+      "conditions": "Grubbs' catalyst, CH2Cl2",
+      "expectedProduct": "Polynorbornene",
+      "equation": "n Norbornene -> -[CH=CH-cyclopentane]-n",
+      "stepByStepSolution": [
+        "Relief of bicyclic ring strain drives irreversible ring-opening metathesis."
+      ],
+      "explanation": "Ring strain drives ROMP.",
+      "relevantConcept": "Thermodynamic driving force in metathesis.",
+      "commonMistake": "Expecting norbornene to remain unchanged.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 269,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

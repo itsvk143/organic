@@ -1,0 +1,130 @@
+{
+  "reagentId": "arndt-eistert-ch2n2",
+  "name": "Diazomethane + Ag2O (Arndt-Eistert)",
+  "formula": "CH2N2 then Ag2O / H2O",
+  "abbreviation": "CH2N2 / Ag2O",
+  "category": "Special Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Arndt-Eistert Homologation",
+    "Wolff Rearrangement"
+  ],
+  "compatibleFunctionalGroups": [
+    "Acid Chloride"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "RCOCl (from RCOOH)",
+      "startingExample": "RCOCl (from RCOOH)",
+      "product": "Homologated carboxylic acid (RCH2COOH, +1 C)",
+      "productExample": "Homologated carboxylic acid (RCH2COOH, +1 C)",
+      "conditions": "1. 2 equiv CH2N2 / Et2O, 2. Ag2O / H2O"
+    },
+    {
+      "startingGroup": "RCOCl + CH2N2 then Ag2O / R'OH",
+      "startingExample": "RCOCl + CH2N2 then Ag2O / R'OH",
+      "product": "Homologated ester (RCH2COOR')",
+      "productExample": "Homologated ester (RCH2COOR')",
+      "conditions": "1. 2 equiv CH2N2, 2. Ag2O / R'OH"
+    }
+  ],
+  "reactionConditions": [
+    "1. >2 equiv CH2N2 in Et2O, 0 °C (second equiv scavenges HCl)",
+    "2. Ag2O / H2O (or hν/Δ) for Wolff rearrangement"
+  ],
+  "mechanismSummary": "Acid chloride reacts with excess diazomethane (2 equiv) to form an α-diazoketone (RCOCHN2), which loses N2 in the presence of Ag2O (or light/heat) and undergoes Wolff rearrangement via a ketene intermediate (RCH=C=O); trapping with H2O yields RCH2COOH (+1 carbon).",
+  "selectivity": {
+    "chemoselectivity": "Selective for acid chlorides; alcohols/amines if used in step 2 trap the ketene to give homologated esters/amides.",
+    "regioselectivity": "Inserts exactly one -CH2- unit between R and -COOH.",
+    "stereoselectivity": "Migrating chiral group R retains 100% of its stereochemical configuration during the 1,2-shift of the Wolff rearrangement."
+  },
+  "exceptions": [
+    "If only 1 equiv of CH2N2 is used, the HCl byproduct reacts with the α-diazoketone to give an α-chloroketone (RCOCH2Cl) instead!"
+  ],
+  "commonExamTraps": [
+    "Using only 1 equiv of CH2N2—2 equivalents are mandatory so the second equiv scavenges HCl as CH3Cl.",
+    "Assuming chiral centers adjacent to -COCl racemize—Wolff rearrangement proceeds with complete retention of configuration."
+  ],
+  "examples": [
+    {
+      "exampleId": "arndt-eistert-ch2n2-ex-1",
+      "title": "Benzoyl Chloride to Phenylacetic Acid",
+      "question": "Predict the product of PhCOCl treated with (1) 2 equiv CH2N2, (2) Ag2O / H2O.",
+      "reactant": "PhCOCl",
+      "reagent": "CH2N2 / Ag2O",
+      "conditions": "1. 2 CH2N2 / Et2O, 2. Ag2O / H2O",
+      "expectedProduct": "Phenylacetic acid (PhCH2COOH)",
+      "equation": "PhCOCl -> PhCOCHN2 -> [PhCH=C=O] -> PhCH2COOH",
+      "stepByStepSolution": [
+        "PhCOCl + 2 CH2N2 -> PhCOCHN2 + CH3Cl + N2.",
+        "Ag2O triggers Wolff rearrangement to phenylketene.",
+        "H2O hydrolyzes ketene to PhCH2COOH."
+      ],
+      "explanation": "One-carbon homologation of carboxylic acids.",
+      "relevantConcept": "Arndt-Eistert synthesis & Wolff rearrangement.",
+      "commonMistake": "Writing benzoic acid or methyl benzoate.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "arndt-eistert-ch2n2-ex-2",
+      "title": "Retention of Configuration in Wolff Rearrangement",
+      "question": "What happens to the stereocenter when (R)-PhCH(CH3)COCl undergoes Arndt-Eistert homologation?",
+      "reactant": "(R)-PhCH(CH3)COCl",
+      "reagent": "CH2N2 / Ag2O",
+      "conditions": "1. 2 CH2N2, 2. Ag2O / H2O",
+      "expectedProduct": "(R)-3-Phenylbutanoic acid (complete retention)",
+      "equation": "(R)-PhCH(CH3)COCl -> (R)-PhCH(CH3)CH2COOH",
+      "stepByStepSolution": [
+        "Concerted 1,2-migration of the chiral carbon onto the carbene/diazoketone carbon occurs with full retention."
+      ],
+      "explanation": "1,2-shifts to electron-deficient centers retain configuration.",
+      "relevantConcept": "Stereochemistry of Wolff rearrangement.",
+      "commonMistake": "Predicting racemization.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "arndt-eistert-ch2n2-ex-3",
+      "title": "Trapping Ketene with Methanol",
+      "question": "What forms when the intermediate α-diazoketone PhCOCHN2 is irradiated (hν) in CH3OH?",
+      "reactant": "PhCOCHN2",
+      "reagent": "CH2N2 / Ag2O",
+      "conditions": "hν, CH3OH",
+      "expectedProduct": "Methyl phenylacetate (PhCH2COOCH3)",
+      "equation": "PhCOCHN2 -> PhCH=C=O -> PhCH2COOCH3",
+      "stepByStepSolution": [
+        "Photochemical Wolff rearrangement generates phenylketene.",
+        "Methanol traps the ketene to give the homologated methyl ester."
+      ],
+      "explanation": "Alcohols trap ketenes as esters; amines trap them as amides.",
+      "relevantConcept": "Ketene trapping in Arndt-Eistert.",
+      "commonMistake": "Predicting acetophenone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 274,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

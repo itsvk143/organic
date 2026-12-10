@@ -1,0 +1,685 @@
+{
+  "reactionId": "crossed-cannizzaro-reaction",
+  "name": "Crossed Cannizzaro Reaction",
+  "aliases": [
+    "Mixed Cannizzaro with Formaldehyde"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Formaldehyde (HCHO)",
+    "Aromatic/Non-enolizable aldehyde (e.g., PhCHO)"
+  ],
+  "reagents": [
+    "Concentrated NaOH (50%)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Room temperature to warm"
+  ],
+  "products": [
+    "Sodium formate (HCOONa)",
+    "Primary alcohol (ArCH2OH)"
+  ],
+  "equation": "C6H5CHO + HCHO + NaOH (conc.) ──▶ C6H5CH2OH + HCOONa",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzaldehyde",
+      "width": 185,
+      "height": 128,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 61
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 95
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 112
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 95
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 61
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 118.44,
+          "y": 42
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 118.44,
+          "y": 6,
+          "lonePairs": 2
+        },
+        {
+          "id": "rg",
+          "label": "H",
+          "x": 151.44,
+          "y": 61
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "rg",
+          "order": 1
+        }
+      ]
+    },
+    "reactantDiagrams": [
+      {
+        "title": "Benzaldehyde",
+        "width": 185,
+        "height": 128,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 44
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 61
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 95
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 112
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 95
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 61
+          },
+          {
+            "id": "carb",
+            "label": "C",
+            "x": 118.44,
+            "y": 42
+          },
+          {
+            "id": "o1",
+            "label": "O",
+            "x": 118.44,
+            "y": 6,
+            "lonePairs": 2
+          },
+          {
+            "id": "rg",
+            "label": "H",
+            "x": 151.44,
+            "y": 61
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "carb",
+            "order": 1
+          },
+          {
+            "from": "carb",
+            "to": "o1",
+            "order": 2
+          },
+          {
+            "from": "carb",
+            "to": "rg",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Formaldehyde",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "H",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "H",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      }
+    ],
+    "productDiagram": {
+      "title": "Benzyl Alcohol (PhCH2OH)",
+      "width": 220,
+      "height": 112,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 28
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 45
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 79
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 96
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 79
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 45
+        },
+        {
+          "id": "ch2",
+          "label": "CH2",
+          "x": 119.44,
+          "y": 45
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 157.44,
+          "y": 45,
+          "lonePairs": 2
+        },
+        {
+          "id": "h",
+          "label": "H",
+          "x": 191.44,
+          "y": 45
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "ch2",
+          "order": 1
+        },
+        {
+          "from": "ch2",
+          "to": "o",
+          "order": 1
+        },
+        {
+          "from": "o",
+          "to": "h",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Benzyl Alcohol (PhCH2OH)",
+        "width": 220,
+        "height": 112,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 28
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 45
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 79
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 96
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 79
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 45
+          },
+          {
+            "id": "ch2",
+            "label": "CH2",
+            "x": 119.44,
+            "y": 45
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 157.44,
+            "y": 45,
+            "lonePairs": 2
+          },
+          {
+            "id": "h",
+            "label": "H",
+            "x": 191.44,
+            "y": 45
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "ch2",
+            "order": 1
+          },
+          {
+            "from": "ch2",
+            "to": "o",
+            "order": 1
+          },
+          {
+            "from": "o",
+            "to": "h",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Sodium Formate (HCOONa)",
+        "width": 185,
+        "height": 84,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "H",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 70,
+            "y": 54
+          },
+          {
+            "id": "o1",
+            "label": "O",
+            "x": 70,
+            "y": 20,
+            "lonePairs": 2
+          },
+          {
+            "id": "o2",
+            "label": "O",
+            "x": 114,
+            "y": 54,
+            "charge": "−"
+          },
+          {
+            "id": "cat",
+            "label": "Na",
+            "x": 156,
+            "y": 54,
+            "charge": "+"
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o1",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "o2",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Because HCHO is the most electrophilic aldehyde, OH- adds preferentially to HCHO to form a high-energy hydrate/dianion that transfers hydride exclusively to the other aldehyde (ArCHO).",
+    "electronMovement": "OH⁻ adds to HCHO → Hydride shifts from HCHO adduct to ArCHO → ArCH2OH + HCOO⁻.",
+    "intermediates": [
+      "Formaldehyde tetrahedral dianion [H2C(O⁻)2]"
+    ],
+    "rateDeterminingStep": "Intermolecular hydride transfer from HCHO adduct to ArCHO",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Preferential Hydration",
+        "description": "OH⁻ adds selectively to less hindered, more electrophilic HCHO.",
+        "electronMovement": "OH⁻ adds to HCHO → Hydride shifts from HCHO adduct to ArCHO → ArCH2OH + HCOO⁻.",
+        "intermediate": "CH2(OH)O⁻"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydride Transfer",
+        "description": "HCHO adduct donates H⁻ to ArCHO, yielding ArCH2OH + HCOONa.",
+        "electronMovement": "OH⁻ adds to HCHO → Hydride shifts from HCHO adduct to ArCHO → ArCH2OH + HCOO⁻."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "crossed-cannizzaro-reaction-ex-1",
+      "title": "Benzaldehyde + Formaldehyde",
+      "question": "Predict the major product when PhCHO + HCHO undergoes this reaction with Conc. NaOH (with HCHO).",
+      "reactant": "PhCHO + HCHO",
+      "reagent": "Conc. NaOH (with HCHO)",
+      "conditions": "Conc. NaOH (with HCHO)",
+      "expectedProduct": "PhCH2OH + HCOONa",
+      "equation": "PhCHO + HCHO --(Conc. NaOH (with HCHO))--> PhCH2OH + HCOONa",
+      "stepByStepSolution": [
+        "Treat PhCHO + HCHO with Conc. NaOH (with HCHO).",
+        "Major product formed: PhCH2OH + HCOONa."
+      ],
+      "explanation": "HCHO is always oxidized; PhCHO is reduced.",
+      "relevantConcept": "Benzaldehyde + Formaldehyde",
+      "commonMistake": "Misidentifying product or stereochemistry for Conc. NaOH (with HCHO).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "crossed-cannizzaro-reaction-ex-2",
+      "title": "p-Nitrobenzaldehyde + HCHO",
+      "question": "Predict the major product when p-O2NC6H4CHO + HCHO undergoes this reaction with Conc. NaOH (with HCHO).",
+      "reactant": "p-O2NC6H4CHO + HCHO",
+      "reagent": "Conc. NaOH (with HCHO)",
+      "conditions": "Conc. NaOH (with HCHO)",
+      "expectedProduct": "p-O2NC6H4CH2OH + HCOONa",
+      "equation": "p-O2NC6H4CHO + HCHO --(Conc. NaOH (with HCHO))--> p-O2NC6H4CH2OH + HCOONa",
+      "stepByStepSolution": [
+        "Treat p-O2NC6H4CHO + HCHO with Conc. NaOH (with HCHO).",
+        "Major product formed: p-O2NC6H4CH2OH + HCOONa."
+      ],
+      "explanation": "Clean reduction of aromatic aldehyde.",
+      "relevantConcept": "p-Nitrobenzaldehyde + HCHO",
+      "commonMistake": "Misidentifying product or stereochemistry for Conc. NaOH (with HCHO).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "crossed-cannizzaro-reaction-ex-3",
+      "title": "Pentaerythritol Synthesis",
+      "question": "Predict the major product when CH3CHO + 4 HCHO + Ca(OH)2 undergoes this reaction with Conc. NaOH (with HCHO).",
+      "reactant": "CH3CHO + 4 HCHO + Ca(OH)2",
+      "reagent": "Conc. NaOH (with HCHO)",
+      "conditions": "Conc. NaOH (with HCHO)",
+      "expectedProduct": "C(CH2OH)4 + HCOO⁻",
+      "equation": "CH3CHO + 4 HCHO + Ca(OH)2 --(Conc. NaOH (with HCHO))--> C(CH2OH)4 + HCOO⁻",
+      "stepByStepSolution": [
+        "Treat CH3CHO + 4 HCHO + Ca(OH)2 with Conc. NaOH (with HCHO).",
+        "Major product formed: C(CH2OH)4 + HCOO⁻."
+      ],
+      "explanation": "3 crossed aldols followed by 1 crossed Cannizzaro.",
+      "relevantConcept": "Pentaerythritol Synthesis",
+      "commonMistake": "Misidentifying product or stereochemistry for Conc. NaOH (with HCHO).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires both aldehydes to lack α-H (or excess HCHO)."
+  ],
+  "exceptions": [
+    "HCHO is invariably the reducing agent (gets oxidized to formate)."
+  ],
+  "importantObservations": [
+    "High-yielding way to convert 100% of a valuable ArCHO to ArCH2OH (instead of losing 50% as ArCOO-)."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

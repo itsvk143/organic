@@ -1,0 +1,380 @@
+{
+  "reactionId": "hinsberg-test",
+  "name": "Hinsberg's Test",
+  "aliases": [
+    "Amine Differentiation with Benzenesulfonyl Chloride"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "1°, 2°, or 3° Amine"
+  ],
+  "reagents": [
+    "Benzenesulfonyl chloride (C6H5SO2Cl)",
+    "Aqueous KOH"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Room temperature"
+  ],
+  "products": [
+    "1°: KOH-soluble sulfonamide",
+    "2°: KOH-insoluble sulfonamide",
+    "3°: No reaction"
+  ],
+  "equation": "C2H5NH2 + C6H5SO2Cl ──(KOH)──▶ C6H5SO2N⁻(K⁺)C2H5 (soluble)",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzenesulfonyl Chloride",
+      "width": 190,
+      "height": 124,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 28
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 45
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 79
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 96
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 79
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 45
+        },
+        {
+          "id": "s",
+          "label": "S",
+          "x": 119.44,
+          "y": 62
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 119.44,
+          "y": 24,
+          "lonePairs": 2
+        },
+        {
+          "id": "o2",
+          "label": "O",
+          "x": 119.44,
+          "y": 100,
+          "lonePairs": 2
+        },
+        {
+          "id": "g",
+          "label": "Cl",
+          "x": 159.44,
+          "y": 62
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "s",
+          "order": 1
+        },
+        {
+          "from": "s",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "s",
+          "to": "o2",
+          "order": 2
+        },
+        {
+          "from": "s",
+          "to": "g",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Sulfonamide (1°/2°)",
+      "width": 190,
+      "height": 124,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 28
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 45
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 79
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 96
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 79
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 45
+        },
+        {
+          "id": "s",
+          "label": "S",
+          "x": 119.44,
+          "y": 62
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 119.44,
+          "y": 24,
+          "lonePairs": 2
+        },
+        {
+          "id": "o2",
+          "label": "O",
+          "x": 119.44,
+          "y": 100,
+          "lonePairs": 2
+        },
+        {
+          "id": "g",
+          "label": "NHR",
+          "x": 159.44,
+          "y": 62
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "s",
+          "order": 1
+        },
+        {
+          "from": "s",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "s",
+          "to": "o2",
+          "order": 2
+        },
+        {
+          "from": "s",
+          "to": "g",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "1° amines form N-alkylbenzenesulfonamides that retain an acidic N–H proton and dissolve in KOH; 2° amines form N,N-dialkylbenzenesulfonamides with no N–H (insoluble in KOH); 3° amines do not react.",
+    "electronMovement": "Amine N lone pair attacks S=O of PhSO2Cl, displacing Cl⁻.",
+    "intermediates": [
+      "Sulfonamide"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Sulfonylation",
+        "description": "1° and 2° amines displace Cl⁻ from PhSO2Cl.",
+        "electronMovement": "Amine N lone pair attacks S=O of PhSO2Cl, displacing Cl⁻."
+      },
+      {
+        "stepNumber": 2,
+        "title": "KOH Solubility Check",
+        "description": "1° sulfonamide dissolves in KOH; 2° remains insoluble.",
+        "electronMovement": "Amine N lone pair attacks S=O of PhSO2Cl, displacing Cl⁻."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "hinsberg-test-ex-1",
+      "title": "1° Amine (Ethylamine)",
+      "question": "Predict the major product when CH3CH2NH2 undergoes this reaction with PhSO2Cl / aq. KOH.",
+      "reactant": "CH3CH2NH2",
+      "reagent": "PhSO2Cl / aq. KOH",
+      "conditions": "PhSO2Cl / aq. KOH",
+      "expectedProduct": "Clear solution in KOH (precipitates on H+)",
+      "equation": "CH3CH2NH2 --(PhSO2Cl / aq. KOH)--> Clear solution in KOH (precipitates on H+)",
+      "stepByStepSolution": [
+        "Treat CH3CH2NH2 with PhSO2Cl / aq. KOH.",
+        "Major product formed: Clear solution in KOH (precipitates on H+)."
+      ],
+      "explanation": "Acidic N-H dissolves in alkali.",
+      "relevantConcept": "1° Amine (Ethylamine)",
+      "commonMistake": "Misidentifying product or stereochemistry for PhSO2Cl / aq. KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hinsberg-test-ex-2",
+      "title": "2° Amine (Diethylamine)",
+      "question": "Predict the major product when (CH3CH2)2NH undergoes this reaction with PhSO2Cl / aq. KOH.",
+      "reactant": "(CH3CH2)2NH",
+      "reagent": "PhSO2Cl / aq. KOH",
+      "conditions": "PhSO2Cl / aq. KOH",
+      "expectedProduct": "Insoluble solid Et2NSO2Ph",
+      "equation": "(CH3CH2)2NH --(PhSO2Cl / aq. KOH)--> Insoluble solid Et2NSO2Ph",
+      "stepByStepSolution": [
+        "Treat (CH3CH2)2NH with PhSO2Cl / aq. KOH.",
+        "Major product formed: Insoluble solid Et2NSO2Ph."
+      ],
+      "explanation": "No acidic N-H remains.",
+      "relevantConcept": "2° Amine (Diethylamine)",
+      "commonMistake": "Misidentifying product or stereochemistry for PhSO2Cl / aq. KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hinsberg-test-ex-3",
+      "title": "3° Amine (Triethylamine)",
+      "question": "Predict the major product when (CH3CH2)3N undergoes this reaction with PhSO2Cl / aq. KOH.",
+      "reactant": "(CH3CH2)3N",
+      "reagent": "PhSO2Cl / aq. KOH",
+      "conditions": "PhSO2Cl / aq. KOH",
+      "expectedProduct": "No reaction (stays insoluble in KOH)",
+      "equation": "(CH3CH2)3N --(PhSO2Cl / aq. KOH)--> No reaction (stays insoluble in KOH)",
+      "stepByStepSolution": [
+        "Treat (CH3CH2)3N with PhSO2Cl / aq. KOH.",
+        "Major product formed: No reaction (stays insoluble in KOH)."
+      ],
+      "explanation": "Lacks replaceable N-H.",
+      "relevantConcept": "3° Amine (Triethylamine)",
+      "commonMistake": "Misidentifying product or stereochemistry for PhSO2Cl / aq. KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Modern labs often substitute p-toluenesulfonyl chloride (TsCl)."
+  ],
+  "exceptions": [
+    "Very bulky 1° amines can give less soluble potassium salts."
+  ],
+  "importantObservations": [
+    "Used both to distinguish and chemically separate 1°, 2°, and 3° amines."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

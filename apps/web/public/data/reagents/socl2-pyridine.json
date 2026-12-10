@@ -1,0 +1,125 @@
+{
+  "reagentId": "socl2-pyridine",
+  "name": "Thionyl Chloride with Pyridine (Darzens)",
+  "formula": "SOCl2 / C5H5N",
+  "abbreviation": "SOCl2 / Pyridine",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "SN2 Chlorination"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Chiral 2° Alcohol",
+      "startingExample": "(R)-Butan-2-ol",
+      "product": "Alkyl Chloride (SN2 Inversion)",
+      "productExample": "(S)-2-Chlorobutane",
+      "conditions": "Pyridine, 0–25 °C"
+    },
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "RCH2OH",
+      "product": "RCH2Cl + PyH⁺Cl⁻",
+      "productExample": "RCH2Cl",
+      "conditions": "Pyridine"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous pyridine, 0–25 °C"
+  ],
+  "mechanismSummary": "Pyridine traps HCl to form pyridinium chloride, liberating free nucleophilic Cl⁻ which attacks the chlorosulfite ester (ROSOCl) from the backside (SN2) with complete inversion.",
+  "selectivity": {
+    "chemoselectivity": "Converts –OH to –Cl cleanly without carbocation rearrangement.",
+    "regioselectivity": "Carbinol carbon.",
+    "stereoselectivity": "100% SN2 Inversion (opposite to neat SOCl2 which gives SNi retention!)."
+  },
+  "exceptions": [
+    "None for 1°/2° alcohols."
+  ],
+  "commonExamTraps": [
+    "Predicting retention when pyridine is present."
+  ],
+  "examples": [
+    {
+      "exampleId": "socl2-pyridine-ex-1",
+      "title": "Darzens Inversion",
+      "question": "Predict configuration: (R)-butan-2-ol + SOCl2 / Pyridine.",
+      "reactant": "(R)-Butan-2-ol",
+      "reagent": "SOCl2 / Pyridine",
+      "conditions": "Pyridine, 25 °C",
+      "expectedProduct": "(S)-2-Chlorobutane (Inversion)",
+      "equation": "(R)-Butan-2-ol ──(SOCl2/Py)──▶ (S)-2-Chlorobutane",
+      "stepByStepSolution": [
+        "Pyridine liberates free Cl⁻ for backside SN2."
+      ],
+      "explanation": "100% inversion.",
+      "relevantConcept": "Darzens SN2 inversion",
+      "commonMistake": "Writing (R)-2-chlorobutane.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "socl2-pyridine-ex-2",
+      "title": "1° Alcohol Chlorination",
+      "question": "Predict the product: 2-methylpropan-1-ol + SOCl2 / pyridine.",
+      "reactant": "(CH3)2CHCH2OH",
+      "reagent": "SOCl2 / Pyridine",
+      "conditions": "Pyridine",
+      "expectedProduct": "1-Chloro-2-methylpropane (no rearrangement)",
+      "equation": "i-BuOH + SOCl2/Py ──▶ i-BuCl",
+      "stepByStepSolution": [
+        "SN2 avoids carbocation rearrangement."
+      ],
+      "explanation": "No tert-butyl chloride forms.",
+      "relevantConcept": "No rearrangement in SN2",
+      "commonMistake": "Writing tert-butyl chloride.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "socl2-pyridine-ex-3",
+      "title": "Role of Pyridine",
+      "question": "Why does adding pyridine switch SOCl2 from retention to inversion?",
+      "reactant": "ROSOCl + Py",
+      "reagent": "SOCl2 / Pyridine",
+      "conditions": "Anhydrous",
+      "expectedProduct": "Generates free Cl⁻ for external backside SN2",
+      "equation": "HCl + Py ──▶ PyH⁺Cl⁻; Cl⁻ attacks ROSOCl (SN2)",
+      "stepByStepSolution": [
+        "Prevents intramolecular SNi front-side collapse."
+      ],
+      "explanation": "Mechanism switch.",
+      "relevantConcept": "SNi vs SN2",
+      "commonMistake": "Saying pyridine attacks carbon permanently.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 121,
+  "examTier": "JEE_MAIN_ADV"
+}

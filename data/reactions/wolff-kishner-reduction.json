@@ -1,0 +1,231 @@
+{
+  "reactionId": "wolff-kishner-reduction",
+  "name": "Wolff-Kishner Reduction",
+  "aliases": [
+    "Hydrazone Base Deoxygenation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Reduction Reactions",
+  "reactants": [
+    "Aldehyde or Ketone"
+  ],
+  "reagents": [
+    "NH2NH2 (Hydrazine)",
+    "KOH / Ethylene glycol"
+  ],
+  "catalysts": [
+    "KOH (strong base)"
+  ],
+  "conditions": [
+    "453–473 K (180–200 °C)"
+  ],
+  "products": [
+    "Alkane (R–CH2–R′) + N2↑ + H2O"
+  ],
+  "equation": "R–CO–R′ ──(NH2NH2)──▶ R–C(=NNH2)–R′ ──(KOH / ethylene glycol, Δ)──▶ R–CH2–R′ + N2↑",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Ketone",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "Ph",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "CH3",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Ethylbenzene",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "Ph",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "CH3",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Aldehyde/ketone forms a hydrazone with NH2NH2. Base deprotonates –NH2, initiating tautomerisation to a diazene, followed by loss of N2 gas and protonation of the carbanion.",
+    "electronMovement": "NH2NH2 + C=O → C=N–NH2 → OH⁻ deprotonates NH2 → C–H protonation → N2 expulsion → R2CH⁻ + H2O.",
+    "intermediates": [
+      "Hydrazone",
+      "Diazene anion",
+      "Carbanion"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Hydrazone Formation",
+        "description": "Hydrazine condenses with carbonyl to form hydrazone.",
+        "electronMovement": "NH2NH2 → C=O"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Base-Catalysed Tautomerisation",
+        "description": "KOH deprotonates NH2; solvent protonates carbon.",
+        "electronMovement": "OH⁻ → NH2; C=N → C–H"
+      },
+      {
+        "stepNumber": 3,
+        "title": "N2 Loss & Protonation",
+        "description": "Second deprotonation expels N2 gas; resulting carbanion is protonated.",
+        "electronMovement": "C–N → N≡N↑; C⁻ → H2O"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "wk-ex-1",
+      "title": "Cyclohexanone to Cyclohexane",
+      "question": "Convert cyclohexanone to cyclohexane using basic conditions.",
+      "reactant": "Cyclohexanone",
+      "reagent": "NH2NH2, KOH / ethylene glycol",
+      "conditions": "453–473 K",
+      "expectedProduct": "Cyclohexane",
+      "equation": "C6H10O ──(NH2NH2, KOH/glycol, Δ)──▶ C6H12 + N2↑",
+      "stepByStepSolution": [
+        "Hydrazone forms first.",
+        "Heating with KOH in ethylene glycol expels N2 to give cyclohexane."
+      ],
+      "explanation": "Clean deoxygenation under basic conditions.",
+      "relevantConcept": "Wolff-Kishner reduction",
+      "commonMistake": "Forgetting the high temperature / ethylene glycol solvent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "wk-ex-2",
+      "title": "Preserving Double Bonds",
+      "question": "What happens when 4-methylpent-3-en-2-one undergoes Wolff-Kishner reduction?",
+      "reactant": "(CH3)2C=CHCOCH3",
+      "reagent": "NH2NH2 / KOH, ethylene glycol",
+      "conditions": "Δ",
+      "expectedProduct": "2-Methylpent-2-ene (C=C preserved, or pyrazoline side product if harsh)",
+      "equation": "(CH3)2C=CHCOCH3 ──(NH2NH2, KOH, Δ)──▶ (CH3)2C=CHCH2CH3",
+      "stepByStepSolution": [
+        "Carbonyl is reduced to CH2 while isolated C=C is not hydrogenated."
+      ],
+      "explanation": "Unlike H2/Pd, Wolff-Kishner does not reduce C=C bonds.",
+      "relevantConcept": "Chemoselective carbonyl deoxygenation",
+      "commonMistake": "Reducing the C=C bond as well.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "wk-ex-3",
+      "title": "Huang-Minlon Modification & Steric Hindrance",
+      "question": "Why does 2,2,6,6-tetramethylcyclohexanone react very slowly in Wolff-Kishner?",
+      "reactant": "Sterically hindered ketone",
+      "reagent": "NH2NH2 / KOH",
+      "conditions": "473 K",
+      "expectedProduct": "Very slow / low yield due to hindered hydrazone formation",
+      "equation": "Hindered C=O + NH2NH2 ──(slow)──▶ Hydrazone",
+      "stepByStepSolution": [
+        "Bulky flanking methyls block nucleophilic attack of hydrazine on C=O."
+      ],
+      "explanation": "Steric hindrance slows step 1 (hydrazone formation).",
+      "relevantConcept": "Steric effects on hydrazone formation",
+      "commonMistake": "Assuming N2 loss is the slow step.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Unsuitable for base-sensitive groups (esters, alkyl halides that undergo E2)."
+  ],
+  "exceptions": [
+    "α-Halo ketones undergo elimination instead of simple reduction."
+  ],
+  "importantObservations": [
+    "N2 evolution is the thermodynamic driving force."
+  ],
+  "relatedReactions": [
+    "clemmensen-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

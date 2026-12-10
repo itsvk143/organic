@@ -1,0 +1,123 @@
+{
+  "reagentId": "nan3",
+  "name": "Sodium Azide",
+  "formula": "NaN3",
+  "abbreviation": "NaN3",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "SN2 Azide Displacement"
+  ],
+  "compatibleFunctionalGroups": [
+    "1°/2° Alkyl Halide",
+    "Tosylate",
+    "Epoxide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° / 2° Alkyl Bromide",
+      "startingExample": "RCH2Br",
+      "product": "Alkyl Azide (Inversion)",
+      "productExample": "RCH2N3",
+      "conditions": "DMF or DMSO, 25–60 °C"
+    },
+    {
+      "startingGroup": "Epoxide",
+      "startingExample": "Cyclohexene oxide",
+      "product": "trans-2-Azidocyclohexanol",
+      "productExample": "trans-2-Azidocyclohexanol",
+      "conditions": "NaN3, NH4Cl, MeOH/H2O"
+    }
+  ],
+  "reactionConditions": [
+    "Polar aprotic DMF or DMSO, 25–60 °C"
+  ],
+  "mechanismSummary": "Linear, non-basic, strong nucleophile N3⁻ performs clean SN2 displacement with inversion and negligible E2 elimination.",
+  "selectivity": {
+    "chemoselectivity": "Minimal elimination even on 2° substrates.",
+    "regioselectivity": "Less hindered carbon of halides/epoxides.",
+    "stereoselectivity": "100% SN2 Inversion."
+  },
+  "exceptions": [
+    "With acyl chlorides (RCOCl), NaN3 forms acyl azides (RCON3) which undergo Curtius rearrangement on heating!"
+  ],
+  "commonExamTraps": [
+    "Forgetting that RCON3 + Δ gives isocyanate/amine (Curtius), not amide."
+  ],
+  "examples": [
+    {
+      "exampleId": "nan3-ex-1",
+      "title": "Alkyl Bromide to Azide",
+      "question": "Predict the product: (R)-2-bromobutane + NaN3 / DMSO.",
+      "reactant": "(R)-2-Bromobutane",
+      "reagent": "NaN3",
+      "conditions": "DMSO, 25 °C",
+      "expectedProduct": "(S)-2-Azidobutane",
+      "equation": "(R)-RBr + N3⁻ ──(DMSO)──▶ (S)-RN3 + Br⁻",
+      "stepByStepSolution": [
+        "Clean SN2 inversion."
+      ],
+      "explanation": "Precursor to chiral 1° amine via Staudinger or H2/Pd.",
+      "relevantConcept": "SN2 azide synthesis",
+      "commonMistake": "Predicting E2 alkene.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nan3-ex-2",
+      "title": "Amine Synthesis Sequence",
+      "question": "Convert R–Br to pure R–NH2 using NaN3.",
+      "reactant": "R–Br",
+      "reagent": "NaN3",
+      "conditions": "1. NaN3/DMF, 2. PPh3/H2O (or LiAlH4)",
+      "expectedProduct": "R–NH2",
+      "equation": "RBr ──(NaN3)──▶ RN3 ──(PPh3/H2O)──▶ RNH2",
+      "stepByStepSolution": [
+        "SN2 azide + Staudinger reduction."
+      ],
+      "explanation": "Alternative to Gabriel synthesis.",
+      "relevantConcept": "Azide-to-amine route",
+      "commonMistake": "Stopping at RN3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nan3-ex-3",
+      "title": "Curtius Rearrangement",
+      "question": "What happens when PhCOCl reacts with NaN3 followed by heating in H2O?",
+      "reactant": "Benzoyl chloride",
+      "reagent": "NaN3",
+      "conditions": "1. NaN3, 2. Δ, H2O",
+      "expectedProduct": "Aniline (PhNH2) + N2 + CO2",
+      "equation": "PhCOCl ──(NaN3)──▶ PhCON3 ──(Δ)──▶ PhN=C=O ──(H2O)──▶ PhNH2",
+      "stepByStepSolution": [
+        "Curtius rearrangement mirrors Hofmann degradation."
+      ],
+      "explanation": "Step-down amine synthesis.",
+      "relevantConcept": "Curtius rearrangement",
+      "commonMistake": "Writing benzamide.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 139,
+  "examTier": "JEE_MAIN_ADV"
+}

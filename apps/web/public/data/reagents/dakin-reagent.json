@@ -1,0 +1,123 @@
+{
+  "reagentId": "dakin-reagent",
+  "name": "Dakin Oxidation (H2O2 / NaOH on o/p-Hydroxybenzaldehydes)",
+  "formula": "H2O2 / NaOH",
+  "abbreviation": "Dakin (H2O2 / NaOH)",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Dakin Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "o-Hydroxybenzaldehyde",
+    "p-Hydroxybenzaldehyde"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Salicylaldehyde",
+      "startingExample": "o-HOC6H4CHO",
+      "product": "Catechol + HCOONa",
+      "productExample": "Catechol",
+      "conditions": "aq. NaOH, H2O2, 25 °C"
+    },
+    {
+      "startingGroup": "p-Hydroxybenzaldehyde",
+      "startingExample": "p-HOC6H4CHO",
+      "product": "Hydroquinone + HCOONa",
+      "productExample": "Hydroquinone",
+      "conditions": "aq. NaOH, H2O2"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous NaOH, H2O2, 25–40 °C"
+  ],
+  "mechanismSummary": "Baeyer-Villiger-type migration of the electron-rich o/p-hydroxyphenyl ring onto a hydroperoxide adduct forms an aryl formate ester, which hydrolyses to catechol/hydroquinone + formate.",
+  "selectivity": {
+    "chemoselectivity": "Requires an electron-donating –OH (or –OR/–NH2) at the ortho or para position; m-hydroxybenzaldehyde does NOT undergo Dakin oxidation!",
+    "regioselectivity": "Replaces –CHO with –OH.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "meta-Hydroxybenzaldehyde fails Dakin oxidation because –OH cannot stabilise the migrating aryl ring by resonance!"
+  ],
+  "commonExamTraps": [
+    "Predicting resorcinol from m-hydroxybenzaldehyde + H2O2/NaOH (it fails!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "dakin-reagent-ex-1",
+      "title": "Salicylaldehyde to Catechol",
+      "question": "Predict the products: Salicylaldehyde + H2O2 / NaOH.",
+      "reactant": "o-HOC6H4CHO",
+      "reagent": "Dakin (H2O2 / NaOH)",
+      "conditions": "25 °C",
+      "expectedProduct": "Catechol (benzene-1,2-diol) + HCOONa",
+      "equation": "o-HOC6H4CHO + H2O2 + NaOH ──▶ Catechol + HCOONa + H2O",
+      "stepByStepSolution": [
+        "Aryl ring migrates over H, then formate ester hydrolyses."
+      ],
+      "explanation": "Standard Dakin oxidation.",
+      "relevantConcept": "Dakin oxidation",
+      "commonMistake": "Writing salicylic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "dakin-reagent-ex-2",
+      "title": "Meta-Isomer Failure",
+      "question": "Why does m-hydroxybenzaldehyde NOT give resorcinol in Dakin oxidation?",
+      "reactant": "m-HOC6H4CHO",
+      "reagent": "Dakin (H2O2 / NaOH)",
+      "conditions": "H2O2 / NaOH",
+      "expectedProduct": "Fails (no resonance stabilisation of migrating carbon)",
+      "equation": "m-HOC6H4CHO ──(H2O2/NaOH)──▶ No Dakin product",
+      "stepByStepSolution": [
+        "–OH at meta position exerts only -I effect on migrating ipso carbon."
+      ],
+      "explanation": "Resonance requirement.",
+      "relevantConcept": "Electronic requirement in Dakin",
+      "commonMistake": "Writing resorcinol.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "dakin-reagent-ex-3",
+      "title": "p-Aminoacetophenone Dakin",
+      "question": "What is formed from 4-hydroxyacetophenone + H2O2 / NaOH?",
+      "reactant": "p-HOC6H4COCH3",
+      "reagent": "Dakin (H2O2 / NaOH)",
+      "conditions": "NaOH, H2O2",
+      "expectedProduct": "Hydroquinone + CH3COONa",
+      "equation": "p-HOC6H4COCH3 ──(Dakin)──▶ Hydroquinone + CH3COONa",
+      "stepByStepSolution": [
+        "Aryl migration gives aryl acetate, hydrolysed to hydroquinone."
+      ],
+      "explanation": "Works for o/p-hydroxyaryl ketones too.",
+      "relevantConcept": "Ketone Dakin oxidation",
+      "commonMistake": "Writing p-hydroxybenzoic acid.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 43,
+  "examTier": "NCERT_CORE"
+}

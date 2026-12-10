@@ -43,6 +43,282 @@ function makeHexRing(
   return { title, width: hasRight ? 160 : 120, height: hasTop ? 118 : 100, nodes, bonds };
 }
 
+function makeCyclohexene(title: string): ChemicalDiagramSpec {
+  const cx = 80;
+  const cy = 58;
+  const r = 34;
+  const nodes: ChemicalDiagramSpec['nodes'] = [];
+  for (let i = 0; i < 6; i++) {
+    const a = (-Math.PI / 2) + (i * Math.PI) / 3;
+    nodes.push({ id: `c${i + 1}`, label: '•', x: Math.round(cx + r * Math.cos(a)), y: Math.round(cy + r * Math.sin(a)) });
+  }
+  const bonds: ChemicalDiagramSpec['bonds'] = [
+    { from: 'c1', to: 'c2', order: 2 },
+    { from: 'c2', to: 'c3', order: 1 },
+    { from: 'c3', to: 'c4', order: 1 },
+    { from: 'c4', to: 'c5', order: 1 },
+    { from: 'c5', to: 'c6', order: 1 },
+    { from: 'c6', to: 'c1', order: 1 },
+  ];
+  return { title, width: 160, height: 116, nodes, bonds };
+}
+
+function makeOctalone(title: string): ChemicalDiagramSpec {
+  // Fused 6+6 bicyclic octalone (α,β-unsaturated ketone)
+  const nodes: ChemicalDiagramSpec['nodes'] = [
+    { id: 'c1', label: '•', x: 52, y: 24 },
+    { id: 'c2', label: '•', x: 82, y: 40 },
+    { id: 'c3', label: '•', x: 82, y: 74 },
+    { id: 'c4', label: '•', x: 52, y: 90 },
+    { id: 'c5', label: '•', x: 22, y: 74 },
+    { id: 'c6', label: '•', x: 22, y: 40 },
+    { id: 'c7', label: '•', x: 112, y: 24 },
+    { id: 'c8', label: '•', x: 142, y: 40 },
+    { id: 'c9', label: '•', x: 142, y: 74 },
+    { id: 'c10', label: '•', x: 112, y: 90 },
+    { id: 'o1', label: 'O', x: 170, y: 24 },
+  ];
+  const bonds: ChemicalDiagramSpec['bonds'] = [
+    { from: 'c1', to: 'c2', order: 1 },
+    { from: 'c2', to: 'c3', order: 1 },
+    { from: 'c3', to: 'c4', order: 1 },
+    { from: 'c4', to: 'c5', order: 1 },
+    { from: 'c5', to: 'c6', order: 1 },
+    { from: 'c6', to: 'c1', order: 1 },
+    { from: 'c2', to: 'c7', order: 1 },
+    { from: 'c7', to: 'c8', order: 1 },
+    { from: 'c8', to: 'c9', order: 1 },
+    { from: 'c9', to: 'c10', order: 2 },
+    { from: 'c10', to: 'c3', order: 1 },
+    { from: 'c8', to: 'o1', order: 2 },
+  ];
+  return { title, width: 194, height: 114, nodes, bonds };
+}
+
+function makeButadiene(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 190,
+    height: 60,
+    nodes: [
+      { id: 'a', label: 'CH2', x: 24, y: 34 },
+      { id: 'b', label: 'CH', x: 70, y: 34 },
+      { id: 'c', label: 'CH', x: 118, y: 34 },
+      { id: 'd', label: 'CH2', x: 164, y: 34 },
+    ],
+    bonds: [
+      { from: 'a', to: 'b', order: 2 },
+      { from: 'b', to: 'c', order: 1 },
+      { from: 'c', to: 'd', order: 2 },
+    ],
+  };
+}
+
+function makeEnone(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 196,
+    height: 84,
+    nodes: [
+      { id: 'a', label: 'CH2', x: 22, y: 56 },
+      { id: 'b', label: 'CH', x: 66, y: 56 },
+      { id: 'c', label: 'C', x: 116, y: 56 },
+      { id: 'o', label: 'O', x: 116, y: 18 },
+      { id: 'd', label: 'CH3', x: 166, y: 56 },
+    ],
+    bonds: [
+      { from: 'a', to: 'b', order: 2 },
+      { from: 'b', to: 'c', order: 1 },
+      { from: 'c', to: 'o', order: 2 },
+      { from: 'c', to: 'd', order: 1 },
+    ],
+  };
+}
+
+function makeBut1Ene(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 190,
+    height: 60,
+    nodes: [
+      { id: 'a', label: 'CH2', x: 24, y: 34 },
+      { id: 'b', label: 'CH', x: 70, y: 34 },
+      { id: 'c', label: 'CH2', x: 118, y: 34 },
+      { id: 'd', label: 'CH3', x: 164, y: 34 },
+    ],
+    bonds: [
+      { from: 'a', to: 'b', order: 2 },
+      { from: 'b', to: 'c', order: 1 },
+      { from: 'c', to: 'd', order: 1 },
+    ],
+  };
+}
+
+function makeBenzoin(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 215,
+    height: 102,
+    nodes: [
+      { id: 'p1', label: 'Ph', x: 22, y: 56 },
+      { id: 'ca', label: 'C', x: 68, y: 56 },
+      { id: 'oh', label: 'OH', x: 68, y: 18 },
+      { id: 'h', label: 'H', x: 68, y: 90 },
+      { id: 'cb', label: 'C', x: 124, y: 56 },
+      { id: 'o', label: 'O', x: 124, y: 18 },
+      { id: 'p2', label: 'Ph', x: 176, y: 56 },
+    ],
+    bonds: [
+      { from: 'p1', to: 'ca', order: 1 },
+      { from: 'ca', to: 'oh', order: 1 },
+      { from: 'ca', to: 'h', order: 1 },
+      { from: 'ca', to: 'cb', order: 1 },
+      { from: 'cb', to: 'o', order: 2 },
+      { from: 'cb', to: 'p2', order: 1 },
+    ],
+  };
+}
+
+function makeBenzil(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 205,
+    height: 86,
+    nodes: [
+      { id: 'p1', label: 'Ph', x: 22, y: 58 },
+      { id: 'ca', label: 'C', x: 68, y: 58 },
+      { id: 'oa', label: 'O', x: 68, y: 18 },
+      { id: 'cb', label: 'C', x: 124, y: 58 },
+      { id: 'ob', label: 'O', x: 124, y: 18 },
+      { id: 'p2', label: 'Ph', x: 176, y: 58 },
+    ],
+    bonds: [
+      { from: 'p1', to: 'ca', order: 1 },
+      { from: 'ca', to: 'oa', order: 2 },
+      { from: 'ca', to: 'cb', order: 1 },
+      { from: 'cb', to: 'ob', order: 2 },
+      { from: 'cb', to: 'p2', order: 1 },
+    ],
+  };
+}
+
+function makeBetaKetoEster(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 250,
+    height: 86,
+    nodes: [
+      { id: 'r1', label: 'RCH2', x: 24, y: 58 },
+      { id: 'c1', label: 'C', x: 74, y: 58 },
+      { id: 'o1', label: 'O', x: 74, y: 18 },
+      { id: 'c2', label: 'CH(R)', x: 126, y: 58 },
+      { id: 'c3', label: 'C', x: 178, y: 58 },
+      { id: 'o2', label: 'O', x: 178, y: 18 },
+      { id: 'oet', label: 'OEt', x: 226, y: 58 },
+    ],
+    bonds: [
+      { from: 'r1', to: 'c1', order: 1 },
+      { from: 'c1', to: 'o1', order: 2 },
+      { from: 'c1', to: 'c2', order: 1 },
+      { from: 'c2', to: 'c3', order: 1 },
+      { from: 'c3', to: 'o2', order: 2 },
+      { from: 'c3', to: 'oet', order: 1 },
+    ],
+  };
+}
+
+function makeBetaHydroxyEster(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 250,
+    height: 102,
+    nodes: [
+      { id: 'p', label: 'Ph', x: 22, y: 56 },
+      { id: 'c1', label: 'C', x: 66, y: 56 },
+      { id: 'oh', label: 'OH', x: 66, y: 18 },
+      { id: 'h', label: 'H', x: 66, y: 90 },
+      { id: 'c2', label: 'CH2', x: 118, y: 56 },
+      { id: 'c3', label: 'C', x: 170, y: 56 },
+      { id: 'o', label: 'O', x: 170, y: 18 },
+      { id: 'oet', label: 'OEt', x: 220, y: 56 },
+    ],
+    bonds: [
+      { from: 'p', to: 'c1', order: 1 },
+      { from: 'c1', to: 'oh', order: 1 },
+      { from: 'c1', to: 'h', order: 1 },
+      { from: 'c1', to: 'c2', order: 1 },
+      { from: 'c2', to: 'c3', order: 1 },
+      { from: 'c3', to: 'o', order: 2 },
+      { from: 'c3', to: 'oet', order: 1 },
+    ],
+  };
+}
+
+function make15Dicarbonyl(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 255,
+    height: 86,
+    nodes: [
+      { id: 'a', label: '(EtOOC)2CH', x: 38, y: 58 },
+      { id: 'b', label: 'CH2', x: 96, y: 58 },
+      { id: 'c', label: 'CH2', x: 142, y: 58 },
+      { id: 'd', label: 'C', x: 188, y: 58 },
+      { id: 'o', label: 'O', x: 188, y: 18 },
+      { id: 'e', label: 'CH3', x: 234, y: 58 },
+    ],
+    bonds: [
+      { from: 'a', to: 'b', order: 1 },
+      { from: 'b', to: 'c', order: 1 },
+      { from: 'c', to: 'd', order: 1 },
+      { from: 'd', to: 'o', order: 2 },
+      { from: 'd', to: 'e', order: 1 },
+    ],
+  };
+}
+
+function makeHomologatedAcid(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 205,
+    height: 86,
+    nodes: [
+      { id: 'r', label: 'R', x: 22, y: 58 },
+      { id: 'ch2', label: 'CH2', x: 68, y: 58 },
+      { id: 'c', label: 'C', x: 120, y: 58 },
+      { id: 'o', label: 'O', x: 120, y: 18 },
+      { id: 'oh', label: 'OH', x: 170, y: 58 },
+    ],
+    bonds: [
+      { from: 'r', to: 'ch2', order: 1 },
+      { from: 'ch2', to: 'c', order: 1 },
+      { from: 'c', to: 'o', order: 2 },
+      { from: 'c', to: 'oh', order: 1 },
+    ],
+  };
+}
+
+function makeHydroxamicEster(title: string): ChemicalDiagramSpec {
+  return {
+    title,
+    width: 220,
+    height: 86,
+    nodes: [
+      { id: 'r', label: 'R', x: 22, y: 58 },
+      { id: 'c', label: 'C', x: 68, y: 58 },
+      { id: 'o', label: 'O', x: 68, y: 18 },
+      { id: 'nh', label: 'NH', x: 120, y: 58 },
+      { id: 'ac', label: 'OCOR\'', x: 178, y: 58 },
+    ],
+    bonds: [
+      { from: 'r', to: 'c', order: 1 },
+      { from: 'c', to: 'o', order: 2 },
+      { from: 'c', to: 'nh', order: 1 },
+      { from: 'nh', to: 'ac', order: 1 },
+    ],
+  };
+}
+
 function makeCyclohexanone(title: string, c2Sub?: string, isEnone = false): ChemicalDiagramSpec {
   const cx = 56;
   const cy = 68;
@@ -998,7 +1274,7 @@ export const CORE_REACTION_STRUCTURES: Record<string, ReactionStructures> = {
   },
   'benzoin-condensation': {
     reactantDiagram: makeArylCarbonyl('Benzaldehyde (2 eq)', 'H'),
-    productDiagram: makeChain4('Benzoin', 'Ph', 'CH(OH)', 'CO', 'Ph'),
+    productDiagram: makeBenzoin('Benzoin'),
   },
   'tishchenko-reaction': {
     reactantDiagram: makeCarbonyl('Aldehyde (2 eq)', 'R', 'H'),
@@ -1026,9 +1302,9 @@ export const CORE_REACTION_STRUCTURES: Record<string, ReactionStructures> = {
   },
   'claisen-condensation': {
     reactantDiagram: makeCarbonyl('Ester (2 eq)', 'RCH2', 'OEt'),
-    productDiagram: makeChain4('β-Keto Ester', 'RCH2', 'CO', 'CH(R)', 'COOEt'),
+    productDiagram: makeBetaKetoEster('β-Keto Ester'),
     productDiagrams: [
-      makeChain4('β-Keto Ester', 'RCH2', 'CO', 'CH(R)', 'COOEt'),
+      makeBetaKetoEster('β-Keto Ester'),
       make2('Ethanol', 'C2H5', 'OH', 1),
     ],
   },
@@ -1179,7 +1455,7 @@ export const CORE_REACTION_STRUCTURES: Record<string, ReactionStructures> = {
     ],
   },
   'benzilic-acid-rearrangement': {
-    reactantDiagram: makeChain4('Benzil (1,2-Diketone)', 'Ph', 'CO', 'CO', 'Ph'),
+    reactantDiagram: makeBenzil('Benzil (1,2-Diketone)'),
     productDiagram: {
       title: 'Benzilic Acid',
       width: 210,
@@ -1255,21 +1531,21 @@ export const CORE_REACTION_STRUCTURES: Record<string, ReactionStructures> = {
   },
   'reformatsky-reaction': {
     reactantDiagram: makeCarbonyl('Aldehyde / Ketone', 'Ph', 'H'),
-    productDiagram: makeChain4('β-Hydroxy Ester', 'Ph', 'CH(OH)', 'CH2', 'COOEt'),
+    productDiagram: makeBetaHydroxyEster('β-Hydroxy Ester'),
   },
   'knoevenagel-condensation': {
     reactantDiagram: makeArylCarbonyl('Benzaldehyde', 'H'),
     productDiagram: makeAlphaBetaAcid('α,β-Unsaturated Acid', 'Ph', 'OH'),
   },
   'michael-addition': {
-    reactantDiagram: makeChain4('α,β-Unsaturated Ketone', 'CH2', 'CH', 'CO', 'CH3', 2),
-    productDiagram: makeChain4('1,5-Dicarbonyl', '(EtOOC)2CH', 'CH2', 'CH2', 'COCH3'),
+    reactantDiagram: makeEnone('α,β-Unsaturated Ketone'),
+    productDiagram: make15Dicarbonyl('1,5-Dicarbonyl'),
   },
   'robinson-annulation': {
     reactantDiagram: makeCyclohexanone('Cyclohexanone', undefined, false),
-    productDiagram: makeCyclohexanone('α,β-Unsaturated Octalone', undefined, true),
+    productDiagram: makeOctalone('α,β-Unsaturated Octalone'),
     productDiagrams: [
-      makeCyclohexanone('α,β-Unsaturated Octalone', undefined, true),
+      makeOctalone('α,β-Unsaturated Octalone'),
       make2('Water', 'H', 'OH', 1),
     ],
   },
@@ -1300,9 +1576,9 @@ export const CORE_REACTION_STRUCTURES: Record<string, ReactionStructures> = {
   },
   'hofmann-elimination': {
     reactantDiagram: makeChain4('Quat. Ammonium Salt', 'CH3', 'CH2', 'CH(NMe3+)', 'CH3'),
-    productDiagram: makeChain4('Hofmann Alkene', 'CH2', 'CH', 'CH2', 'CH3', 2),
+    productDiagram: makeBut1Ene('Hofmann Alkene'),
     productDiagrams: [
-      makeChain4('Hofmann Alkene', 'CH2', 'CH', 'CH2', 'CH3', 2),
+      makeBut1Ene('Hofmann Alkene'),
       makeSpecies('Trimethylamine', 'Me3N'),
       make2('Water', 'H', 'OH', 1),
     ],
@@ -1381,32 +1657,32 @@ export const CORE_REACTION_STRUCTURES: Record<string, ReactionStructures> = {
     ],
   },
   'diels-alder-reaction': {
-    reactantDiagram: makeChain4('1,3-Butadiene', 'CH2', 'CH', 'CH', 'CH2', 1),
+    reactantDiagram: makeButadiene('1,3-Butadiene'),
     reactantDiagrams: [
-      makeChain4('1,3-Butadiene', 'CH2', 'CH', 'CH', 'CH2', 1),
+      makeButadiene('1,3-Butadiene'),
       make2('Ethene (Dienophile)', 'CH2', 'CH2', 2),
     ],
-    productDiagram: makeCyclohexanone('Cyclohexene', undefined, true),
+    productDiagram: makeCyclohexene('Cyclohexene'),
   },
   'arndt-eistert-homologation': {
     reactantDiagram: makeCarbonyl('Acyl Chloride', 'R', 'Cl'),
     intermediateDiagram: makeLinear3('Ketene Intermediate', 'R-CH', 'C', 'O', 2, 2),
-    productDiagram: makeChain4('Homologated Acid (+1 C)', 'R', 'CH2', 'CO', 'OH'),
+    productDiagram: makeHomologatedAcid('Homologated Acid (+1 C)'),
     productDiagrams: [
-      makeChain4('Homologated Acid (+1 C)', 'R', 'CH2', 'CO', 'OH'),
+      makeHomologatedAcid('Homologated Acid (+1 C)'),
       make2('Nitrogen Gas', 'N', 'N', 3),
     ],
   },
   'wagner-meerwein-rearrangement': {
     reactantDiagram: makeLinear3('Neopentyl Alcohol', '(CH3)3C', 'CH2', 'OH'),
-    productDiagram: makeChain4('2-Methylbut-2-ene', '(CH3)2C', 'CH', 'CH3', '', 2),
+    productDiagram: makeLinear3('2-Methylbut-2-ene', '(CH3)2C', 'CH', 'CH3', 2, 1),
     productDiagrams: [
-      makeChain4('2-Methylbut-2-ene', '(CH3)2C', 'CH', 'CH3', '', 2),
+      makeLinear3('2-Methylbut-2-ene', '(CH3)2C', 'CH', 'CH3', 2, 1),
       make2('Water', 'H', 'OH', 1),
     ],
   },
   'lossen-rearrangement': {
-    reactantDiagram: makeChain4('Hydroxamic Ester', 'R', 'CO', 'NH', 'OCOR\''),
+    reactantDiagram: makeHydroxamicEster('Hydroxamic Ester'),
     intermediateDiagram: makeLinear3('Isocyanate', 'R-N', 'C', 'O', 2, 2),
     productDiagram: make2('1° Amine (-1 C)', 'R', 'NH2', 1),
     productDiagrams: [

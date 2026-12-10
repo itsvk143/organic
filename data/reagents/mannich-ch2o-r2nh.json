@@ -1,0 +1,133 @@
+{
+  "reagentId": "mannich-ch2o-r2nh",
+  "name": "Mannich Reagent (Formaldehyde + Amine)",
+  "formula": "CH2O + R2NH / H+",
+  "abbreviation": "CH2O, R2NH / H+",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Mannich Reaction",
+    "Aminoalkylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Enolizable Ketone",
+    "Phenol",
+    "Indole",
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone (RCOCH3)",
+      "startingExample": "Ketone (RCOCH3)",
+      "product": "β-Amino ketone (RCOCH2CH2NR2)",
+      "productExample": "β-Amino ketone (RCOCH2CH2NR2)",
+      "conditions": "HCHO, R2NH·HCl, EtOH, Δ"
+    },
+    {
+      "startingGroup": "β-Amino ketone (after MeI + Δ)",
+      "startingExample": "β-Amino ketone (after MeI + Δ)",
+      "product": "α,β-Unsaturated ketone (vinyl ketone)",
+      "productExample": "α,β-Unsaturated ketone (vinyl ketone)",
+      "conditions": "1. MeI, 2. Δ (Hoffmann-like elimination)"
+    }
+  ],
+  "reactionConditions": [
+    "Formaldehyde (formalin/paraformaldehyde)",
+    "2° amine hydrochloride (R2NH·HCl)",
+    "EtOH or H2O, reflux"
+  ],
+  "mechanismSummary": "Three-component aminoalkylation: formaldehyde and a 1°/2° amine condense in acid to form an electrophilic iminium ion (CH2=N+R2), which traps the enol tautomer of an enolizable ketone to produce a β-amino ketone (Mannich base).",
+  "selectivity": {
+    "chemoselectivity": "Works with ketones, phenols (ortho), indoles (C-3), and terminal alkynes.",
+    "regioselectivity": "In acidic medium, the more substituted enol forms thermodynamically unless steric hindrance of the iminium favors the less hindered α-CH3.",
+    "stereoselectivity": "Achiral unless chiral amine/ketone is used."
+  },
+  "exceptions": [
+    "Primary amines and NH3 can react multiple times; secondary amines (Me2NH, pyrrolidine) give clean mono-Mannich bases."
+  ],
+  "commonExamTraps": [
+    "Connecting the ketone directly to the amine nitrogen instead of inserting the -CH2- bridge from formaldehyde!"
+  ],
+  "examples": [
+    {
+      "exampleId": "mannich-ch2o-r2nh-ex-1",
+      "title": "Acetophenone Mannich Base",
+      "question": "Predict the product of PhCOCH3 + HCHO + HN(CH3)2·HCl.",
+      "reactant": "PhCOCH3",
+      "reagent": "CH2O, R2NH / H+",
+      "conditions": "HCHO, HN(CH3)2·HCl, EtOH, Δ",
+      "expectedProduct": "PhCOCH2CH2N(CH3)2·HCl",
+      "equation": "PhCOCH3 + HCHO + Me2NH·HCl -> PhCOCH2CH2NMe2·HCl + H2O",
+      "stepByStepSolution": [
+        "HCHO + Me2NH2+ forms CH2=N+Me2.",
+        "Enol of acetophenone attacks the iminium CH2.",
+        "Yields β-amino ketone hydrochloride."
+      ],
+      "explanation": "Classic Mannich reaction.",
+      "relevantConcept": "Three-component Mannich aminoalkylation.",
+      "commonMistake": "Omitting the -CH2- methylene spacer.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mannich-ch2o-r2nh-ex-2",
+      "title": "Route to Vinyl Ketones via Hofmann Elimination",
+      "question": "What forms when PhCOCH2CH2N(CH3)2 is methylated with CH3I and heated?",
+      "reactant": "PhCOCH2CH2NMe2",
+      "reagent": "CH2O, R2NH / H+",
+      "conditions": "1. CH3I, 2. Δ / Base",
+      "expectedProduct": "Phenyl vinyl ketone (PhCOCH=CH2)",
+      "equation": "PhCOCH2CH2NMe3+I- -> PhCOCH=CH2 + Me3N + HI",
+      "stepByStepSolution": [
+        "Quaternization converts -NMe2 into good leaving group -NMe3+.",
+        "Thermal E1cb/E2 elimination yields the α,β-unsaturated ketone."
+      ],
+      "explanation": "Standard method for generating unstable vinyl ketones in situ.",
+      "relevantConcept": "Mannich base elimination.",
+      "commonMistake": "Expecting SN2 displacement by I-.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mannich-ch2o-r2nh-ex-3",
+      "title": "Indole C-3 Mannich (Gramine Synthesis)",
+      "question": "Predict the product of indole + HCHO + Me2NH in AcOH.",
+      "reactant": "Indole",
+      "reagent": "CH2O, R2NH / H+",
+      "conditions": "HCHO, Me2NH, AcOH",
+      "expectedProduct": "Gramine (3-(dimethylaminomethyl)indole)",
+      "equation": "Indole + HCHO + Me2NH -> Gramine + H2O",
+      "stepByStepSolution": [
+        "Electron-rich indole C-3 attacks CH2=N+Me2 iminium ion."
+      ],
+      "explanation": "Biomimetic alkaloid synthesis.",
+      "relevantConcept": "Heterocyclic Mannich reaction.",
+      "commonMistake": "Substituting at N-1 or C-2.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 187,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,129 @@
+{
+  "reagentId": "rono-aprotic-diazotization",
+  "name": "Alkyl Nitrite (Aprotic Diazotization)",
+  "formula": "i-Amyl-ONO or t-BuONO / H+",
+  "abbreviation": "RONO / H+",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Aprotic Diazotization",
+    "Benzyne Generation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Anthranilic Acid",
+    "1° Aromatic Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Anthranilic acid (2-aminobenzoic acid)",
+      "startingExample": "Anthranilic acid (2-aminobenzoic acid)",
+      "product": "Benzyne (via benzenediazonium-2-carboxylate)",
+      "productExample": "Benzyne (via benzenediazonium-2-carboxylate)",
+      "conditions": "i-Amyl nitrite, THF, Δ"
+    },
+    {
+      "startingGroup": "ArNH2 + CuBr2",
+      "startingExample": "ArNH2 + CuBr2",
+      "product": "ArBr (water-free Sandmeyer)",
+      "productExample": "ArBr (water-free Sandmeyer)",
+      "conditions": "t-BuONO, CuBr2, MeCN"
+    }
+  ],
+  "reactionConditions": [
+    "Isoamyl nitrite or tert-butyl nitrite",
+    "Anhydrous THF, MeCN, or CH2Cl2"
+  ],
+  "mechanismSummary": "Generates NO+ in organic solvents without water, enabling clean diazotization of anthranilic acid to benzenediazonium-2-carboxylate, which loses CO2 + N2 cleanly to generate benzyne for Diels-Alder trapping.",
+  "selectivity": {
+    "chemoselectivity": "Avoids aqueous hydrolysis of sensitive diazonium intermediates.",
+    "regioselectivity": "Diazotizes -NH2.",
+    "stereoselectivity": "Benzyne trapped by furan/anthracene gives [4+2] adducts."
+  },
+  "exceptions": [
+    "Benzenediazonium-2-carboxylate is shock-sensitive if isolated dry—always generate and trap in solution."
+  ],
+  "commonExamTraps": [
+    "Not recognizing anthranilic acid + RONO as the cleanest neutral source of benzyne (no strong NaNH2 base needed)."
+  ],
+  "examples": [
+    {
+      "exampleId": "rono-aprotic-diazotization-ex-1",
+      "title": "Benzyne Trapping with Furan",
+      "question": "Predict the major product when Anthranilic acid + Furan is treated with RONO / H+.",
+      "reactant": "Anthranilic acid + Furan",
+      "reagent": "RONO / H+",
+      "conditions": "RONO / H+",
+      "expectedProduct": "1,4-Dihydronaphthalene-1,4-endoxide",
+      "equation": "Anthranilic acid + Furan --(RONO / H+)--> 1,4-Dihydronaphthalene-1,4-endoxide",
+      "stepByStepSolution": [
+        "Apply RONO / H+ under standard conditions to Anthranilic acid + Furan.",
+        "Obtain 1,4-Dihydronaphthalene-1,4-endoxide."
+      ],
+      "explanation": "Loss of N2 + CO2 generates benzyne for [4+2] trapping.",
+      "relevantConcept": "Benzyne Trapping with Furan",
+      "commonMistake": "Confusing selectivity or stoichiometry of RONO / H+.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "rono-aprotic-diazotization-ex-2",
+      "title": "Triptycene Synthesis",
+      "question": "Predict the major product when Anthranilic acid + Anthracene is treated with RONO / H+.",
+      "reactant": "Anthranilic acid + Anthracene",
+      "reagent": "RONO / H+",
+      "conditions": "RONO / H+",
+      "expectedProduct": "Triptycene",
+      "equation": "Anthranilic acid + Anthracene --(RONO / H+)--> Triptycene",
+      "stepByStepSolution": [
+        "Apply RONO / H+ under standard conditions to Anthranilic acid + Anthracene.",
+        "Obtain Triptycene."
+      ],
+      "explanation": "Benzyne adds across C9-C10 of anthracene.",
+      "relevantConcept": "Triptycene Synthesis",
+      "commonMistake": "Confusing selectivity or stoichiometry of RONO / H+.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "rono-aprotic-diazotization-ex-3",
+      "title": "Aprotic Sandmeyer Bromination",
+      "question": "Predict the major product when ArNH2 + CuBr2 is treated with RONO / H+.",
+      "reactant": "ArNH2 + CuBr2",
+      "reagent": "RONO / H+",
+      "conditions": "RONO / H+",
+      "expectedProduct": "ArBr + N2↑ + t-BuOH",
+      "equation": "ArNH2 + CuBr2 --(RONO / H+)--> ArBr + N2↑ + t-BuOH",
+      "stepByStepSolution": [
+        "Apply RONO / H+ under standard conditions to ArNH2 + CuBr2.",
+        "Obtain ArBr + N2↑ + t-BuOH."
+      ],
+      "explanation": "Water-free conversion of anilines to aryl halides.",
+      "relevantConcept": "Aprotic Sandmeyer Bromination",
+      "commonMistake": "Confusing selectivity or stoichiometry of RONO / H+.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 286,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

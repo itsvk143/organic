@@ -1,0 +1,307 @@
+{
+  "reactionId": "rosenmund-von-braun-reaction",
+  "name": "Rosenmund–Von Braun Reaction",
+  "aliases": [
+    "Von Braun Cyanation"
+  ],
+  "chapter": "Organic Compounds Containing Halogens",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "Aryl halide (Ar-Br or Ar-I)"
+  ],
+  "reagents": [
+    "CuCN"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "DMF, NMP, or Pyridine, 150–200 °C"
+  ],
+  "products": [
+    "Aryl nitrile (Ar-CN) + CuX"
+  ],
+  "equation": "C6H5Br + CuCN ──(DMF, Δ)──▶ C6H5CN + CuBr",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aryl Bromide",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "Br",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Aryl Nitrile",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "CN",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "High-temperature copper(I)-mediated nucleophilic substitution converts aryl bromides/iodides directly into aryl nitriles without going through an aniline/diazonium salt.",
+    "electronMovement": "Cu(I) oxidative addition into Ar–Br followed by reductive elimination of Ar–CN.",
+    "intermediates": [
+      "Arylcopper(III) cyanide intermediate"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Oxidative Addition",
+        "description": "CuCN inserts into the Ar–Br/Ar–I bond.",
+        "electronMovement": "Cu(I) oxidative addition into Ar–Br followed by reductive elimination of Ar–CN."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Reductive Elimination",
+        "description": "Releases Ar–CN and CuBr.",
+        "electronMovement": "Cu(I) oxidative addition into Ar–Br followed by reductive elimination of Ar–CN."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "rosenmund-von-braun-reaction-ex-1",
+      "title": "Bromobenzene to Benzonitrile",
+      "question": "Predict the major product when PhBr undergoes Rosenmund–Von Braun Reaction with CuCN.",
+      "reactant": "PhBr",
+      "reagent": "CuCN",
+      "conditions": "DMF, NMP, or Pyridine, 150–200 °C",
+      "expectedProduct": "PhCN + CuBr",
+      "equation": "PhBr --(CuCN)--> PhCN + CuBr",
+      "stepByStepSolution": [
+        "Treat PhBr with CuCN.",
+        "Major product: PhCN + CuBr."
+      ],
+      "explanation": "Direct cyanation of aryl bromide.",
+      "relevantConcept": "Bromobenzene to Benzonitrile",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Rosenmund–Von Braun Reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "rosenmund-von-braun-reaction-ex-2",
+      "title": "1-Bromonaphthalene to 1-Naphthonitrile",
+      "question": "Predict the major product when 1-Bromonaphthalene undergoes Rosenmund–Von Braun Reaction with CuCN.",
+      "reactant": "1-Bromonaphthalene",
+      "reagent": "CuCN",
+      "conditions": "DMF, NMP, or Pyridine, 150–200 °C",
+      "expectedProduct": "1-Naphthonitrile",
+      "equation": "1-Bromonaphthalene --(CuCN)--> 1-Naphthonitrile",
+      "stepByStepSolution": [
+        "Treat 1-Bromonaphthalene with CuCN.",
+        "Major product: 1-Naphthonitrile."
+      ],
+      "explanation": "Standard fused-ring cyanation.",
+      "relevantConcept": "1-Bromonaphthalene to 1-Naphthonitrile",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Rosenmund–Von Braun Reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "rosenmund-von-braun-reaction-ex-3",
+      "title": "Halide Reactivity Order",
+      "question": "Predict the major product when ArI > ArBr >> ArCl undergoes Rosenmund–Von Braun Reaction with CuCN.",
+      "reactant": "ArI > ArBr >> ArCl",
+      "reagent": "CuCN",
+      "conditions": "DMF, NMP, or Pyridine, 150–200 °C",
+      "expectedProduct": "ArI reacts fastest",
+      "equation": "ArI > ArBr >> ArCl --(CuCN)--> ArI reacts fastest",
+      "stepByStepSolution": [
+        "Treat ArI > ArBr >> ArCl with CuCN.",
+        "Major product: ArI reacts fastest."
+      ],
+      "explanation": "Weaker C–I bond reacts under milder heat.",
+      "relevantConcept": "Halide Reactivity Order",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Rosenmund–Von Braun Reaction.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Requires high temperature (150–200 °C); aryl chlorides react poorly."
+  ],
+  "exceptions": [
+    "Do not confuse with Rosenmund reduction (RCOCl + H2/Pd-BaSO4 -> RCHO)."
+  ],
+  "importantObservations": [
+    "Bypasses the need for nitration -> reduction -> diazotization -> Sandmeyer."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

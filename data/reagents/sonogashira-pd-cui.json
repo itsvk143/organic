@@ -1,0 +1,132 @@
+{
+  "reagentId": "sonogashira-pd-cui",
+  "name": "Sonogashira Coupling System",
+  "formula": "Pd(PPh3)4 / CuI, Et3N",
+  "abbreviation": "Pd(PPh3)4 / CuI",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Cross-Coupling",
+    "Sonogashira Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aryl Halide",
+    "Vinyl Halide",
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aryl/Vinyl halide + Terminal alkyne",
+      "startingExample": "Aryl/Vinyl halide + Terminal alkyne",
+      "product": "Internal alkyne (Ar-C≡CR)",
+      "productExample": "Internal alkyne (Ar-C≡CR)",
+      "conditions": "Pd(PPh3)4, CuI, Et3N, RT"
+    },
+    {
+      "startingGroup": "Vinyl halide + Terminal alkyne",
+      "startingExample": "Vinyl halide + Terminal alkyne",
+      "product": "Conjugated enyne (stereoretentive)",
+      "productExample": "Conjugated enyne (stereoretentive)",
+      "conditions": "Pd(PPh3)4, CuI, Et3N, THF"
+    }
+  ],
+  "reactionConditions": [
+    "Pd(0) catalyst (2–5 mol%)",
+    "CuI co-catalyst",
+    "Amine base (Et3N or i-Pr2NH)",
+    "O2-free THF/DMF"
+  ],
+  "mechanismSummary": "Palladium/copper dual-catalytic cross-coupling of a terminal alkyne with an aryl or vinyl halide (sp2–sp C–C bond formation). Pd(0) undergoes oxidative addition to Ar–X while CuI + Et3N form a copper acetylide that transmetallates onto Pd(II), followed by reductive elimination.",
+  "selectivity": {
+    "chemoselectivity": "Reactivity order: ArI > ArOTf ≈ ArBr >> ArCl; leaves ketones, esters, and alcohols intact.",
+    "regioselectivity": "Couples strictly at the halogen-bearing sp2 carbon and terminal sp carbon.",
+    "stereoselectivity": "Complete retention of vinyl halide (E/Z) geometry."
+  },
+  "exceptions": [
+    "Traces of O2 cause Glaser homocoupling of the terminal alkyne to a 1,3-diyne byproduct."
+  ],
+  "commonExamTraps": [
+    "Forgetting that Sonogashira needs BOTH Pd(0) and CuI co-catalyst + amine base, and works at room temperature without strong base like NaNH2."
+  ],
+  "examples": [
+    {
+      "exampleId": "sonogashira-pd-cui-ex-1",
+      "title": "Iodobenzene + Propyne Coupling",
+      "question": "Predict the product of PhI + HC≡CCH3 with Pd(PPh3)4, CuI, and Et3N.",
+      "reactant": "PhI + HC≡CCH3",
+      "reagent": "Pd(PPh3)4 / CuI",
+      "conditions": "Pd(PPh3)4, CuI, Et3N",
+      "expectedProduct": "1-Phenylprop-1-yne (Ph-C≡C-CH3)",
+      "equation": "PhI + HC≡CCH3 -> Ph-C≡C-CH3 + Et3NH+I-",
+      "stepByStepSolution": [
+        "Pd(0) inserts into Ph-I.",
+        "CuI/Et3N forms CH3C≡CCu and transmetallates to Pd.",
+        "Reductive elimination forms sp2-sp bond."
+      ],
+      "explanation": "Standard Sonogashira sp2-sp coupling.",
+      "relevantConcept": "Sonogashira cross-coupling.",
+      "commonMistake": "Expecting diyne formation under inert atmosphere.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "sonogashira-pd-cui-ex-2",
+      "title": "Chemoselective Coupling of 1-Bromo-4-iodobenzene",
+      "question": "Which halogen reacts first when 1-bromo-4-iodobenzene reacts with 1 equiv PhC≡CH under Sonogashira conditions?",
+      "reactant": "4-BrC6H4I",
+      "reagent": "Pd(PPh3)4 / CuI",
+      "conditions": "1 equiv PhC≡CH, Pd(PPh3)4, CuI, Et3N, RT",
+      "expectedProduct": "1-Bromo-4-(phenylethynyl)benzene",
+      "equation": "4-BrC6H4I + PhC≡CH -> 4-BrC6H4-C≡CPh",
+      "stepByStepSolution": [
+        "Oxidative addition of Pd(0) into weaker C-I bond is much faster than C-Br."
+      ],
+      "explanation": "Ar-I >> Ar-Br reactivity in Pd(0) oxidative addition.",
+      "relevantConcept": "Halide selectivity in Pd cross-coupling.",
+      "commonMistake": "Displacing Br instead of I.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "sonogashira-pd-cui-ex-3",
+      "title": "Stereoretentive Vinyl Halide Coupling",
+      "question": "What is the geometry of the product from (Z)-1-bromohept-1-ene + HC≡CTMS?",
+      "reactant": "(Z)-1-Bromohept-1-ene",
+      "reagent": "Pd(PPh3)4 / CuI",
+      "conditions": "Pd(PPh3)4, CuI, Et3N",
+      "expectedProduct": "(Z)-1-(Trimethylsilyl)non-3-en-1-yne",
+      "equation": "(Z)-C5H11CH=CHBr + HC≡CTMS -> (Z)-C5H11CH=CH-C≡CTMS",
+      "stepByStepSolution": [
+        "Both oxidative addition and reductive elimination proceed with retention of configuration at the sp2 carbon."
+      ],
+      "explanation": "Full stereoretention in enyne synthesis.",
+      "relevantConcept": "Stereoretentive Sonogashira coupling.",
+      "commonMistake": "Inverting Z to E.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 264,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

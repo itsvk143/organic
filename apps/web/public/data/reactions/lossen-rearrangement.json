@@ -1,0 +1,324 @@
+{
+  "reactionId": "lossen-rearrangement",
+  "name": "Lossen Rearrangement",
+  "aliases": [
+    "O-Acylhydroxamic Acid Rearrangement"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Hydroxamic acid ester (R–C(=O)–NH–O–COR′)"
+  ],
+  "reagents": [
+    "Base (OH⁻) or Δ"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Aqueous base, heating"
+  ],
+  "products": [
+    "Primary amine (R–NH2, 1 carbon less) + CO2 + R′COO⁻"
+  ],
+  "equation": "R–C(=O)–NH–OCOR′ ──(OH⁻, Δ)──▶ R–N=C=O ──(H2O)──▶ R–NH2 + CO2",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Hydroxamic Ester",
+      "width": 220,
+      "height": 86,
+      "nodes": [
+        {
+          "id": "r",
+          "label": "R",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 68,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 68,
+          "y": 18
+        },
+        {
+          "id": "nh",
+          "label": "NH",
+          "x": 120,
+          "y": 58
+        },
+        {
+          "id": "ac",
+          "label": "OCOR'",
+          "x": 178,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "r",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "nh",
+          "order": 1
+        },
+        {
+          "from": "nh",
+          "to": "ac",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Isocyanate",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R-N",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "C",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "O",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 2
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 2
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "1° Amine (-1 C)",
+      "width": 136,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 34,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "NH2",
+          "x": 102,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "1° Amine (-1 C)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "NH2",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Carbon Dioxide",
+        "width": 160,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "O",
+            "x": 28,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "C",
+            "x": 80,
+            "y": 36
+          },
+          {
+            "id": "c",
+            "label": "O",
+            "x": 132,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "order": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Base deprotonates the hydroxamic ester N–H, triggering concerted 1,2-R migration to nitrogen with departure of carboxylate (R′COO⁻) to form an isocyanate (R–N=C=O), which hydrolyzes to R–NH2 + CO2.",
+    "electronMovement": "R–CO–N⁻–OCOR′ → R–N=C=O + R′COO⁻ → R–NH2 + CO2.",
+    "intermediates": [
+      "Isocyanate (R–N=C=O)"
+    ],
+    "stereochemistry": "100% retention of configuration at migrating chiral carbon.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Deprotonation & 1,2-Shift",
+        "description": "Loss of R′COO⁻ concerted with R migration forms isocyanate.",
+        "electronMovement": "R–CO–N⁻–OCOR′ → R–N=C=O + R′COO⁻ → R–NH2 + CO2.",
+        "intermediate": "R–N=C=O"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydrolysis",
+        "description": "Isocyanate hydrolyzes to 1° amine + CO2.",
+        "electronMovement": "R–CO–N⁻–OCOR′ → R–N=C=O + R′COO⁻ → R–NH2 + CO2."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "lossen-rearrangement-ex-1",
+      "title": "Benzohydroxamate Rearrangement",
+      "question": "Predict the major product when Ph–CONH–OAc undergoes Lossen Rearrangement with Base (OH⁻) or Δ.",
+      "reactant": "Ph–CONH–OAc",
+      "reagent": "Base (OH⁻) or Δ",
+      "conditions": "Aqueous base, heating",
+      "expectedProduct": "Aniline (PhNH2) + CO2 + AcO⁻",
+      "equation": "Ph–CONH–OAc --(Base (OH⁻) or Δ)--> Aniline (PhNH2) + CO2 + AcO⁻",
+      "stepByStepSolution": [
+        "Treat Ph–CONH–OAc with Base (OH⁻) or Δ.",
+        "Major product: Aniline (PhNH2) + CO2 + AcO⁻."
+      ],
+      "explanation": "Proceeds via phenyl isocyanate Ph–N=C=O.",
+      "relevantConcept": "Benzohydroxamate Rearrangement",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Lossen Rearrangement.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lossen-rearrangement-ex-2",
+      "title": "Chiral Hydroxamate",
+      "question": "Predict the major product when (R)-R*–CONH–OBz undergoes Lossen Rearrangement with Base (OH⁻) or Δ.",
+      "reactant": "(R)-R*–CONH–OBz",
+      "reagent": "Base (OH⁻) or Δ",
+      "conditions": "Aqueous base, heating",
+      "expectedProduct": "(R)-R*–NH2 (retention)",
+      "equation": "(R)-R*–CONH–OBz --(Base (OH⁻) or Δ)--> (R)-R*–NH2 (retention)",
+      "stepByStepSolution": [
+        "Treat (R)-R*–CONH–OBz with Base (OH⁻) or Δ.",
+        "Major product: (R)-R*–NH2 (retention)."
+      ],
+      "explanation": "Concerted shift preserves chiral configuration.",
+      "relevantConcept": "Chiral Hydroxamate",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Lossen Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lossen-rearrangement-ex-3",
+      "title": "p-Methoxybenzohydroxamate",
+      "question": "Predict the major product when p-MeOC6H4CONH–OAc undergoes Lossen Rearrangement with Base (OH⁻) or Δ.",
+      "reactant": "p-MeOC6H4CONH–OAc",
+      "reagent": "Base (OH⁻) or Δ",
+      "conditions": "Aqueous base, heating",
+      "expectedProduct": "p-Anisidine + CO2",
+      "equation": "p-MeOC6H4CONH–OAc --(Base (OH⁻) or Δ)--> p-Anisidine + CO2",
+      "stepByStepSolution": [
+        "Treat p-MeOC6H4CONH–OAc with Base (OH⁻) or Δ.",
+        "Major product: p-Anisidine + CO2."
+      ],
+      "explanation": "Electron-donating p-OMe accelerates aryl migration.",
+      "relevantConcept": "p-Methoxybenzohydroxamate",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Lossen Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires prior acylation/sulfonylation of hydroxamic acid for good leaving group."
+  ],
+  "exceptions": [
+    "Shares the same isocyanate intermediate as Hofmann, Curtius, and Schmidt rearrangements."
+  ],
+  "importantObservations": [
+    "Completes the quartet of C→N isocyanate rearrangements (Hofmann, Curtius, Schmidt, Lossen)."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": false,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

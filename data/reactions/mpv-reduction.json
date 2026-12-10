@@ -1,0 +1,245 @@
+{
+  "reactionId": "mpv-reduction",
+  "name": "Meerwein–Ponndorf–Verley (MPV) Reduction",
+  "aliases": [
+    "MPV Reduction"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Reduction Reactions",
+  "reactants": [
+    "Aldehyde or Ketone"
+  ],
+  "reagents": [
+    "Al(O-i-Pr)3 (Aluminium isopropoxide)",
+    "i-PrOH"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Isopropanol, reflux (distill off acetone to drive equilibrium)"
+  ],
+  "products": [
+    "1° or 2° Alcohol + Acetone"
+  ],
+  "equation": "CH3CH=CHCHO + (CH3)2CHOH ──(Al(O-i-Pr)3)──▶ CH3CH=CHCH2OH + CH3COCH3↑",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aldehyde / Ketone",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "R'",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "2° Alcohol",
+      "width": 156,
+      "height": 118,
+      "nodes": [
+        {
+          "id": "c",
+          "label": "C",
+          "x": 76,
+          "y": 58
+        },
+        {
+          "id": "h",
+          "label": "H",
+          "x": 76,
+          "y": 18
+        },
+        {
+          "id": "r1",
+          "label": "R",
+          "x": 28,
+          "y": 58
+        },
+        {
+          "id": "oh",
+          "label": "OH",
+          "x": 126,
+          "y": 58
+        },
+        {
+          "id": "r2",
+          "label": "R'",
+          "x": 76,
+          "y": 98
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c",
+          "to": "h",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "r1",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "oh",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "r2",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Chemoselective hydride transfer from isopropanol to a carbonyl via a 6-membered cyclic Al-alkoxide transition state; leaves C=C, -NO2, and esters untouched.",
+    "electronMovement": "6-membered cyclic TS transfers β-H from isopropoxide to C=O carbon.",
+    "intermediates": [
+      "6-membered cyclic Al-alkoxide transition state"
+    ],
+    "stereochemistry": "Reversible equilibrium favors thermodynamically more stable equatorial alcohol on cyclohexanones.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Al Coordination",
+        "description": "Carbonyl oxygen coordinates to Lewis-acidic Al(O-i-Pr)3.",
+        "electronMovement": "6-membered cyclic TS transfers β-H from isopropoxide to C=O carbon."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Cyclic Hydride Shift",
+        "description": "6-membered TS delivers H⁻ from i-PrO⁻ to C=O, releasing acetone.",
+        "electronMovement": "6-membered cyclic TS transfers β-H from isopropoxide to C=O carbon."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "mpv-reduction-ex-1",
+      "title": "Crotonaldehyde to Crotyl Alcohol",
+      "question": "Predict the major product when CH3CH=CHCHO undergoes Meerwein–Ponndorf–Verley (MPV) Reduction with Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH.",
+      "reactant": "CH3CH=CHCHO",
+      "reagent": "Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH",
+      "conditions": "Isopropanol, reflux (distill off acetone to drive equilibrium)",
+      "expectedProduct": "CH3CH=CHCH2OH",
+      "equation": "CH3CH=CHCHO --(Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH)--> CH3CH=CHCH2OH",
+      "stepByStepSolution": [
+        "Treat CH3CH=CHCHO with Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH.",
+        "Major product: CH3CH=CHCH2OH."
+      ],
+      "explanation": "1,2-selective reduction leaves C=C intact.",
+      "relevantConcept": "Crotonaldehyde to Crotyl Alcohol",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Meerwein–Ponndorf–Verley (MPV) Reduction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mpv-reduction-ex-2",
+      "title": "4-Nitrobenzaldehyde Reduction",
+      "question": "Predict the major product when p-O2NC6H4CHO undergoes Meerwein–Ponndorf–Verley (MPV) Reduction with Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH.",
+      "reactant": "p-O2NC6H4CHO",
+      "reagent": "Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH",
+      "conditions": "Isopropanol, reflux (distill off acetone to drive equilibrium)",
+      "expectedProduct": "p-O2NC6H4CH2OH",
+      "equation": "p-O2NC6H4CHO --(Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH)--> p-O2NC6H4CH2OH",
+      "stepByStepSolution": [
+        "Treat p-O2NC6H4CHO with Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH.",
+        "Major product: p-O2NC6H4CH2OH."
+      ],
+      "explanation": "Nitro and ester groups are completely tolerated.",
+      "relevantConcept": "4-Nitrobenzaldehyde Reduction",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Meerwein–Ponndorf–Verley (MPV) Reduction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mpv-reduction-ex-3",
+      "title": "Equilibrium Driving Force",
+      "question": "Predict the major product when Benzophenone + i-PrOH undergoes Meerwein–Ponndorf–Verley (MPV) Reduction with Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH.",
+      "reactant": "Benzophenone + i-PrOH",
+      "reagent": "Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH",
+      "conditions": "Isopropanol, reflux (distill off acetone to drive equilibrium)",
+      "expectedProduct": "Diphenylmethanol + Acetone↑",
+      "equation": "Benzophenone + i-PrOH --(Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH)--> Diphenylmethanol + Acetone↑",
+      "stepByStepSolution": [
+        "Treat Benzophenone + i-PrOH with Al(O-i-Pr)3 (Aluminium isopropoxide), i-PrOH.",
+        "Major product: Diphenylmethanol + Acetone↑."
+      ],
+      "explanation": "Removing volatile acetone shifts equilibrium forward.",
+      "relevantConcept": "Equilibrium Driving Force",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Meerwein–Ponndorf–Verley (MPV) Reduction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Reversible equilibrium unless acetone is distilled out."
+  ],
+  "exceptions": [
+    "Reverse reaction is Oppenauer oxidation."
+  ],
+  "importantObservations": [
+    "High chemoselectivity for aldehydes/ketones over C=C, -NO2, and -COOR."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

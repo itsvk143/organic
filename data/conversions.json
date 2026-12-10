@@ -1,0 +1,402 @@
+[
+  {
+    "conversionId": "alkane-to-alcohol",
+    "startingGroup": "Alkane",
+    "targetGroup": "Alcohol",
+    "title": "Alkane → Haloalkane → Alcohol",
+    "pathway": [
+      {
+        "stepNumber": 1,
+        "from": "Alkane (R–H)",
+        "to": "Haloalkane (R–X)",
+        "reagent": "Cl2 or Br2",
+        "conditions": "hν (UV light) or 520–670 K",
+        "equation": "CH3CH3 + Cl2 ──(hν)──▶ CH3CH2Cl + HCl",
+        "reactionName": "Free Radical Halogenation"
+      },
+      {
+        "stepNumber": 2,
+        "from": "Haloalkane (R–X)",
+        "to": "Alcohol (R–OH)",
+        "reagent": "aq. KOH (or moist Ag2O)",
+        "conditions": "Warm",
+        "equation": "CH3CH2Cl + aq. KOH ──▶ CH3CH2OH + KCl",
+        "reactionName": "Nucleophilic Substitution (SN2/SN1)"
+      }
+    ],
+    "intermediates": [
+      "Haloalkane (R–Cl / R–Br)"
+    ],
+    "reagents": [
+      "Cl2 / hν",
+      "aq. KOH"
+    ],
+    "conditions": [
+      "UV light, then aqueous alkali"
+    ],
+    "limitations": [
+      "Free radical chlorination gives mixtures for higher alkanes; bromination is more regioselective (3° > 2° > 1°).",
+      "3° alkyl halides with aq. KOH may give minor E1 alkene."
+    ],
+    "examples": [
+      {
+        "exampleId": "conv-1-ex",
+        "title": "Ethane to Ethanol",
+        "question": "Convert ethane to ethanol in two steps.",
+        "reactant": "C2H6",
+        "reagent": "1. Cl2/hν  2. aq. KOH",
+        "conditions": "UV, then warm",
+        "expectedProduct": "Ethanol (C2H5OH)",
+        "equation": "C2H6 ──(Cl2/hν)──▶ C2H5Cl ──(aq. KOH)──▶ C2H5OH",
+        "stepByStepSolution": [
+          "Radical chlorination gives chloroethane.",
+          "Aqueous KOH substitutes –Cl with –OH."
+        ],
+        "explanation": "Do NOT use alcoholic KOH in step 2 (gives ethene).",
+        "relevantConcept": "Alkane functionalisation",
+        "commonMistake": "Using alc. KOH instead of aq. KOH.",
+        "difficulty": "Easy",
+        "examType": "NEET"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "12",
+      "ncertChapter": "Haloalkanes and Haloarenes"
+    },
+    "difficulty": "Easy",
+    "sourceReferences": [
+      "NCERT Class 12 Chemistry Part II, Unit 10"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "conversionId": "alcohol-to-aldehyde",
+    "startingGroup": "Alcohol",
+    "targetGroup": "Aldehyde",
+    "title": "Primary Alcohol → Aldehyde (Controlled Oxidation)",
+    "pathway": [
+      {
+        "stepNumber": 1,
+        "from": "1° Alcohol (RCH2OH)",
+        "to": "Aldehyde (RCHO)",
+        "reagent": "PCC (or Cu / 573 K)",
+        "conditions": "Anhydrous CH2Cl2, 298 K",
+        "equation": "RCH2OH ──(PCC / CH2Cl2)──▶ RCHO",
+        "reactionName": "PCC Oxidation"
+      }
+    ],
+    "intermediates": [
+      "Chromate ester"
+    ],
+    "reagents": [
+      "PCC / CH2Cl2",
+      "or Cu / 573 K"
+    ],
+    "conditions": [
+      "Strictly anhydrous to avoid carboxylic acid"
+    ],
+    "limitations": [
+      "Only 1° alcohols give aldehydes; 2° alcohols give ketones; 3° alcohols dehydrate with Cu/573 K."
+    ],
+    "examples": [
+      {
+        "exampleId": "conv-2-ex",
+        "title": "Propan-1-ol to Propanal",
+        "question": "Convert propan-1-ol to propanal cleanly.",
+        "reactant": "CH3CH2CH2OH",
+        "reagent": "PCC / CH2Cl2",
+        "conditions": "298 K",
+        "expectedProduct": "Propanal (CH3CH2CHO)",
+        "equation": "CH3CH2CH2OH ──(PCC)──▶ CH3CH2CHO",
+        "stepByStepSolution": [
+          "PCC stops oxidation at aldehyde."
+        ],
+        "explanation": "Avoid KMnO4/H2CrO4 which over-oxidises to propanoic acid.",
+        "relevantConcept": "Controlled 1° alcohol oxidation",
+        "commonMistake": "Using KMnO4.",
+        "difficulty": "Easy",
+        "examType": "NEET"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "12",
+      "ncertChapter": "Alcohols, Phenols and Ethers"
+    },
+    "difficulty": "Easy",
+    "sourceReferences": [
+      "NCERT Class 12 Chemistry Part II, Unit 11"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "conversionId": "aromatic-to-phenol",
+    "startingGroup": "Aromatic Compound",
+    "targetGroup": "Phenol",
+    "title": "Benzene → Nitrobenzene → Aniline → Diazonium Salt → Phenol",
+    "pathway": [
+      {
+        "stepNumber": 1,
+        "from": "Benzene (C6H6)",
+        "to": "Nitrobenzene (C6H5NO2)",
+        "reagent": "conc. HNO3 + conc. H2SO4",
+        "conditions": "323–333 K",
+        "equation": "C6H6 + HNO3 ──(H2SO4, 330 K)──▶ C6H5NO2 + H2O",
+        "reactionName": "Nitration (EAS)"
+      },
+      {
+        "stepNumber": 2,
+        "from": "Nitrobenzene (C6H5NO2)",
+        "to": "Aniline (C6H5NH2)",
+        "reagent": "Sn / HCl (or Fe / HCl)",
+        "conditions": "Reduction, then NaOH workup",
+        "equation": "C6H5NO2 + 6[H] ──(Sn/HCl)──▶ C6H5NH2 + 2 H2O",
+        "reactionName": "Nitro Reduction"
+      },
+      {
+        "stepNumber": 3,
+        "from": "Aniline (C6H5NH2)",
+        "to": "Benzenediazonium Chloride (C6H5N2⁺Cl⁻)",
+        "reagent": "NaNO2 + HCl",
+        "conditions": "273–278 K (0–5 °C)",
+        "equation": "C6H5NH2 + NaNO2 + 2 HCl ──(273-278 K)──▶ C6H5N2⁺Cl⁻ + NaCl + 2 H2O",
+        "reactionName": "Diazotisation"
+      },
+      {
+        "stepNumber": 4,
+        "from": "Benzenediazonium Chloride",
+        "to": "Phenol (C6H5OH)",
+        "reagent": "H2O (warm)",
+        "conditions": "283 K / warm",
+        "equation": "C6H5N2⁺Cl⁻ + H2O ──(warm)──▶ C6H5OH + N2↑ + HCl",
+        "reactionName": "Diazonium Hydrolysis"
+      }
+    ],
+    "intermediates": [
+      "Nitrobenzene",
+      "Aniline",
+      "Benzenediazonium chloride"
+    ],
+    "reagents": [
+      "HNO3/H2SO4",
+      "Sn/HCl",
+      "NaNO2/HCl (0–5 °C)",
+      "H2O (warm)"
+    ],
+    "conditions": [
+      "Maintain 0–5 °C during diazotisation"
+    ],
+    "limitations": [
+      "If temperature exceeds 5 °C during diazotisation, C6H5N2⁺ premature hydrolysis occurs."
+    ],
+    "examples": [
+      {
+        "exampleId": "conv-3-ex",
+        "title": "Aniline to Phenol",
+        "question": "How is aniline converted to phenol?",
+        "reactant": "C6H5NH2",
+        "reagent": "1. NaNO2/HCl (273–278 K)  2. Warm H2O",
+        "conditions": "0–5 °C, then warm",
+        "expectedProduct": "Phenol (C6H5OH)",
+        "equation": "C6H5NH2 ──(NaNO2/HCl, 0°C)──▶ C6H5N2⁺Cl⁻ ──(H2O, Δ)──▶ C6H5OH",
+        "stepByStepSolution": [
+          "Diazotise at 0–5 °C, then warm with water."
+        ],
+        "explanation": "Standard NCERT aromatic conversion.",
+        "relevantConcept": "Diazonium salt synthetic utility",
+        "commonMistake": "Trying direct nucleophilic substitution of –NH2 with OH⁻.",
+        "difficulty": "Easy",
+        "examType": "NEET"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "12",
+      "ncertChapter": "Amines"
+    },
+    "difficulty": "Moderate",
+    "sourceReferences": [
+      "NCERT Class 12 Chemistry Part II, Unit 13"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "conversionId": "carboxylic-acid-to-amine",
+    "startingGroup": "Carboxylic Acid",
+    "targetGroup": "Amine",
+    "title": "Carboxylic Acid → Amide → Primary Amine (Step-Down)",
+    "pathway": [
+      {
+        "stepNumber": 1,
+        "from": "Carboxylic Acid (RCOOH)",
+        "to": "Amide (RCONH2)",
+        "reagent": "NH3, then Δ (or SOCl2, then NH3)",
+        "conditions": "Heat",
+        "equation": "RCOOH + NH3 ──▶ RCOONH4 ──(Δ)──▶ RCONH2 + H2O",
+        "reactionName": "Amide Synthesis"
+      },
+      {
+        "stepNumber": 2,
+        "from": "Amide (RCONH2)",
+        "to": "Primary Amine (RNH2, 1 C less)",
+        "reagent": "Br2 + 4 NaOH",
+        "conditions": "Warm",
+        "equation": "RCONH2 + Br2 + 4 NaOH ──▶ RNH2 + Na2CO3 + 2 NaBr + 2 H2O",
+        "reactionName": "Hofmann Bromamide Degradation"
+      }
+    ],
+    "intermediates": [
+      "Ammonium carboxylate",
+      "Primary amide (RCONH2)"
+    ],
+    "reagents": [
+      "NH3 / Δ",
+      "Br2 + NaOH"
+    ],
+    "conditions": [
+      "Heating, then Hofmann degradation"
+    ],
+    "limitations": [
+      "Reduces carbon count by 1 (step-down). For same carbon count, reduce RCONH2 with LiAlH4."
+    ],
+    "examples": [
+      {
+        "exampleId": "conv-4-ex",
+        "title": "Acetic Acid to Methanamine",
+        "question": "Convert ethanoic acid to methanamine.",
+        "reactant": "CH3COOH",
+        "reagent": "1. NH3, Δ  2. Br2 / NaOH",
+        "conditions": "Step-down",
+        "expectedProduct": "Methanamine (CH3NH2)",
+        "equation": "CH3COOH ──(NH3, Δ)──▶ CH3CONH2 ──(Br2/NaOH)──▶ CH3NH2",
+        "stepByStepSolution": [
+          "Form acetamide, then apply Hofmann bromamide degradation to lose 1 carbon."
+        ],
+        "explanation": "Classic step-down conversion in NCERT.",
+        "relevantConcept": "Step-down amine synthesis",
+        "commonMistake": "Using LiAlH4 on acetamide (gives ethanamine, 2 carbons).",
+        "difficulty": "Easy",
+        "examType": "JEE_MAIN"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "12",
+      "ncertChapter": "Amines"
+    },
+    "difficulty": "Easy",
+    "sourceReferences": [
+      "NCERT Class 12 Chemistry Part II, Unit 13"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "conversionId": "alkene-to-alcohol",
+    "startingGroup": "Alkene",
+    "targetGroup": "Alcohol",
+    "title": "Alkene → Alcohol (Markovnikov vs Anti-Markovnikov)",
+    "pathway": [
+      {
+        "stepNumber": 1,
+        "from": "Alkene (R–CH=CH2)",
+        "to": "Anti-Markovnikov 1° Alcohol (R–CH2–CH2OH)",
+        "reagent": "1. BH3 / THF  2. H2O2 / OH⁻",
+        "conditions": "298 K (Syn, no rearrangement)",
+        "equation": "R–CH=CH2 ──(1. BH3/THF, 2. H2O2/OH⁻)──▶ R–CH2–CH2OH",
+        "reactionName": "Hydroboration-Oxidation"
+      }
+    ],
+    "alternativePathways": [
+      [
+        {
+          "stepNumber": 1,
+          "from": "Alkene (R–CH=CH2)",
+          "to": "Markovnikov 2° Alcohol (R–CH(OH)–CH3)",
+          "reagent": "1. Hg(OAc)2, H2O/THF  2. NaBH4 / OH⁻",
+          "conditions": "298 K (Markovnikov, NO rearrangement)",
+          "equation": "R–CH=CH2 ──(1. Hg(OAc)2/H2O, 2. NaBH4)──▶ R–CH(OH)–CH3",
+          "reactionName": "Oxymercuration-Demercuration"
+        }
+      ]
+    ],
+    "intermediates": [
+      "Trialkylborane (HBO) or Cyclic mercurinium ion (OMDM)"
+    ],
+    "reagents": [
+      "BH3/THF + H2O2/OH⁻",
+      "Hg(OAc)2/H2O + NaBH4"
+    ],
+    "conditions": [
+      "Room temperature"
+    ],
+    "limitations": [
+      "Acid-catalysed hydration (H3O⁺) causes carbocation rearrangements; HBO and OMDM avoid rearrangement."
+    ],
+    "examples": [
+      {
+        "exampleId": "conv-5-ex",
+        "title": "Propene to Propan-1-ol vs Propan-2-ol",
+        "question": "How do you obtain propan-1-ol and propan-2-ol selectively from propene?",
+        "reactant": "CH3CH=CH2",
+        "reagent": "HBO vs OMDM",
+        "conditions": "298 K",
+        "expectedProduct": "HBO → Propan-1-ol; OMDM → Propan-2-ol",
+        "equation": "Propene ──(HBO)──▶ Propan-1-ol; Propene ──(OMDM)──▶ Propan-2-ol",
+        "stepByStepSolution": [
+          "HBO gives anti-Markovnikov hydration; OMDM gives Markovnikov hydration."
+        ],
+        "explanation": "Both avoid carbocation rearrangement.",
+        "relevantConcept": "Regioselective alkene hydration",
+        "commonMistake": "Reversing Markovnikov and anti-Markovnikov reagents.",
+        "difficulty": "Easy",
+        "examType": "NEET"
+      }
+    ],
+    "syllabusMapping": {
+      "neet": true,
+      "jeeMain": true,
+      "jeeAdvanced": true,
+      "isAdvancedEnrichment": false,
+      "ncertClass": "12",
+      "ncertChapter": "Alcohols, Phenols and Ethers"
+    },
+    "difficulty": "Easy",
+    "sourceReferences": [
+      "NCERT Class 12 Chemistry Part II, Unit 11"
+    ],
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  }
+]

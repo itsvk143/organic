@@ -1,0 +1,129 @@
+{
+  "reagentId": "ullmann-cu-delta",
+  "name": "Ullmann Coupling Reagent",
+  "formula": "Cu powder / Δ",
+  "abbreviation": "Cu / Δ",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Ullmann Biaryl Synthesis",
+    "Reductive Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aryl Iodide",
+    "Ortho-Nitroaryl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 ArI (especially o-NO2-ArI)",
+      "startingExample": "2 ArI (especially o-NO2-ArI)",
+      "product": "Symmetrical biaryl (Ar-Ar)",
+      "productExample": "Symmetrical biaryl (Ar-Ar)",
+      "conditions": "Cu bronze powder, 200 °C"
+    },
+    {
+      "startingGroup": "o-NO2-ArCl + excess PhI",
+      "startingExample": "o-NO2-ArCl + excess PhI",
+      "product": "Unsymmetrical 2-nitrobiaryl",
+      "productExample": "Unsymmetrical 2-nitrobiaryl",
+      "conditions": "Cu powder, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Activated Cu powder (bronze)",
+    "150–250 °C",
+    "Neat or high-boiling solvent (DMF/nitrobenzene)"
+  ],
+  "mechanismSummary": "High-temperature copper-mediated coupling of aryl iodides (reactivity: ArI > ArBr >> ArCl) via an arylcopper(I) intermediate to form symmetrical biaryls. Strongly accelerated by ortho-electron-withdrawing groups (-NO2, -COOR).",
+  "selectivity": {
+    "chemoselectivity": "Strongly prefers aryl iodides; ortho-NO2 groups stabilize the arylcopper intermediate and dramatically lower reaction temperature.",
+    "regioselectivity": "Couples strictly at the C–I ipso positions.",
+    "stereoselectivity": "Can generate atropisomeric (axially chiral) 2,2'-substituted biaryls."
+  },
+  "exceptions": [
+    "Unactivated aryl chlorides generally fail under classical Ullmann conditions."
+  ],
+  "commonExamTraps": [
+    "Thinking electron-donating groups accelerate Ullmann coupling—in fact, ortho-NO2 (EWG) strongly accelerates it!"
+  ],
+  "examples": [
+    {
+      "exampleId": "ullmann-cu-delta-ex-1",
+      "title": "o-Iodonitrobenzene to 2,2'-Dinitrobiphenyl",
+      "question": "Predict the product when 1-iodo-2-nitrobenzene is heated with Cu powder.",
+      "reactant": "o-NO2C6H4I",
+      "reagent": "Cu / Δ",
+      "conditions": "Cu powder, Δ",
+      "expectedProduct": "2,2'-Dinitrobiphenyl + Cu2I2",
+      "equation": "2 o-NO2C6H4I + 2 Cu -> 2,2'-Dinitrobiphenyl + Cu2I2",
+      "stepByStepSolution": [
+        "Cu inserts into C-I to form o-NO2C6H4Cu.",
+        "Chelation by o-NO2 stabilizes it and accelerates coupling with a second ArI."
+      ],
+      "explanation": "Classic Ullmann biaryl synthesis.",
+      "relevantConcept": "Ullmann reaction & ortho-EWG activation.",
+      "commonMistake": "Predicting reduction of -NO2 to -NH2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ullmann-cu-delta-ex-2",
+      "title": "Aryl Halide Reactivity Order in Ullmann",
+      "question": "Arrange PhI, PhBr, PhCl in decreasing order of reactivity in Ullmann coupling.",
+      "reactant": "PhI, PhBr, PhCl",
+      "reagent": "Cu / Δ",
+      "conditions": "Cu / Δ",
+      "expectedProduct": "PhI > PhBr >> PhCl",
+      "equation": "Reactivity: Ar-I > Ar-Br >> Ar-Cl",
+      "stepByStepSolution": [
+        "Weaker C-I bond undergoes oxidative addition to Cu much faster."
+      ],
+      "explanation": "Standard C-X bond dissociation energy trend.",
+      "relevantConcept": "Ullmann halide reactivity.",
+      "commonMistake": "Putting PhCl first (confusing with SNAr).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ullmann-cu-delta-ex-3",
+      "title": "Unsymmetrical Ullmann with Excess Activated Partner",
+      "question": "How is an unsymmetrical biaryl obtained if o-NO2C6H4Cl is coupled with excess PhI?",
+      "reactant": "o-NO2C6H4Cl + PhI",
+      "reagent": "Cu / Δ",
+      "conditions": "Cu / Δ",
+      "expectedProduct": "2-Nitrobiphenyl (major cross-product)",
+      "equation": "o-NO2C6H4Cl + PhI + 2 Cu -> 2-Nitrobiphenyl",
+      "stepByStepSolution": [
+        "PhI forms PhCu faster, which couples with the activated o-NO2C6H4Cl."
+      ],
+      "explanation": "Differential reactivity allows selective cross-Ullmann.",
+      "relevantConcept": "Cross-Ullmann strategy.",
+      "commonMistake": "Assuming only homocoupling is possible.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 176,
+  "examTier": "JEE_MAIN_ADV"
+}

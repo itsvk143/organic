@@ -1,0 +1,138 @@
+{
+  "reagentId": "vilsmeier-haack-pocl3-dmf",
+  "name": "Vilsmeier-Haack Reagent",
+  "formula": "POCl3 + DMF",
+  "abbreviation": "POCl3 / DMF",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Vilsmeier-Haack Formylation",
+    "Electrophilic Aromatic Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "N,N-Dialkylaniline",
+    "Pyrrole",
+    "Indole",
+    "Furan",
+    "Thiophene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "N,N-Dimethylaniline",
+      "startingExample": "N,N-Dimethylaniline",
+      "product": "p-(Dimethylamino)benzaldehyde",
+      "productExample": "p-(Dimethylamino)benzaldehyde",
+      "conditions": "1. POCl3 / DMF, 2. H2O/NaOAc"
+    },
+    {
+      "startingGroup": "Pyrrole / Furan / Thiophene",
+      "startingExample": "Pyrrole / Furan / Thiophene",
+      "product": "2-Formyl heterocycle",
+      "productExample": "2-Formyl heterocycle",
+      "conditions": "1. POCl3 / DMF, 2. H2O"
+    },
+    {
+      "startingGroup": "Indole",
+      "startingExample": "Indole",
+      "product": "Indole-3-carbaldehyde",
+      "productExample": "Indole-3-carbaldehyde",
+      "conditions": "1. POCl3 / DMF, 2. H2O"
+    }
+  ],
+  "reactionConditions": [
+    "POCl3 + excess DMF (0 °C to 60 °C)",
+    "Aqueous base (NaOAc/NaOH) workup"
+  ],
+  "mechanismSummary": "POCl3 reacts with DMF to generate the electrophilic chloromethyleneiminium ion ([Me2N=CHCl]+ PO2Cl2-), which selectively formylates highly electron-rich aromatics and heterocycles; aqueous workup hydrolyzes the iminium intermediate to -CHO.",
+  "selectivity": {
+    "chemoselectivity": "Requires strongly electron-rich rings (dialkylanilines, pyrrole, indole, furan); unreactive toward benzene or toluene.",
+    "regioselectivity": "Para on N,N-dimethylaniline; C-2 on pyrrole/furan/thiophene; C-3 on indole.",
+    "stereoselectivity": "Planar sp2 -CHO group."
+  },
+  "exceptions": [
+    "Primary/secondary anilines get N-formylated instead—use tertiary N,N-dialkylanilines."
+  ],
+  "commonExamTraps": [
+    "Formylating indole at C-2 instead of C-3—indole is always electrophilically substituted at C-3!"
+  ],
+  "examples": [
+    {
+      "exampleId": "vilsmeier-haack-pocl3-dmf-ex-1",
+      "title": "N,N-Dimethylaniline Formylation",
+      "question": "Predict the product of PhN(CH3)2 + POCl3 / DMF followed by H2O.",
+      "reactant": "PhN(CH3)2",
+      "reagent": "POCl3 / DMF",
+      "conditions": "1. POCl3 / DMF, 2. H2O",
+      "expectedProduct": "p-(Dimethylamino)benzaldehyde",
+      "equation": "PhN(CH3)2 + POCl3/DMF -> p-Me2NC6H4CHO",
+      "stepByStepSolution": [
+        "Vilsmeier iminium ion attacks para to -NMe2.",
+        "Hydrolysis releases Me2NH and yields the aldehyde."
+      ],
+      "explanation": "Classic Vilsmeier-Haack formylation.",
+      "relevantConcept": "Vilsmeier-Haack reaction.",
+      "commonMistake": "Expecting benzene to react.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "vilsmeier-haack-pocl3-dmf-ex-2",
+      "title": "Indole C-3 Formylation",
+      "question": "Where does Vilsmeier-Haack formylation occur on indole?",
+      "reactant": "Indole",
+      "reagent": "POCl3 / DMF",
+      "conditions": "1. POCl3 / DMF, 2. H2O/NaOH",
+      "expectedProduct": "Indole-3-carbaldehyde",
+      "equation": "Indole + POCl3/DMF -> Indole-3-carbaldehyde",
+      "stepByStepSolution": [
+        "Attack at C-3 preserves the aromaticity of the fused benzene ring in the σ-complex."
+      ],
+      "explanation": "C-3 is the most nucleophilic site of indole.",
+      "relevantConcept": "Heterocyclic EAS regioselectivity.",
+      "commonMistake": "Formylating at C-2.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "vilsmeier-haack-pocl3-dmf-ex-3",
+      "title": "Pyrrole C-2 Formylation",
+      "question": "Predict the major product of pyrrole + POCl3 / DMF followed by H2O.",
+      "reactant": "Pyrrole",
+      "reagent": "POCl3 / DMF",
+      "conditions": "1. POCl3 / DMF, 2. H2O",
+      "expectedProduct": "Pyrrole-2-carbaldehyde",
+      "equation": "Pyrrole + POCl3/DMF -> Pyrrole-2-carbaldehyde",
+      "stepByStepSolution": [
+        "C-2 attack gives 3 resonance contributors vs 2 for C-3 attack."
+      ],
+      "explanation": "5-membered heterocycles substitute at C-2.",
+      "relevantConcept": "Pyrrole C-2 regioselectivity.",
+      "commonMistake": "Formylating at C-3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Joule & Mills Heterocyclic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 178,
+  "examTier": "JEE_MAIN_ADV"
+}

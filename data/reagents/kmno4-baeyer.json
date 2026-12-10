@@ -1,0 +1,125 @@
+{
+  "reagentId": "kmno4-baeyer",
+  "name": "Baeyer's Reagent (Cold Dilute KMnO4)",
+  "formula": "Cold dil. KMnO4 / OH⁻",
+  "abbreviation": "Baeyer's Reagent",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Syn-Dihydroxylation",
+    "Diagnostic Unsaturation Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cycloalkene",
+      "startingExample": "Cyclohexene",
+      "product": "cis-1,2-Diol (Syn)",
+      "productExample": "cis-Cyclohexane-1,2-diol",
+      "conditions": "Cold, dilute aq. KMnO4, 273 K"
+    },
+    {
+      "startingGroup": "cis-But-2-ene",
+      "startingExample": "cis-CH3CH=CHCH3",
+      "product": "meso-Butane-2,3-diol",
+      "productExample": "meso-2,3-Butanediol",
+      "conditions": "273 K"
+    }
+  ],
+  "reactionConditions": [
+    "Cold (273 K), dilute alkaline/neutral aq. KMnO4"
+  ],
+  "mechanismSummary": "Concerted [3+2] cycloaddition forms a cyclic manganate(V) ester, hydrolysing to a syn-1,2-diol while purple MnO4⁻ reduces to brown MnO2 precipitate.",
+  "selectivity": {
+    "chemoselectivity": "Diagnostic test for C=C / C≡C unsaturation.",
+    "regioselectivity": "Both oxygens attach to the double-bond carbons.",
+    "stereoselectivity": "100% Syn-dihydroxylation."
+  },
+  "exceptions": [
+    "Formic acid and aldehydes also decolourise KMnO4."
+  ],
+  "commonExamTraps": [
+    "Confusing cold dil. KMnO4 (gives cis-diol) with hot conc. KMnO4 (cleaves C=C)."
+  ],
+  "examples": [
+    {
+      "exampleId": "kmno4-baeyer-ex-1",
+      "title": "Cyclohexene Syn-Diol",
+      "question": "Predict the product: Cyclohexene + cold dilute KMnO4/OH⁻.",
+      "reactant": "Cyclohexene",
+      "reagent": "Baeyer's Reagent",
+      "conditions": "273 K",
+      "expectedProduct": "cis-Cyclohexane-1,2-diol + MnO2↓",
+      "equation": "Cyclohexene ──(cold dil. KMnO4)──▶ cis-Cyclohexane-1,2-diol",
+      "stepByStepSolution": [
+        "Cyclic manganate ester delivers both OH syn."
+      ],
+      "explanation": "NCERT Unit 13 Baeyer test.",
+      "relevantConcept": "Syn-dihydroxylation",
+      "commonMistake": "Writing trans-diol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kmno4-baeyer-ex-2",
+      "title": "cis- vs trans-But-2-ene",
+      "question": "What stereoisomer forms from trans-but-2-ene + cold dil. KMnO4?",
+      "reactant": "trans-But-2-ene",
+      "reagent": "Baeyer's Reagent",
+      "conditions": "273 K",
+      "expectedProduct": "Racemic (±)-butane-2,3-diol",
+      "equation": "trans-But-2-ene ──(Baeyer)──▶ (±)-Butane-2,3-diol",
+      "stepByStepSolution": [
+        "trans + syn = racemic (threo)."
+      ],
+      "explanation": "Opposite to cis-but-2-ene (gives meso).",
+      "relevantConcept": "Stereospecific syn addition",
+      "commonMistake": "Writing meso.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "kmno4-baeyer-ex-3",
+      "title": "Visual Observation",
+      "question": "What is the positive observation in Baeyer test?",
+      "reactant": "Alkene",
+      "reagent": "Baeyer's Reagent",
+      "conditions": "273 K",
+      "expectedProduct": "Purple colour disappears + brown MnO2 precipitate",
+      "equation": "MnO4⁻ (purple) ──▶ MnO2↓ (brown)",
+      "stepByStepSolution": [
+        "Mn(+7) reduces to Mn(+4)."
+      ],
+      "explanation": "Qualitative unsaturation test.",
+      "relevantConcept": "Baeyer test observation",
+      "commonMistake": "Expecting a clear colourless solution without MnO2.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 24,
+  "examTier": "NCERT_CORE"
+}

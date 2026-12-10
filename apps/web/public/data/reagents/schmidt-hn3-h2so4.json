@@ -1,0 +1,129 @@
+{
+  "reagentId": "schmidt-hn3-h2so4",
+  "name": "Hydrazoic Acid + Sulfuric Acid (Schmidt)",
+  "formula": "HN3 / Conc. H2SO4",
+  "abbreviation": "HN3 / H2SO4",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Schmidt Reaction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid",
+    "Ketone",
+    "Aldehyde"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Carboxylic acid (RCOOH)",
+      "startingExample": "Carboxylic acid (RCOOH)",
+      "product": "1° Amine (RNH2) + CO2 + N2",
+      "productExample": "1° Amine (RNH2) + CO2 + N2",
+      "conditions": "HN3 (NaN3 + H2SO4)"
+    },
+    {
+      "startingGroup": "Ketone (RCOR')",
+      "startingExample": "Ketone (RCOR')",
+      "product": "Amide (RCONHR')",
+      "productExample": "Amide (RCONHR')",
+      "conditions": "HN3 / H2SO4"
+    }
+  ],
+  "reactionConditions": [
+    "NaN3 + conc. H2SO4 (generates HN3 in situ)",
+    "25–60 °C"
+  ],
+  "mechanismSummary": "Acid-catalyzed addition of HN3 to RCOOH (or ketones) followed by loss of N2 and 1,2-alkyl/aryl migration to nitrogen; carboxylic acids yield 1° amines (1 C less) via isocyanates, while ketones yield amides.",
+  "selectivity": {
+    "chemoselectivity": "Ketones react faster than carboxylic acids; aldehydes give nitriles + formamides.",
+    "regioselectivity": "For unsymmetrical ketones, the bulkier/more electron-rich group typically migrates preferentially.",
+    "stereoselectivity": "Migrating chiral group retains configuration."
+  },
+  "exceptions": [
+    "HN3 is toxic and explosive; generate in small amounts from NaN3 + H2SO4."
+  ],
+  "commonExamTraps": [
+    "Forgetting that Schmidt on RCOOH gives RNH2 (1 carbon less), whereas on R2CO it gives an amide RCONHR!"
+  ],
+  "examples": [
+    {
+      "exampleId": "schmidt-hn3-h2so4-ex-1",
+      "title": "Benzoic Acid to Aniline",
+      "question": "Predict the major product when PhCOOH is treated with HN3 / H2SO4.",
+      "reactant": "PhCOOH",
+      "reagent": "HN3 / H2SO4",
+      "conditions": "HN3 / H2SO4",
+      "expectedProduct": "PhNH2 + CO2 + N2",
+      "equation": "PhCOOH --(HN3 / H2SO4)--> PhNH2 + CO2 + N2",
+      "stepByStepSolution": [
+        "Apply HN3 / H2SO4 under standard conditions to PhCOOH.",
+        "Obtain PhNH2 + CO2 + N2."
+      ],
+      "explanation": "One-step conversion of acid to 1° amine.",
+      "relevantConcept": "Benzoic Acid to Aniline",
+      "commonMistake": "Confusing selectivity or stoichiometry of HN3 / H2SO4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "schmidt-hn3-h2so4-ex-2",
+      "title": "Acetophenone to Acetanilide",
+      "question": "Predict the major product when PhCOCH3 is treated with HN3 / H2SO4.",
+      "reactant": "PhCOCH3",
+      "reagent": "HN3 / H2SO4",
+      "conditions": "HN3 / H2SO4",
+      "expectedProduct": "CH3CONHPh (major)",
+      "equation": "PhCOCH3 --(HN3 / H2SO4)--> CH3CONHPh (major)",
+      "stepByStepSolution": [
+        "Apply HN3 / H2SO4 under standard conditions to PhCOCH3.",
+        "Obtain CH3CONHPh (major)."
+      ],
+      "explanation": "Phenyl migrates preferentially over methyl.",
+      "relevantConcept": "Acetophenone to Acetanilide",
+      "commonMistake": "Confusing selectivity or stoichiometry of HN3 / H2SO4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "schmidt-hn3-h2so4-ex-3",
+      "title": "Cyclic Ketone Ring Expansion",
+      "question": "Predict the major product when Cyclohexanone is treated with HN3 / H2SO4.",
+      "reactant": "Cyclohexanone",
+      "reagent": "HN3 / H2SO4",
+      "conditions": "HN3 / H2SO4",
+      "expectedProduct": "ε-Caprolactam",
+      "equation": "Cyclohexanone --(HN3 / H2SO4)--> ε-Caprolactam",
+      "stepByStepSolution": [
+        "Apply HN3 / H2SO4 under standard conditions to Cyclohexanone.",
+        "Obtain ε-Caprolactam."
+      ],
+      "explanation": "Direct lactam synthesis without isolating oxime.",
+      "relevantConcept": "Cyclic Ketone Ring Expansion",
+      "commonMistake": "Confusing selectivity or stoichiometry of HN3 / H2SO4.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 205,
+  "examTier": "JEE_MAIN_ADV"
+}

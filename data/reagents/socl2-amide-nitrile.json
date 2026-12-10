@@ -1,0 +1,126 @@
+{
+  "reagentId": "socl2-amide-nitrile",
+  "name": "Thionyl Chloride (Amide Dehydration)",
+  "formula": "SOCl2 / Δ",
+  "abbreviation": "SOCl2 (on Amides)",
+  "category": "Dehydrating Agents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Amide Dehydration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Primary Amide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Primary amide (RCONH2)",
+      "startingExample": "Primary amide (RCONH2)",
+      "product": "Nitrile (RCN) + SO2↑ + 2 HCl↑",
+      "productExample": "Nitrile (RCN) + SO2↑ + 2 HCl↑",
+      "conditions": "SOCl2, reflux"
+    },
+    {
+      "startingGroup": "Aldoxime (RCH=NOH)",
+      "startingExample": "Aldoxime (RCH=NOH)",
+      "product": "Nitrile (RCN)",
+      "productExample": "Nitrile (RCN)",
+      "conditions": "SOCl2, RT"
+    }
+  ],
+  "reactionConditions": [
+    "SOCl2, reflux (or DMF cat.)"
+  ],
+  "mechanismSummary": "Converts primary amides via an imidoyl chloride intermediate into nitriles with clean gaseous byproducts (SO2 + HCl).",
+  "selectivity": {
+    "chemoselectivity": "Specific to 1° amides (secondary amides give imidoyl chlorides).",
+    "regioselectivity": "Dehydrates -CONH2 to -C≡N.",
+    "stereoselectivity": "Retains chirality at adjacent α-carbon."
+  },
+  "exceptions": [
+    "Carboxylic acids give acid chlorides (RCOCl), not nitriles."
+  ],
+  "commonExamTraps": [
+    "Thinking SOCl2 + RCONH2 gives RCOCl—it dehydrates 1° amides to nitriles!"
+  ],
+  "examples": [
+    {
+      "exampleId": "socl2-amide-nitrile-ex-1",
+      "title": "Benzamide to Benzonitrile",
+      "question": "Predict the major product when PhCONH2 is treated with SOCl2 / Δ.",
+      "reactant": "PhCONH2",
+      "reagent": "SOCl2 (on Amides)",
+      "conditions": "SOCl2 / Δ",
+      "expectedProduct": "PhCN + SO2 + 2 HCl",
+      "equation": "PhCONH2 --(SOCl2 / Δ)--> PhCN + SO2 + 2 HCl",
+      "stepByStepSolution": [
+        "Apply SOCl2 / Δ under standard conditions to PhCONH2.",
+        "Obtain PhCN + SO2 + 2 HCl."
+      ],
+      "explanation": "Clean dehydration with gaseous byproducts.",
+      "relevantConcept": "Benzamide to Benzonitrile",
+      "commonMistake": "Confusing selectivity or stoichiometry of SOCl2 / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "socl2-amide-nitrile-ex-2",
+      "title": "Chiral Amide Dehydration",
+      "question": "Predict the major product when (S)-2-Methylbutanamide is treated with SOCl2 / Δ.",
+      "reactant": "(S)-2-Methylbutanamide",
+      "reagent": "SOCl2 (on Amides)",
+      "conditions": "SOCl2 / Δ",
+      "expectedProduct": "(S)-2-Methylbutanenitrile",
+      "equation": "(S)-2-Methylbutanamide --(SOCl2 / Δ)--> (S)-2-Methylbutanenitrile",
+      "stepByStepSolution": [
+        "Apply SOCl2 / Δ under standard conditions to (S)-2-Methylbutanamide.",
+        "Obtain (S)-2-Methylbutanenitrile."
+      ],
+      "explanation": "Retains α-stereocenter.",
+      "relevantConcept": "Chiral Amide Dehydration",
+      "commonMistake": "Confusing selectivity or stoichiometry of SOCl2 / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "socl2-amide-nitrile-ex-3",
+      "title": "Aldoxime to Nitrile",
+      "question": "Predict the major product when PhCH=NOH is treated with SOCl2 / Δ.",
+      "reactant": "PhCH=NOH",
+      "reagent": "SOCl2 (on Amides)",
+      "conditions": "SOCl2 / Δ",
+      "expectedProduct": "PhCN",
+      "equation": "PhCH=NOH --(SOCl2 / Δ)--> PhCN",
+      "stepByStepSolution": [
+        "Apply SOCl2 / Δ under standard conditions to PhCH=NOH.",
+        "Obtain PhCN."
+      ],
+      "explanation": "Rapid dehydration of aldoxime.",
+      "relevantConcept": "Aldoxime to Nitrile",
+      "commonMistake": "Confusing selectivity or stoichiometry of SOCl2 / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 201,
+  "examTier": "JEE_MAIN_ADV"
+}

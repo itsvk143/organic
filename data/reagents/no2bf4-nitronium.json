@@ -1,0 +1,129 @@
+{
+  "reagentId": "no2bf4-nitronium",
+  "name": "Nitronium Tetrafluoroborate",
+  "formula": "NO2+BF4-",
+  "abbreviation": "NO2+BF4-",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Anhydrous Aromatic Nitration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Sensitive Arene",
+    "Heterocycle",
+    "Alkylbenzene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Sensitive/Acid-labile arene",
+      "startingExample": "Sensitive/Acid-labile arene",
+      "product": "Nitroarene (water-free)",
+      "productExample": "Nitroarene (water-free)",
+      "conditions": "NO2+BF4-, sulfolane or MeNO2, 0–25 °C"
+    },
+    {
+      "startingGroup": "Naphthalene",
+      "startingExample": "Naphthalene",
+      "product": "1-Nitronaphthalene",
+      "productExample": "1-Nitronaphthalene",
+      "conditions": "NO2+BF4-, MeCN"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous sulfolane, MeCN, or CH2Cl2",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Pre-formed crystalline nitronium salt that delivers NO2+ directly under strictly anhydrous, protic-acid-free conditions.",
+  "selectivity": {
+    "chemoselectivity": "Avoids hydrolysis or sulfonation of acid/water-sensitive substrates (esters, acetals, heterocycles).",
+    "regioselectivity": "Standard EAS o/p or α-naphthyl selectivity.",
+    "stereoselectivity": "Planar aromatic."
+  },
+  "exceptions": [
+    "Hygroscopic; must be handled under dry nitrogen."
+  ],
+  "commonExamTraps": [
+    "Thinking NO2+BF4- requires H2SO4—it already contains the preformed NO2+ ion!"
+  ],
+  "examples": [
+    {
+      "exampleId": "no2bf4-nitronium-ex-1",
+      "title": "Anhydrous Nitration of Ester-Arene",
+      "question": "Predict the major product when Methyl benzoate is treated with NO2+BF4-.",
+      "reactant": "Methyl benzoate",
+      "reagent": "NO2+BF4-",
+      "conditions": "NO2+BF4-",
+      "expectedProduct": "Methyl 3-nitrobenzoate (no ester hydrolysis)",
+      "equation": "Methyl benzoate --(NO2+BF4-)--> Methyl 3-nitrobenzoate (no ester hydrolysis)",
+      "stepByStepSolution": [
+        "Apply NO2+BF4- under standard conditions to Methyl benzoate.",
+        "Obtain Methyl 3-nitrobenzoate (no ester hydrolysis)."
+      ],
+      "explanation": "Water-free conditions preserve the ester.",
+      "relevantConcept": "Anhydrous Nitration of Ester-Arene",
+      "commonMistake": "Confusing selectivity or stoichiometry of NO2+BF4-.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "no2bf4-nitronium-ex-2",
+      "title": "Naphthalene Nitration",
+      "question": "Predict the major product when Naphthalene is treated with NO2+BF4-.",
+      "reactant": "Naphthalene",
+      "reagent": "NO2+BF4-",
+      "conditions": "NO2+BF4-",
+      "expectedProduct": "1-Nitronaphthalene",
+      "equation": "Naphthalene --(NO2+BF4-)--> 1-Nitronaphthalene",
+      "stepByStepSolution": [
+        "Apply NO2+BF4- under standard conditions to Naphthalene.",
+        "Obtain 1-Nitronaphthalene."
+      ],
+      "explanation": "C-1 kinetic EAS selectivity.",
+      "relevantConcept": "Naphthalene Nitration",
+      "commonMistake": "Confusing selectivity or stoichiometry of NO2+BF4-.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "no2bf4-nitronium-ex-3",
+      "title": "Preformed Electrophile",
+      "question": "Predict the major product when Toluene + NO2+BF4- is treated with NO2+BF4-.",
+      "reactant": "Toluene + NO2+BF4-",
+      "reagent": "NO2+BF4-",
+      "conditions": "NO2+BF4-",
+      "expectedProduct": "o/p-Nitrotoluene + HBF4",
+      "equation": "Toluene + NO2+BF4- --(NO2+BF4-)--> o/p-Nitrotoluene + HBF4",
+      "stepByStepSolution": [
+        "Apply NO2+BF4- under standard conditions to Toluene + NO2+BF4-.",
+        "Obtain o/p-Nitrotoluene + HBF4."
+      ],
+      "explanation": "Direct nitration without H2SO4.",
+      "relevantConcept": "Preformed Electrophile",
+      "commonMistake": "Confusing selectivity or stoichiometry of NO2+BF4-.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 218,
+  "examTier": "JEE_MAIN_ADV"
+}

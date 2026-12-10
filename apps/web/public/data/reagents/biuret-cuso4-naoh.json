@@ -1,0 +1,130 @@
+{
+  "reagentId": "biuret-cuso4-naoh",
+  "name": "Biuret Reagent",
+  "formula": "CuSO4 + NaOH (aq.)",
+  "abbreviation": "Biuret (CuSO4 / NaOH)",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Biuret Test",
+    "Peptide Bond Detection"
+  ],
+  "compatibleFunctionalGroups": [
+    "Protein",
+    "Tripeptide",
+    "Biuret"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Protein / Polypeptide (≥ 2 peptide bonds)",
+      "startingExample": "Protein / Polypeptide (≥ 2 peptide bonds)",
+      "product": "Violet/purple Cu2+ chelate",
+      "productExample": "Violet/purple Cu2+ chelate",
+      "conditions": "Dil. CuSO4 + excess NaOH, RT"
+    },
+    {
+      "startingGroup": "Free amino acid / Dipeptide",
+      "startingExample": "Free amino acid / Dipeptide",
+      "product": "Blue solution (negative test)",
+      "productExample": "Blue solution (negative test)",
+      "conditions": "CuSO4 + NaOH"
+    }
+  ],
+  "reactionConditions": [
+    "10% NaOH + 1% CuSO4",
+    "Room temperature"
+  ],
+  "mechanismSummary": "In strongly alkaline medium, Cu2+ forms a square-planar violet coordination complex with four nitrogen lone pairs from at least TWO peptide bonds (requiring a tripeptide or larger protein).",
+  "selectivity": {
+    "chemoselectivity": "Positive for tripeptides, polypeptides, proteins, and biuret (H2NCONHCONH2); NEGATIVE for free amino acids and dipeptides!",
+    "regioselectivity": "Peptide amide nitrogens.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Urea alone is negative, but heating solid urea forms biuret (H2NCONHCONH2), which gives a positive violet test!"
+  ],
+  "commonExamTraps": [
+    "Thinking dipeptides (only 1 peptide bond) or free glycine give a positive Biuret test—at least 2 peptide bonds (tripeptide+) are required!"
+  ],
+  "examples": [
+    {
+      "exampleId": "biuret-cuso4-naoh-ex-1",
+      "title": "Protein vs Amino Acid",
+      "question": "Predict the outcome when Albumin vs Glycine is treated with Biuret (CuSO4 / NaOH).",
+      "reactant": "Albumin vs Glycine",
+      "reagent": "Biuret (CuSO4 / NaOH)",
+      "conditions": "Biuret (CuSO4 / NaOH)",
+      "expectedProduct": "Albumin gives violet color; Glycine stays blue",
+      "equation": "Albumin vs Glycine --(Biuret (CuSO4 / NaOH))--> Albumin gives violet color; Glycine stays blue",
+      "stepByStepSolution": [
+        "Treat Albumin vs Glycine with Biuret (CuSO4 / NaOH).",
+        "Observe Albumin gives violet color; Glycine stays blue."
+      ],
+      "explanation": "Requires ≥ 2 peptide bonds.",
+      "relevantConcept": "Protein vs Amino Acid",
+      "commonMistake": "Misidentifying product or test observation for Biuret (CuSO4 / NaOH).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "biuret-cuso4-naoh-ex-2",
+      "title": "Dipeptide Negative Test",
+      "question": "Predict the outcome when Gly-Ala (dipeptide) is treated with Biuret (CuSO4 / NaOH).",
+      "reactant": "Gly-Ala (dipeptide)",
+      "reagent": "Biuret (CuSO4 / NaOH)",
+      "conditions": "Biuret (CuSO4 / NaOH)",
+      "expectedProduct": "Negative (blue)",
+      "equation": "Gly-Ala (dipeptide) --(Biuret (CuSO4 / NaOH))--> Negative (blue)",
+      "stepByStepSolution": [
+        "Treat Gly-Ala (dipeptide) with Biuret (CuSO4 / NaOH).",
+        "Observe Negative (blue)."
+      ],
+      "explanation": "Only 1 peptide bond is insufficient to chelate Cu2+.",
+      "relevantConcept": "Dipeptide Negative Test",
+      "commonMistake": "Misidentifying product or test observation for Biuret (CuSO4 / NaOH).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "biuret-cuso4-naoh-ex-3",
+      "title": "Biuret from Urea",
+      "question": "Predict the outcome when Urea (heated to 180 °C) + CuSO4/NaOH is treated with Biuret (CuSO4 / NaOH).",
+      "reactant": "Urea (heated to 180 °C) + CuSO4/NaOH",
+      "reagent": "Biuret (CuSO4 / NaOH)",
+      "conditions": "Biuret (CuSO4 / NaOH)",
+      "expectedProduct": "Violet complex",
+      "equation": "Urea (heated to 180 °C) + CuSO4/NaOH --(Biuret (CuSO4 / NaOH))--> Violet complex",
+      "stepByStepSolution": [
+        "Treat Urea (heated to 180 °C) + CuSO4/NaOH with Biuret (CuSO4 / NaOH).",
+        "Observe Violet complex."
+      ],
+      "explanation": "Two urea molecules condense to biuret.",
+      "relevantConcept": "Biuret from Urea",
+      "commonMistake": "Misidentifying product or test observation for Biuret (CuSO4 / NaOH).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Lab Manual"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 112,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,124 @@
+{
+  "reagentId": "ibx",
+  "name": "2-Iodoxybenzoic Acid",
+  "formula": "C7H5IO4",
+  "abbreviation": "IBX",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Alcohol Oxidation",
+    "Ketone Dehydrogenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1°/2° Alcohol",
+    "1,2-Diol",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone (hot DMSO)",
+      "startingExample": "Cyclohexanone",
+      "product": "α,β-Unsaturated Ketone",
+      "productExample": "Cyclohex-2-en-1-one",
+      "conditions": "IBX / DMSO, Δ"
+    },
+    {
+      "startingGroup": "1,2-Diol",
+      "startingExample": "RCH(OH)CH(OH)R′",
+      "product": "1,2-Diketone (NO C–C cleavage!)",
+      "productExample": "RCOCOR′",
+      "conditions": "IBX / DMSO, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "DMSO or THF/DMSO, 25–80 °C"
+  ],
+  "mechanismSummary": "Hypervalent I(V) precursor to DMP; oxidises alcohols to carbonyls, oxidises 1,2-diols to 1,2-diketones without C–C cleavage, and dehydrogenates ketones via SET/enol-periodinane.",
+  "selectivity": {
+    "chemoselectivity": "Does NOT cleave 1,2-diol C–C bonds (unlike HIO4 / Pb(OAc)4!).",
+    "regioselectivity": "Dehydrogenates ketones to α,β-enones.",
+    "stereoselectivity": "Yields E-enones."
+  },
+  "exceptions": [
+    "Insoluble in CH2Cl2 (requires DMSO)."
+  ],
+  "commonExamTraps": [
+    "Cleaving a 1,2-diol with IBX (it gives a 1,2-diketone instead!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "ibx-ex-1",
+      "title": "Cyclohexanone to Cyclohexenone",
+      "question": "Predict the product: Cyclohexanone + IBX / DMSO (Δ).",
+      "reactant": "Cyclohexanone",
+      "reagent": "IBX",
+      "conditions": "DMSO, 70 °C",
+      "expectedProduct": "Cyclohex-2-en-1-one",
+      "equation": "Cyclohexanone ──(IBX/DMSO, Δ)──▶ Cyclohex-2-en-1-one",
+      "stepByStepSolution": [
+        "α,β-Dehydrogenation of ketone."
+      ],
+      "explanation": "One-step enone synthesis.",
+      "relevantConcept": "IBX dehydrogenation",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "ibx-ex-2",
+      "title": "1,2-Diol without C–C Cleavage",
+      "question": "Compare 1,2-diphenylethane-1,2-diol with (a) HIO4 and (b) IBX.",
+      "reactant": "Hydrobenzoin",
+      "reagent": "IBX",
+      "conditions": "H2O vs DMSO",
+      "expectedProduct": "(a) 2 PhCHO; (b) Benzil (PhCOCOPh)",
+      "equation": "PhCH(OH)CH(OH)Ph ──(IBX)──▶ PhCOCOPh",
+      "stepByStepSolution": [
+        "IBX oxidises both –OH to C=O without cleaving the C–C bond."
+      ],
+      "explanation": "Contrast with Malaprade.",
+      "relevantConcept": "IBX vs HIO4",
+      "commonMistake": "Writing 2 PhCHO for IBX.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "ibx-ex-3",
+      "title": "1° Alcohol to Aldehyde",
+      "question": "Predict the product: Benzyl alcohol + IBX / DMSO.",
+      "reactant": "PhCH2OH",
+      "reagent": "IBX",
+      "conditions": "25 °C",
+      "expectedProduct": "Benzaldehyde",
+      "equation": "PhCH2OH ──(IBX)──▶ PhCHO",
+      "stepByStepSolution": [
+        "Mild I(V) oxidation."
+      ],
+      "explanation": "Stops at aldehyde.",
+      "relevantConcept": "IBX alcohol oxidation",
+      "commonMistake": "Writing benzoic acid.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 229,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

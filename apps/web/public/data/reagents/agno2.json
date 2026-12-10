@@ -1,0 +1,123 @@
+{
+  "reagentId": "agno2",
+  "name": "Silver Nitrite",
+  "formula": "AgNO2",
+  "abbreviation": "AgNO2",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Nitroalkane Formation (Ambident Nucleophile)"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkyl Halide",
+      "startingExample": "CH3CH2Br",
+      "product": "Nitroalkane (N-attack) + AgBr↓",
+      "productExample": "CH3CH2NO2",
+      "conditions": "EtOH/Et2O, Δ"
+    },
+    {
+      "startingGroup": "1-Bromopropane",
+      "startingExample": "CH3CH2CH2Br",
+      "product": "1-Nitropropane",
+      "productExample": "CH3CH2CH2NO2",
+      "conditions": "AgNO2"
+    }
+  ],
+  "reactionConditions": [
+    "EtOH or Et2O, gentle warming"
+  ],
+  "mechanismSummary": "Covalent Ag–O–N=O blocks oxygen, so the nitrogen lone pair attacks R–X (assisted by Ag⁺ abstracting X⁻) to yield nitroalkanes (R–NO2).",
+  "selectivity": {
+    "chemoselectivity": "N-attack predominantly.",
+    "regioselectivity": "Halogen-bearing carbon.",
+    "stereoselectivity": "SN2 Inversion."
+  },
+  "exceptions": [
+    "3° halides give poor yields due to elimination."
+  ],
+  "commonExamTraps": [
+    "Writing R–O–N=O instead of R–NO2 for AgNO2."
+  ],
+  "examples": [
+    {
+      "exampleId": "agno2-ex-1",
+      "title": "Bromoethane to Nitroethane",
+      "question": "Predict the product: CH3CH2Br + AgNO2.",
+      "reactant": "Bromoethane",
+      "reagent": "AgNO2",
+      "conditions": "EtOH",
+      "expectedProduct": "Nitroethane + AgBr↓",
+      "equation": "CH3CH2Br + AgNO2 ──▶ CH3CH2NO2 + AgBr↓",
+      "stepByStepSolution": [
+        "N-lone pair attacks C-1."
+      ],
+      "explanation": "NCERT Unit 10.",
+      "relevantConcept": "AgNO2 N-attack",
+      "commonMistake": "Writing ethyl nitrite.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "agno2-ex-2",
+      "title": "Nitroalkane to Amine Follow-up",
+      "question": "Predict B: CH3Br ──(AgNO2)──▶ A ──(Sn/HCl)──▶ B.",
+      "reactant": "Bromomethane",
+      "reagent": "AgNO2",
+      "conditions": "Two-step",
+      "expectedProduct": "Methanamine (CH3NH2)",
+      "equation": "CH3Br ──(AgNO2)──▶ CH3NO2 ──(Sn/HCl)──▶ CH3NH2",
+      "stepByStepSolution": [
+        "AgNO2 gives nitromethane; Sn/HCl reduces –NO2 to –NH2."
+      ],
+      "explanation": "Same carbon count amine synthesis.",
+      "relevantConcept": "Nitroalkane reduction",
+      "commonMistake": "Writing methyl nitrite.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "agno2-ex-3",
+      "title": "Victor Meyer Test Step 1",
+      "question": "Which reagent initiates the Victor Meyer test for 1°, 2°, 3° alcohols?",
+      "reactant": "R–I (from ROH + P/I2)",
+      "reagent": "AgNO2",
+      "conditions": "AgNO2",
+      "expectedProduct": "R–NO2 (followed by HNO2 and NaOH)",
+      "equation": "R–I + AgNO2 ──▶ R–NO2",
+      "stepByStepSolution": [
+        "1° → Red, 2° → Blue, 3° → Colourless."
+      ],
+      "explanation": "Classic alcohol distinction test.",
+      "relevantConcept": "Victor Meyer test",
+      "commonMistake": "Using KNO2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 22,
+  "examTier": "NCERT_CORE"
+}

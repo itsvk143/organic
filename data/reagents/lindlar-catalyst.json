@@ -1,0 +1,125 @@
+{
+  "reagentId": "lindlar-catalyst",
+  "name": "Lindlar's Catalyst",
+  "formula": "H2 / Pd-BaSO4, Quinoline",
+  "abbreviation": "Lindlar Catalyst",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Partial Alkyne Hydrogenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Internal Alkyne",
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Internal Alkyne",
+      "startingExample": "CH3C≡CCH3",
+      "product": "cis-Alkene (Z-alkene)",
+      "productExample": "cis-CH3CH=CHCH3",
+      "conditions": "H2, Pd/BaSO4, Pb(OAc)2/quinoline"
+    },
+    {
+      "startingGroup": "Terminal Alkyne",
+      "startingExample": "RC≡CH",
+      "product": "Terminal Alkene",
+      "productExample": "RCH=CH2",
+      "conditions": "H2, Lindlar catalyst"
+    }
+  ],
+  "reactionConditions": [
+    "H2 (1 atm), EtOAc or hexane, 25 °C"
+  ],
+  "mechanismSummary": "Palladium poisoned with Pb(OAc)2 and quinoline is active enough to reduce alkynes to alkenes via syn-addition, but too weak to reduce the resulting alkene to an alkane.",
+  "selectivity": {
+    "chemoselectivity": "Stops at the alkene stage without over-reduction.",
+    "regioselectivity": "Alkyne triple bond.",
+    "stereoselectivity": "100% Syn-addition → cis (Z) alkene."
+  },
+  "exceptions": [
+    "With large excess H2 and long reaction time, trace alkane can form."
+  ],
+  "commonExamTraps": [
+    "Confusing Lindlar (cis-alkene) with Na/liq. NH3 (trans-alkene)."
+  ],
+  "examples": [
+    {
+      "exampleId": "lindlar-catalyst-ex-1",
+      "title": "But-2-yne to cis-But-2-ene",
+      "question": "Convert but-2-yne to cis-but-2-ene.",
+      "reactant": "CH3C≡CCH3",
+      "reagent": "Lindlar Catalyst",
+      "conditions": "H2, Pd/BaSO4, quinoline",
+      "expectedProduct": "cis-But-2-ene",
+      "equation": "CH3C≡CCH3 + H2 ──(Lindlar)──▶ cis-CH3CH=CHCH3",
+      "stepByStepSolution": [
+        "Syn delivery of H2 onto the triple bond."
+      ],
+      "explanation": "Standard NCERT stereoselective alkyne reduction.",
+      "relevantConcept": "Syn partial reduction",
+      "commonMistake": "Writing trans-but-2-ene.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "lindlar-catalyst-ex-2",
+      "title": "CAR-TAR Follow-up",
+      "question": "Predict the final stereoisomer: But-2-yne ──(Lindlar)──▶ A ──(Br2/CCl4)──▶ B.",
+      "reactant": "But-2-yne",
+      "reagent": "Lindlar Catalyst",
+      "conditions": "Two-step",
+      "expectedProduct": "B = Racemic (±)-2,3-dibromobutane",
+      "equation": "But-2-yne ──(Lindlar)──▶ cis-But-2-ene ──(Br2/CCl4)──▶ (±)-2,3-dibromobutane",
+      "stepByStepSolution": [
+        "Lindlar gives cis-but-2-ene.",
+        "Anti-addition of Br2 to cis-alkene gives racemic mixture."
+      ],
+      "explanation": "Classic JEE multi-step stereochemistry.",
+      "relevantConcept": "Syn + Anti sequence",
+      "commonMistake": "Writing meso-2,3-dibromobutane.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lindlar-catalyst-ex-3",
+      "title": "Alkyne-Alkene Selectivity",
+      "question": "Which bond is reduced faster by 1 eq H2 / Lindlar catalyst in HC≡C–CH2–CH=CH2?",
+      "reactant": "Pent-1-en-4-yne",
+      "reagent": "Lindlar Catalyst",
+      "conditions": "1 eq H2, Lindlar",
+      "expectedProduct": "Penta-1,4-diene",
+      "equation": "HC≡CCH2CH=CH2 + H2 ──(Lindlar)──▶ CH2=CHCH2CH=CH2",
+      "stepByStepSolution": [
+        "Alkyne binds more strongly to poisoned Pd than alkene."
+      ],
+      "explanation": "Alkyne reduced selectively over alkene.",
+      "relevantConcept": "Alkyne vs alkene adsorption",
+      "commonMistake": "Reducing the C=C bond.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 50,
+  "examTier": "NCERT_CORE"
+}

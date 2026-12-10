@@ -1,0 +1,126 @@
+{
+  "reagentId": "b2h6-diglyme",
+  "name": "Diborane in Diglyme",
+  "formula": "B2H6",
+  "abbreviation": "B2H6 / Diglyme",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Electrophilic Reduction",
+    "Hydroboration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid",
+    "Amide",
+    "Nitrile",
+    "Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Nitrile",
+      "startingExample": "PhCN",
+      "product": "Primary Amine",
+      "productExample": "PhCH2NH2",
+      "conditions": "Diglyme, then H3O⁺"
+    },
+    {
+      "startingGroup": "Amide",
+      "startingExample": "RCONR′2",
+      "product": "Amine (C=O → CH2)",
+      "productExample": "RCH2NR′2",
+      "conditions": "Diglyme, Δ, then H3O⁺"
+    }
+  ],
+  "reactionConditions": [
+    "Diglyme (diethyleneglycol dimethyl ether), 25–60 °C"
+  ],
+  "mechanismSummary": "B2H6 dissociates to electrophilic BH3, reducing nitriles, amides, and carboxylic acids.",
+  "selectivity": {
+    "chemoselectivity": "Reduces nitriles and amides without attacking nitro or ester groups.",
+    "regioselectivity": "Anti-Markovnikov on alkenes.",
+    "stereoselectivity": "Syn addition to π-bonds."
+  },
+  "exceptions": [
+    "Requires dry aprotic ether solvent (diglyme/THF)."
+  ],
+  "commonExamTraps": [
+    "Confusing B2H6 + nitrile (gives RCH2NH2) with DIBAL-H + nitrile (gives RCHO)."
+  ],
+  "examples": [
+    {
+      "exampleId": "b2h6-diglyme-ex-1",
+      "title": "Benzonitrile to Benzylamine",
+      "question": "Predict the product: PhCN + 1. B2H6/Diglyme, 2. H3O⁺.",
+      "reactant": "Benzonitrile",
+      "reagent": "B2H6 / Diglyme",
+      "conditions": "Diglyme, H3O⁺",
+      "expectedProduct": "Benzylamine (PhCH2NH2)",
+      "equation": "PhCN ──(1. B2H6/Diglyme, 2. H3O⁺)──▶ PhCH2NH2",
+      "stepByStepSolution": [
+        "Diborane adds twice across C≡N; hydrolysis frees 1° amine."
+      ],
+      "explanation": "Complete nitrile reduction.",
+      "relevantConcept": "Nitrile reduction",
+      "commonMistake": "Writing benzaldehyde.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "b2h6-diglyme-ex-2",
+      "title": "Tertiary Amide Reduction",
+      "question": "Convert N,N-dimethylbenzamide to N,N-dimethylbenzylamine.",
+      "reactant": "PhCONMe2",
+      "reagent": "B2H6 / Diglyme",
+      "conditions": "B2H6 / Diglyme, Δ",
+      "expectedProduct": "PhCH2NMe2",
+      "equation": "PhCONMe2 ──(B2H6/Diglyme)──▶ PhCH2NMe2",
+      "stepByStepSolution": [
+        "B2H6 reduces C=O to CH2 without C–N cleavage."
+      ],
+      "explanation": "Useful when esters are also present.",
+      "relevantConcept": "Amide deoxygenation",
+      "commonMistake": "Cleaving NMe2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "b2h6-diglyme-ex-3",
+      "title": "Aldehyde Reduction",
+      "question": "What does B2H6 do to benzaldehyde?",
+      "reactant": "PhCHO",
+      "reagent": "B2H6 / Diglyme",
+      "conditions": "Diglyme, 25 °C, H2O",
+      "expectedProduct": "Benzyl alcohol (PhCH2OH)",
+      "equation": "PhCHO ──(B2H6, H2O)──▶ PhCH2OH",
+      "stepByStepSolution": [
+        "Aldehyde reduces rapidly to 1° alcohol."
+      ],
+      "explanation": "Aldehydes and ketones are also reduced.",
+      "relevantConcept": "Carbonyl reduction",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 161,
+  "examTier": "JEE_MAIN_ADV"
+}

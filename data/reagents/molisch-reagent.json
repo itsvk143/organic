@@ -1,0 +1,128 @@
+{
+  "reagentId": "molisch-reagent",
+  "name": "Molisch's Reagent",
+  "formula": "α-Naphthol in EtOH + Conc. H2SO4",
+  "abbreviation": "Molisch's Reagent",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Carbohydrate Identification Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carbohydrate (Mono/Di/Polysaccharide)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Any carbohydrate (pentose/hexose/starch)",
+      "startingExample": "Any carbohydrate (pentose/hexose/starch)",
+      "product": "Violet/purple ring at acid junction",
+      "productExample": "Violet/purple ring at acid junction",
+      "conditions": "1. α-Naphthol, 2. Conc. H2SO4 along tube wall"
+    },
+    {
+      "startingGroup": "Pure amino acid / lipid",
+      "startingExample": "Pure amino acid / lipid",
+      "product": "No violet ring",
+      "productExample": "No violet ring",
+      "conditions": "Molisch's reagent"
+    }
+  ],
+  "reactionConditions": [
+    "1% alcoholic α-naphthol",
+    "Conc. H2SO4 layered underneath"
+  ],
+  "mechanismSummary": "Conc. H2SO4 dehydrates carbohydrates to furfural (from pentoses) or 5-hydroxymethylfurfural (from hexoses), which condenses with 2 molecules of α-naphthol to form a violet-colored ring at the interface.",
+  "selectivity": {
+    "chemoselectivity": "Universal test for ALL carbohydrates (monosaccharides, disaccharides, polysaccharides, glycoproteins).",
+    "regioselectivity": "Dehydration to furfural derivative.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Glycoproteins and nucleic acids (ribose) also test positive."
+  ],
+  "commonExamTraps": [
+    "Thinking non-reducing sugars like sucrose or starch fail Molisch’s test—ALL carbohydrates give a positive Molisch test!"
+  ],
+  "examples": [
+    {
+      "exampleId": "molisch-reagent-ex-1",
+      "title": "Glucose Molisch Test",
+      "question": "Predict the outcome when D-Glucose is treated with Molisch's Reagent.",
+      "reactant": "D-Glucose",
+      "reagent": "Molisch's Reagent",
+      "conditions": "Molisch's Reagent",
+      "expectedProduct": "Violet ring at junction (via 5-HMF)",
+      "equation": "D-Glucose --(Molisch's Reagent)--> Violet ring at junction (via 5-HMF)",
+      "stepByStepSolution": [
+        "Treat D-Glucose with Molisch's Reagent.",
+        "Observe Violet ring at junction (via 5-HMF)."
+      ],
+      "explanation": "Dehydration to 5-HMF + α-naphthol condensation.",
+      "relevantConcept": "Glucose Molisch Test",
+      "commonMistake": "Misidentifying product or test observation for Molisch's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "molisch-reagent-ex-2",
+      "title": "Sucrose & Starch",
+      "question": "Predict the outcome when Sucrose / Starch is treated with Molisch's Reagent.",
+      "reactant": "Sucrose / Starch",
+      "reagent": "Molisch's Reagent",
+      "conditions": "Molisch's Reagent",
+      "expectedProduct": "Violet ring (positive)",
+      "equation": "Sucrose / Starch --(Molisch's Reagent)--> Violet ring (positive)",
+      "stepByStepSolution": [
+        "Treat Sucrose / Starch with Molisch's Reagent.",
+        "Observe Violet ring (positive)."
+      ],
+      "explanation": "H2SO4 hydrolyzes glycosidic bonds first.",
+      "relevantConcept": "Sucrose & Starch",
+      "commonMistake": "Misidentifying product or test observation for Molisch's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "molisch-reagent-ex-3",
+      "title": "Proteins without Sugar",
+      "question": "Predict the outcome when Pure Alanine / Glycine is treated with Molisch's Reagent.",
+      "reactant": "Pure Alanine / Glycine",
+      "reagent": "Molisch's Reagent",
+      "conditions": "Molisch's Reagent",
+      "expectedProduct": "No violet ring",
+      "equation": "Pure Alanine / Glycine --(Molisch's Reagent)--> No violet ring",
+      "stepByStepSolution": [
+        "Treat Pure Alanine / Glycine with Molisch's Reagent.",
+        "Observe No violet ring."
+      ],
+      "explanation": "Amino acids do not form furfural.",
+      "relevantConcept": "Proteins without Sugar",
+      "commonMistake": "Misidentifying product or test observation for Molisch's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Lab Manual",
+    "Biochemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 108,
+  "examTier": "NCERT_CORE"
+}

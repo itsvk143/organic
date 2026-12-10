@@ -1,0 +1,128 @@
+{
+  "reagentId": "hv-o-nitrobenzaldehyde",
+  "name": "UV Light on o-Nitrobenzaldehyde",
+  "formula": "hν (UV, 365 nm)",
+  "abbreviation": "hν (o-NO2-ArCHO)",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Photochemical Intramolecular Redox"
+  ],
+  "compatibleFunctionalGroups": [
+    "o-Nitrobenzaldehyde",
+    "o-Nitrobenzyl Protecting Group"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "o-Nitrobenzaldehyde",
+      "startingExample": "o-Nitrobenzaldehyde",
+      "product": "o-Nitrosobenzoic acid",
+      "productExample": "o-Nitrosobenzoic acid",
+      "conditions": "hν (UV), solid or solution"
+    },
+    {
+      "startingGroup": "o-Nitrobenzyl ester/ether",
+      "startingExample": "o-Nitrobenzyl ester/ether",
+      "product": "Free acid/alcohol + o-nitrosobenzaldehyde",
+      "productExample": "Free acid/alcohol + o-nitrosobenzaldehyde",
+      "conditions": "hν (photolabile protecting group)"
+    }
+  ],
+  "reactionConditions": [
+    "UV irradiation (350–365 nm)",
+    "Neutral solvent"
+  ],
+  "mechanismSummary": "Photoexcited ortho-nitro group abstracts the nearby aldehyde hydrogen (1,5-H shift) and transfers an oxygen atom intramolecularly, converting -CHO to -COOH and -NO2 to -NO.",
+  "selectivity": {
+    "chemoselectivity": "Basis of photocleavable o-nitrobenzyl protecting groups in peptide/nucleotide synthesis.",
+    "regioselectivity": "Strictly requires ortho relationship.",
+    "stereoselectivity": "Planar aromatic."
+  },
+  "exceptions": [
+    "m- and p-Nitrobenzaldehyde do NOT undergo this intramolecular redox!"
+  ],
+  "commonExamTraps": [
+    "Thinking p-nitrobenzaldehyde also gives p-nitrosobenzoic acid under UV—only the ORTHO isomer has the 1,5-proximity!"
+  ],
+  "examples": [
+    {
+      "exampleId": "hv-o-nitrobenzaldehyde-ex-1",
+      "title": "o-Nitrobenzaldehyde Photoreaction",
+      "question": "Predict the major product when 2-Nitrobenzaldehyde is treated with hν (UV).",
+      "reactant": "2-Nitrobenzaldehyde",
+      "reagent": "hν (o-NO2-ArCHO)",
+      "conditions": "hν (UV)",
+      "expectedProduct": "2-Nitrosobenzoic acid",
+      "equation": "2-Nitrobenzaldehyde --(hν (UV))--> 2-Nitrosobenzoic acid",
+      "stepByStepSolution": [
+        "Apply hν (UV) under standard conditions to 2-Nitrobenzaldehyde.",
+        "Obtain 2-Nitrosobenzoic acid."
+      ],
+      "explanation": "Intramolecular oxygen transfer from -NO2 to -CHO.",
+      "relevantConcept": "o-Nitrobenzaldehyde Photoreaction",
+      "commonMistake": "Confusing selectivity or stoichiometry of hν (UV).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "hv-o-nitrobenzaldehyde-ex-2",
+      "title": "Photolabile Protecting Group",
+      "question": "Predict the major product when o-Nitrobenzyl ester (RCOOCH2Ar) is treated with hν (UV).",
+      "reactant": "o-Nitrobenzyl ester (RCOOCH2Ar)",
+      "reagent": "hν (o-NO2-ArCHO)",
+      "conditions": "hν (UV)",
+      "expectedProduct": "RCOOH + o-nitrosobenzaldehyde",
+      "equation": "o-Nitrobenzyl ester (RCOOCH2Ar) --(hν (UV))--> RCOOH + o-nitrosobenzaldehyde",
+      "stepByStepSolution": [
+        "Apply hν (UV) under standard conditions to o-Nitrobenzyl ester (RCOOCH2Ar).",
+        "Obtain RCOOH + o-nitrosobenzaldehyde."
+      ],
+      "explanation": "Mild neutral deprotection using light.",
+      "relevantConcept": "Photolabile Protecting Group",
+      "commonMistake": "Confusing selectivity or stoichiometry of hν (UV).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "hv-o-nitrobenzaldehyde-ex-3",
+      "title": "Para Isomer Inertness",
+      "question": "Predict the major product when 4-Nitrobenzaldehyde is treated with hν (UV).",
+      "reactant": "4-Nitrobenzaldehyde",
+      "reagent": "hν (o-NO2-ArCHO)",
+      "conditions": "hν (UV)",
+      "expectedProduct": "No reaction",
+      "equation": "4-Nitrobenzaldehyde --(hν (UV))--> No reaction",
+      "stepByStepSolution": [
+        "Apply hν (UV) under standard conditions to 4-Nitrobenzaldehyde.",
+        "Obtain No reaction."
+      ],
+      "explanation": "Too far for intramolecular H-abstraction.",
+      "relevantConcept": "Para Isomer Inertness",
+      "commonMistake": "Confusing selectivity or stoichiometry of hν (UV).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 294,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

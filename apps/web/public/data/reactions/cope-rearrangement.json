@@ -1,0 +1,232 @@
+{
+  "reactionId": "cope-rearrangement",
+  "name": "Cope Rearrangement",
+  "aliases": [
+    "[3,3]-Sigmatropic 1,5-Diene Rearrangement"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "1,5-Diene"
+  ],
+  "reagents": [
+    "Heat (Δ)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Thermal [3,3]-sigmatropic shift"
+  ],
+  "products": [
+    "Isomeric (more substituted/conjugated) 1,5-diene"
+  ],
+  "equation": "3-Methylhexa-1,5-diene ──(Δ)──▶ Hepta-1,5-diene",
+  "structures": {
+    "reactantDiagram": {
+      "title": "3-Methylhexa-1,5-diene",
+      "width": 175,
+      "height": 70,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH2=CH",
+          "x": 24,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH(Me)",
+          "x": 66,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "CH2",
+          "x": 108,
+          "y": 36
+        },
+        {
+          "id": "d",
+          "label": "CH=CH2",
+          "x": 150,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Hepta-1,5-diene",
+      "width": 175,
+      "height": 70,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH2=CH",
+          "x": 24,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 66,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "CH2",
+          "x": 108,
+          "y": 36
+        },
+        {
+          "id": "d",
+          "label": "CH=CHMe",
+          "x": 150,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Thermal concerted [3,3]-sigmatropic rearrangement of a 1,5-diene through a chair-like 6-membered transition state, driven toward the more substituted or conjugated 1,5-diene (or carbonyl in Oxy-Cope).",
+    "electronMovement": "6-electron concerted cyclic shift breaking C3–C4 and forming C1–C6.",
+    "intermediates": [
+      "Chair-like 6-membered pericyclic TS"
+    ],
+    "stereochemistry": "Stereospecific via chair transition state (E/Z control).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Chair TS Folding",
+        "description": "1,5-Diene adopts chair conformation with bulky groups equatorial.",
+        "electronMovement": "6-electron concerted cyclic shift breaking C3–C4 and forming C1–C6."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Concerted [3,3] Shift",
+        "description": "C3–C4 cleaves as C1–C6 forms.",
+        "electronMovement": "6-electron concerted cyclic shift breaking C3–C4 and forming C1–C6."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "cope-rearrangement-ex-1",
+      "title": "3-Methylhexa-1,5-diene",
+      "question": "Predict the major product when CH2=CH–CH(CH3)–CH2–CH=CH2 undergoes Cope Rearrangement with Heat (Δ).",
+      "reactant": "CH2=CH–CH(CH3)–CH2–CH=CH2",
+      "reagent": "Heat (Δ)",
+      "conditions": "Thermal [3,3]-sigmatropic shift",
+      "expectedProduct": "Hepta-1,5-diene (more substituted)",
+      "equation": "CH2=CH–CH(CH3)–CH2–CH=CH2 --(Heat (Δ))--> Hepta-1,5-diene (more substituted)",
+      "stepByStepSolution": [
+        "Treat CH2=CH–CH(CH3)–CH2–CH=CH2 with Heat (Δ).",
+        "Major product: Hepta-1,5-diene (more substituted)."
+      ],
+      "explanation": "Equilibrium favors the more substituted internal alkene.",
+      "relevantConcept": "3-Methylhexa-1,5-diene",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cope Rearrangement.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cope-rearrangement-ex-2",
+      "title": "Oxy-Cope Acceleration",
+      "question": "Predict the major product when 3-Hydroxy-1,5-diene + KH undergoes Cope Rearrangement with Heat (Δ).",
+      "reactant": "3-Hydroxy-1,5-diene + KH",
+      "reagent": "Heat (Δ)",
+      "conditions": "Thermal [3,3]-sigmatropic shift",
+      "expectedProduct": "δ,ε-Unsaturated ketone",
+      "equation": "3-Hydroxy-1,5-diene + KH --(Heat (Δ))--> δ,ε-Unsaturated ketone",
+      "stepByStepSolution": [
+        "Treat 3-Hydroxy-1,5-diene + KH with Heat (Δ).",
+        "Major product: δ,ε-Unsaturated ketone."
+      ],
+      "explanation": "Anionic Oxy-Cope is accelerated 10¹²-fold and tautomerizes irreversibly to a ketone.",
+      "relevantConcept": "Oxy-Cope Acceleration",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cope Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cope-rearrangement-ex-3",
+      "title": "cis-Divinylcyclopropane",
+      "question": "Predict the major product when cis-1,2-Divinylcyclopropane undergoes Cope Rearrangement with Heat (Δ).",
+      "reactant": "cis-1,2-Divinylcyclopropane",
+      "reagent": "Heat (Δ)",
+      "conditions": "Thermal [3,3]-sigmatropic shift",
+      "expectedProduct": "Cyclohepta-1,4-diene",
+      "equation": "cis-1,2-Divinylcyclopropane --(Heat (Δ))--> Cyclohepta-1,4-diene",
+      "stepByStepSolution": [
+        "Treat cis-1,2-Divinylcyclopropane with Heat (Δ).",
+        "Major product: Cyclohepta-1,4-diene."
+      ],
+      "explanation": "Ring strain release makes this Cope rearrangement instantaneous below RT.",
+      "relevantConcept": "cis-Divinylcyclopropane",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cope Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Reversible equilibrium unless driven by conjugation, ring strain release, or Oxy-Cope tautomerization."
+  ],
+  "exceptions": [
+    "cis-1,2-Divinylcyclopropane rearranges rapidly at room temperature to 1,4-cycloheptadiene."
+  ],
+  "importantObservations": [
+    "All-carbon analog of the Claisen rearrangement."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": false,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

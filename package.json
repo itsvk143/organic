@@ -14,12 +14,13 @@
     "build:server": "npm --workspace=apps/server run build",
     "build:web": "npm --workspace=apps/web run build",
     "build:admin": "npm --workspace=apps/admin run build",
-    "build": "npm run build:server && npm run build:web && npm run build:admin",
+    "build": "npm run validate:chemistry && npm run build:server && npm run build:web && npm run build:admin",
     "typecheck": "npm --workspace=packages/shared-types run typecheck && npm --workspace=packages/validation run typecheck && npm --workspace=packages/chemistry-data run typecheck && npm --workspace=packages/shared-utils run typecheck && npm --workspace=apps/server run typecheck && npm --workspace=apps/web run typecheck && npm --workspace=apps/admin run typecheck && npm --workspace=apps/mobile run typecheck",
     "test": "vitest run",
     "validate:chemistry": "npx tsx scripts/validate-reactions/index.ts",
     "audit:db": "npx tsx scripts/database-audit/index.ts",
-    "seed:db": "npx tsx scripts/seed-database/index.ts"
+    "seed:db": "npx tsx scripts/seed-database/index.ts",
+    "generate:json-db": "npx tsx scripts/generate-fixed-json-db.ts"
   },
   "devDependencies": {
     "@types/supertest": "^6.0.2",

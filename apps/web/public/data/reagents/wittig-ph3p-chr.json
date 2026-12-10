@@ -1,0 +1,131 @@
+{
+  "reagentId": "wittig-ph3p-chr",
+  "name": "Wittig Reagent (Phosphorus Ylide)",
+  "formula": "Ph3P=CHR",
+  "abbreviation": "Ph3P=CHR",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Olefination",
+    "Wittig Reaction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "Aldehyde / Ketone",
+      "product": "Alkene (C=O -> C=CHR)",
+      "productExample": "Alkene (C=O -> C=CHR)",
+      "conditions": "Ph3P=CHR / THF or DMSO"
+    },
+    {
+      "startingGroup": "Unstabilized ylide + Aldehyde",
+      "startingExample": "Unstabilized ylide + Aldehyde",
+      "product": "(Z)-Alkene (major)",
+      "productExample": "(Z)-Alkene (major)",
+      "conditions": "Salt-free THF"
+    }
+  ],
+  "reactionConditions": [
+    "Generated from Ph3P+CH2R X- + n-BuLi (or NaH)",
+    "Anhydrous THF or DMSO"
+  ],
+  "mechanismSummary": "Nucleophilic ylide carbon attacks an aldehyde or ketone in a [2+2]-like cycloaddition to form a four-membered oxaphosphetane intermediate, which undergoes syn-cycloreversion (driven by the strong P=O bond) to give an alkene and Ph3P=O.",
+  "selectivity": {
+    "chemoselectivity": "Reacts selectively with aldehydes and ketones; leaves esters, amides, and nitriles untouched.",
+    "regioselectivity": "100% regiospecific—the new C=C bond forms strictly at the former C=O position without double-bond migration.",
+    "stereoselectivity": "Unstabilized ylides (R = alkyl) favor (Z)-alkenes; stabilized ylides (R = COOR, CN) favor (E)-alkenes."
+  },
+  "exceptions": [
+    "Very sterically hindered ketones react sluggishly with stabilized ylides (use HWE reagent instead)."
+  ],
+  "commonExamTraps": [
+    "Reversing the E/Z selectivity of stabilized vs unstabilized Wittig ylides.",
+    "Thinking the C=C bond can rearrange to the more substituted Zaitsev position."
+  ],
+  "examples": [
+    {
+      "exampleId": "wittig-ph3p-chr-ex-1",
+      "title": "Methylenation of Cyclohexanone",
+      "question": "Convert cyclohexanone to methylenecyclohexane cleanly without isomerization.",
+      "reactant": "Cyclohexanone",
+      "reagent": "Ph3P=CHR",
+      "conditions": "Ph3P=CH2 / THF",
+      "expectedProduct": "Methylenecyclohexane + Ph3P=O",
+      "equation": "Cyclohexanone + Ph3P=CH2 -> Methylenecyclohexane + Ph3P=O",
+      "stepByStepSolution": [
+        "Ylide forms oxaphosphetane with cyclohexanone.",
+        "Syn-elimination gives exocyclic alkene exclusively."
+      ],
+      "explanation": "Acid-catalyzed dehydration of 1-methylcyclohexanol would give endocyclic 1-methylcyclohexene instead.",
+      "relevantConcept": "Regiospecific exocyclic alkene synthesis.",
+      "commonMistake": "Predicting 1-methylcyclohexene.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "wittig-ph3p-chr-ex-2",
+      "title": "Z-Selective Unstabilized Ylide",
+      "question": "Predict the major alkene isomer from PhCHO + Ph3P=CHCH2CH3 (salt-free).",
+      "reactant": "PhCHO",
+      "reagent": "Ph3P=CHR",
+      "conditions": "Ph3P=CHCH2CH3 / THF (salt-free)",
+      "expectedProduct": "(Z)-1-Phenylbut-1-ene",
+      "equation": "PhCHO + Ph3P=CHEt -> (Z)-PhCH=CHEt + Ph3P=O",
+      "stepByStepSolution": [
+        "Unstabilized ylide undergoes irreversible kinetic cycloaddition via puckered transition state.",
+        "Yields cis-oxaphosphetane -> (Z)-alkene."
+      ],
+      "explanation": "Unstabilized ylides give (Z)-alkenes.",
+      "relevantConcept": "Wittig stereoselectivity.",
+      "commonMistake": "Predicting the (E)-isomer.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "wittig-ph3p-chr-ex-3",
+      "title": "E-Selective Stabilized Ylide",
+      "question": "What is the major isomer from CH3CHO + Ph3P=CHCOOEt?",
+      "reactant": "CH3CHO",
+      "reagent": "Ph3P=CHR",
+      "conditions": "Ph3P=CHCOOEt / THF",
+      "expectedProduct": "(E)-Ethyl but-2-enoate",
+      "equation": "CH3CHO + Ph3P=CHCOOEt -> (E)-CH3CH=CHCOOEt + Ph3P=O",
+      "stepByStepSolution": [
+        "Stabilized ylide forms trans-oxaphosphetane thermodynamically.",
+        "Collapses to (E)-alkene."
+      ],
+      "explanation": "Ester-stabilized ylides favor (E)-alkenes.",
+      "relevantConcept": "Stabilized Wittig ylide stereochemistry.",
+      "commonMistake": "Predicting (Z)-isomer.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 175,
+  "examTier": "JEE_MAIN_ADV"
+}

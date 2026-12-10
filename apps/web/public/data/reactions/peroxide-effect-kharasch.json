@@ -1,0 +1,225 @@
+{
+  "reactionId": "peroxide-effect-kharasch",
+  "name": "Peroxide Effect (Kharasch Effect)",
+  "aliases": [
+    "Anti-Markovnikov HBr Addition",
+    "Kharasch Radical Addition"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "Unsymmetrical alkene (e.g., CH3CH=CH2)"
+  ],
+  "reagents": [
+    "HBr",
+    "Organic peroxide (ROOR, e.g., benzoyl peroxide)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Peroxide / hν initiator, room temperature"
+  ],
+  "products": [
+    "Anti-Markovnikov alkyl bromide (R–CH2–CH2–Br)"
+  ],
+  "equation": "CH3–CH=CH2 + HBr ──(ROOR)──▶ CH3–CH2–CH2–Br",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Propene",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH3",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "CH2",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 2
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "1-Bromopropane (Anti-Mark.)",
+      "width": 175,
+      "height": 70,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH3",
+          "x": 24,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 66,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "CH2",
+          "x": 108,
+          "y": 36
+        },
+        {
+          "id": "d",
+          "label": "Br",
+          "x": 150,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Free-radical chain addition: RO• abstracts H from HBr to generate Br•, which adds to the less substituted alkene carbon to form the more stable 2°/3° carbon radical, followed by H-abstraction from HBr.",
+    "electronMovement": "RO• + HBr → Br•; Br• + CH2=CH–R → BrCH2–C•H–R → BrCH2–CH2–R.",
+    "intermediates": [
+      "Bromine radical (Br•)",
+      "More stable carbon radical"
+    ],
+    "stereochemistry": "Non-stereospecific (free-radical intermediate gives syn + anti mixture).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Initiation",
+        "description": "Peroxide cleaves homolytically to RO•, generating Br• from HBr.",
+        "electronMovement": "RO• + HBr → Br•; Br• + CH2=CH–R → BrCH2–C•H–R → BrCH2–CH2–R.",
+        "intermediate": "Br•"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Propagation",
+        "description": "Br• adds to less hindered carbon giving more stable radical, which abstracts H from HBr.",
+        "electronMovement": "RO• + HBr → Br•; Br• + CH2=CH–R → BrCH2–C•H–R → BrCH2–CH2–R."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "peroxide-effect-kharasch-ex-1",
+      "title": "Propene with HBr / Peroxide",
+      "question": "Predict the major product when CH3CH=CH2 undergoes Peroxide Effect (Kharasch Effect) with HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide).",
+      "reactant": "CH3CH=CH2",
+      "reagent": "HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide)",
+      "conditions": "Peroxide / hν initiator, room temperature",
+      "expectedProduct": "1-Bromopropane (CH3CH2CH2Br)",
+      "equation": "CH3CH=CH2 --(HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide))--> 1-Bromopropane (CH3CH2CH2Br)",
+      "stepByStepSolution": [
+        "Treat CH3CH=CH2 with HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide).",
+        "Major product: 1-Bromopropane (CH3CH2CH2Br)."
+      ],
+      "explanation": "Br• adds to C-1 to form the more stable 2° propyl radical.",
+      "relevantConcept": "Propene with HBr / Peroxide",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Peroxide Effect (Kharasch Effect).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "peroxide-effect-kharasch-ex-2",
+      "title": "HCl vs HBr with Peroxide",
+      "question": "Predict the major product when CH3CH=CH2 + HCl / ROOR undergoes Peroxide Effect (Kharasch Effect) with HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide).",
+      "reactant": "CH3CH=CH2 + HCl / ROOR",
+      "reagent": "HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide)",
+      "conditions": "Peroxide / hν initiator, room temperature",
+      "expectedProduct": "2-Chloropropane (Markovnikov)",
+      "equation": "CH3CH=CH2 + HCl / ROOR --(HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide))--> 2-Chloropropane (Markovnikov)",
+      "stepByStepSolution": [
+        "Treat CH3CH=CH2 + HCl / ROOR with HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide).",
+        "Major product: 2-Chloropropane (Markovnikov)."
+      ],
+      "explanation": "Peroxide effect works ONLY with HBr, NOT with HCl or HI (thermodynamically unfavorable propagation).",
+      "relevantConcept": "HCl vs HBr with Peroxide",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Peroxide Effect (Kharasch Effect).",
+      "difficulty": "Moderate",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "peroxide-effect-kharasch-ex-3",
+      "title": "1-Methylcyclohexene + HBr / ROOR",
+      "question": "Predict the major product when 1-Methylcyclohexene undergoes Peroxide Effect (Kharasch Effect) with HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide).",
+      "reactant": "1-Methylcyclohexene",
+      "reagent": "HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide)",
+      "conditions": "Peroxide / hν initiator, room temperature",
+      "expectedProduct": "1-Bromo-2-methylcyclohexane",
+      "equation": "1-Methylcyclohexene --(HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide))--> 1-Bromo-2-methylcyclohexane",
+      "stepByStepSolution": [
+        "Treat 1-Methylcyclohexene with HBr, Organic peroxide (ROOR, e.g., benzoyl peroxide).",
+        "Major product: 1-Bromo-2-methylcyclohexane."
+      ],
+      "explanation": "Br• adds at C-2 to form the more stable 3° radical at C-1.",
+      "relevantConcept": "1-Methylcyclohexene + HBr / ROOR",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Peroxide Effect (Kharasch Effect).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Works ONLY for HBr; fails for HF, HCl (endothermic H-abstraction), and HI (endothermic Br•/I• addition)."
+  ],
+  "exceptions": [
+    "With HCl or HI in peroxide, normal ionic Markovnikov addition still predominates!"
+  ],
+  "importantObservations": [
+    "High-yield NCERT Class 11 reaction: only HBr shows the Kharasch peroxide effect."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Hydrocarbons"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

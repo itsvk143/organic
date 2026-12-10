@@ -1,0 +1,121 @@
+{
+  "reagentId": "oso4-nmo",
+  "name": "Upjohn Dihydroxylation (OsO4 cat. / NMO)",
+  "formula": "OsO4 (cat.) / NMO",
+  "abbreviation": "OsO4 / NMO",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Catalytic Syn-Dihydroxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cyclopentene",
+      "startingExample": "C5H8",
+      "product": "cis-Cyclopentane-1,2-diol",
+      "productExample": "cis-1,2-Cyclopentanediol",
+      "conditions": "OsO4 (1 mol%), NMO, acetone/H2O"
+    },
+    {
+      "startingGroup": "Diene (1 eq NMO)",
+      "startingExample": "Limonene",
+      "product": "More electron-rich C=C dihydroxylated",
+      "productExample": "Selective diol",
+      "conditions": "Acetone/H2O, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "1 mol% OsO4, stoichiometric NMO, acetone/H2O, 25 °C"
+  ],
+  "mechanismSummary": "NMO (N-methylmorpholine N-oxide) reoxidises Os(VI) back to OsO4 in situ, enabling catalytic syn-dihydroxylation.",
+  "selectivity": {
+    "chemoselectivity": "Mild, neutral catalytic alternative to stoichiometric OsO4.",
+    "regioselectivity": "More electron-rich, less hindered C=C.",
+    "stereoselectivity": "100% Syn-addition."
+  },
+  "exceptions": [
+    "Adding chiral cinchona ligands gives Sharpless Asymmetric Dihydroxylation (AD-mix-α/β)."
+  ],
+  "commonExamTraps": [
+    "Thinking NMO reduces the osmate ester instead of re-oxidising Os(VI) to Os(VIII)."
+  ],
+  "examples": [
+    {
+      "exampleId": "oso4-nmo-ex-1",
+      "title": "Cyclopentene Upjohn",
+      "question": "Predict the product: Cyclopentene + OsO4 (1 mol%) / NMO.",
+      "reactant": "Cyclopentene",
+      "reagent": "OsO4 / NMO",
+      "conditions": "Acetone/H2O",
+      "expectedProduct": "cis-Cyclopentane-1,2-diol",
+      "equation": "Cyclopentene ──(OsO4 cat., NMO)──▶ cis-Cyclopentane-1,2-diol",
+      "stepByStepSolution": [
+        "Catalytic syn-dihydroxylation."
+      ],
+      "explanation": "Standard catalytic diol synthesis.",
+      "relevantConcept": "Upjohn dihydroxylation",
+      "commonMistake": "Writing trans-diol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "oso4-nmo-ex-2",
+      "title": "Role of NMO",
+      "question": "What is the role of NMO in Upjohn dihydroxylation?",
+      "reactant": "Os(VI) + NMO",
+      "reagent": "OsO4 / NMO",
+      "conditions": "H2O",
+      "expectedProduct": "Stoichiometric co-oxidant regenerating OsO4",
+      "equation": "Os(VI) + NMO ──▶ Os(VIII)O4 + NMM",
+      "stepByStepSolution": [
+        "Reoxidises osmium so only 1 mol% OsO4 is needed."
+      ],
+      "explanation": "Catalytic cycle.",
+      "relevantConcept": "Co-oxidant role",
+      "commonMistake": "Calling NMO a reducing agent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "oso4-nmo-ex-3",
+      "title": "Electronic Selectivity",
+      "question": "In 2-methylhexa-1,5-diene + 1 eq NMO / cat. OsO4, which C=C reacts faster?",
+      "reactant": "CH2=C(CH3)CH2CH2CH=CH2",
+      "reagent": "OsO4 / NMO",
+      "conditions": "1 eq NMO",
+      "expectedProduct": "The more electron-rich 1,1-disubstituted C=C",
+      "equation": "CH2=C(Me)CH2CH2CH=CH2 ──▶ HOCH2C(OH)(Me)CH2CH2CH=CH2",
+      "stepByStepSolution": [
+        "Electrophilic OsO4 prefers the more electron-rich alkene."
+      ],
+      "explanation": "Electronic > steric when unhindered.",
+      "relevantConcept": "Alkene chemoselectivity",
+      "commonMistake": "Oxidising the monosubstituted alkene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 149,
+  "examTier": "JEE_MAIN_ADV"
+}

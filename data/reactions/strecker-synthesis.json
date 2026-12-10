@@ -1,0 +1,247 @@
+{
+  "reactionId": "strecker-synthesis",
+  "name": "Strecker Synthesis",
+  "aliases": [
+    "α-Amino Acid Synthesis from Aldehydes"
+  ],
+  "chapter": "Biomolecules",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Aldehyde (RCHO)"
+  ],
+  "reagents": [
+    "NH4Cl + KCN (or NH3 + HCN)",
+    "H3O+"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "1. H2O, RT, 2. Conc. HCl, Δ"
+  ],
+  "products": [
+    "Racemic (±)-α-amino acid (RCH(NH2)COOH)"
+  ],
+  "equation": "CH3CHO ──(1. NH4Cl / KCN 2. H3O⁺)──▶ CH3CH(NH2)COOH (Alanine)",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aldehyde",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "H",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "α-Amino Acid",
+      "width": 215,
+      "height": 92,
+      "nodes": [
+        {
+          "id": "r",
+          "label": "R",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "id": "ca",
+          "label": "CH(NH2)",
+          "x": 74,
+          "y": 58
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 132,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 132,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "oh",
+          "label": "OH",
+          "x": 180,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "r",
+          "to": "ca",
+          "order": 1
+        },
+        {
+          "from": "ca",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "oh",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Aldehyde condenses with NH3 to form an imine (RCH=NH); CN- attacks to yield an α-aminonitrile, which hydrolyzes in acid to a racemic α-amino acid (+1 carbon).",
+    "electronMovement": "RCHO + NH3 → RCH=NH; CN⁻ attacks imine → RCH(NH2)CN → H3O⁺ → RCH(NH2)COOH.",
+    "intermediates": [
+      "Imine (RCH=NH)",
+      "α-Aminonitrile (RCH(NH2)CN)"
+    ],
+    "stereochemistry": "Produces racemic (±)-DL-amino acids.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "α-Aminonitrile Formation",
+        "description": "Imine + CN⁻ gives RCH(NH2)CN.",
+        "electronMovement": "RCHO + NH3 → RCH=NH; CN⁻ attacks imine → RCH(NH2)CN → H3O⁺ → RCH(NH2)COOH.",
+        "intermediate": "RCH(NH2)CN"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Nitrile Hydrolysis",
+        "description": "H3O+/Δ converts -CN to -COOH.",
+        "electronMovement": "RCHO + NH3 → RCH=NH; CN⁻ attacks imine → RCH(NH2)CN → H3O⁺ → RCH(NH2)COOH."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "strecker-synthesis-ex-1",
+      "title": "Acetaldehyde to Alanine",
+      "question": "Predict the major product when CH3CHO undergoes Strecker Synthesis with NH4Cl + KCN (or NH3 + HCN), H3O+.",
+      "reactant": "CH3CHO",
+      "reagent": "NH4Cl + KCN (or NH3 + HCN), H3O+",
+      "conditions": "1. H2O, RT, 2. Conc. HCl, Δ",
+      "expectedProduct": "(±)-Alanine",
+      "equation": "CH3CHO --(NH4Cl + KCN (or NH3 + HCN), H3O+)--> (±)-Alanine",
+      "stepByStepSolution": [
+        "Treat CH3CHO with NH4Cl + KCN (or NH3 + HCN), H3O+.",
+        "Major product: (±)-Alanine."
+      ],
+      "explanation": "Adds 1 carbon via CN-.",
+      "relevantConcept": "Acetaldehyde to Alanine",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Strecker Synthesis.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "strecker-synthesis-ex-2",
+      "title": "Formaldehyde to Glycine",
+      "question": "Predict the major product when HCHO undergoes Strecker Synthesis with NH4Cl + KCN (or NH3 + HCN), H3O+.",
+      "reactant": "HCHO",
+      "reagent": "NH4Cl + KCN (or NH3 + HCN), H3O+",
+      "conditions": "1. H2O, RT, 2. Conc. HCl, Δ",
+      "expectedProduct": "Glycine (H2NCH2COOH)",
+      "equation": "HCHO --(NH4Cl + KCN (or NH3 + HCN), H3O+)--> Glycine (H2NCH2COOH)",
+      "stepByStepSolution": [
+        "Treat HCHO with NH4Cl + KCN (or NH3 + HCN), H3O+.",
+        "Major product: Glycine (H2NCH2COOH)."
+      ],
+      "explanation": "Simplest achiral amino acid.",
+      "relevantConcept": "Formaldehyde to Glycine",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Strecker Synthesis.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "strecker-synthesis-ex-3",
+      "title": "Benzaldehyde to Phenylglycine",
+      "question": "Predict the major product when PhCHO undergoes Strecker Synthesis with NH4Cl + KCN (or NH3 + HCN), H3O+.",
+      "reactant": "PhCHO",
+      "reagent": "NH4Cl + KCN (or NH3 + HCN), H3O+",
+      "conditions": "1. H2O, RT, 2. Conc. HCl, Δ",
+      "expectedProduct": "(±)-Phenylglycine",
+      "equation": "PhCHO --(NH4Cl + KCN (or NH3 + HCN), H3O+)--> (±)-Phenylglycine",
+      "stepByStepSolution": [
+        "Treat PhCHO with NH4Cl + KCN (or NH3 + HCN), H3O+.",
+        "Major product: (±)-Phenylglycine."
+      ],
+      "explanation": "Works for aromatic aldehydes.",
+      "relevantConcept": "Benzaldehyde to Phenylglycine",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Strecker Synthesis.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Produces racemic mixtures requiring chiral resolution."
+  ],
+  "exceptions": [
+    "Ketones give α,α-disubstituted amino acids."
+  ],
+  "importantObservations": [
+    "Adds 1 carbon to the starting aldehyde."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

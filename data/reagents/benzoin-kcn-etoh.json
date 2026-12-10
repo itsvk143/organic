@@ -1,0 +1,130 @@
+{
+  "reagentId": "benzoin-kcn-etoh",
+  "name": "Benzoin Condensation Catalyst (KCN)",
+  "formula": "KCN / EtOH-H2O",
+  "abbreviation": "KCN (cat.) / EtOH-H2O",
+  "category": "Special Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Benzoin Condensation",
+    "Umpolung Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aromatic Aldehyde"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 ArCHO (lacking α-H)",
+      "startingExample": "2 ArCHO (lacking α-H)",
+      "product": "α-Hydroxy ketone (ArCH(OH)COAr)",
+      "productExample": "α-Hydroxy ketone (ArCH(OH)COAr)",
+      "conditions": "KCN (cat.), EtOH-H2O, Δ"
+    },
+    {
+      "startingGroup": "2 Furfural",
+      "startingExample": "2 Furfural",
+      "product": "Furoin",
+      "productExample": "Furoin",
+      "conditions": "KCN (cat.), EtOH-H2O, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Catalytic KCN or NaCN (or thiamine/NHC)",
+    "Aqueous ethanol (EtOH-H2O)",
+    "Reflux"
+  ],
+  "mechanismSummary": "Cyanide acts as a specific nucleophilic catalyst that reverses the polarity (umpolung) of an aromatic aldehyde carbonyl carbon. After CN- adds, proton transfer forms a resonance-stabilized cyanohydrin carbanion, which attacks a second ArCHO and expels CN- to yield benzoin.",
+  "selectivity": {
+    "chemoselectivity": "Specific to aromatic aldehydes (and heterocyclic aldehydes like furfural); aliphatic aldehydes with α-H undergo aldol condensation instead.",
+    "regioselectivity": "Joins the two aldehyde carbonyl carbons directly.",
+    "stereoselectivity": "Forms racemic (±)-benzoin."
+  },
+  "exceptions": [
+    "Strong electron-donating (e.g., p-NMe2) or strong electron-withdrawing (e.g., p-NO2) groups on ArCHO can inhibit homocoupling.",
+    "Cannot be catalyzed by OH- or I- (only CN- or thiazolium NHC stabilizes the carbanion AND leaves cleanly)."
+  ],
+  "commonExamTraps": [
+    "Thinking OH- can catalyze benzoin condensation—OH- gives Cannizzaro reaction on ArCHO instead!"
+  ],
+  "examples": [
+    {
+      "exampleId": "benzoin-kcn-etoh-ex-1",
+      "title": "Benzaldehyde to Benzoin",
+      "question": "Predict the product when benzaldehyde is refluxed with catalytic KCN in aqueous ethanol.",
+      "reactant": "PhCHO",
+      "reagent": "KCN (cat.) / EtOH-H2O",
+      "conditions": "KCN (cat.) / EtOH-H2O, Δ",
+      "expectedProduct": "Benzoin (PhCH(OH)COPh)",
+      "equation": "2 PhCHO -> PhCH(OH)COPh",
+      "stepByStepSolution": [
+        "CN- adds to PhCHO; proton shift forms PhC(OH)(CN)-.",
+        "Carbanion attacks second PhCHO.",
+        "Proton transfer and loss of CN- yields benzoin."
+      ],
+      "explanation": "Classic cyanide-catalyzed umpolung reaction.",
+      "relevantConcept": "Benzoin condensation.",
+      "commonMistake": "Writing benzyl alcohol + benzoic acid (Cannizzaro requires conc. NaOH, not KCN).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "benzoin-kcn-etoh-ex-2",
+      "title": "Why CN- is Unique Catalyst",
+      "question": "Why does NaOH fail to catalyze benzoin condensation of benzaldehyde?",
+      "reactant": "PhCHO",
+      "reagent": "KCN (cat.) / EtOH-H2O",
+      "conditions": "NaOH vs KCN",
+      "expectedProduct": "Cannizzaro products with NaOH; Benzoin with KCN",
+      "equation": "2 PhCHO + KCN -> Benzoin; 2 PhCHO + conc. NaOH -> PhCH2OH + PhCOO-",
+      "stepByStepSolution": [
+        "OH- cannot stabilize a carbanion at the aldehyde carbon by resonance, whereas -CN stabilizes it via -C≡N conjugation."
+      ],
+      "explanation": "CN- acts as nucleophile, carbanion-stabilizer, and leaving group.",
+      "relevantConcept": "Role of CN- in umpolung.",
+      "commonMistake": "Confusing Cannizzaro with Benzoin.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "benzoin-kcn-etoh-ex-3",
+      "title": "Furfural Benzoin Condensation (Furoin)",
+      "question": "What product forms when furfural (furan-2-carbaldehyde) is heated with KCN in EtOH-H2O?",
+      "reactant": "Furfural",
+      "reagent": "KCN (cat.) / EtOH-H2O",
+      "conditions": "KCN (cat.) / EtOH-H2O, Δ",
+      "expectedProduct": "Furoin (1,2-di(furan-2-yl)-2-hydroxyethanone)",
+      "equation": "2 Furfural -> Furoin",
+      "stepByStepSolution": [
+        "Heteroaromatic aldehyde undergoes smooth benzoin-type coupling."
+      ],
+      "explanation": "Heteroaryl aldehydes lacking α-H participate readily.",
+      "relevantConcept": "Heteroaromatic benzoin condensation.",
+      "commonMistake": "Expecting ring cleavage.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 181,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,133 @@
+{
+  "reagentId": "malonic-ester-naoet",
+  "name": "Diethyl Malonate + Sodium Ethoxide",
+  "formula": "CH2(COOEt)2 / NaOEt",
+  "abbreviation": "CH2(COOEt)2 / NaOEt",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Malonic Ester Synthesis",
+    "Enolate Alkylation",
+    "Decarboxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alkyl Halide",
+    "2° Alkyl Halide",
+    "Dihalide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "RBr (1°/2° halide)",
+      "startingExample": "RBr (1°/2° halide)",
+      "product": "Substituted acetic acid (RCH2COOH)",
+      "productExample": "Substituted acetic acid (RCH2COOH)",
+      "conditions": "1. NaOEt, 2. RBr, 3. H3O+, Δ"
+    },
+    {
+      "startingGroup": "1,4-Dibromobutane",
+      "startingExample": "1,4-Dibromobutane",
+      "product": "Cyclopentanecarboxylic acid",
+      "productExample": "Cyclopentanecarboxylic acid",
+      "conditions": "1. 2 NaOEt, 2. Br(CH2)4Br, 3. H3O+, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "NaOEt in EtOH (matching ester group)",
+    "RBr/RI alkylation",
+    "H3O+ hydrolysis + Δ (150 °C) decarboxylation"
+  ],
+  "mechanismSummary": "NaOEt quantitatively deprotonates the acidic active methylene group (pKa ≈ 13) of diethyl malonate. SN2 alkylation with 1°/2° halides, followed by ester hydrolysis to a β-diacid and thermal decarboxylation (losing CO2 via a 6-membered cyclic TS), converts RX into RCH2COOH.",
+  "selectivity": {
+    "chemoselectivity": "Matching NaOEt/EtOH prevents transesterification; 3° and aryl halides fail to alkylate (E2 or unreactive).",
+    "regioselectivity": "Mono- or dialkylation occurs strictly at the central methylene carbon.",
+    "stereoselectivity": "Decarboxylation destroys chirality at the α-carbon if monoalkylated, yielding achiral/racemic acids."
+  },
+  "exceptions": [
+    "Only β-diacids (1,3-dicarboxylic acids) decarboxylate readily on heating; monocarboxylic acids do not."
+  ],
+  "commonExamTraps": [
+    "Losing count of carbons—malonic ester adds a -CH2COOH (2-carbon) unit to RX because one COOEt is lost as CO2!"
+  ],
+  "examples": [
+    {
+      "exampleId": "malonic-ester-naoet-ex-1",
+      "title": "Synthesis of Butanoic Acid from Ethyl Bromide",
+      "question": "Predict the final product when diethyl malonate reacts with NaOEt, EtBr, then H3O+/Δ.",
+      "reactant": "CH2(COOEt)2 + EtBr",
+      "reagent": "CH2(COOEt)2 / NaOEt",
+      "conditions": "1. NaOEt/EtOH, 2. EtBr, 3. H3O+, Δ",
+      "expectedProduct": "Butanoic acid (CH3CH2CH2COOH) + CO2",
+      "equation": "CH2(COOEt)2 + EtBr -> EtCH2COOH + CO2",
+      "stepByStepSolution": [
+        "Enolate attacks EtBr via SN2.",
+        "Hydrolysis gives ethylmalonic acid.",
+        "Heating expels CO2 to give butanoic acid."
+      ],
+      "explanation": "Two-carbon homologation of RX to RCH2COOH.",
+      "relevantConcept": "Malonic ester synthesis.",
+      "commonMistake": "Forgetting decarboxylation and writing ethylmalonic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "malonic-ester-naoet-ex-2",
+      "title": "Dialkylation to Cyclopentanecarboxylic Acid",
+      "question": "What cyclic acid forms from diethyl malonate + 2 equiv NaOEt + Br(CH2)4Br, then H3O+/Δ?",
+      "reactant": "Br(CH2)4Br",
+      "reagent": "CH2(COOEt)2 / NaOEt",
+      "conditions": "1. CH2(COOEt)2 / 2 NaOEt, 2. H3O+, Δ",
+      "expectedProduct": "Cyclopentanecarboxylic acid",
+      "equation": "CH2(COOEt)2 + Br(CH2)4Br -> Cyclopentanecarboxylic acid + CO2",
+      "stepByStepSolution": [
+        "Intermolecular SN2 then intramolecular SN2 builds a 5-membered ring.",
+        "Hydrolysis and decarboxylation leave one -COOH."
+      ],
+      "explanation": "Classic alicyclic acid synthesis.",
+      "relevantConcept": "Intramolecular malonic ester cyclization.",
+      "commonMistake": "Drawing cyclohexanecarboxylic acid.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "malonic-ester-naoet-ex-3",
+      "title": "Michael Addition of Diethyl Malonate",
+      "question": "What forms when diethyl malonate + catalytic NaOEt reacts with methyl vinyl ketone?",
+      "reactant": "CH2=CHCOCH3",
+      "reagent": "CH2(COOEt)2 / NaOEt",
+      "conditions": "CH2(COOEt)2, cat. NaOEt / EtOH",
+      "expectedProduct": "Diethyl 2-(3-oxobutyl)malonate",
+      "equation": "CH2(COOEt)2 + CH2=CHCOCH3 -> CH3COCH2CH2CH(COOEt)2",
+      "stepByStepSolution": [
+        "Soft stabilized malonate enolate undergoes 1,4-Michael addition to MVK."
+      ],
+      "explanation": "Malonate anion is a classic Michael donor.",
+      "relevantConcept": "Michael addition of active methylene compounds.",
+      "commonMistake": "Predicting 1,2-addition to the ketone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 182,
+  "examTier": "JEE_MAIN_ADV"
+}

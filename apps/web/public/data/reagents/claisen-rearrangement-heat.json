@@ -1,0 +1,129 @@
+{
+  "reagentId": "claisen-rearrangement-heat",
+  "name": "Thermal [3,3]-Shift (Claisen Rearrangement)",
+  "formula": "Δ (200 °C, on Allyl Aryl/Vinyl Ethers)",
+  "abbreviation": "Δ (200 °C, Claisen)",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Claisen Rearrangement",
+    "[3,3]-Sigmatropic Shift"
+  ],
+  "compatibleFunctionalGroups": [
+    "Allyl Phenyl Ether",
+    "Allyl Vinyl Ether"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Allyl phenyl ether",
+      "startingExample": "Allyl phenyl ether",
+      "product": "o-Allylphenol",
+      "productExample": "o-Allylphenol",
+      "conditions": "200 °C (neat or Ph2O)"
+    },
+    {
+      "startingGroup": "2,6-Dimethylallyl phenyl ether",
+      "startingExample": "2,6-Dimethylallyl phenyl ether",
+      "product": "4-Allyl-2,6-dimethylphenol (para-Claisen)",
+      "productExample": "4-Allyl-2,6-dimethylphenol (para-Claisen)",
+      "conditions": "200 °C (two consecutive [3,3]-shifts)"
+    }
+  ],
+  "reactionConditions": [
+    "180–220 °C",
+    "Neat or high-boiling solvent (Ph2O / decalin)"
+  ],
+  "mechanismSummary": "Concerted, pericyclic [3,3]-sigmatropic rearrangement of an allyl phenyl ether to a cyclohexadienone, followed by rapid keto-enol tautomerization to restore aromaticity as o-allylphenol (inverting the allyl chain!).",
+  "selectivity": {
+    "chemoselectivity": "Zero crossover; proceeds smoothly without any acid or base catalyst.",
+    "regioselectivity": "Strictly ortho (with allyl inversion); if BOTH ortho positions are blocked, a second [3,3]-Cope shift places the allyl group at the para position WITHOUT net allyl inversion!",
+    "stereoselectivity": "Chair-like 6-membered transition state gives high (E)-alkene and diastereoselectivity."
+  },
+  "exceptions": [
+    "Para-Claisen (when both ortho sites are blocked) restores the original allyl connectivity via two inversions!"
+  ],
+  "commonExamTraps": [
+    "Forgetting that the γ-carbon of the allyl group bonds to the ortho carbon (allyl inversion) in ortho-Claisen, while para-Claisen undergoes TWO shifts!"
+  ],
+  "examples": [
+    {
+      "exampleId": "claisen-rearrangement-heat-ex-1",
+      "title": "Allyl Phenyl Ether to o-Allylphenol",
+      "question": "Predict the major product when PhOCH2CH=CH2 is treated with Δ (200 °C, Claisen).",
+      "reactant": "PhOCH2CH=CH2",
+      "reagent": "Δ (200 °C, Claisen)",
+      "conditions": "Δ (200 °C, Claisen)",
+      "expectedProduct": "o-(CH2=CHCH2)C6H4OH",
+      "equation": "PhOCH2CH=CH2 --(Δ (200 °C, Claisen))--> o-(CH2=CHCH2)C6H4OH",
+      "stepByStepSolution": [
+        "Apply Δ (200 °C, Claisen) under standard conditions to PhOCH2CH=CH2.",
+        "Obtain o-(CH2=CHCH2)C6H4OH."
+      ],
+      "explanation": "Concerted [3,3]-shift + tautomerization.",
+      "relevantConcept": "Allyl Phenyl Ether to o-Allylphenol",
+      "commonMistake": "Confusing selectivity or stoichiometry of Δ (200 °C, Claisen).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "claisen-rearrangement-heat-ex-2",
+      "title": "Allyl Inversion Proof (14C Labeling)",
+      "question": "Predict the major product when PhOCH2CH=14CH2 is treated with Δ (200 °C, Claisen).",
+      "reactant": "PhOCH2CH=14CH2",
+      "reagent": "Δ (200 °C, Claisen)",
+      "conditions": "Δ (200 °C, Claisen)",
+      "expectedProduct": "o-(14CH2-CH=CH2)C6H4OH",
+      "equation": "PhOCH2CH=14CH2 --(Δ (200 °C, Claisen))--> o-(14CH2-CH=CH2)C6H4OH",
+      "stepByStepSolution": [
+        "Apply Δ (200 °C, Claisen) under standard conditions to PhOCH2CH=14CH2.",
+        "Obtain o-(14CH2-CH=CH2)C6H4OH."
+      ],
+      "explanation": "Terminal γ-carbon attaches to the ring.",
+      "relevantConcept": "Allyl Inversion Proof (14C Labeling)",
+      "commonMistake": "Confusing selectivity or stoichiometry of Δ (200 °C, Claisen).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "claisen-rearrangement-heat-ex-3",
+      "title": "Para-Claisen when Ortho Blocked",
+      "question": "Predict the major product when 2,6-Dimethylphenyl (γ-methylallyl) ether is treated with Δ (200 °C, Claisen).",
+      "reactant": "2,6-Dimethylphenyl (γ-methylallyl) ether",
+      "reagent": "Δ (200 °C, Claisen)",
+      "conditions": "Δ (200 °C, Claisen)",
+      "expectedProduct": "4-(γ-methylallyl)-2,6-dimethylphenol",
+      "equation": "2,6-Dimethylphenyl (γ-methylallyl) ether --(Δ (200 °C, Claisen))--> 4-(γ-methylallyl)-2,6-dimethylphenol",
+      "stepByStepSolution": [
+        "Apply Δ (200 °C, Claisen) under standard conditions to 2,6-Dimethylphenyl (γ-methylallyl) ether.",
+        "Obtain 4-(γ-methylallyl)-2,6-dimethylphenol."
+      ],
+      "explanation": "Two [3,3]-shifts (ortho then Cope to para).",
+      "relevantConcept": "Para-Claisen when Ortho Blocked",
+      "commonMistake": "Confusing selectivity or stoichiometry of Δ (200 °C, Claisen).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 298,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

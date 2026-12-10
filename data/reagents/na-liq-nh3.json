@@ -1,0 +1,134 @@
+{
+  "reagentId": "na-liq-nh3",
+  "name": "Sodium in Liquid Ammonia (Birch)",
+  "formula": "Na / liq. NH3",
+  "abbreviation": "Na / liq. NH3",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Dissolving Metal Reduction",
+    "Birch Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Internal Alkyne",
+    "Aromatic Ring"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Internal Alkyne",
+      "startingExample": "CH3C≡CCH3",
+      "product": "trans-Alkene (E-alkene)",
+      "productExample": "trans-CH3CH=CHCH3",
+      "conditions": "Na / liq. NH3, -33 °C"
+    },
+    {
+      "startingGroup": "Arene with EDG (e.g. PhOCH3)",
+      "startingExample": "Anisole",
+      "product": "1,4-Diene (EDG on sp² C)",
+      "productExample": "1-Methoxycyclohexa-1,4-diene",
+      "conditions": "Na / liq. NH3, EtOH"
+    },
+    {
+      "startingGroup": "Arene with EWG (e.g. PhCOOH)",
+      "startingExample": "Benzoic acid",
+      "product": "1,4-Diene (EWG on sp³ C)",
+      "productExample": "Cyclohexa-2,5-diene-1-carboxylic acid",
+      "conditions": "Na / liq. NH3, EtOH"
+    }
+  ],
+  "reactionConditions": [
+    "-33 °C, liquid NH3 (with EtOH/t-BuOH proton source for arenes)"
+  ],
+  "mechanismSummary": "Solvated electrons perform single-electron transfer (SET). Internal alkynes form trans-vinyl radical anions (minimising repulsion) → trans-alkene. Arenes form radical anions protonated to unconjugated 1,4-cyclohexadienes.",
+  "selectivity": {
+    "chemoselectivity": "Reduces alkynes and arenes; terminal alkynes form sodium acetylide instead of reduction.",
+    "regioselectivity": "EDG stays on C=C (sp²); EWG ends up on CH2/CH (sp³).",
+    "stereoselectivity": "Anti-addition on internal alkynes → trans-alkene."
+  },
+  "exceptions": [
+    "Terminal alkynes (RC≡CH) react as acids with Na/NH3 to give RC≡C⁻Na⁺ + ½H2 instead of alkene!"
+  ],
+  "commonExamTraps": [
+    "Predicting 1-alkene from terminal alkyne + Na/NH3 (it forms acetylide!).",
+    "Placing EDG on sp³ carbon in Birch reduction."
+  ],
+  "examples": [
+    {
+      "exampleId": "na-liq-nh3-ex-1",
+      "title": "But-2-yne to trans-But-2-ene",
+      "question": "Predict the product of but-2-yne + Na / liq. NH3.",
+      "reactant": "CH3C≡CCH3",
+      "reagent": "Na / liq. NH3",
+      "conditions": "-33 °C",
+      "expectedProduct": "trans-But-2-ene",
+      "equation": "CH3C≡CCH3 ──(Na / liq. NH3)──▶ trans-CH3CH=CHCH3",
+      "stepByStepSolution": [
+        "Anti-addition via trans vinyl radical anion."
+      ],
+      "explanation": "Complementary to Lindlar catalyst.",
+      "relevantConcept": "Birch alkyne reduction",
+      "commonMistake": "Writing cis-but-2-ene.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "na-liq-nh3-ex-2",
+      "title": "Birch Reduction of Anisole",
+      "question": "What is the major product when anisole reacts with Na / liq. NH3 + EtOH?",
+      "reactant": "C6H5OCH3",
+      "reagent": "Na / liq. NH3",
+      "conditions": "-33 °C, EtOH",
+      "expectedProduct": "1-Methoxycyclohexa-1,4-diene",
+      "equation": "PhOCH3 ──(Na / liq. NH3, EtOH)──▶ 1-Methoxycyclohexa-1,4-diene",
+      "stepByStepSolution": [
+        "–OCH3 is EDG, destabilises negative charge at ipso/para, so protonation occurs ortho/meta, leaving –OCH3 on sp² carbon."
+      ],
+      "explanation": "EDG stays on double bond.",
+      "relevantConcept": "Birch regioselectivity (EDG)",
+      "commonMistake": "Putting –OCH3 on sp³ carbon or forming conjugated 1,3-diene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "na-liq-nh3-ex-3",
+      "title": "Terminal Alkyne Trap",
+      "question": "What happens when but-1-yne reacts with Na in liquid NH3?",
+      "reactant": "CH3CH2C≡CH",
+      "reagent": "Na / liq. NH3",
+      "conditions": "-33 °C",
+      "expectedProduct": "Sodium but-1-ynide (CH3CH2C≡C⁻Na⁺) + ½ H2",
+      "equation": "EtC≡CH + Na ──(liq. NH3)──▶ EtC≡C⁻Na⁺ + ½ H2↑",
+      "stepByStepSolution": [
+        "Acidic terminal sp C–H is deprotonated faster than triple bond reduction."
+      ],
+      "explanation": "Classic JEE trap.",
+      "relevantConcept": "Terminal alkyne acidity",
+      "commonMistake": "Writing but-1-ene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 11 Unit 13",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 52,
+  "examTier": "NCERT_CORE"
+}

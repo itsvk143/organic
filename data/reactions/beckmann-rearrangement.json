@@ -1,0 +1,257 @@
+{
+  "reactionId": "beckmann-rearrangement",
+  "name": "Beckmann Rearrangement",
+  "aliases": [
+    "Ketoxime-to-Amide Rearrangement"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Ketoxime (R(R')C=N-OH)"
+  ],
+  "reagents": [
+    "H2SO4, PCl5, SOCl2, or TsCl"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Acidic or sulfonylating conditions, warm"
+  ],
+  "products": [
+    "N-Substituted amide (RCONHR')",
+    "Lactam (from cyclic ketoxime)"
+  ],
+  "equation": "(C6H5)2C=NOH ──(PCl5)──▶ C6H5CONHC6H5",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzophenone Oxime",
+      "width": 175,
+      "height": 112,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Ph",
+          "x": 24,
+          "y": 74
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 74
+        },
+        {
+          "id": "p2",
+          "label": "Ph",
+          "x": 124,
+          "y": 74
+        },
+        {
+          "id": "n",
+          "label": "N",
+          "x": 74,
+          "y": 36
+        },
+        {
+          "id": "oh",
+          "label": "OH",
+          "x": 114,
+          "y": 18
+        }
+      ],
+      "bonds": [
+        {
+          "from": "p1",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "p2",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "n",
+          "order": 2
+        },
+        {
+          "from": "n",
+          "to": "oh",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Benzanilide (Amide)",
+      "width": 195,
+      "height": 92,
+      "nodes": [
+        {
+          "id": "p1",
+          "label": "Ph",
+          "x": 24,
+          "y": 58
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 68,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 68,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "n",
+          "label": "NH",
+          "x": 116,
+          "y": 58
+        },
+        {
+          "id": "p2",
+          "label": "Ph",
+          "x": 164,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "p1",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "n",
+          "order": 1
+        },
+        {
+          "from": "n",
+          "to": "p2",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Conversion of oxime -OH into a leaving group triggers concerted 1,2-migration of the group ANTI (trans) to -OH onto nitrogen, forming a nitrilium ion that hydrolyzes to an amide.",
+    "electronMovement": "C=N–OH2⁺ → Anti-R shifts to N + -H2O → [R'-C≡N⁺-R] → H2O → R'CONHR.",
+    "intermediates": [
+      "Nitrilium ion [R'-C≡N⁺-R]"
+    ],
+    "stereochemistry": "Strict anti-migration; migrating chiral carbon retains 100% configuration.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Anti-1,2-Migration",
+        "description": "Group trans to -OH shifts to N as H2O departs.",
+        "electronMovement": "C=N–OH2⁺ → Anti-R shifts to N + -H2O → [R'-C≡N⁺-R] → H2O → R'CONHR.",
+        "intermediate": "Nitrilium ion"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydration & Tautomerization",
+        "description": "H2O traps nitrilium ion to yield the amide.",
+        "electronMovement": "C=N–OH2⁺ → Anti-R shifts to N + -H2O → [R'-C≡N⁺-R] → H2O → R'CONHR."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "beckmann-rearrangement-ex-1",
+      "title": "Benzophenone Oxime to Benzanilide",
+      "question": "Predict the major product when Ph2C=NOH undergoes Beckmann Rearrangement with H2SO4, PCl5, SOCl2, or TsCl.",
+      "reactant": "Ph2C=NOH",
+      "reagent": "H2SO4, PCl5, SOCl2, or TsCl",
+      "conditions": "Acidic or sulfonylating conditions, warm",
+      "expectedProduct": "PhCONHPh",
+      "equation": "Ph2C=NOH --(H2SO4, PCl5, SOCl2, or TsCl)--> PhCONHPh",
+      "stepByStepSolution": [
+        "Treat Ph2C=NOH with H2SO4, PCl5, SOCl2, or TsCl.",
+        "Major product: PhCONHPh."
+      ],
+      "explanation": "Phenyl migrates to nitrogen.",
+      "relevantConcept": "Benzophenone Oxime to Benzanilide",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Beckmann Rearrangement.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "beckmann-rearrangement-ex-2",
+      "title": "Cyclohexanone Oxime to ε-Caprolactam",
+      "question": "Predict the major product when Cyclohexanone oxime undergoes Beckmann Rearrangement with H2SO4, PCl5, SOCl2, or TsCl.",
+      "reactant": "Cyclohexanone oxime",
+      "reagent": "H2SO4, PCl5, SOCl2, or TsCl",
+      "conditions": "Acidic or sulfonylating conditions, warm",
+      "expectedProduct": "ε-Caprolactam (Nylon-6 monomer)",
+      "equation": "Cyclohexanone oxime --(H2SO4, PCl5, SOCl2, or TsCl)--> ε-Caprolactam (Nylon-6 monomer)",
+      "stepByStepSolution": [
+        "Treat Cyclohexanone oxime with H2SO4, PCl5, SOCl2, or TsCl.",
+        "Major product: ε-Caprolactam (Nylon-6 monomer)."
+      ],
+      "explanation": "Industrial Nylon-6 synthesis.",
+      "relevantConcept": "Cyclohexanone Oxime to ε-Caprolactam",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Beckmann Rearrangement.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "beckmann-rearrangement-ex-3",
+      "title": "Stereospecific Anti-Migration",
+      "question": "Predict the major product when (E)-Acetophenone oxime (-OH anti to Ph) undergoes Beckmann Rearrangement with H2SO4, PCl5, SOCl2, or TsCl.",
+      "reactant": "(E)-Acetophenone oxime (-OH anti to Ph)",
+      "reagent": "H2SO4, PCl5, SOCl2, or TsCl",
+      "conditions": "Acidic or sulfonylating conditions, warm",
+      "expectedProduct": "Acetanilide (CH3CONHPh)",
+      "equation": "(E)-Acetophenone oxime (-OH anti to Ph) --(H2SO4, PCl5, SOCl2, or TsCl)--> Acetanilide (CH3CONHPh)",
+      "stepByStepSolution": [
+        "Treat (E)-Acetophenone oxime (-OH anti to Ph) with H2SO4, PCl5, SOCl2, or TsCl.",
+        "Major product: Acetanilide (CH3CONHPh)."
+      ],
+      "explanation": "Phenyl is anti to -OH and migrates.",
+      "relevantConcept": "Stereospecific Anti-Migration",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Beckmann Rearrangement.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Aldoximes dehydrate to nitriles instead of rearranging."
+  ],
+  "exceptions": [
+    "Tert-butyl ketoximes can undergo Beckmann fragmentation to nitrile + isobutylene."
+  ],
+  "importantObservations": [
+    "Always migrate the group ANTI to -OH."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Polymers & Amines"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,125 @@
+{
+  "reagentId": "o3-h2o2",
+  "name": "Ozone + Hydrogen Peroxide (Oxidative Ozonolysis)",
+  "formula": "1. O3, 2. H2O2",
+  "abbreviation": "O3, H2O2",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Oxidative Ozonolysis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Internal Alkene (RCH=CHR′)",
+      "startingExample": "CH3CH=CHCH2CH3",
+      "product": "Carboxylic Acids",
+      "productExample": "CH3COOH + CH3CH2COOH",
+      "conditions": "1. O3, 2. H2O2 / H2O"
+    },
+    {
+      "startingGroup": "Terminal =CH2",
+      "startingExample": "RCH=CH2",
+      "product": "RCOOH + CO2 + H2O",
+      "productExample": "RCOOH + CO2",
+      "conditions": "1. O3, 2. H2O2"
+    }
+  ],
+  "reactionConditions": [
+    "1. O3 (-78 °C), 2. aq. H2O2"
+  ],
+  "mechanismSummary": "H2O2 oxidises intermediate aldehydes (RCHO → RCOOH) and terminal formaldehyde (HCHO → CO2 + H2O), while ketones remain unchanged.",
+  "selectivity": {
+    "chemoselectivity": "Alkynes cleave completely to carboxylic acids (internal) or RCOOH + CO2 (terminal).",
+    "regioselectivity": "Cleaves C=C / C≡C.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Ketones cannot be oxidised further by H2O2."
+  ],
+  "commonExamTraps": [
+    "Stopping at HCOOH instead of CO2 + H2O for terminal =CH2."
+  ],
+  "examples": [
+    {
+      "exampleId": "o3-h2o2-ex-1",
+      "title": "Pent-2-ene Oxidative Ozonolysis",
+      "question": "Predict the products: CH3CH=CHCH2CH3 + 1. O3, 2. H2O2.",
+      "reactant": "Pent-2-ene",
+      "reagent": "O3, H2O2",
+      "conditions": "H2O2 workup",
+      "expectedProduct": "Ethanoic acid + Propanoic acid",
+      "equation": "CH3CH=CHCH2CH3 ──(O3, H2O2)──▶ CH3COOH + CH3CH2COOH",
+      "stepByStepSolution": [
+        "Both =CH– carbons oxidise to –COOH."
+      ],
+      "explanation": "No aldehyde survives H2O2.",
+      "relevantConcept": "Oxidative ozonolysis",
+      "commonMistake": "Writing ethanal + propanal.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "o3-h2o2-ex-2",
+      "title": "But-1-yne Oxidative Ozonolysis",
+      "question": "What are the products when but-1-yne reacts with O3 followed by H2O2?",
+      "reactant": "CH3CH2C≡CH",
+      "reagent": "O3, H2O2",
+      "conditions": "O3, H2O2",
+      "expectedProduct": "Propanoic acid + CO2",
+      "equation": "CH3CH2C≡CH ──(O3, H2O2)──▶ CH3CH2COOH + CO2",
+      "stepByStepSolution": [
+        "Terminal ≡CH oxidises to CO2."
+      ],
+      "explanation": "Alkyne cleavage.",
+      "relevantConcept": "Alkyne ozonolysis",
+      "commonMistake": "Writing formic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "o3-h2o2-ex-3",
+      "title": "Cyclic Alkene Cleavage",
+      "question": "Predict the product: 1-methylcyclohexene + 1. O3, 2. H2O2.",
+      "reactant": "1-Methylcyclohexene",
+      "reagent": "O3, H2O2",
+      "conditions": "O3, H2O2",
+      "expectedProduct": "6-Oxoheptanoic acid",
+      "equation": "1-Me-cyclohexene ──(O3, H2O2)──▶ CH3CO(CH2)4COOH",
+      "stepByStepSolution": [
+        "Ketone side stays C=O; aldehyde side oxidises to –COOH."
+      ],
+      "explanation": "Keto-acid synthesis.",
+      "relevantConcept": "Ring-opening oxidative cleavage",
+      "commonMistake": "Writing 6-oxoheptanal.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [
+    "oxidative-ozonolysis"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 29,
+  "examTier": "NCERT_CORE"
+}

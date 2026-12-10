@@ -1,0 +1,289 @@
+{
+  "reactionId": "frankland-reaction",
+  "name": "Frankland Reaction",
+  "aliases": [
+    "Frankland Zinc Coupling",
+    "Frankland Alkane Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Halogens",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "2 equivalents Alkyl halide (R–X, X = I, Br)"
+  ],
+  "reagents": [
+    "Zn dust / powder"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Inert solvent (dry ether or THF), reflux / sealed tube"
+  ],
+  "products": [
+    "Symmetrical higher alkane (R–R) + ZnX2"
+  ],
+  "equation": "2 R–X + Zn ──(dry ether, Δ)──▶ R–R + ZnX2",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Alkyl Halide (R–X)",
+      "width": 136,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 34,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "X",
+          "x": 102,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        }
+      ]
+    },
+    "reactantDiagrams": [
+      {
+        "title": "Alkyl Halide (R–X)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "X",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Alkyl Halide (R–X)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "X",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ],
+    "productDiagram": {
+      "title": "Higher Alkane (R–R)",
+      "width": 136,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 34,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "R",
+          "x": 102,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Higher Alkane (R–R)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "R",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Zinc Halide",
+        "width": 124,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "s",
+            "label": "ZnX2",
+            "x": 62,
+            "y": 38
+          }
+        ],
+        "bonds": []
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Zinc inserts into R–X (R–I > R–Br > R–Cl) to form an organozinc intermediate (RZnX / R2Zn), which under thermal coupling conditions reacts with a second R–X molecule to yield a symmetrical alkane R–R and ZnX2. Distinct from dialkylzinc preparation for nucleophilic additions.",
+    "electronMovement": "R–X + Zn → [R–Zn–X]; [R–Zn–X] + R–X → R–R + ZnX2.",
+    "intermediates": [
+      "Alkylzinc halide (RZnX)",
+      "Dialkylzinc (R2Zn)"
+    ],
+    "stereochemistry": "Racemization occurs at chiral carbons due to radical / organozinc exchange.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Oxidative Insertion",
+        "description": "Zn inserts into the C–X bond to form RZnX.",
+        "electronMovement": "R–X + Zn → [R–Zn–X]; [R–Zn–X] + R–X → R–R + ZnX2.",
+        "intermediate": "R–Zn–X"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Coupling Elimination",
+        "description": "RZnX couples with a second R–X molecule to form R–R + ZnX2.",
+        "electronMovement": "R–X + Zn → [R–Zn–X]; [R–Zn–X] + R–X → R–R + ZnX2."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "frankland-reaction-ex-1",
+      "title": "Iodoethane Coupling",
+      "question": "Predict the major product when 2 CH3CH2I undergoes Frankland Reaction with Zn dust / powder.",
+      "reactant": "2 CH3CH2I",
+      "reagent": "Zn dust / powder",
+      "conditions": "Inert solvent (dry ether or THF), reflux / sealed tube",
+      "expectedProduct": "Butane (CH3CH2CH2CH3) + ZnI2",
+      "equation": "2 CH3CH2I --(Zn dust / powder)--> Butane (CH3CH2CH2CH3) + ZnI2",
+      "stepByStepSolution": [
+        "Treat 2 CH3CH2I with Zn dust / powder.",
+        "Major product: Butane (CH3CH2CH2CH3) + ZnI2."
+      ],
+      "explanation": "Zinc couples two ethyl iodide molecules to form symmetrical n-butane.",
+      "relevantConcept": "Iodoethane Coupling",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Frankland Reaction.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "frankland-reaction-ex-2",
+      "title": "2-Bromopropane Coupling",
+      "question": "Predict the major product when 2 (CH3)2CHBr undergoes Frankland Reaction with Zn dust / powder.",
+      "reactant": "2 (CH3)2CHBr",
+      "reagent": "Zn dust / powder",
+      "conditions": "Inert solvent (dry ether or THF), reflux / sealed tube",
+      "expectedProduct": "2,3-Dimethylbutane + ZnBr2",
+      "equation": "2 (CH3)2CHBr --(Zn dust / powder)--> 2,3-Dimethylbutane + ZnBr2",
+      "stepByStepSolution": [
+        "Treat 2 (CH3)2CHBr with Zn dust / powder.",
+        "Major product: 2,3-Dimethylbutane + ZnBr2."
+      ],
+      "explanation": "Isopropyl bromide undergoes Zn-mediated coupling to 2,3-dimethylbutane.",
+      "relevantConcept": "2-Bromopropane Coupling",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Frankland Reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "frankland-reaction-ex-3",
+      "title": "1-Iodobutane Coupling",
+      "question": "Predict the major product when 2 CH3(CH2)3I undergoes Frankland Reaction with Zn dust / powder.",
+      "reactant": "2 CH3(CH2)3I",
+      "reagent": "Zn dust / powder",
+      "conditions": "Inert solvent (dry ether or THF), reflux / sealed tube",
+      "expectedProduct": "Octane + ZnI2",
+      "equation": "2 CH3(CH2)3I --(Zn dust / powder)--> Octane + ZnI2",
+      "stepByStepSolution": [
+        "Treat 2 CH3(CH2)3I with Zn dust / powder.",
+        "Major product: Octane + ZnI2."
+      ],
+      "explanation": "Primary alkyl iodides give cleanest Frankland coupling yields.",
+      "relevantConcept": "1-Iodobutane Coupling",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Frankland Reaction.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Gives mixtures if two different alkyl halides are used; 3° halides suffer competing elimination/disproportionation.",
+    "Moisture or protic solvents hydrolyze RZnX to R–H."
+  ],
+  "exceptions": [
+    "Distinct from Reformatsky/dialkylzinc reagent preparation—Frankland coupling specifically targets R–R alkane formation."
+  ],
+  "importantObservations": [
+    "Zinc analog of Wurtz coupling; milder than Na but lower yields with unreactive R–Cl."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": false,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

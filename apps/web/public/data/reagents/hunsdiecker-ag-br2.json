@@ -1,0 +1,122 @@
+{
+  "reagentId": "hunsdiecker-ag-br2",
+  "name": "Silver Carboxylate + Br2 (Hunsdiecker)",
+  "formula": "RCOOAg + Br2 / CCl4",
+  "abbreviation": "Br2 / CCl4 (Hunsdiecker)",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Borodin-Hunsdiecker Decarboxylative Bromination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Silver Carboxylate (RCOOAg)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Silver Propanoate",
+      "startingExample": "CH3CH2COOAg",
+      "product": "Bromoethane + CO2↑ + AgBr↓",
+      "productExample": "CH3CH2Br",
+      "conditions": "CCl4, reflux"
+    },
+    {
+      "startingGroup": "Silver Benzoate",
+      "startingExample": "PhCOOAg",
+      "product": "Bromobenzene + CO2↑",
+      "productExample": "PhBr",
+      "conditions": "CCl4, reflux"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous CCl4, reflux"
+  ],
+  "mechanismSummary": "Forms acyl hypobromite (RCOOBr), which undergoes homolytic O–Br cleavage, decarboxylation to R•, and radical chain Br-transfer to R–Br (1 C less).",
+  "selectivity": {
+    "chemoselectivity": "Yield order: 1° > 2° > 3°.",
+    "regioselectivity": "Carboxyl carbon lost as CO2.",
+    "stereoselectivity": "Planar R• radical → racemisation at chiral α-C."
+  },
+  "exceptions": [
+    "With I2 instead of Br2 (2:1 RCOOAg : I2), Simonini reaction gives an ESTER (RCOOR) instead of R–I!"
+  ],
+  "commonExamTraps": [
+    "Forgetting the Simonini ester exception when I2 is used instead of Br2!"
+  ],
+  "examples": [
+    {
+      "exampleId": "hunsdiecker-ag-br2-ex-1",
+      "title": "Silver Propanoate to Bromoethane",
+      "question": "Predict the products: CH3CH2COOAg + Br2 / CCl4 (Δ).",
+      "reactant": "Silver propanoate",
+      "reagent": "Br2 / CCl4 (Hunsdiecker)",
+      "conditions": "CCl4, reflux",
+      "expectedProduct": "Bromoethane + CO2↑ + AgBr↓",
+      "equation": "CH3CH2COOAg + Br2 ──(CCl4)──▶ CH3CH2Br + CO2↑ + AgBr↓",
+      "stepByStepSolution": [
+        "Step-down decarboxylative bromination."
+      ],
+      "explanation": "Classic step-down reaction.",
+      "relevantConcept": "Hunsdiecker reaction",
+      "commonMistake": "Writing 1-bromopropane.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hunsdiecker-ag-br2-ex-2",
+      "title": "Simonini Reaction with I2",
+      "question": "What is the major product when 2 eq CH3COOAg reacts with 1 eq I2 in CCl4?",
+      "reactant": "2 CH3COOAg + I2",
+      "reagent": "Br2 / CCl4 (Hunsdiecker)",
+      "conditions": "CCl4, Δ",
+      "expectedProduct": "Methyl acetate (CH3COOCH3) + CO2 + 2 AgI",
+      "equation": "2 RCOOAg + I2 ──▶ RCOOR + CO2 + 2 AgI",
+      "stepByStepSolution": [
+        "Simonini modification forms an ester."
+      ],
+      "explanation": "Famous JEE exception.",
+      "relevantConcept": "Simonini exception",
+      "commonMistake": "Writing CH3I.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "hunsdiecker-ag-br2-ex-3",
+      "title": "Racemisation at Chiral Carbon",
+      "question": "What happens to optical activity in Hunsdiecker reaction of optically active R–CH(Me)COOAg?",
+      "reactant": "Chiral silver carboxylate",
+      "reagent": "Br2 / CCl4 (Hunsdiecker)",
+      "conditions": "Br2 / CCl4",
+      "expectedProduct": "Racemic R–CH(Me)Br",
+      "equation": "Chiral R*COOAg ──(Br2)──▶ (±)-R*Br",
+      "stepByStepSolution": [
+        "Free radical R• is planar."
+      ],
+      "explanation": "Radical intermediate proof.",
+      "relevantConcept": "Hunsdiecker stereochemistry",
+      "commonMistake": "Predicting retention.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Solomons"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 133,
+  "examTier": "JEE_MAIN_ADV"
+}

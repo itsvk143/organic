@@ -1,0 +1,122 @@
+{
+  "reagentId": "oppenauer-reagent",
+  "name": "Aluminium tert-Butoxide (Oppenauer)",
+  "formula": "Al(O-t-Bu)3 / Acetone",
+  "abbreviation": "Al(O-t-Bu)3 / Acetone",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Oppenauer Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "2° Alcohol (including Steroids)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "Cholesterol",
+      "product": "Ketone (C=C & amines untouched)",
+      "productExample": "Cholest-4-en-3-one",
+      "conditions": "Excess acetone, toluene, Δ"
+    },
+    {
+      "startingGroup": "Allylic 2° Alcohol",
+      "startingExample": "RCH=CHCH(OH)R′",
+      "product": "Enone",
+      "productExample": "RCH=CHCOR′",
+      "conditions": "Al(O-t-Bu)3 / acetone"
+    }
+  ],
+  "reactionConditions": [
+    "Excess acetone (hydride acceptor), benzene/toluene, reflux"
+  ],
+  "mechanismSummary": "Exact reverse of MPV reduction: Al(III) coordinates both the 2° alcohol and excess acetone in a 6-membered cyclic TS, transferring hydride from alcohol to acetone (forming i-PrOH).",
+  "selectivity": {
+    "chemoselectivity": "Completely preserves C=C, C≡C, amines, sulfides, and halides.",
+    "regioselectivity": "2° alcohols oxidise much faster than 1° (and 1° aldehydes can undergo aldol with acetone).",
+    "stereoselectivity": "Reversible."
+  },
+  "exceptions": [
+    "1° alcohols are rarely oxidised cleanly by Oppenauer because the product aldehyde undergoes aldol condensation with acetone!"
+  ],
+  "commonExamTraps": [
+    "Using Oppenauer for 1° alcohols → aldehydes (aldol side reaction occurs with acetone!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "oppenauer-reagent-ex-1",
+      "title": "Cholesterol to Cholestenone",
+      "question": "Predict the product: Cholesterol + Al(O-t-Bu)3 / excess acetone.",
+      "reactant": "Cholesterol",
+      "reagent": "Al(O-t-Bu)3 / Acetone",
+      "conditions": "Toluene, Δ",
+      "expectedProduct": "Cholest-4-en-3-one",
+      "equation": "Cholesterol + Me2CO ──(Al(O-t-Bu)3)──▶ Cholest-4-en-3-one + i-PrOH",
+      "stepByStepSolution": [
+        "2° –OH oxidises to C=O; double bond isomerises into conjugation."
+      ],
+      "explanation": "Classic steroid synthesis.",
+      "relevantConcept": "Oppenauer oxidation",
+      "commonMistake": "Oxidising the C=C bond.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "oppenauer-reagent-ex-2",
+      "title": "Hydride Acceptor Identity",
+      "question": "What is acetone converted into during Oppenauer oxidation?",
+      "reactant": "R2CHOH + (CH3)2C=O",
+      "reagent": "Al(O-t-Bu)3 / Acetone",
+      "conditions": "Al(O-t-Bu)3",
+      "expectedProduct": "Propan-2-ol ((CH3)2CHOH)",
+      "equation": "R2CHOH + Me2CO ⇌ R2C=O + i-PrOH",
+      "stepByStepSolution": [
+        "Excess acetone drives equilibrium by Le Chatelier principle."
+      ],
+      "explanation": "Reverse of MPV.",
+      "relevantConcept": "Oppenauer-MPV reversibility",
+      "commonMistake": "Writing acetic acid.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "oppenauer-reagent-ex-3",
+      "title": "1° Alcohol Limitation",
+      "question": "Why is Oppenauer oxidation avoided for 1° alcohols?",
+      "reactant": "RCH2OH + acetone",
+      "reagent": "Al(O-t-Bu)3 / Acetone",
+      "conditions": "Al(O-t-Bu)3",
+      "expectedProduct": "Aldehyde undergoes aldol condensation with acetone",
+      "equation": "RCHO + Me2CO ──▶ RCH=CHCOCH3",
+      "stepByStepSolution": [
+        "Lewis acidic Al alkoxide catalyses aldol between RCHO and acetone."
+      ],
+      "explanation": "Side reaction.",
+      "relevantConcept": "Oppenauer limitation",
+      "commonMistake": "Assuming 1° alcohols give pure aldehydes.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 232,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

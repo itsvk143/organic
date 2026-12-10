@@ -1,0 +1,123 @@
+{
+  "reagentId": "p2-ni2b",
+  "name": "Nickel Boride (P-2 Catalyst)",
+  "formula": "Ni2B",
+  "abbreviation": "Ni2B (P-2)",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Partial Alkyne Hydrogenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Internal Alkyne",
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Internal Alkyne",
+      "startingExample": "Ph–C≡C–CH3",
+      "product": "cis-Alkene",
+      "productExample": "cis-PhCH=CHCH3",
+      "conditions": "H2, Ni2B, EtOH, 25 °C"
+    },
+    {
+      "startingGroup": "Terminal Alkyne",
+      "startingExample": "RC≡CH",
+      "product": "Terminal Alkene",
+      "productExample": "RCH=CH2",
+      "conditions": "H2, Ni2B, EtOH"
+    }
+  ],
+  "reactionConditions": [
+    "Generated in situ from Ni(OAc)2 + NaBH4 in EtOH; H2 (1 atm)"
+  ],
+  "mechanismSummary": "Non-toxic nickel boride surface catalyses syn-addition of H2 to alkynes and stops cleanly at the cis-alkene stage.",
+  "selectivity": {
+    "chemoselectivity": "Lead-free alternative to Lindlar catalyst.",
+    "regioselectivity": "Alkyne triple bond.",
+    "stereoselectivity": "Syn-addition → cis-alkene."
+  },
+  "exceptions": [
+    "Slower with highly hindered internal alkynes."
+  ],
+  "commonExamTraps": [
+    "Confusing Ni(OAc)2 + NaBH4 (makes P-2 catalyst for cis-alkene) with Raney Ni (saturates to alkane)."
+  ],
+  "examples": [
+    {
+      "exampleId": "p2-ni2b-ex-1",
+      "title": "1-Phenylpropyne to cis-Alkene",
+      "question": "Predict the product: Ph–C≡C–CH3 + H2 / Ni2B.",
+      "reactant": "1-Phenylpropyne",
+      "reagent": "Ni2B (P-2)",
+      "conditions": "EtOH, 25 °C",
+      "expectedProduct": "cis-1-Phenylprop-1-ene",
+      "equation": "PhC≡CCH3 + H2 ──(Ni2B)──▶ cis-PhCH=CHCH3",
+      "stepByStepSolution": [
+        "Syn-addition stops at cis-alkene."
+      ],
+      "explanation": "Green alternative to Lindlar.",
+      "relevantConcept": "P-2 catalyst stereoselectivity",
+      "commonMistake": "Writing propylbenzene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "p2-ni2b-ex-2",
+      "title": "In-Situ Generation",
+      "question": "Which two reagents generate P-2 catalyst in situ?",
+      "reactant": "Ni(OAc)2 + NaBH4",
+      "reagent": "Ni2B (P-2)",
+      "conditions": "EtOH",
+      "expectedProduct": "Ni2B",
+      "equation": "Ni(OAc)2 + NaBH4 ──(EtOH)──▶ Ni2B",
+      "stepByStepSolution": [
+        "NaBH4 reduces Ni(II) to nickel boride."
+      ],
+      "explanation": "Common JEE reagent identification.",
+      "relevantConcept": "P-2 catalyst preparation",
+      "commonMistake": "Assuming NaBH4 reduces the alkyne directly.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "p2-ni2b-ex-3",
+      "title": "Oct-4-yne Reduction",
+      "question": "Convert oct-4-yne to (Z)-oct-4-ene using a lead-free catalyst.",
+      "reactant": "Oct-4-yne",
+      "reagent": "Ni2B (P-2)",
+      "conditions": "H2, Ni2B, EtOH",
+      "expectedProduct": "(Z)-Oct-4-ene",
+      "equation": "Oct-4-yne + H2 ──(Ni2B)──▶ (Z)-Oct-4-ene",
+      "stepByStepSolution": [
+        "Syn hydrogenation."
+      ],
+      "explanation": "High Z/E ratio (>95:5).",
+      "relevantConcept": "Z-alkene synthesis",
+      "commonMistake": "Writing (E)-oct-4-ene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 165,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,121 @@
+{
+  "reagentId": "nahte",
+  "name": "Sodium Hydrogen Telluride",
+  "formula": "NaHTe",
+  "abbreviation": "NaHTe / EtOH",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Selective 1,4-Conjugate Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "α,β-Unsaturated Carbonyl (Enone/Enoate)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α,β-Unsaturated Ketone",
+      "startingExample": "PhCH=CHCOCH3",
+      "product": "Saturated Ketone (1,4-reduction)",
+      "productExample": "PhCH2CH2COCH3",
+      "conditions": "Te + NaBH4 in EtOH, 25 °C"
+    },
+    {
+      "startingGroup": "α,β-Unsaturated Ester",
+      "startingExample": "PhCH=CHCOOMe",
+      "product": "Saturated Ester",
+      "productExample": "PhCH2CH2COOMe",
+      "conditions": "NaHTe / EtOH"
+    }
+  ],
+  "reactionConditions": [
+    "Generated in situ from Te + NaBH4 in EtOH"
+  ],
+  "mechanismSummary": "Soft nucleophilic HTe⁻ performs 1,4-conjugate addition to the β-carbon of enones, followed by protonation and Te extrusion to yield the saturated carbonyl.",
+  "selectivity": {
+    "chemoselectivity": "Reduces ONLY the conjugated C=C bond, leaving C=O, –COOR, and isolated C=C untouched!",
+    "regioselectivity": "1,4-addition exclusively.",
+    "stereoselectivity": "Thermodynamic product."
+  },
+  "exceptions": [
+    "Isolated non-conjugated alkenes do not react."
+  ],
+  "commonExamTraps": [
+    "Reducing the C=O instead of the conjugated C=C (opposite to NaBH4/CeCl3!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "nahte-ex-1",
+      "title": "Benzylideneacetone 1,4-Reduction",
+      "question": "Predict the product: PhCH=CHCOCH3 + NaHTe / EtOH.",
+      "reactant": "PhCH=CHCOCH3",
+      "reagent": "NaHTe / EtOH",
+      "conditions": "EtOH, 25 °C",
+      "expectedProduct": "4-Phenylbutan-2-one (PhCH2CH2COCH3)",
+      "equation": "PhCH=CHCOCH3 ──(NaHTe/EtOH)──▶ PhCH2CH2COCH3",
+      "stepByStepSolution": [
+        "Conjugated C=C is reduced; C=O remains intact."
+      ],
+      "explanation": "Opposite selectivity to Luche (NaBH4/CeCl3).",
+      "relevantConcept": "1,4-selective enone reduction",
+      "commonMistake": "Writing PhCH=CHCH(OH)CH3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nahte-ex-2",
+      "title": "Cinnamate Ester Reduction",
+      "question": "Predict the product: PhCH=CHCOOCH3 + NaHTe / EtOH.",
+      "reactant": "Methyl cinnamate",
+      "reagent": "NaHTe / EtOH",
+      "conditions": "EtOH, 25 °C",
+      "expectedProduct": "Methyl 3-phenylpropanoate",
+      "equation": "PhCH=CHCOOMe ──(NaHTe)──▶ PhCH2CH2COOMe",
+      "stepByStepSolution": [
+        "Conjugated double bond is reduced cleanly."
+      ],
+      "explanation": "Useful when H2/Pd would also affect other groups.",
+      "relevantConcept": "Conjugate enoate reduction",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nahte-ex-3",
+      "title": "Isolated vs Conjugated Alkene",
+      "question": "Which C=C is reduced in CH2=CH–CH2–CH=CH–COCH3 with NaHTe?",
+      "reactant": "Hepta-1,5-dien-2-one? (Hepta-3,6-dien-2-one)",
+      "reagent": "NaHTe / EtOH",
+      "conditions": "NaHTe / EtOH",
+      "expectedProduct": "Only the conjugated C=C (C3=C4) is reduced",
+      "equation": "CH2=CHCH2CH=CHCOCH3 ──(NaHTe)──▶ CH2=CHCH2CH2CH2COCH3",
+      "stepByStepSolution": [
+        "Isolated terminal C=C lacks electrophilicity for HTe⁻."
+      ],
+      "explanation": "Conjugation is required.",
+      "relevantConcept": "Conjugated vs isolated alkene",
+      "commonMistake": "Reducing the terminal alkene.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Advanced",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 257,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

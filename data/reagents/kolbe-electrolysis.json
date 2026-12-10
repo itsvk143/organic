@@ -1,0 +1,128 @@
+{
+  "reagentId": "kolbe-electrolysis",
+  "name": "Kolbe's Electrolysis",
+  "formula": "Electrolysis (RCOOK aq.)",
+  "abbreviation": "Electrolysis (RCOOK)",
+  "category": "Special Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Kolbe's Electrolysis",
+    "Radical Decarboxylative Coupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid Salt"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 CH3COOK (aq.)",
+      "startingExample": "2 CH3COOK (aq.)",
+      "product": "Ethane (CH3-CH3) + 2 CO2 (at anode) + H2 (at cathode)",
+      "productExample": "Ethane (CH3-CH3) + 2 CO2 (at anode) + H2 (at cathode)",
+      "conditions": "Electrolysis, Pt electrodes"
+    },
+    {
+      "startingGroup": "Potassium succinate",
+      "startingExample": "Potassium succinate",
+      "product": "Ethene (CH2=CH2) + 2 CO2",
+      "productExample": "Ethene (CH2=CH2) + 2 CO2",
+      "conditions": "Electrolysis, aq."
+    }
+  ],
+  "reactionConditions": [
+    "Concentrated aqueous RCOOK/RCOONa",
+    "Platinum electrodes, DC current"
+  ],
+  "mechanismSummary": "At the anode, RCOO- is oxidized to RCOO• radical, which loses CO2 to form R•; two R• radicals couple to form R–R (symmetrical even-carbon alkane). H2 and KOH form at the cathode (pH increases).",
+  "selectivity": {
+    "chemoselectivity": "Cannot prepare methane (CH4) by Kolbe electrolysis.",
+    "regioselectivity": "Couples radical centers directly.",
+    "stereoselectivity": "Racemization at chiral radical centers."
+  },
+  "exceptions": [
+    "2°/3° carboxylates undergo disproportionation/carbocation side reactions; aryl carboxylates (PhCOO-) fail to give biphenyl cleanly."
+  ],
+  "commonExamTraps": [
+    "Thinking CO2 is evolved at the cathode—BOTH alkane (R-R) and CO2 are evolved at the ANODE, while H2 is evolved at the CATHODE!"
+  ],
+  "examples": [
+    {
+      "exampleId": "kolbe-electrolysis-ex-1",
+      "title": "Ethane from Sodium Acetate",
+      "question": "Predict the major product when 2 CH3COONa (aq.) is treated with Kolbe Electrolysis.",
+      "reactant": "2 CH3COONa (aq.)",
+      "reagent": "Electrolysis (RCOOK)",
+      "conditions": "Kolbe Electrolysis",
+      "expectedProduct": "C2H6 + 2 CO2 (anode) + H2 (cathode)",
+      "equation": "2 CH3COONa (aq.) --(Kolbe Electrolysis)--> C2H6 + 2 CO2 (anode) + H2 (cathode)",
+      "stepByStepSolution": [
+        "Apply Kolbe Electrolysis under standard conditions to 2 CH3COONa (aq.).",
+        "Obtain C2H6 + 2 CO2 (anode) + H2 (cathode)."
+      ],
+      "explanation": "Methyl radicals dimerize to ethane.",
+      "relevantConcept": "Ethane from Sodium Acetate",
+      "commonMistake": "Confusing selectivity or stoichiometry of Kolbe Electrolysis.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kolbe-electrolysis-ex-2",
+      "title": "Potassium Succinate to Ethene",
+      "question": "Predict the major product when KOOC-CH2CH2-COOK is treated with Kolbe Electrolysis.",
+      "reactant": "KOOC-CH2CH2-COOK",
+      "reagent": "Electrolysis (RCOOK)",
+      "conditions": "Kolbe Electrolysis",
+      "expectedProduct": "CH2=CH2 + 2 CO2",
+      "equation": "KOOC-CH2CH2-COOK --(Kolbe Electrolysis)--> CH2=CH2 + 2 CO2",
+      "stepByStepSolution": [
+        "Apply Kolbe Electrolysis under standard conditions to KOOC-CH2CH2-COOK.",
+        "Obtain CH2=CH2 + 2 CO2."
+      ],
+      "explanation": "1,2-diradical closes to ethene.",
+      "relevantConcept": "Potassium Succinate to Ethene",
+      "commonMistake": "Confusing selectivity or stoichiometry of Kolbe Electrolysis.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "kolbe-electrolysis-ex-3",
+      "title": "pH Change During Electrolysis",
+      "question": "Predict the major product when Aqueous CH3COOK is treated with Kolbe Electrolysis.",
+      "reactant": "Aqueous CH3COOK",
+      "reagent": "Electrolysis (RCOOK)",
+      "conditions": "Kolbe Electrolysis",
+      "expectedProduct": "Solution becomes basic (pH increases)",
+      "equation": "Aqueous CH3COOK --(Kolbe Electrolysis)--> Solution becomes basic (pH increases)",
+      "stepByStepSolution": [
+        "Apply Kolbe Electrolysis under standard conditions to Aqueous CH3COOK.",
+        "Obtain Solution becomes basic (pH increases)."
+      ],
+      "explanation": "OH- accumulates at the cathode as H2 evolves.",
+      "relevantConcept": "pH Change During Electrolysis",
+      "commonMistake": "Confusing selectivity or stoichiometry of Kolbe Electrolysis.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 91,
+  "examTier": "NCERT_CORE"
+}

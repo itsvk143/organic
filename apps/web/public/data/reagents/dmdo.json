@@ -1,0 +1,123 @@
+{
+  "reagentId": "dmdo",
+  "name": "Dimethyldioxirane",
+  "formula": "(CH3)2CO2",
+  "abbreviation": "DMDO",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Neutral Epoxidation",
+    "C–H Hydroxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Acid-Labile Alkene (Enol Ether, Glycal)",
+    "3° C–H Bond"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Enol Ether / Glycal",
+      "startingExample": "3,4-Dihydro-2H-pyran",
+      "product": "Acid-Labile Epoxide",
+      "productExample": "2,3-Epoxytetrahydropyran",
+      "conditions": "Acetone, 0 °C"
+    },
+    {
+      "startingGroup": "3° Alkane C–H",
+      "startingExample": "Adamantane",
+      "product": "3° Alcohol (Retention)",
+      "productExample": "Adamantan-1-ol",
+      "conditions": "DMDO / acetone"
+    }
+  ],
+  "reactionConditions": [
+    "Acetone solution, 0–25 °C (volatile acetone sole byproduct)"
+  ],
+  "mechanismSummary": "Strained 3-membered cyclic peroxide transfers oxygen via a concerted spiro transition state with zero acidic byproducts (only acetone!).",
+  "selectivity": {
+    "chemoselectivity": "Ideal for acid-sensitive enol ethers and glycals that decompose with mCPBA.",
+    "regioselectivity": "Attacks more electron-rich C=C; inserts into 3° C–H.",
+    "stereoselectivity": "100% Syn epoxidation; 100% Retention in C–H insertion."
+  },
+  "exceptions": [
+    "Solutions are dilute and must be kept cold."
+  ],
+  "commonExamTraps": [
+    "Using mCPBA on a glycal/enol ether (m-chlorobenzoic acid opens the epoxide!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "dmdo-ex-1",
+      "title": "Dihydropyran Epoxidation",
+      "question": "Predict the product: 3,4-dihydro-2H-pyran + DMDO / acetone.",
+      "reactant": "Dihydropyran",
+      "reagent": "DMDO",
+      "conditions": "0 °C",
+      "expectedProduct": "2,3-Epoxytetrahydropyran",
+      "equation": "Dihydropyran + DMDO ──▶ 2,3-Epoxytetrahydropyran + Me2CO",
+      "stepByStepSolution": [
+        "Zero acid generated, so sensitive epoxide survives."
+      ],
+      "explanation": "Hallmark DMDO use.",
+      "relevantConcept": "Acid-free epoxidation",
+      "commonMistake": "Opening the ring.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "dmdo-ex-2",
+      "title": "Byproduct of DMDO",
+      "question": "What is the sole byproduct when DMDO epoxidises an alkene?",
+      "reactant": "Alkene + DMDO",
+      "reagent": "DMDO",
+      "conditions": "Acetone",
+      "expectedProduct": "Acetone (CH3COCH3)",
+      "equation": "Alkene + DMDO ──▶ Epoxide + Me2CO",
+      "stepByStepSolution": [
+        "Dioxirane loses O to become acetone."
+      ],
+      "explanation": "Evaporates cleanly.",
+      "relevantConcept": "Clean epoxidation",
+      "commonMistake": "Writing H2O.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "dmdo-ex-3",
+      "title": "3° C–H Hydroxylation",
+      "question": "Predict the stereochemistry when cis-decalin reacts with DMDO at the bridgehead C–H.",
+      "reactant": "cis-Decalin",
+      "reagent": "DMDO",
+      "conditions": "DMDO",
+      "expectedProduct": "cis-9-Decalol (Retention)",
+      "equation": "cis-Decalin + DMDO ──▶ cis-9-Decalol",
+      "stepByStepSolution": [
+        "Concerted oxenoid C–H insertion retains configuration."
+      ],
+      "explanation": "Concerted C–H insertion.",
+      "relevantConcept": "Stereospecific C–H oxidation",
+      "commonMistake": "Predicting racemisation.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 239,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

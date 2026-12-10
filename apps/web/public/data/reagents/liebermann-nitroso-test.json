@@ -1,0 +1,130 @@
+{
+  "reagentId": "liebermann-nitroso-test",
+  "name": "NaNO2 + Conc. H2SO4 (Liebermann's Nitroso Test)",
+  "formula": "NaNO2 + Conc. H2SO4",
+  "abbreviation": "NaNO2 / H2SO4 (Liebermann's)",
+  "category": "Special Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Liebermann's Nitroso Test",
+    "Phenol & 2° Amine Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenol (free para position)",
+    "2° Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenol",
+      "startingExample": "Phenol",
+      "product": "Deep green/blue indophenol -> Red on dilution -> Blue on NaOH",
+      "productExample": "Deep green/blue indophenol -> Red on dilution -> Blue on NaOH",
+      "conditions": "NaNO2 + conc. H2SO4, then H2O, then NaOH"
+    },
+    {
+      "startingGroup": "2° Amine (via R2N-NO)",
+      "startingExample": "2° Amine (via R2N-NO)",
+      "product": "Green/blue color on adding phenol + H2SO4",
+      "productExample": "Green/blue color on adding phenol + H2SO4",
+      "conditions": "NaNO2/HCl -> R2NNO + PhOH/H2SO4"
+    }
+  ],
+  "reactionConditions": [
+    "NaNO2 + conc. H2SO4, warm gently",
+    "Dilute with H2O, then basify with NaOH"
+  ],
+  "mechanismSummary": "Nitrous acid nitrosates phenol at the para position to p-nitrosophenol, which condenses with a second phenol molecule in H2SO4 to form deep blue-green indophenol hydrogen sulfate; dilution turns it red, and NaOH restores deep blue.",
+  "selectivity": {
+    "chemoselectivity": "Requires an open para position on the phenol.",
+    "regioselectivity": "Para-nitrosation.",
+    "stereoselectivity": "Planar conjugated indophenol dye."
+  },
+  "exceptions": [
+    "p-Cresol and p-nitrophenol fail Liebermann’s test because the para position is blocked!"
+  ],
+  "commonExamTraps": [
+    "Thinking p-cresol gives a positive Liebermann test—it fails because the para position is occupied!"
+  ],
+  "examples": [
+    {
+      "exampleId": "liebermann-nitroso-test-ex-1",
+      "title": "Phenol Color Sequence",
+      "question": "Predict the outcome when Phenol is treated with NaNO2 / H2SO4 (Liebermann's).",
+      "reactant": "Phenol",
+      "reagent": "NaNO2 / H2SO4 (Liebermann's)",
+      "conditions": "NaNO2 / H2SO4 (Liebermann's)",
+      "expectedProduct": "Deep green/blue -> Red (H2O) -> Deep blue (NaOH)",
+      "equation": "Phenol --(NaNO2 / H2SO4 (Liebermann's))--> Deep green/blue -> Red (H2O) -> Deep blue (NaOH)",
+      "stepByStepSolution": [
+        "Treat Phenol with NaNO2 / H2SO4 (Liebermann's).",
+        "Observe Deep green/blue -> Red (H2O) -> Deep blue (NaOH)."
+      ],
+      "explanation": "Indophenol indicator color change.",
+      "relevantConcept": "Phenol Color Sequence",
+      "commonMistake": "Misidentifying product or test observation for NaNO2 / H2SO4 (Liebermann's).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "liebermann-nitroso-test-ex-2",
+      "title": "p-Cresol Negative Test",
+      "question": "Predict the outcome when 4-Methylphenol (p-cresol) is treated with NaNO2 / H2SO4 (Liebermann's).",
+      "reactant": "4-Methylphenol (p-cresol)",
+      "reagent": "NaNO2 / H2SO4 (Liebermann's)",
+      "conditions": "NaNO2 / H2SO4 (Liebermann's)",
+      "expectedProduct": "Negative (no indophenol)",
+      "equation": "4-Methylphenol (p-cresol) --(NaNO2 / H2SO4 (Liebermann's))--> Negative (no indophenol)",
+      "stepByStepSolution": [
+        "Treat 4-Methylphenol (p-cresol) with NaNO2 / H2SO4 (Liebermann's).",
+        "Observe Negative (no indophenol)."
+      ],
+      "explanation": "Para position is blocked by -CH3.",
+      "relevantConcept": "p-Cresol Negative Test",
+      "commonMistake": "Misidentifying product or test observation for NaNO2 / H2SO4 (Liebermann's).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "liebermann-nitroso-test-ex-3",
+      "title": "2° Amine Detection",
+      "question": "Predict the outcome when N-Nitrosodiethylamine + Phenol + H2SO4 is treated with NaNO2 / H2SO4 (Liebermann's).",
+      "reactant": "N-Nitrosodiethylamine + Phenol + H2SO4",
+      "reagent": "NaNO2 / H2SO4 (Liebermann's)",
+      "conditions": "NaNO2 / H2SO4 (Liebermann's)",
+      "expectedProduct": "Blue/green -> Red -> Blue",
+      "equation": "N-Nitrosodiethylamine + Phenol + H2SO4 --(NaNO2 / H2SO4 (Liebermann's))--> Blue/green -> Red -> Blue",
+      "stepByStepSolution": [
+        "Treat N-Nitrosodiethylamine + Phenol + H2SO4 with NaNO2 / H2SO4 (Liebermann's).",
+        "Observe Blue/green -> Red -> Blue."
+      ],
+      "explanation": "N-Nitrosoamine transfers NO+ to phenol.",
+      "relevantConcept": "2° Amine Detection",
+      "commonMistake": "Misidentifying product or test observation for NaNO2 / H2SO4 (Liebermann's).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Lab Manual",
+    "Vogel Qualitative Organic Analysis"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 117,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,224 @@
+{
+  "reactionId": "clemmensen-reduction",
+  "name": "Clemmensen Reduction",
+  "aliases": [
+    "Zinc-Amalgam Deoxygenation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Reduction Reactions",
+  "reactants": [
+    "Aldehyde or Ketone (R–CO–R′)"
+  ],
+  "reagents": [
+    "Zn–Hg (Zinc amalgam) + Conc. HCl"
+  ],
+  "catalysts": [
+    "None"
+  ],
+  "conditions": [
+    "Reflux in concentrated HCl"
+  ],
+  "products": [
+    "Alkane / Methylene group (R–CH2–R′)"
+  ],
+  "equation": "R–CO–R′ + 4 [H] ──(Zn–Hg / conc. HCl)──▶ R–CH2–R′ + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aldehyde / Ketone",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "R'",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Alkane",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "R'",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Two-electron reduction at the zinc metal surface converts the protonated carbonyl group through carbenoid/organozinc intermediates to a –CH2– group.",
+    "electronMovement": "Zn → C=O⁺H → sequential electron + H⁺ transfers at Zn surface.",
+    "intermediates": [
+      "Surface-bound zinc carbenoid / radical species"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Carbonyl Protonation & Electron Transfer",
+        "description": "Conc. HCl protonates C=O; Zn transfers electrons.",
+        "electronMovement": "Zn → C=O⁺H"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Deoxygenation",
+        "description": "C–O bond cleaves as H2O, followed by second reduction and protonation to –CH2–.",
+        "electronMovement": "C–O → H2O; Zn → C"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "clem-ex-1",
+      "title": "Acetophenone to Ethylbenzene",
+      "question": "What is the product when acetophenone is heated with Zn–Hg and conc. HCl?",
+      "reactant": "C6H5COCH3",
+      "reagent": "Zn–Hg / conc. HCl",
+      "conditions": "Reflux",
+      "expectedProduct": "Ethylbenzene (C6H5CH2CH3)",
+      "equation": "C6H5COCH3 ──(Zn-Hg / conc. HCl)──▶ C6H5CH2CH3 + H2O",
+      "stepByStepSolution": [
+        "C=O is completely reduced to CH2."
+      ],
+      "explanation": "Used extensively after Friedel-Crafts acylation.",
+      "relevantConcept": "Carbonyl to methylene reduction",
+      "commonMistake": "Stopping at 1-phenylethanol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "clem-ex-2",
+      "title": "Chemoselectivity: Acid-Sensitive Groups",
+      "question": "Why should Wolff-Kishner reduction be used instead of Clemmensen for 4-hydroxyacetophenone with a tertiary alcohol?",
+      "reactant": "Keto-alcohol with acid-sensitive –OH",
+      "reagent": "Zn–Hg / conc. HCl vs NH2NH2/KOH",
+      "conditions": "Strongly acidic vs basic",
+      "expectedProduct": "Clemmensen dehydrates/substitutes the 3° –OH; Wolff-Kishner preserves it",
+      "equation": "HO–C(CH3)2–CH2COCH3 ──(NH2NH2/KOH)──▶ HO–C(CH3)2–CH2CH2CH3",
+      "stepByStepSolution": [
+        "Conc. HCl converts 3° alcohol to alkyl chloride or alkene.",
+        "Wolff-Kishner is basic and leaves –OH untouched."
+      ],
+      "explanation": "Choose Clemmensen for base-sensitive substrates (esters, halides) and Wolff-Kishner for acid-sensitive substrates (OH, acetals).",
+      "relevantConcept": "Clemmensen vs Wolff-Kishner selectivity",
+      "commonMistake": "Using Clemmensen on acid-sensitive substrates.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "clem-ex-3",
+      "title": "Base-Sensitive Substrate (Keto-Ester)",
+      "question": "Which reagent reduces the ketone of ethyl 4-oxopentanoate without hydrolysing the ester?",
+      "reactant": "CH3COCH2CH2COOC2H5",
+      "reagent": "Zn–Hg / conc. HCl (anhyd. EtOH/HCl)",
+      "conditions": "Acidic",
+      "expectedProduct": "Ethyl pentanoate (or pentanoic acid in aq. HCl)",
+      "equation": "CH3COCH2CH2COOR ──(Zn-Hg / HCl)──▶ CH3CH2CH2CH2COOR",
+      "stepByStepSolution": [
+        "Wolff-Kishner uses KOH/Δ which saponifies the ester and forms hydrazide.",
+        "Clemmensen under controlled HCl reduces only the ketone."
+      ],
+      "explanation": "Clemmensen avoids strong base.",
+      "relevantConcept": "Acidic vs basic deoxygenation",
+      "commonMistake": "Using NH2NH2 / KOH on an ester.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Cannot be used on acid-sensitive compounds (alkenes that hydrate, 3° alcohols, acetals)."
+  ],
+  "exceptions": [
+    "α,β-Unsaturated ketones may undergo C=C reduction or dimerisation."
+  ],
+  "importantObservations": [
+    "Complementary to Wolff-Kishner reduction."
+  ],
+  "relatedReactions": [
+    "wolff-kishner-reduction",
+    "friedel-crafts-acylation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

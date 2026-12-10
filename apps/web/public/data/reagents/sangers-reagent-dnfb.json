@@ -1,0 +1,130 @@
+{
+  "reagentId": "sangers-reagent-dnfb",
+  "name": "Sanger's Reagent (2,4-Dinitrofluorobenzene)",
+  "formula": "2,4-(NO2)2C6H3F",
+  "abbreviation": "Sanger's Reagent (2,4-DNFB)",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "SNAr",
+    "N-Terminal Amino Acid Sequencing"
+  ],
+  "compatibleFunctionalGroups": [
+    "N-Terminal Polypeptide",
+    "Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Polypeptide + 1. 2,4-DNFB, 2. 6M HCl, Δ",
+      "startingExample": "Polypeptide + 1. 2,4-DNFB, 2. 6M HCl, Δ",
+      "product": "Yellow DNP-N-terminal amino acid + free remaining amino acids",
+      "productExample": "Yellow DNP-N-terminal amino acid + free remaining amino acids",
+      "conditions": "1. NaHCO3, 2. 6M HCl, 110 °C"
+    },
+    {
+      "startingGroup": "Free amino acid / amine",
+      "startingExample": "Free amino acid / amine",
+      "product": "Yellow DNP-amino acid derivative",
+      "productExample": "Yellow DNP-amino acid derivative",
+      "conditions": "2,4-DNFB, NaHCO3, aq. EtOH"
+    }
+  ],
+  "reactionConditions": [
+    "1. Mild base (NaHCO3)",
+    "2. Total acid hydrolysis (6M HCl, Δ)"
+  ],
+  "mechanismSummary": "Two strongly electron-withdrawing -NO2 groups activate C–F toward fast SNAr displacement by the free N-terminal -NH2 of a peptide. Total acid hydrolysis cleaves all peptide bonds, leaving the yellow DNP-labeled N-terminal amino acid intact.",
+  "selectivity": {
+    "chemoselectivity": "Labels ONLY the N-terminal amino acid (plus ε-NH2 of lysine if present).",
+    "regioselectivity": "SNAr ipso at C–F.",
+    "stereoselectivity": "Retains amino acid configuration."
+  },
+  "exceptions": [
+    "Total acid hydrolysis destroys the rest of the peptide chain (unlike Edman’s reagent, which allows sequential cycles)."
+  ],
+  "commonExamTraps": [
+    "Confusing Sanger's reagent (destroys peptide during 6M HCl hydrolysis) with Edman's reagent (cleaves only N-terminal residue, leaving rest of peptide intact)."
+  ],
+  "examples": [
+    {
+      "exampleId": "sangers-reagent-dnfb-ex-1",
+      "title": "N-Terminal Identification of Ala-Gly-Val",
+      "question": "Predict the outcome when Ala-Gly-Val is treated with Sanger's Reagent (2,4-DNFB).",
+      "reactant": "Ala-Gly-Val",
+      "reagent": "Sanger's Reagent (2,4-DNFB)",
+      "conditions": "Sanger's Reagent (2,4-DNFB)",
+      "expectedProduct": "DNP-Ala + Gly + Val",
+      "equation": "Ala-Gly-Val --(Sanger's Reagent (2,4-DNFB))--> DNP-Ala + Gly + Val",
+      "stepByStepSolution": [
+        "Treat Ala-Gly-Val with Sanger's Reagent (2,4-DNFB).",
+        "Observe DNP-Ala + Gly + Val."
+      ],
+      "explanation": "SNAr labels N-terminal Ala before hydrolysis.",
+      "relevantConcept": "N-Terminal Identification of Ala-Gly-Val",
+      "commonMistake": "Misidentifying product or test observation for Sanger's Reagent (2,4-DNFB).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "sangers-reagent-dnfb-ex-2",
+      "title": "Why Fluorine is Best in SNAr",
+      "question": "Predict the outcome when 2,4-DNFB vs 2,4-DNCB is treated with Sanger's Reagent (2,4-DNFB).",
+      "reactant": "2,4-DNFB vs 2,4-DNCB",
+      "reagent": "Sanger's Reagent (2,4-DNFB)",
+      "conditions": "Sanger's Reagent (2,4-DNFB)",
+      "expectedProduct": "2,4-DNFB reacts much faster",
+      "equation": "2,4-DNFB vs 2,4-DNCB --(Sanger's Reagent (2,4-DNFB))--> 2,4-DNFB reacts much faster",
+      "stepByStepSolution": [
+        "Treat 2,4-DNFB vs 2,4-DNCB with Sanger's Reagent (2,4-DNFB).",
+        "Observe 2,4-DNFB reacts much faster."
+      ],
+      "explanation": "Rate-determining Meisenheimer addition is fastest for electronegative -F.",
+      "relevantConcept": "Why Fluorine is Best in SNAr",
+      "commonMistake": "Misidentifying product or test observation for Sanger's Reagent (2,4-DNFB).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "sangers-reagent-dnfb-ex-3",
+      "title": "Comparison with Edman",
+      "question": "Predict the outcome when Peptide sequencing is treated with Sanger's Reagent (2,4-DNFB).",
+      "reactant": "Peptide sequencing",
+      "reagent": "Sanger's Reagent (2,4-DNFB)",
+      "conditions": "Sanger's Reagent (2,4-DNFB)",
+      "expectedProduct": "Sanger identifies only 1st residue; Edman sequences sequentially",
+      "equation": "Peptide sequencing --(Sanger's Reagent (2,4-DNFB))--> Sanger identifies only 1st residue; Edman sequences sequentially",
+      "stepByStepSolution": [
+        "Treat Peptide sequencing with Sanger's Reagent (2,4-DNFB).",
+        "Observe Sanger identifies only 1st residue; Edman sequences sequentially."
+      ],
+      "explanation": "6M HCl hydrolyzes all internal peptide bonds.",
+      "relevantConcept": "Comparison with Edman",
+      "commonMistake": "Misidentifying product or test observation for Sanger's Reagent (2,4-DNFB).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Lehninger Biochemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 219,
+  "examTier": "JEE_MAIN_ADV"
+}

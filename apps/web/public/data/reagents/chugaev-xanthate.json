@@ -1,0 +1,128 @@
+{
+  "reagentId": "chugaev-xanthate",
+  "name": "Chugaev Xanthate Elimination System",
+  "formula": "CS2 + NaOH + MeI then Δ",
+  "abbreviation": "CS2 / NaOH / MeI, Δ",
+  "category": "Elimination Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Chugaev Elimination",
+    "Syn-Pyrolysis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alcohol (RCH2CH(OH)R')",
+      "startingExample": "Alcohol (RCH2CH(OH)R')",
+      "product": "Alkene (syn-elimination, no rearrangement)",
+      "productExample": "Alkene (syn-elimination, no rearrangement)",
+      "conditions": "1. NaOH/CS2/MeI, 2. Δ (150–200 °C)"
+    },
+    {
+      "startingGroup": "3,3-Dimethylbutan-2-ol",
+      "startingExample": "3,3-Dimethylbutan-2-ol",
+      "product": "3,3-Dimethylbut-1-ene (unrearranged)",
+      "productExample": "3,3-Dimethylbut-1-ene (unrearranged)",
+      "conditions": "Chugaev pyrolysis"
+    }
+  ],
+  "reactionConditions": [
+    "1. NaOH/NaH + CS2 + MeI (xanthate ester)",
+    "2. Pyrolysis (150–200 °C)"
+  ],
+  "mechanismSummary": "Converts an alcohol into a methyl xanthate ester (ROC(=S)SMe), which upon heating undergoes a concerted 6-membered cyclic Ei syn-elimination to give an alkene, COS, and MeSH without carbocation rearrangements.",
+  "selectivity": {
+    "chemoselectivity": "Avoids acid-catalyzed skeletal rearrangements completely.",
+    "regioselectivity": "Follows syn-β-H availability (often Zaitsev if syn-H is available, or Hofmann if hindered).",
+    "stereoselectivity": "100% syn-elimination."
+  },
+  "exceptions": [
+    "Alcohols without a syn-β-hydrogen cannot undergo Chugaev elimination."
+  ],
+  "commonExamTraps": [
+    "Predicting rearranged alkenes from hindered 2° alcohols—Chugaev is concerted Ei, so no rearrangement occurs!"
+  ],
+  "examples": [
+    {
+      "exampleId": "chugaev-xanthate-ex-1",
+      "title": "Unrearranged Alkene from Pinacolyl Alcohol",
+      "question": "Predict the major product when 3,3-Dimethylbutan-2-ol is treated with CS2 / NaOH / MeI, Δ.",
+      "reactant": "3,3-Dimethylbutan-2-ol",
+      "reagent": "CS2 / NaOH / MeI, Δ",
+      "conditions": "CS2 / NaOH / MeI, Δ",
+      "expectedProduct": "3,3-Dimethylbut-1-ene",
+      "equation": "3,3-Dimethylbutan-2-ol --(CS2 / NaOH / MeI, Δ)--> 3,3-Dimethylbut-1-ene",
+      "stepByStepSolution": [
+        "Apply CS2 / NaOH / MeI, Δ under standard conditions to 3,3-Dimethylbutan-2-ol.",
+        "Obtain 3,3-Dimethylbut-1-ene."
+      ],
+      "explanation": "Concerted pyrolysis avoids carbocation rearrangement.",
+      "relevantConcept": "Unrearranged Alkene from Pinacolyl Alcohol",
+      "commonMistake": "Confusing selectivity or stoichiometry of CS2 / NaOH / MeI, Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "chugaev-xanthate-ex-2",
+      "title": "Syn-Stereospecificity on Cyclohexanol",
+      "question": "Predict the major product when trans-2-Methylcyclohexanol is treated with CS2 / NaOH / MeI, Δ.",
+      "reactant": "trans-2-Methylcyclohexanol",
+      "reagent": "CS2 / NaOH / MeI, Δ",
+      "conditions": "CS2 / NaOH / MeI, Δ",
+      "expectedProduct": "1-Methylcyclohexene",
+      "equation": "trans-2-Methylcyclohexanol --(CS2 / NaOH / MeI, Δ)--> 1-Methylcyclohexene",
+      "stepByStepSolution": [
+        "Apply CS2 / NaOH / MeI, Δ under standard conditions to trans-2-Methylcyclohexanol.",
+        "Obtain 1-Methylcyclohexene."
+      ],
+      "explanation": "C-2 H is syn (cis) to xanthate oxygen.",
+      "relevantConcept": "Syn-Stereospecificity on Cyclohexanol",
+      "commonMistake": "Confusing selectivity or stoichiometry of CS2 / NaOH / MeI, Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "chugaev-xanthate-ex-3",
+      "title": "Gaseous Byproducts",
+      "question": "Predict the major product when ROH -> ROC(=S)SMe, Δ is treated with CS2 / NaOH / MeI, Δ.",
+      "reactant": "ROH -> ROC(=S)SMe, Δ",
+      "reagent": "CS2 / NaOH / MeI, Δ",
+      "conditions": "CS2 / NaOH / MeI, Δ",
+      "expectedProduct": "Alkene + COS↑ + CH3SH↑",
+      "equation": "ROH -> ROC(=S)SMe, Δ --(CS2 / NaOH / MeI, Δ)--> Alkene + COS↑ + CH3SH↑",
+      "stepByStepSolution": [
+        "Apply CS2 / NaOH / MeI, Δ under standard conditions to ROH -> ROC(=S)SMe, Δ.",
+        "Obtain Alkene + COS↑ + CH3SH↑."
+      ],
+      "explanation": "Volatile byproducts drive reaction forward.",
+      "relevantConcept": "Gaseous Byproducts",
+      "commonMistake": "Confusing selectivity or stoichiometry of CS2 / NaOH / MeI, Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 280,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

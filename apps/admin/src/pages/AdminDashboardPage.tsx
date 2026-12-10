@@ -89,6 +89,29 @@ export default function AdminDashboardPage() {
     [reactions, reagents]
   );
 
+  const integrityReport = useMemo(() => {
+    const rxnIds = new Set(reactions.map((r) => r.reactionId));
+    const regIds = new Set(reagents.map((r) => r.reagentId));
+    const qNorms = new Set<string>();
+    let duplicateQuestions = 0;
+    for (const q of questions) {
+      const norm = q.question.trim().toLowerCase().replace(/\s+/g, ' ');
+      if (qNorms.has(norm)) duplicateQuestions++;
+      qNorms.add(norm);
+    }
+    const lowExamples = reactions.filter((r) => (r.exampleCount ?? 0) < 3).length;
+    const unverifiedRxn = reactions.filter((r) => r.verificationStatus !== 'VERIFIED').length;
+    const unverifiedReg = reagents.filter((r) => r.verificationStatus !== 'VERIFIED').length;
+    return {
+      duplicateReactionIds: reactions.length - rxnIds.size,
+      duplicateReagentIds: reagents.length - regIds.size,
+      duplicateQuestions,
+      lowExamples,
+      unverifiedRxn,
+      unverifiedReg,
+    };
+  }, [reactions, reagents, questions]);
+
   const handleToggleVerify = async (
     targetCollection: 'reactions' | 'reagents',
     targetId: string,
@@ -156,21 +179,16 @@ export default function AdminDashboardPage() {
     URL.revokeObjectURL(url);
   };
 
-  const handleImportSubmit = async () => {
+  const handleImportSubmit = () => {
     try {
       const parsed = JSON.parse(importJson);
       if (!Array.isArray(parsed)) {
-        setStatusMessage('Import JSON must be an array of records.');
+        setStatusMessage('JSON payload must be an array of records.');
         return;
       }
-      if (!authToken) {
-        setStatusMessage(
-          `Validated JSON array (${parsed.length} items). Provide Bearer token to persist.`
-        );
-        return;
-      }
-      const data = await adminApi.importRecords(authToken, importType, parsed);
-      setStatusMessage(`Imported ${data.inserted}, Duplicates skipped: ${data.duplicates}`);
+      setStatusMessage(
+        `Validated ${importType} JSON array (${parsed.length} items). Read-only mode: commit updated JSON to data/*.json via GitHub.`
+      );
     } catch (err) {
       setStatusMessage(err instanceof Error ? err.message : 'Invalid JSON syntax.');
     }
@@ -205,6 +223,10 @@ export default function AdminDashboardPage() {
       </header>
 
       <main className="mx-auto max-w-7xl px-6 py-6">
+        <div className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs text-amber-900">
+          <strong>Fixed JSON Database (Read-Only on Vercel):</strong> All chemistry content is served from{' '}
+          <code>data/*.json</code>. Use <strong>Export</strong> to download updated JSON, commit changes to GitHub, and redeploy via Vercel.
+        </div>
         {statusMessage && (
           <div className="mb-4 flex items-center justify-between rounded-lg border border-blue-200 bg-blue-50 px-4 py-2.5 text-sm text-blue-900">
             <span>{statusMessage}</span>
@@ -306,7 +328,7 @@ export default function AdminDashboardPage() {
                       <th className="px-4 py-3">Chapter &amp; Category</th>
                       <th className="px-4 py-3">Examples</th>
                       <th className="px-4 py-3">Status</th>
-                      <th className="px-4 py-3 text-right">Actions</th>
+                      <th className="px-4 py-3 text-right">Record ID</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-200">
@@ -329,20 +351,8 @@ export default function AdminDashboardPage() {
                             {r.verificationStatus}
                           </span>
                         </td>
-                        <td className="px-4 py-3 text-right">
-                          <button
-                            onClick={() =>
-                              handleToggleVerify(
-                                'reactions',
-                                r.reactionId,
-                                r.verificationStatus,
-                                r.isPublished
-                              )
-                            }
-                            className="rounded-md border border-slate-300 px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-100"
-                          >
-                            {r.verificationStatus === 'VERIFIED' ? 'Mark Review' : 'Verify & Publish'}
-                          </button>
+                        <td className="px-4 py-3 text-right font-mono text-xs text-slate-500">
+                          {r.reactionId}
                         </td>
                       </tr>
                     ))}
@@ -418,6 +428,12 @@ export default function AdminDashboardPage() {
                     >
                       Export Reagents (JSON)
                     </button>
+                    <button
+                      onClick={() => handleExportJson('questions')}
+                      className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700"
+                    >
+                      Export Questions (JSON)
+                    </button>
                   </div>
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
@@ -437,7 +453,7 @@ export default function AdminDashboardPage() {
                       onClick={handleImportSubmit}
                       className="rounded-md bg-emerald-600 px-3 py-1.5 text-xs font-semibold text-white"
                     >
-                      Validate &amp; Import
+                      Validate JSON (Read-Only)
                     </button>
                   </div>
                   <textarea
@@ -452,21 +468,52 @@ export default function AdminDashboardPage() {
             )}
 
             {activeTab === 'audit' && (
-              <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="text-base font-bold text-[#0F2557]">Audit Logs</h3>
-                {auditLogs.length === 0 ? (
-                  <p className="mt-2 text-xs text-slate-500">
-                    Provide a Bearer token above to view live audit logs from Express `/api/admin/audit`.
-                  </p>
-                ) : (
-                  <ul className="mt-3 space-y-2 text-xs">
-                    {auditLogs.map((log) => (
-                      <li key={log.auditId} className="rounded border border-slate-200 p-2.5">
-                        <span className="font-bold text-blue-700">{log.action}</span> • {log.targetCollection}/{log.targetId} — {log.summary}
-                      </li>
-                    ))}
-                  </ul>
-                )}
+              <div className="space-y-4">
+                <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+                  <h3 className="text-base font-bold text-[#0F2557]">Fixed JSON Integrity &amp; Duplicate Audit</h3>
+                  <div className="mt-3 grid gap-3 sm:grid-cols-3 text-xs">
+                    <div className="rounded-lg border border-slate-200 p-3">
+                      <div className="text-slate-500">Duplicate Reaction IDs</div>
+                      <div className="mt-1 text-lg font-bold text-slate-900">{integrityReport.duplicateReactionIds}</div>
+                    </div>
+                    <div className="rounded-lg border border-slate-200 p-3">
+                      <div className="text-slate-500">Duplicate Reagent IDs</div>
+                      <div className="mt-1 text-lg font-bold text-slate-900">{integrityReport.duplicateReagentIds}</div>
+                    </div>
+                    <div className="rounded-lg border border-slate-200 p-3">
+                      <div className="text-slate-500">Duplicate Questions</div>
+                      <div className="mt-1 text-lg font-bold text-slate-900">{integrityReport.duplicateQuestions}</div>
+                    </div>
+                    <div className="rounded-lg border border-slate-200 p-3">
+                      <div className="text-slate-500">Reactions with &lt; 3 Examples</div>
+                      <div className="mt-1 text-lg font-bold text-slate-900">{integrityReport.lowExamples}</div>
+                    </div>
+                    <div className="rounded-lg border border-slate-200 p-3">
+                      <div className="text-slate-500">Unverified Reactions</div>
+                      <div className="mt-1 text-lg font-bold text-slate-900">{integrityReport.unverifiedRxn}</div>
+                    </div>
+                    <div className="rounded-lg border border-slate-200 p-3">
+                      <div className="text-slate-500">Unverified Reagents</div>
+                      <div className="mt-1 text-lg font-bold text-slate-900">{integrityReport.unverifiedReg}</div>
+                    </div>
+                  </div>
+                </div>
+                <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+                  <h3 className="text-base font-bold text-[#0F2557]">Local Dev Audit Logs</h3>
+                  {auditLogs.length === 0 ? (
+                    <p className="mt-2 text-xs text-slate-500">
+                      Live audit logs are available only when connected to a local dev server. On Vercel, content changes are tracked via Git commits.
+                    </p>
+                  ) : (
+                    <ul className="mt-3 space-y-2 text-xs">
+                      {auditLogs.map((log) => (
+                        <li key={log.auditId} className="rounded border border-slate-200 p-2.5">
+                          <span className="font-bold text-blue-700">{log.action}</span> • {log.targetCollection}/{log.targetId} — {log.summary}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
               </div>
             )}
           </>

@@ -1,0 +1,236 @@
+{
+  "reactionId": "gabriel-malonic-ester-synthesis",
+  "name": "Gabriel–Malonic Ester Synthesis",
+  "aliases": [
+    "Phthalimidomalonate α-Amino Acid Synthesis"
+  ],
+  "chapter": "Biomolecules",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Diethyl phthalimidomalonate",
+    "1°/2° Alkyl halide (R-X)"
+  ],
+  "reagents": [
+    "1. NaOEt / EtOH",
+    "2. R-X",
+    "3. H3O+, Δ"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "EtOH base alkylation, then acid hydrolysis + decarboxylation"
+  ],
+  "products": [
+    "Racemic (±)-α-amino acid (RCH(NH2)COOH) + Phthalic acid + CO2"
+  ],
+  "equation": "Phthalimidomalonate ──(1. NaOEt, R-X 2. H3O⁺, Δ)──▶ R-CH(NH2)COOH + CO2",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Phthalimidomalonate",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "PhthN",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "(COOEt)2",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "α-Amino Acid",
+      "width": 215,
+      "height": 92,
+      "nodes": [
+        {
+          "id": "r",
+          "label": "R",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "id": "ca",
+          "label": "CH(NH2)",
+          "x": 74,
+          "y": 58
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 132,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 132,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "oh",
+          "label": "OH",
+          "x": 180,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "r",
+          "to": "ca",
+          "order": 1
+        },
+        {
+          "from": "ca",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "oh",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Combines Gabriel phthalimide (protected -NH2) with malonic ester synthesis: base deprotonates the α-C–H, SN2 alkylation installs R, and acid hydrolysis + decarboxylation cleaves both esters, phthalimide, and one CO2.",
+    "electronMovement": "EtO⁻ removes α-H → SN2 on R–X → Hydrolysis of esters & phthalimide + -CO2.",
+    "intermediates": [
+      "Alkylated diethyl phthalimidomalonate"
+    ],
+    "stereochemistry": "Yields racemic (±)-α-amino acids.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Enolate Alkylation",
+        "description": "NaOEt + R–X installs alkyl side chain on malonate carbon.",
+        "electronMovement": "EtO⁻ removes α-H → SN2 on R–X → Hydrolysis of esters & phthalimide + -CO2."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydrolysis & Decarboxylation",
+        "description": "H3O+/Δ removes phthaloyl, both ethyls, and one -COOH as CO2.",
+        "electronMovement": "EtO⁻ removes α-H → SN2 on R–X → Hydrolysis of esters & phthalimide + -CO2."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "gabriel-malonic-ester-synthesis-ex-1",
+      "title": "Phenylalanine Synthesis",
+      "question": "Predict the major product when PhCH2Cl + Phthalimidomalonate undergoes Gabriel–Malonic Ester Synthesis with 1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ.",
+      "reactant": "PhCH2Cl + Phthalimidomalonate",
+      "reagent": "1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ",
+      "conditions": "EtOH base alkylation, then acid hydrolysis + decarboxylation",
+      "expectedProduct": "(±)-Phenylalanine",
+      "equation": "PhCH2Cl + Phthalimidomalonate --(1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ)--> (±)-Phenylalanine",
+      "stepByStepSolution": [
+        "Treat PhCH2Cl + Phthalimidomalonate with 1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ.",
+        "Major product: (±)-Phenylalanine."
+      ],
+      "explanation": "Benzyl chloride installs the Phe side chain.",
+      "relevantConcept": "Phenylalanine Synthesis",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Gabriel–Malonic Ester Synthesis.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "gabriel-malonic-ester-synthesis-ex-2",
+      "title": "Leucine Synthesis",
+      "question": "Predict the major product when (CH3)2CHCH2Br + Phthalimidomalonate undergoes Gabriel–Malonic Ester Synthesis with 1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ.",
+      "reactant": "(CH3)2CHCH2Br + Phthalimidomalonate",
+      "reagent": "1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ",
+      "conditions": "EtOH base alkylation, then acid hydrolysis + decarboxylation",
+      "expectedProduct": "(±)-Leucine",
+      "equation": "(CH3)2CHCH2Br + Phthalimidomalonate --(1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ)--> (±)-Leucine",
+      "stepByStepSolution": [
+        "Treat (CH3)2CHCH2Br + Phthalimidomalonate with 1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ.",
+        "Major product: (±)-Leucine."
+      ],
+      "explanation": "Isobutyl bromide gives leucine.",
+      "relevantConcept": "Leucine Synthesis",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Gabriel–Malonic Ester Synthesis.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "gabriel-malonic-ester-synthesis-ex-3",
+      "title": "Aspartic Acid Synthesis",
+      "question": "Predict the major product when ClCH2COOEt + Phthalimidomalonate undergoes Gabriel–Malonic Ester Synthesis with 1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ.",
+      "reactant": "ClCH2COOEt + Phthalimidomalonate",
+      "reagent": "1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ",
+      "conditions": "EtOH base alkylation, then acid hydrolysis + decarboxylation",
+      "expectedProduct": "(±)-Aspartic acid",
+      "equation": "ClCH2COOEt + Phthalimidomalonate --(1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ)--> (±)-Aspartic acid",
+      "stepByStepSolution": [
+        "Treat ClCH2COOEt + Phthalimidomalonate with 1. NaOEt / EtOH, 2. R-X, 3. H3O+, Δ.",
+        "Major product: (±)-Aspartic acid."
+      ],
+      "explanation": "Installs -CH2COOH side chain.",
+      "relevantConcept": "Aspartic Acid Synthesis",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Gabriel–Malonic Ester Synthesis.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "3° alkyl halides and aryl halides fail SN2 alkylation."
+  ],
+  "exceptions": [
+    "Higher yield than Strecker for complex side chains."
+  ],
+  "importantObservations": [
+    "Classic hybrid of Gabriel and Malonic ester syntheses."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

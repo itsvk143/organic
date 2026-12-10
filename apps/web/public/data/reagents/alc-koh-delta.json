@@ -1,0 +1,129 @@
+{
+  "reagentId": "alc-koh-delta",
+  "name": "Alcoholic Potassium Hydroxide",
+  "formula": "KOH / EtOH, Δ",
+  "abbreviation": "Alc. KOH / Δ",
+  "category": "Elimination Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "E2 Dehydrohalogenation",
+    "Zaitsev Elimination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl Halide",
+    "Vicinal Dihalide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2-Bromobutane",
+      "startingExample": "2-Bromobutane",
+      "product": "But-2-ene (Zaitsev major, trans > cis)",
+      "productExample": "But-2-ene (Zaitsev major, trans > cis)",
+      "conditions": "Alc. KOH, Δ"
+    },
+    {
+      "startingGroup": "1,2-Dibromoethane",
+      "startingExample": "1,2-Dibromoethane",
+      "product": "Vinyl bromide (stops at alkene; NaNH2 needed for alkyne)",
+      "productExample": "Vinyl bromide (stops at alkene; NaNH2 needed for alkyne)",
+      "conditions": "Alc. KOH, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "KOH dissolved in ethanol",
+    "Heat (Δ)"
+  ],
+  "mechanismSummary": "Strong ethoxide/hydroxide base abstracts a β-hydrogen anti-periplanar to the leaving halide in a concerted E2 transition state to form the more substituted Zaitsev alkene.",
+  "selectivity": {
+    "chemoselectivity": "Contrast with aq. KOH (SN2 substitution to alcohol).",
+    "regioselectivity": "Follows Zaitsev rule (more substituted, more stable alkene) unless leaving group is poor (e.g. -F or -NR3+).",
+    "stereoselectivity": "Strict anti-periplanar E2 elimination; gives (E)-alkene preferentially."
+  },
+  "exceptions": [
+    "Alkyl fluorides (RF) and quaternary ammonium salts give Hofmann (less substituted) alkenes."
+  ],
+  "commonExamTraps": [
+    "Confusing aq. KOH (substitution -> alcohol) with alc. KOH (elimination -> alkene)."
+  ],
+  "examples": [
+    {
+      "exampleId": "alc-koh-delta-ex-1",
+      "title": "Zaitsev Elimination",
+      "question": "Predict the major product when 2-Bromobutane is treated with Alc. KOH / Δ.",
+      "reactant": "2-Bromobutane",
+      "reagent": "Alc. KOH / Δ",
+      "conditions": "Alc. KOH / Δ",
+      "expectedProduct": "trans-But-2-ene (major)",
+      "equation": "2-Bromobutane --(Alc. KOH / Δ)--> trans-But-2-ene (major)",
+      "stepByStepSolution": [
+        "Apply Alc. KOH / Δ under standard conditions to 2-Bromobutane.",
+        "Obtain trans-But-2-ene (major)."
+      ],
+      "explanation": "More substituted internal alkene dominates via E2.",
+      "relevantConcept": "Zaitsev Elimination",
+      "commonMistake": "Confusing selectivity or stoichiometry of Alc. KOH / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "alc-koh-delta-ex-2",
+      "title": "Anti-Periplanar Cyclohexane E2",
+      "question": "Predict the major product when trans-1-Bromo-2-methylcyclohexane is treated with Alc. KOH / Δ.",
+      "reactant": "trans-1-Bromo-2-methylcyclohexane",
+      "reagent": "Alc. KOH / Δ",
+      "conditions": "Alc. KOH / Δ",
+      "expectedProduct": "3-Methylcyclohexene (Hofmann-like due to anti-H)",
+      "equation": "trans-1-Bromo-2-methylcyclohexane --(Alc. KOH / Δ)--> 3-Methylcyclohexene (Hofmann-like due to anti-H)",
+      "stepByStepSolution": [
+        "Apply Alc. KOH / Δ under standard conditions to trans-1-Bromo-2-methylcyclohexane.",
+        "Obtain 3-Methylcyclohexene (Hofmann-like due to anti-H)."
+      ],
+      "explanation": "Only C-6 has an anti-periplanar trans-H when Br is axial.",
+      "relevantConcept": "Anti-Periplanar Cyclohexane E2",
+      "commonMistake": "Confusing selectivity or stoichiometry of Alc. KOH / Δ.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "alc-koh-delta-ex-3",
+      "title": "Vicinal Dihalide to Vinyl Halide",
+      "question": "Predict the major product when 1,2-Dibromopropane is treated with Alc. KOH / Δ.",
+      "reactant": "1,2-Dibromopropane",
+      "reagent": "Alc. KOH / Δ",
+      "conditions": "Alc. KOH / Δ",
+      "expectedProduct": "1-Bromopropene",
+      "equation": "1,2-Dibromopropane --(Alc. KOH / Δ)--> 1-Bromopropene",
+      "stepByStepSolution": [
+        "Apply Alc. KOH / Δ under standard conditions to 1,2-Dibromopropane.",
+        "Obtain 1-Bromopropene."
+      ],
+      "explanation": "Alc. KOH removes 1 equiv HBr; NaNH2 is needed for the second step.",
+      "relevantConcept": "Vicinal Dihalide to Vinyl Halide",
+      "commonMistake": "Confusing selectivity or stoichiometry of Alc. KOH / Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 81,
+  "examTier": "NCERT_CORE"
+}

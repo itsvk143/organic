@@ -1,0 +1,131 @@
+{
+  "reagentId": "acetoacetic-ester-naoet",
+  "name": "Ethyl Acetoacetate + Sodium Ethoxide",
+  "formula": "CH3COCH2COOEt / NaOEt",
+  "abbreviation": "EAA / NaOEt",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Acetoacetic Ester Synthesis",
+    "Enolate Alkylation",
+    "Decarboxylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alkyl Halide",
+    "2° Alkyl Halide",
+    "Acid Chloride"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "RBr (1°/2° halide)",
+      "startingExample": "RBr (1°/2° halide)",
+      "product": "Substituted methyl ketone (RCH2COCH3)",
+      "productExample": "Substituted methyl ketone (RCH2COCH3)",
+      "conditions": "1. NaOEt, 2. RBr, 3. dil. H3O+ or NaOH, Δ"
+    },
+    {
+      "startingGroup": "EAA + conc. KOH",
+      "startingExample": "EAA + conc. KOH",
+      "product": "Acetic acid (acid cleavage)",
+      "productExample": "Acetic acid (acid cleavage)",
+      "conditions": "Conc. KOH / Δ (retro-Claisen)"
+    }
+  ],
+  "reactionConditions": [
+    "NaOEt / EtOH",
+    "RBr alkylation",
+    "Dilute H3O+ or dil. NaOH + Δ (ketonic hydrolysis)"
+  ],
+  "mechanismSummary": "NaOEt deprotonates ethyl acetoacetate (pKa ≈ 11) at the central methylene carbon. SN2 alkylation followed by dilute acid/base hydrolysis gives a β-keto acid that thermally decarboxylates to a substituted methyl ketone (RCH2COCH3, 3-carbon acetone homologation).",
+  "selectivity": {
+    "chemoselectivity": "Dilute acid/base gives ketonic cleavage (RCH2COCH3); concentrated alcoholic KOH gives acid cleavage (RCH2COOH + CH3COOH).",
+    "regioselectivity": "Kinetic/thermodynamic deprotonation with 1 equiv NaOEt occurs at the doubly α-methylene carbon; 2 equiv LDA/BuLi is needed to deprotonate the terminal methyl.",
+    "stereoselectivity": "Decarboxylation forms achiral/racemic ketones."
+  },
+  "exceptions": [
+    "Concentrated base triggers retro-Claisen acid cleavage instead of ketonic decarboxylation."
+  ],
+  "commonExamTraps": [
+    "Confusing ketonic hydrolysis (dilute H+/OH- -> RCH2COCH3) with acid cleavage (conc. KOH -> RCH2COOH)."
+  ],
+  "examples": [
+    {
+      "exampleId": "acetoacetic-ester-naoet-ex-1",
+      "title": "Synthesis of 4-Phenylbutan-2-one",
+      "question": "Predict the product of EAA + 1. NaOEt, 2. PhCH2Cl, 3. dil. H3O+, Δ.",
+      "reactant": "PhCH2Cl",
+      "reagent": "EAA / NaOEt",
+      "conditions": "1. EAA / NaOEt, 2. dil. H3O+, Δ",
+      "expectedProduct": "4-Phenylbutan-2-one (PhCH2CH2COCH3)",
+      "equation": "CH3COCH2COOEt + PhCH2Cl -> PhCH2CH2COCH3 + CO2",
+      "stepByStepSolution": [
+        "Enolate attacks benzyl chloride.",
+        "Dilute hydrolysis + decarboxylation removes COOEt as CO2."
+      ],
+      "explanation": "Three-carbon acetone homologation.",
+      "relevantConcept": "Acetoacetic ester synthesis.",
+      "commonMistake": "Writing 3-phenylpropanoic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "acetoacetic-ester-naoet-ex-2",
+      "title": "Dilute vs Concentrated Base Cleavage",
+      "question": "What forms when ethyl 2-ethylacetoacetate is heated with CONCENTRATED alcoholic KOH?",
+      "reactant": "CH3COCH(Et)COOEt",
+      "reagent": "EAA / NaOEt",
+      "conditions": "Conc. alc. KOH, Δ, then H+",
+      "expectedProduct": "Butanoic acid + Acetic acid",
+      "equation": "CH3COCH(Et)COOEt + 2 KOH -> CH3COOK + EtCH2COOK",
+      "stepByStepSolution": [
+        "Concentrated OH- attacks the ketone carbonyl and triggers retro-Claisen C-C cleavage."
+      ],
+      "explanation": "Acid cleavage vs ketonic cleavage.",
+      "relevantConcept": "Retro-Claisen cleavage of β-keto esters.",
+      "commonMistake": "Predicting pentan-2-one (ketonic cleavage).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "acetoacetic-ester-naoet-ex-3",
+      "title": "Dianion Alkylation at Terminal Methyl",
+      "question": "Where does alkylation occur if EAA is treated with 2 equiv LDA/BuLi followed by 1 equiv MeI?",
+      "reactant": "CH3COCH2COOEt",
+      "reagent": "EAA / NaOEt",
+      "conditions": "1. 2 equiv LDA/THF, 2. 1 equiv MeI",
+      "expectedProduct": "Ethyl 3-oxopentanoate (CH3CH2COCH2COOEt)",
+      "equation": "CH3COCH2COOEt -> CH3CH2COCH2COOEt",
+      "stepByStepSolution": [
+        "2 equiv strong base forms the dianion; the more basic terminal carbanion reacts selectively with MeI."
+      ],
+      "explanation": "Weiler dianion regioselective alkylation.",
+      "relevantConcept": "Dianion vs monoanion alkylation.",
+      "commonMistake": "Alkylating the central CH2.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 183,
+  "examTier": "JEE_MAIN_ADV"
+}

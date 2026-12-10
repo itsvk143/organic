@@ -1,0 +1,130 @@
+{
+  "reagentId": "nitration-hno3-h2so4",
+  "name": "Nitration Mixture (Mixed Acid)",
+  "formula": "Conc. HNO3 + Conc. H2SO4",
+  "abbreviation": "Conc. HNO3 / H2SO4",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Electrophilic Aromatic Nitration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arene",
+    "Alkylbenzene",
+    "Haloarene",
+    "Deactivated Arene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzene",
+      "startingExample": "Benzene",
+      "product": "Nitrobenzene (C6H5NO2)",
+      "productExample": "Nitrobenzene (C6H5NO2)",
+      "conditions": "Conc. HNO3 + Conc. H2SO4, 323–333 K"
+    },
+    {
+      "startingGroup": "Aniline (anomalous)",
+      "startingExample": "Aniline (anomalous)",
+      "product": "51% para + 47% meta + 2% ortho",
+      "productExample": "51% para + 47% meta + 2% ortho",
+      "conditions": "Conc. HNO3 + Conc. H2SO4, 288 K"
+    }
+  ],
+  "reactionConditions": [
+    "Conc. HNO3 + Conc. H2SO4",
+    "323–333 K (benzene)"
+  ],
+  "mechanismSummary": "H2SO4 protonates HNO3 (acting as a base!) to generate the nitronium ion electrophile (NO2+), which undergoes EAS with aromatic rings.",
+  "selectivity": {
+    "chemoselectivity": "Nitric acid acts as a base and sulfuric acid as an acid.",
+    "regioselectivity": "Ortho/para on activating/haloarene rings; meta on -NO2, -COR, -COOH, -CN, and -NH3+.",
+    "stereoselectivity": "Planar aromatic."
+  },
+  "exceptions": [
+    "Aniline gives 47% m-nitroaniline because strong H2SO4 protonates aniline to meta-directing PhNH3+! Protect as acetanilide for clean p-nitroaniline."
+  ],
+  "commonExamTraps": [
+    "Predicting only o/p-nitroaniline from aniline + HNO3/H2SO4—47% meta-nitroaniline forms due to anilinium ion!"
+  ],
+  "examples": [
+    {
+      "exampleId": "nitration-hno3-h2so4-ex-1",
+      "title": "Benzene Nitration",
+      "question": "Predict the major product when Benzene is treated with Conc. HNO3 / H2SO4.",
+      "reactant": "Benzene",
+      "reagent": "Conc. HNO3 / H2SO4",
+      "conditions": "Conc. HNO3 / H2SO4",
+      "expectedProduct": "Nitrobenzene",
+      "equation": "Benzene --(Conc. HNO3 / H2SO4)--> Nitrobenzene",
+      "stepByStepSolution": [
+        "Apply Conc. HNO3 / H2SO4 under standard conditions to Benzene.",
+        "Obtain Nitrobenzene."
+      ],
+      "explanation": "NO2+ is the active electrophile.",
+      "relevantConcept": "Benzene Nitration",
+      "commonMistake": "Confusing selectivity or stoichiometry of Conc. HNO3 / H2SO4.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nitration-hno3-h2so4-ex-2",
+      "title": "Aniline Nitration Anomaly",
+      "question": "Predict the major product when Aniline is treated with Conc. HNO3 / H2SO4.",
+      "reactant": "Aniline",
+      "reagent": "Conc. HNO3 / H2SO4",
+      "conditions": "Conc. HNO3 / H2SO4",
+      "expectedProduct": "p-Nitroaniline (51%) + m-Nitroaniline (47%) + o- (2%)",
+      "equation": "Aniline --(Conc. HNO3 / H2SO4)--> p-Nitroaniline (51%) + m-Nitroaniline (47%) + o- (2%)",
+      "stepByStepSolution": [
+        "Apply Conc. HNO3 / H2SO4 under standard conditions to Aniline.",
+        "Obtain p-Nitroaniline (51%) + m-Nitroaniline (47%) + o- (2%)."
+      ],
+      "explanation": "Protonation forms meta-directing PhNH3+.",
+      "relevantConcept": "Aniline Nitration Anomaly",
+      "commonMistake": "Confusing selectivity or stoichiometry of Conc. HNO3 / H2SO4.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nitration-hno3-h2so4-ex-3",
+      "title": "Phenol to Picric Acid",
+      "question": "Predict the major product when Phenol is treated with Conc. HNO3 / H2SO4.",
+      "reactant": "Phenol",
+      "reagent": "Conc. HNO3 / H2SO4",
+      "conditions": "Conc. HNO3 / H2SO4",
+      "expectedProduct": "2,4,6-Trinitrophenol (Picric acid)",
+      "equation": "Phenol --(Conc. HNO3 / H2SO4)--> 2,4,6-Trinitrophenol (Picric acid)",
+      "stepByStepSolution": [
+        "Apply Conc. HNO3 / H2SO4 under standard conditions to Phenol.",
+        "Obtain 2,4,6-Trinitrophenol (Picric acid)."
+      ],
+      "explanation": "Strongly activated ring undergoes trinitration (low yield due to oxidation; better via disulfonic acid).",
+      "relevantConcept": "Phenol to Picric Acid",
+      "commonMistake": "Confusing selectivity or stoichiometry of Conc. HNO3 / H2SO4.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 73,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,124 @@
+{
+  "reagentId": "pida",
+  "name": "Phenyliodine(III) Diacetate (PIDA)",
+  "formula": "PhI(OAc)2",
+  "abbreviation": "PIDA",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Hypervalent Iodine(III) Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Hydroquinone",
+    "1,2-Diol",
+    "Primary Amide (with base)",
+    "1° Alcohol (with TEMPO)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Hydroquinone",
+      "startingExample": "1,4-Dihydroxybenzene",
+      "product": "p-Benzoquinone",
+      "productExample": "p-Benzoquinone",
+      "conditions": "MeOH or CH2Cl2, 25 °C"
+    },
+    {
+      "startingGroup": "Primary Amide (Hofmann-like)",
+      "startingExample": "RCONH2",
+      "product": "Primary Amine (1 C less)",
+      "productExample": "RNH2",
+      "conditions": "PhI(OAc)2, KOH/MeOH or H2O"
+    }
+  ],
+  "reactionConditions": [
+    "MeOH, MeCN, or CH2Cl2, 25 °C"
+  ],
+  "mechanismSummary": "Mild I(III) reagent transfers two electrons (I(III) → I(I), forming PhI + 2 AcOH); oxidises hydroquinones cleanly and triggers Hofmann-type 1,2-migration of amides without Br2.",
+  "selectivity": {
+    "chemoselectivity": "Metal-free, bromine-free oxidant.",
+    "regioselectivity": "Hydroquinone → quinone; 1,2-diol cleavage.",
+    "stereoselectivity": "Retention of configuration in amide rearrangement."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Thinking PIDA is as strong as DMP/IBX (PIDA is I(III) and does not oxidise simple alcohols rapidly without TEMPO)."
+  ],
+  "examples": [
+    {
+      "exampleId": "pida-ex-1",
+      "title": "Hydroquinone to Quinone",
+      "question": "Predict the product: 1,4-dihydroxybenzene + PhI(OAc)2 / MeOH.",
+      "reactant": "Hydroquinone",
+      "reagent": "PIDA",
+      "conditions": "25 °C",
+      "expectedProduct": "p-Benzoquinone + PhI + 2 AcOH",
+      "equation": "Hydroquinone + PhI(OAc)2 ──▶ p-Benzoquinone + PhI + 2 AcOH",
+      "stepByStepSolution": [
+        "2e⁻ oxidation."
+      ],
+      "explanation": "Clean quinone prep.",
+      "relevantConcept": "PIDA oxidation",
+      "commonMistake": "Expecting aromatic acetoxylation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pida-ex-2",
+      "title": "Bromine-Free Hofmann Rearrangement",
+      "question": "What is formed when PhCONH2 reacts with PhI(OAc)2 in aq. MeCN?",
+      "reactant": "Benzamide",
+      "reagent": "PIDA",
+      "conditions": "MeCN/H2O, 25 °C",
+      "expectedProduct": "Aniline + CO2",
+      "equation": "PhCONH2 ──(PIDA, H2O)──▶ PhNH2 + CO2",
+      "stepByStepSolution": [
+        "I(III) forms N-iodo-like intermediate, triggering 1,2-phenyl shift."
+      ],
+      "explanation": "Mild alternative to Br2/NaOH.",
+      "relevantConcept": "Hypervalent iodine Hofmann",
+      "commonMistake": "Writing benzylamine.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "pida-ex-3",
+      "title": "PIDA + TEMPO",
+      "question": "What is the role of PIDA when paired with catalytic TEMPO for 1° alcohol oxidation?",
+      "reactant": "RCH2OH + TEMPO + PIDA",
+      "reagent": "PIDA",
+      "conditions": "CH2Cl2, 25 °C",
+      "expectedProduct": "RCHO (PIDA regenerates TEMPO⁺)",
+      "equation": "RCH2OH ──(cat. TEMPO, PIDA)──▶ RCHO",
+      "stepByStepSolution": [
+        "PIDA serves as stoichiometric co-oxidant in organic solvent."
+      ],
+      "explanation": "Water-free Anelli oxidation.",
+      "relevantConcept": "TEMPO/PIDA system",
+      "commonMistake": "Thinking PIDA oxidises 1° alcohol alone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 237,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

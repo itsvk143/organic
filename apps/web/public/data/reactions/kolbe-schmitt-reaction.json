@@ -1,0 +1,353 @@
+{
+  "reactionId": "kolbe-schmitt-reaction",
+  "name": "Kolbe-Schmitt Reaction",
+  "aliases": [
+    "Kolbe's Reaction"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "Sodium phenoxide (C6H5ONa)"
+  ],
+  "reagents": [
+    "CO2 (Carbon dioxide)",
+    "followed by H3O⁺"
+  ],
+  "catalysts": [
+    "None (pressure & heat)"
+  ],
+  "conditions": [
+    "400 K, 4–7 atm CO2 pressure",
+    "Acidification with dil. HCl"
+  ],
+  "products": [
+    "Salicylic acid (2-Hydroxybenzoic acid)"
+  ],
+  "equation": "C6H5ONa + CO2 ──(400 K, 4–7 atm)──▶ o-(HO)C6H4COONa ──(H⁺)──▶ o-(HO)C6H4COOH",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Phenoxide",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "ONa",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Salicylic Acid",
+      "width": 185,
+      "height": 128,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 61
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 95
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 112
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 95
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 61
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 118.44,
+          "y": 42
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 118.44,
+          "y": 6,
+          "lonePairs": 2
+        },
+        {
+          "id": "rg",
+          "label": "OH",
+          "x": 151.44,
+          "y": 61
+        },
+        {
+          "id": "ortho",
+          "label": "OH",
+          "x": 56,
+          "y": 8
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "rg",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "ortho",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Phenoxide ion undergoes electrophilic aromatic substitution with weak electrophile CO2 at the ortho position (stabilised by Na⁺ chelation), followed by protonation.",
+    "electronMovement": "Phenoxide ortho-C → CO2 carbon; C=O π-bond → O⁻ → Tautomerisation → Acidification.",
+    "intermediates": [
+      "Chelated sodium salicylate transition state"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Phenoxide Formation",
+        "description": "Phenol reacts with NaOH to form nucleophilic sodium phenoxide.",
+        "electronMovement": "OH⁻ → PhOH"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Electrophilic Attack by CO2",
+        "description": "Ortho carbon of phenoxide attacks CO2 under 4–7 atm at 400 K.",
+        "electronMovement": "Ortho-C → C=O of CO2"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Tautomerisation & Acidification",
+        "description": "Aromaticity is restored and dil. HCl protonates the carboxylate to salicylic acid.",
+        "electronMovement": "H⁺ transfer to O⁻ and COO⁻"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "ks-ex-1",
+      "title": "Synthesis of Salicylic Acid",
+      "question": "Identify X and Y: Phenol + NaOH → X; X + CO2 (400 K, 4–7 atm) → [H⁺] → Y.",
+      "reactant": "Phenol",
+      "reagent": "NaOH, then CO2 / H⁺",
+      "conditions": "400 K, 4–7 atm",
+      "expectedProduct": "X = Sodium phenoxide, Y = Salicylic acid",
+      "equation": "C6H5OH ──(NaOH)──▶ C6H5ONa ──(CO2, 400K, H⁺)──▶ 2-Hydroxybenzoic acid",
+      "stepByStepSolution": [
+        "NaOH converts phenol to phenoxide.",
+        "CO2 carboxylates at ortho position.",
+        "Acidification gives salicylic acid."
+      ],
+      "explanation": "Salicylic acid is the precursor to aspirin (acetylsalicylic acid).",
+      "relevantConcept": "Kolbe carboxylation of phenoxide",
+      "commonMistake": "Thinking phenol reacts directly with CO2 without NaOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ks-ex-2",
+      "title": "Effect of Counter-ion (Na⁺ vs K⁺)",
+      "question": "What is the major product when potassium phenoxide reacts with CO2 at 450 K?",
+      "reactant": "C6H5OK",
+      "reagent": "CO2, then H⁺",
+      "conditions": "450 K, pressure",
+      "expectedProduct": "4-Hydroxybenzoic acid (para isomer)",
+      "equation": "C6H5OK + CO2 ──(450 K, H⁺)──▶ p-(HO)C6H4COOH",
+      "stepByStepSolution": [
+        "Larger K⁺ does not chelate the ortho oxygen and CO2 tightly.",
+        "Less sterically hindered para position becomes major."
+      ],
+      "explanation": "Counter-ion size controls ortho vs para selectivity in Kolbe-Schmitt.",
+      "relevantConcept": "Chelation control (Na⁺ → ortho, K⁺ → para)",
+      "commonMistake": "Assuming K⁺ also gives ortho-salicylic acid.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "ks-ex-3",
+      "title": "Aspirin Synthesis Follow-up",
+      "question": "How is the product of Kolbe reaction converted into aspirin?",
+      "reactant": "Salicylic acid",
+      "reagent": "(CH3CO)2O / H⁺",
+      "conditions": "Warm",
+      "expectedProduct": "Acetylsalicylic acid (Aspirin)",
+      "equation": "o-(HO)C6H4COOH + (CH3CO)2O ──(H⁺)──▶ o-(CH3COO)C6H4COOH + CH3COOH",
+      "stepByStepSolution": [
+        "Phenolic –OH is acetylated by acetic anhydride in presence of H2SO4/H3PO4."
+      ],
+      "explanation": "Classic NCERT two-step sequence: Phenol → Salicylic acid → Aspirin.",
+      "relevantConcept": "Phenol to Aspirin sequence",
+      "commonMistake": "Acetylating the –COOH instead of the phenolic –OH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Unactivated benzene or deactivated phenols do not react with weak electrophile CO2."
+  ],
+  "exceptions": [
+    "Potassium phenoxide at higher temperature gives para-hydroxybenzoic acid as major product."
+  ],
+  "importantObservations": [
+    "Electrophile is CO2 (neutral, weak electrophile)."
+  ],
+  "relatedReactions": [
+    "reimer-tiemann-reaction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 11"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

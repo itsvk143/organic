@@ -1,0 +1,131 @@
+{
+  "reagentId": "ninhydrin-amino-acid",
+  "name": "Ninhydrin",
+  "formula": "C9H6O4 (2,2-Dihydroxyindane-1,3-dione)",
+  "abbreviation": "Ninhydrin",
+  "category": "Special Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Ninhydrin Test",
+    "α-Amino Acid Detection"
+  ],
+  "compatibleFunctionalGroups": [
+    "α-Amino Acid",
+    "1° Amine",
+    "Proline"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α-Amino acid (with -NH2)",
+      "startingExample": "α-Amino acid (with -NH2)",
+      "product": "Ruhemann's purple dye + RCHO + CO2",
+      "productExample": "Ruhemann's purple dye + RCHO + CO2",
+      "conditions": "Ninhydrin, pH 5–7, Δ"
+    },
+    {
+      "startingGroup": "Proline / Hydroxyproline (2° amine)",
+      "startingExample": "Proline / Hydroxyproline (2° amine)",
+      "product": "Yellow/orange iminium adduct",
+      "productExample": "Yellow/orange iminium adduct",
+      "conditions": "Ninhydrin, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "0.2% ninhydrin in acetone/EtOH",
+    "Heat (100 °C)"
+  ],
+  "mechanismSummary": "Oxidatively deaminates and decarboxylates α-amino acids (releasing RCHO + CO2); the resulting reduced ninhydrin condenses with NH3 and a second ninhydrin molecule to form deep Ruhemann's purple.",
+  "selectivity": {
+    "chemoselectivity": "Sensitive test for all α-amino acids, proteins, and latent fingerprints.",
+    "regioselectivity": "Reacts at α-amino group.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Proline and hydroxyproline (cyclic 2° amines) give a YELLOW color instead of purple!"
+  ],
+  "commonExamTraps": [
+    "Thinking proline gives Ruhemann’s purple—proline gives YELLOW color with ninhydrin!"
+  ],
+  "examples": [
+    {
+      "exampleId": "ninhydrin-amino-acid-ex-1",
+      "title": "α-Amino Acid Detection",
+      "question": "Predict the outcome when Glycine / Alanine is treated with Ninhydrin.",
+      "reactant": "Glycine / Alanine",
+      "reagent": "Ninhydrin",
+      "conditions": "Ninhydrin",
+      "expectedProduct": "Ruhemann's purple + CO2 + HCHO/CH3CHO",
+      "equation": "Glycine / Alanine --(Ninhydrin)--> Ruhemann's purple + CO2 + HCHO/CH3CHO",
+      "stepByStepSolution": [
+        "Treat Glycine / Alanine with Ninhydrin.",
+        "Observe Ruhemann's purple + CO2 + HCHO/CH3CHO."
+      ],
+      "explanation": "Standard chromatography stain for amino acids.",
+      "relevantConcept": "α-Amino Acid Detection",
+      "commonMistake": "Misidentifying product or test observation for Ninhydrin.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ninhydrin-amino-acid-ex-2",
+      "title": "Proline Exception",
+      "question": "Predict the outcome when L-Proline is treated with Ninhydrin.",
+      "reactant": "L-Proline",
+      "reagent": "Ninhydrin",
+      "conditions": "Ninhydrin",
+      "expectedProduct": "Bright yellow color",
+      "equation": "L-Proline --(Ninhydrin)--> Bright yellow color",
+      "stepByStepSolution": [
+        "Treat L-Proline with Ninhydrin.",
+        "Observe Bright yellow color."
+      ],
+      "explanation": "2° cyclic amine cannot release NH3 for Ruhemann’s purple.",
+      "relevantConcept": "Proline Exception",
+      "commonMistake": "Misidentifying product or test observation for Ninhydrin.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ninhydrin-amino-acid-ex-3",
+      "title": "Proteins vs Peptides",
+      "question": "Predict the outcome when Free amino acid vs Peptide is treated with Ninhydrin.",
+      "reactant": "Free amino acid vs Peptide",
+      "reagent": "Ninhydrin",
+      "conditions": "Ninhydrin",
+      "expectedProduct": "Purple color (terminal -NH2)",
+      "equation": "Free amino acid vs Peptide --(Ninhydrin)--> Purple color (terminal -NH2)",
+      "stepByStepSolution": [
+        "Treat Free amino acid vs Peptide with Ninhydrin.",
+        "Observe Purple color (terminal -NH2)."
+      ],
+      "explanation": "Strongest with free α-amino acids.",
+      "relevantConcept": "Proteins vs Peptides",
+      "commonMistake": "Misidentifying product or test observation for Ninhydrin.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Lab Manual",
+    "Biochemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 111,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,131 @@
+{
+  "reagentId": "na-metal-active-h",
+  "name": "Sodium Metal (Active Hydrogen Test)",
+  "formula": "Na (s)",
+  "abbreviation": "Na metal",
+  "category": "Special Reagents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Active Hydrogen Test",
+    "Alkoxide / Acetylide Formation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alcohol",
+    "Phenol",
+    "Carboxylic Acid",
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 ROH",
+      "startingExample": "2 ROH",
+      "product": "2 RONa + H2↑ (effervescence)",
+      "productExample": "2 RONa + H2↑ (effervescence)",
+      "conditions": "Na metal, RT"
+    },
+    {
+      "startingGroup": "2 RC≡CH",
+      "startingExample": "2 RC≡CH",
+      "product": "2 RC≡CNa + H2↑",
+      "productExample": "2 RC≡CNa + H2↑",
+      "conditions": "Na metal, Δ or liq. NH3"
+    }
+  ],
+  "reactionConditions": [
+    "Clean dry Na metal",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Reduces protons from any compound with active/acidic hydrogen (RCOOH, ArOH, ROH, RC≡CH) to liberate 0.5 mol H2 gas per acidic H; unreactive toward ethers, ketones (without α-H), and internal alkynes.",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes alcohols from ethers (e.g., ethanol vs dimethyl ether) and terminal alkynes from internal alkynes.",
+    "regioselectivity": "Deprotonates the most acidic H first.",
+    "stereoselectivity": "Retains stereochemistry of chiral alcohols."
+  },
+  "exceptions": [
+    "Reacting Na with wet solvent causes vigorous fire/explosion with H2O."
+  ],
+  "commonExamTraps": [
+    "Thinking ethers react with Na metal—ethers are inert to Na and are dried over Na wire!"
+  ],
+  "examples": [
+    {
+      "exampleId": "na-metal-active-h-ex-1",
+      "title": "Alcohol vs Ether Test",
+      "question": "Predict the major product when Ethanol vs Methoxymethane is treated with Na metal.",
+      "reactant": "Ethanol vs Methoxymethane",
+      "reagent": "Na metal",
+      "conditions": "Na metal",
+      "expectedProduct": "Ethanol evolves H2↑; Ether does not",
+      "equation": "Ethanol vs Methoxymethane --(Na metal)--> Ethanol evolves H2↑; Ether does not",
+      "stepByStepSolution": [
+        "Apply Na metal under standard conditions to Ethanol vs Methoxymethane.",
+        "Obtain Ethanol evolves H2↑; Ether does not."
+      ],
+      "explanation": "Standard NCERT test for -OH.",
+      "relevantConcept": "Alcohol vs Ether Test",
+      "commonMistake": "Confusing selectivity or stoichiometry of Na metal.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "na-metal-active-h-ex-2",
+      "title": "Stoichiometry of H2 Evolution",
+      "question": "Predict the major product when 1 mol Glycerol + excess Na is treated with Na metal.",
+      "reactant": "1 mol Glycerol + excess Na",
+      "reagent": "Na metal",
+      "conditions": "Na metal",
+      "expectedProduct": "1.5 mol H2↑",
+      "equation": "1 mol Glycerol + excess Na --(Na metal)--> 1.5 mol H2↑",
+      "stepByStepSolution": [
+        "Apply Na metal under standard conditions to 1 mol Glycerol + excess Na.",
+        "Obtain 1.5 mol H2↑."
+      ],
+      "explanation": "Three -OH groups yield 3/2 mol H2.",
+      "relevantConcept": "Stoichiometry of H2 Evolution",
+      "commonMistake": "Confusing selectivity or stoichiometry of Na metal.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "na-metal-active-h-ex-3",
+      "title": "Terminal Alkyne with Na",
+      "question": "Predict the major product when Propyne is treated with Na metal.",
+      "reactant": "Propyne",
+      "reagent": "Na metal",
+      "conditions": "Na metal",
+      "expectedProduct": "CH3C≡CNa + 0.5 H2↑",
+      "equation": "Propyne --(Na metal)--> CH3C≡CNa + 0.5 H2↑",
+      "stepByStepSolution": [
+        "Apply Na metal under standard conditions to Propyne.",
+        "Obtain CH3C≡CNa + 0.5 H2↑."
+      ],
+      "explanation": "sp C-H is acidic enough to react with Na.",
+      "relevantConcept": "Terminal Alkyne with Na",
+      "commonMistake": "Confusing selectivity or stoichiometry of Na metal.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 79,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,125 @@
+{
+  "reagentId": "ddq",
+  "name": "2,3-Dichloro-5,6-dicyano-1,4-benzoquinone",
+  "formula": "C8Cl2N2O2",
+  "abbreviation": "DDQ",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Dehydrogenative Aromatisation",
+    "PMB Deprotection"
+  ],
+  "compatibleFunctionalGroups": [
+    "Hydroaromatic Ring",
+    "Allylic/Benzylic Alcohol",
+    "PMB Ether"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Tetralin",
+      "startingExample": "1,2,3,4-Tetrahydronaphthalene",
+      "product": "Naphthalene",
+      "productExample": "C10H8",
+      "conditions": "Benzene or dioxane, Δ"
+    },
+    {
+      "startingGroup": "PMB Ether",
+      "startingExample": "R–OPMB",
+      "product": "R–OH + p-MeOC6H4CHO",
+      "productExample": "R–OH",
+      "conditions": "DDQ, CH2Cl2/H2O, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Benzene/dioxane reflux (aromatisation) or wet CH2Cl2 (PMB cleavage)"
+  ],
+  "mechanismSummary": "High-potential electron-deficient quinone abstracts a hydride ion (H⁻) from activated C–H bonds, followed by proton loss to form C=C or aromatic rings (DDQ reduces to DDQ-H2).",
+  "selectivity": {
+    "chemoselectivity": "Oxidises allylic/benzylic alcohols and aromatises hydroaromatics cleanly.",
+    "regioselectivity": "Benzylic/allylic C–H hydride abstraction.",
+    "stereoselectivity": "Drives formation of planar aromatic systems."
+  },
+  "exceptions": [
+    "Simple saturated alkanes do not react."
+  ],
+  "commonExamTraps": [
+    "Forgetting that DDQ is a hydride-abstracting oxidant (not a reducing agent!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "ddq-ex-1",
+      "title": "Tetralin to Naphthalene",
+      "question": "Predict the product: 1,2,3,4-tetrahydronaphthalene + DDQ, Δ.",
+      "reactant": "Tetralin",
+      "reagent": "DDQ",
+      "conditions": "Benzene, reflux",
+      "expectedProduct": "Naphthalene + 2 DDQ-H2",
+      "equation": "Tetralin + 2 DDQ ──▶ Naphthalene + 2 DDQ-H2",
+      "stepByStepSolution": [
+        "Two successive hydride abstractions + deprotonations aromatise the ring."
+      ],
+      "explanation": "Classic aromatisation reagent.",
+      "relevantConcept": "DDQ aromatisation",
+      "commonMistake": "Expecting no reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ddq-ex-2",
+      "title": "PMB Cleavage with DDQ",
+      "question": "Predict the product: R–OPMB + DDQ in CH2Cl2/H2O.",
+      "reactant": "PMB ether",
+      "reagent": "DDQ",
+      "conditions": "25 °C",
+      "expectedProduct": "R–OH + p-MeOC6H4CHO",
+      "equation": "R–OPMB + DDQ + H2O ──▶ R–OH + p-MeOC6H4CHO + DDQ-H2",
+      "stepByStepSolution": [
+        "Charge-transfer complex → benzylic hydride abstraction → hydrolysis."
+      ],
+      "explanation": "Neutral PMB deprotection.",
+      "relevantConcept": "DDQ PMB cleavage",
+      "commonMistake": "Cleaving simple methyl ethers.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "ddq-ex-3",
+      "title": "Ketone Dehydrogenation",
+      "question": "What does DDQ do to 3-ketosteroids?",
+      "reactant": "3-Ketosteroid",
+      "reagent": "DDQ",
+      "conditions": "Dioxane, Δ",
+      "expectedProduct": "Δ1,4-3-Ketosteroid (dienone)",
+      "equation": "Ketone + DDQ ──▶ α,β-Unsaturated ketone",
+      "stepByStepSolution": [
+        "Enol form loses hydride to DDQ."
+      ],
+      "explanation": "Steroid dehydrogenation.",
+      "relevantConcept": "Enone synthesis",
+      "commonMistake": "Reducing the ketone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 158,
+  "examTier": "JEE_MAIN_ADV"
+}

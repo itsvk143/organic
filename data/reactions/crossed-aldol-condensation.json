@@ -1,0 +1,578 @@
+{
+  "reactionId": "crossed-aldol-condensation",
+  "name": "Crossed Aldol Condensation (Claisen–Schmidt)",
+  "aliases": [
+    "Cross-Aldol",
+    "Claisen–Schmidt Condensation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Aromatic aldehyde without α-H (e.g., C6H5CHO)",
+    "Aldehyde/ketone with α-H (e.g., CH3CHO or CH3COCH3)"
+  ],
+  "reagents": [
+    "Dilute NaOH / EtOH"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "293–313 K, followed by dehydration"
+  ],
+  "products": [
+    "α,β-Unsaturated carbonyl (e.g., Cinnamaldehyde or Benzylideneacetone) + H2O"
+  ],
+  "equation": "C6H5CHO + CH3COCH3 ──(dil. NaOH, Δ)──▶ C6H5CH=CHCOCH3 + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzaldehyde",
+      "width": 185,
+      "height": 128,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 61
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 95
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 112
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 95
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 61
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 118.44,
+          "y": 42
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 118.44,
+          "y": 6,
+          "lonePairs": 2
+        },
+        {
+          "id": "rg",
+          "label": "H",
+          "x": 151.44,
+          "y": 61
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "rg",
+          "order": 1
+        }
+      ]
+    },
+    "reactantDiagrams": [
+      {
+        "title": "Benzaldehyde",
+        "width": 185,
+        "height": 128,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 44
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 61
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 95
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 112
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 95
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 61
+          },
+          {
+            "id": "carb",
+            "label": "C",
+            "x": 118.44,
+            "y": 42
+          },
+          {
+            "id": "o1",
+            "label": "O",
+            "x": 118.44,
+            "y": 6,
+            "lonePairs": 2
+          },
+          {
+            "id": "rg",
+            "label": "H",
+            "x": 151.44,
+            "y": 61
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "carb",
+            "order": 1
+          },
+          {
+            "from": "carb",
+            "to": "o1",
+            "order": 2
+          },
+          {
+            "from": "carb",
+            "to": "rg",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Acetone",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "CH3",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "CH3",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      }
+    ],
+    "productDiagram": {
+      "title": "Benzylideneacetone",
+      "width": 240,
+      "height": 92,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "Ph",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "id": "b",
+          "label": "CH",
+          "x": 66,
+          "y": 58
+        },
+        {
+          "id": "c",
+          "label": "CH",
+          "x": 112,
+          "y": 58
+        },
+        {
+          "id": "d",
+          "label": "C",
+          "x": 158,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 158,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "e",
+          "label": "CH3",
+          "x": 206,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 1
+        },
+        {
+          "from": "d",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "d",
+          "to": "e",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Benzylideneacetone",
+        "width": 240,
+        "height": 92,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Ph",
+            "x": 22,
+            "y": 58
+          },
+          {
+            "id": "b",
+            "label": "CH",
+            "x": 66,
+            "y": 58
+          },
+          {
+            "id": "c",
+            "label": "CH",
+            "x": 112,
+            "y": 58
+          },
+          {
+            "id": "d",
+            "label": "C",
+            "x": 158,
+            "y": 58
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 158,
+            "y": 20,
+            "lonePairs": 2
+          },
+          {
+            "id": "e",
+            "label": "CH3",
+            "x": 206,
+            "y": 58
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "d",
+            "order": 1
+          },
+          {
+            "from": "d",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "d",
+            "to": "e",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Water",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "When one partner lacks α-H (e.g., PhCHO or HCHO), only the enolizable partner forms an enolate, preventing a 4-product mixture and giving a single conjugated α,β-unsaturated carbonyl cleanly (Claisen–Schmidt).",
+    "electronMovement": "Enolate of CH3COR attacks PhCHO → β-hydroxy ketone → E1cb dehydration.",
+    "intermediates": [
+      "Enolate ion",
+      "β-Hydroxy carbonyl"
+    ],
+    "stereochemistry": "Trans (E) alkene predominates due to conjugation and lower steric hindrance.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Selective Enolisation",
+        "description": "Only the carbonyl with α-H forms the nucleophilic enolate.",
+        "electronMovement": "Enolate of CH3COR attacks PhCHO → β-hydroxy ketone → E1cb dehydration.",
+        "intermediate": "⁻CH2–CO–R"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Attack & Dehydration",
+        "description": "Attacks non-enolizable PhCHO and dehydrates to conjugated enone.",
+        "electronMovement": "Enolate of CH3COR attacks PhCHO → β-hydroxy ketone → E1cb dehydration."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "crossed-aldol-condensation-ex-1",
+      "title": "Claisen–Schmidt with Acetone",
+      "question": "Predict the major product when C6H5CHO + CH3COCH3 undergoes Crossed Aldol Condensation (Claisen–Schmidt) with Dilute NaOH / EtOH.",
+      "reactant": "C6H5CHO + CH3COCH3",
+      "reagent": "Dilute NaOH / EtOH",
+      "conditions": "293–313 K, followed by dehydration",
+      "expectedProduct": "Benzylideneacetone (C6H5CH=CHCOCH3)",
+      "equation": "C6H5CHO + CH3COCH3 --(Dilute NaOH / EtOH)--> Benzylideneacetone (C6H5CH=CHCOCH3)",
+      "stepByStepSolution": [
+        "Treat C6H5CHO + CH3COCH3 with Dilute NaOH / EtOH.",
+        "Major product: Benzylideneacetone (C6H5CH=CHCOCH3)."
+      ],
+      "explanation": "Conjugation with the benzene ring drives spontaneous dehydration.",
+      "relevantConcept": "Claisen–Schmidt with Acetone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Crossed Aldol Condensation (Claisen–Schmidt).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "crossed-aldol-condensation-ex-2",
+      "title": "Ethanal + Propanal Mixture",
+      "question": "Predict the major product when CH3CHO + CH3CH2CHO undergoes Crossed Aldol Condensation (Claisen–Schmidt) with Dilute NaOH / EtOH.",
+      "reactant": "CH3CHO + CH3CH2CHO",
+      "reagent": "Dilute NaOH / EtOH",
+      "conditions": "293–313 K, followed by dehydration",
+      "expectedProduct": "Mixture of 4 products (2 self + 2 crossed)",
+      "equation": "CH3CHO + CH3CH2CHO --(Dilute NaOH / EtOH)--> Mixture of 4 products (2 self + 2 crossed)",
+      "stepByStepSolution": [
+        "Treat CH3CHO + CH3CH2CHO with Dilute NaOH / EtOH.",
+        "Major product: Mixture of 4 products (2 self + 2 crossed)."
+      ],
+      "explanation": "Both have α-H, so 4 aldols/enals form.",
+      "relevantConcept": "Ethanal + Propanal Mixture",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Crossed Aldol Condensation (Claisen–Schmidt).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "crossed-aldol-condensation-ex-3",
+      "title": "Benzaldehyde + Acetophenone",
+      "question": "Predict the major product when PhCHO + PhCOCH3 undergoes Crossed Aldol Condensation (Claisen–Schmidt) with Dilute NaOH / EtOH.",
+      "reactant": "PhCHO + PhCOCH3",
+      "reagent": "Dilute NaOH / EtOH",
+      "conditions": "293–313 K, followed by dehydration",
+      "expectedProduct": "Chalcone (PhCH=CHCOPh)",
+      "equation": "PhCHO + PhCOCH3 --(Dilute NaOH / EtOH)--> Chalcone (PhCH=CHCOPh)",
+      "stepByStepSolution": [
+        "Treat PhCHO + PhCOCH3 with Dilute NaOH / EtOH.",
+        "Major product: Chalcone (PhCH=CHCOPh)."
+      ],
+      "explanation": "Clean Claisen–Schmidt synthesis of chalcone.",
+      "relevantConcept": "Benzaldehyde + Acetophenone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Crossed Aldol Condensation (Claisen–Schmidt).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Two aldehydes both having α-H give a 4-product mixture of low synthetic utility."
+  ],
+  "exceptions": [
+    "Using excess PhCHO + acetone yields dibenzylideneacetone (PhCH=CHCOCH=CHPh)."
+  ],
+  "importantObservations": [
+    "NCERT Class 12 explicitly distinguishes 4-product cross-aldol from clean Claisen–Schmidt."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Aldehydes, Ketones and Carboxylic Acids"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

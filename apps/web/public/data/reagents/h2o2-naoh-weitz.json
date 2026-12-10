@@ -1,0 +1,121 @@
+{
+  "reagentId": "h2o2-naoh-weitz",
+  "name": "Alkaline Hydrogen Peroxide (Weitz-Scheffer)",
+  "formula": "H2O2 / NaOH",
+  "abbreviation": "H2O2 / NaOH",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Nucleophilic Enone Epoxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "α,β-Unsaturated Ketone/Aldehyde (Enone)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α,β-Unsaturated Ketone",
+      "startingExample": "PhCH=CHCOCH3",
+      "product": "α,β-Epoxy Ketone",
+      "productExample": "3-Phenyloxiran-2-yl methyl ketone",
+      "conditions": "aq. NaOH, MeOH, 0–25 °C"
+    },
+    {
+      "startingGroup": "Isolated Alkene",
+      "startingExample": "Cyclohexene",
+      "product": "No Reaction",
+      "productExample": "No Reaction",
+      "conditions": "H2O2 / NaOH"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous NaOH in MeOH, 0–25 °C"
+  ],
+  "mechanismSummary": "Nucleophilic HOO⁻ performs 1,4-conjugate addition to the electrophilic β-carbon of an enone, followed by intramolecular attack of the enolate on O–O to expel OH⁻.",
+  "selectivity": {
+    "chemoselectivity": "Epoxidises ONLY electron-deficient conjugated C=C; completely ignores electron-rich isolated alkenes (exact opposite of mCPBA!).",
+    "regioselectivity": "Conjugated C=C only.",
+    "stereoselectivity": "Yields thermodynamic trans-epoxy ketone regardless of initial E/Z geometry."
+  },
+  "exceptions": [
+    "With o/p-hydroxybenzaldehydes, H2O2/NaOH performs Dakin oxidation instead!"
+  ],
+  "commonExamTraps": [
+    "Epoxidising an isolated alkene with H2O2/NaOH, or using mCPBA on an enone expecting fast reaction."
+  ],
+  "examples": [
+    {
+      "exampleId": "h2o2-naoh-weitz-ex-1",
+      "title": "Benzylideneacetone Epoxidation",
+      "question": "Predict the product: PhCH=CHCOCH3 + H2O2 / NaOH.",
+      "reactant": "PhCH=CHCOCH3",
+      "reagent": "H2O2 / NaOH",
+      "conditions": "MeOH, 25 °C",
+      "expectedProduct": "trans-3-Methyl-2-phenyl... (α,β-epoxy ketone)",
+      "equation": "PhCH=CHCOCH3 ──(H2O2/NaOH)──▶ α,β-Epoxy ketone",
+      "stepByStepSolution": [
+        "HOO⁻ adds 1,4, then ring closes expelling OH⁻."
+      ],
+      "explanation": "Weitz-Scheffer nucleophilic epoxidation.",
+      "relevantConcept": "Nucleophilic vs electrophilic epoxidation",
+      "commonMistake": "Doing Baeyer-Villiger.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "h2o2-naoh-weitz-ex-2",
+      "title": "Enone + Isolated Alkene Selectivity",
+      "question": "In carvone (has both enone C=C and isolated C=C), compare 1 eq mCPBA vs H2O2/NaOH.",
+      "reactant": "Carvone",
+      "reagent": "H2O2 / NaOH",
+      "conditions": "mCPBA vs H2O2/NaOH",
+      "expectedProduct": "mCPBA → isolated C=C; H2O2/NaOH → enone C=C",
+      "equation": "mCPBA attacks e⁻-rich C=C; HOO⁻ attacks e⁻-poor enone C=C",
+      "stepByStepSolution": [
+        "Opposite electronic requirements."
+      ],
+      "explanation": "Classic JEE Advanced chemoselectivity.",
+      "relevantConcept": "Complementary epoxidation",
+      "commonMistake": "Swapping the two.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "h2o2-naoh-weitz-ex-3",
+      "title": "Stereoconvergence",
+      "question": "Why do both (E)- and (Z)-enones give trans-epoxy ketones with H2O2/NaOH?",
+      "reactant": "(Z)-Enone",
+      "reagent": "H2O2 / NaOH",
+      "conditions": "H2O2 / NaOH",
+      "expectedProduct": "trans-Epoxy ketone",
+      "equation": "Free C–C rotation in enolate intermediate",
+      "stepByStepSolution": [
+        "Stepwise 1,4-addition allows bond rotation before ring closure."
+      ],
+      "explanation": "Unlike concerted mCPBA, Weitz-Scheffer is stepwise.",
+      "relevantConcept": "Stepwise vs concerted epoxidation",
+      "commonMistake": "Predicting cis-epoxide from Z-enone.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 39,
+  "examTier": "NCERT_CORE"
+}

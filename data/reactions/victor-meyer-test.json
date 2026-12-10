@@ -1,0 +1,230 @@
+{
+  "reactionId": "victor-meyer-test",
+  "name": "Victor Meyer Test for Alcohols",
+  "aliases": [
+    "Red-Blue-Colourless Test for 1°, 2°, 3° Alcohols"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "1°, 2°, or 3° Alcohol"
+  ],
+  "reagents": [
+    "1. P + I2",
+    "2. AgNO2",
+    "3. HNO2 (NaNO2 + HCl)",
+    "4. KOH(aq)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Sequential conversion to nitroalkane, then HNO2 + base"
+  ],
+  "products": [
+    "1°: Blood-red (nitrolic acid salt)",
+    "2°: Blue (pseudonitrole)",
+    "3°: Colourless (no reaction with HNO2)"
+  ],
+  "equation": "RCH2OH ──(P/I2, AgNO2)──▶ RCH2NO2 ──(HNO2, KOH)──▶ Blood-red (1°) / Blue (2°) / Colourless (3°)",
+  "structures": {
+    "reactantDiagram": {
+      "title": "1° Alcohol",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "OH",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Nitroalkane",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "NO2",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Nitrolic Acid (Red in KOH)",
+      "width": 124,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "s",
+          "label": "R-C(=NOH)NO2",
+          "x": 62,
+          "y": 38
+        }
+      ],
+      "bonds": []
+    }
+  },
+  "mechanism": {
+    "summary": "Alcohols are converted via iodides to nitroalkanes. With HNO2, 1° nitroalkanes (2 α-H) form nitrolic acid (red in KOH), 2° nitroalkanes (1 α-H) form blue pseudonitrole, and 3° nitroalkanes (0 α-H) do not react (colourless).",
+    "electronMovement": "ROH → RI → RNO2 → Nitrosation at α-C–H.",
+    "intermediates": [
+      "Alkyl iodide",
+      "Nitroalkane",
+      "Nitrolic acid (1°) / Pseudonitrole (2°)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Iodide & Nitroalkane Formation",
+        "description": "P/I2 gives RI, then AgNO2 gives R–NO2.",
+        "electronMovement": "ROH → RI → RNO2 → Nitrosation at α-C–H."
+      },
+      {
+        "stepNumber": 2,
+        "title": "HNO2 & Alkali Test",
+        "description": "1° → Red; 2° → Blue; 3° → Colourless (RBC mnemonic).",
+        "electronMovement": "ROH → RI → RNO2 → Nitrosation at α-C–H."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "victor-meyer-test-ex-1",
+      "title": "Ethanol (1° Alcohol)",
+      "question": "Predict the major product when CH3CH2OH undergoes Victor Meyer Test for Alcohols with 1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq).",
+      "reactant": "CH3CH2OH",
+      "reagent": "1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq)",
+      "conditions": "Sequential conversion to nitroalkane, then HNO2 + base",
+      "expectedProduct": "Blood-red colouration",
+      "equation": "CH3CH2OH --(1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq))--> Blood-red colouration",
+      "stepByStepSolution": [
+        "Treat CH3CH2OH with 1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq).",
+        "Major product: Blood-red colouration."
+      ],
+      "explanation": "CH3CH2NO2 reacts with HNO2 to form CH3C(=NOH)NO2 (red in KOH).",
+      "relevantConcept": "Ethanol (1° Alcohol)",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Victor Meyer Test for Alcohols.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "victor-meyer-test-ex-2",
+      "title": "Propan-2-ol (2° Alcohol)",
+      "question": "Predict the major product when (CH3)2CHOH undergoes Victor Meyer Test for Alcohols with 1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq).",
+      "reactant": "(CH3)2CHOH",
+      "reagent": "1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq)",
+      "conditions": "Sequential conversion to nitroalkane, then HNO2 + base",
+      "expectedProduct": "Blue colouration",
+      "equation": "(CH3)2CHOH --(1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq))--> Blue colouration",
+      "stepByStepSolution": [
+        "Treat (CH3)2CHOH with 1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq).",
+        "Major product: Blue colouration."
+      ],
+      "explanation": "(CH3)2CHNO2 forms blue pseudonitrole (CH3)2C(NO)NO2.",
+      "relevantConcept": "Propan-2-ol (2° Alcohol)",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Victor Meyer Test for Alcohols.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "victor-meyer-test-ex-3",
+      "title": "tert-Butyl Alcohol (3° Alcohol)",
+      "question": "Predict the major product when (CH3)3COH undergoes Victor Meyer Test for Alcohols with 1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq).",
+      "reactant": "(CH3)3COH",
+      "reagent": "1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq)",
+      "conditions": "Sequential conversion to nitroalkane, then HNO2 + base",
+      "expectedProduct": "Colourless solution",
+      "equation": "(CH3)3COH --(1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq))--> Colourless solution",
+      "stepByStepSolution": [
+        "Treat (CH3)3COH with 1. P + I2, 2. AgNO2, 3. HNO2 (NaNO2 + HCl), 4. KOH(aq).",
+        "Major product: Colourless solution."
+      ],
+      "explanation": "3° nitroalkane (CH3)3C–NO2 lacks α-H and does not react with HNO2.",
+      "relevantConcept": "tert-Butyl Alcohol (3° Alcohol)",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Victor Meyer Test for Alcohols.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Multi-step qualitative test; requires α-H on the nitroalkane."
+  ],
+  "exceptions": [
+    "Remember RBC: 1° = Red, 2° = Blue, 3° = Colourless."
+  ],
+  "importantObservations": [
+    "Classic JEE Main qualitative distinction test for 1°, 2°, 3° alcohols."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

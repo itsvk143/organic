@@ -1,0 +1,128 @@
+{
+  "reagentId": "dialkylzinc-r2zn",
+  "name": "Dialkylzinc",
+  "formula": "R2Zn",
+  "abbreviation": "R2Zn",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Asymmetric Alkylation",
+    "Nucleophilic Addition"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde (R'CHO)",
+      "startingExample": "Aldehyde (R'CHO)",
+      "product": "Enantioenriched 2° alcohol",
+      "productExample": "Enantioenriched 2° alcohol",
+      "conditions": "R2Zn, chiral amino-alcohol ligand (e.g. DAIB), toluene"
+    },
+    {
+      "startingGroup": "Ketone / Ester",
+      "startingExample": "Ketone / Ester",
+      "product": "No reaction (without strong Lewis acid)",
+      "productExample": "No reaction (without strong Lewis acid)",
+      "conditions": "R2Zn alone"
+    }
+  ],
+  "reactionConditions": [
+    "Toluene or hexane",
+    "0 °C to RT",
+    "Catalytic chiral β-amino alcohol (Soai / Noyori)"
+  ],
+  "mechanismSummary": "Linear, weakly nucleophilic organometallic on its own. Coordinates strongly to chiral β-amino-alcohol ligands (such as DAIB) to form a dimeric/monomeric zinc complex that transfers an alkyl group enantioselectively to aldehydes while tolerating esters and halides.",
+  "selectivity": {
+    "chemoselectivity": "Selective for aldehydes over ketones, esters, and alkyl halides.",
+    "regioselectivity": "1,2-addition to aldehyde carbonyls.",
+    "stereoselectivity": "Up to >95% ee enantioselective addition when paired with chiral amino-alcohol catalysts."
+  },
+  "exceptions": [
+    "Without a coordinating ligand, R2Zn reacts sluggishly even with aldehydes."
+  ],
+  "commonExamTraps": [
+    "Assuming Et2Zn adds rapidly to ketones or esters like EtMgBr—it is much less reactive unless activated."
+  ],
+  "examples": [
+    {
+      "exampleId": "dialkylzinc-r2zn-ex-1",
+      "title": "Noyori Asymmetric Ethyl Addition",
+      "question": "Predict the product of benzaldehyde + Et2Zn in the presence of (-)-DAIB.",
+      "reactant": "PhCHO",
+      "reagent": "R2Zn",
+      "conditions": "Et2Zn, (-)-DAIB (cat.), toluene",
+      "expectedProduct": "(S)-1-Phenylpropan-1-ol",
+      "equation": "PhCHO + Et2Zn -> (S)-PhCH(OH)Et",
+      "stepByStepSolution": [
+        "(-)-DAIB coordinates Et2Zn and activates a second Et2Zn molecule.",
+        "Rigid bicyclic transition state delivers Et to one face of PhCHO."
+      ],
+      "explanation": "Classic asymmetric C-C bond formation (Noyori).",
+      "relevantConcept": "Ligand-accelerated asymmetric catalysis.",
+      "commonMistake": "Expecting a racemic alcohol.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "dialkylzinc-r2zn-ex-2",
+      "title": "Chemoselective Aldehyde Alkylation",
+      "question": "What happens when 4-acetylbenzaldehyde reacts with Et2Zn + chiral ligand?",
+      "reactant": "4-CH3COC6H4CHO",
+      "reagent": "R2Zn",
+      "conditions": "Et2Zn, chiral amino-alcohol",
+      "expectedProduct": "4-Acetyl-α-ethylbenzyl alcohol",
+      "equation": "4-CH3COC6H4CHO + Et2Zn -> 4-CH3COC6H4CH(OH)Et",
+      "stepByStepSolution": [
+        "Aldehyde is selectively alkylated while the ketone remains untouched."
+      ],
+      "explanation": "Mildness of R2Zn gives high aldehyde vs ketone selectivity.",
+      "relevantConcept": "Chemoselective aldehyde addition.",
+      "commonMistake": "Reducing or alkylating the ketone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "dialkylzinc-r2zn-ex-3",
+      "title": "Inertness Toward Esters",
+      "question": "Does Et2Zn convert ethyl benzoate to a 3° alcohol at 0 °C?",
+      "reactant": "PhCOOEt",
+      "reagent": "R2Zn",
+      "conditions": "Et2Zn, toluene, 0 °C",
+      "expectedProduct": "No reaction",
+      "equation": "PhCOOEt + Et2Zn -> No reaction",
+      "stepByStepSolution": [
+        "Zn-C bond is insufficiently polarized to attack unactivated esters."
+      ],
+      "explanation": "Esters are completely tolerated by R2Zn.",
+      "relevantConcept": "Functional group tolerance of organozincs.",
+      "commonMistake": "Treating R2Zn like RMgX.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 258,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

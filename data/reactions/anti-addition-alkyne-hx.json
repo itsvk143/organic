@@ -1,0 +1,312 @@
+{
+  "reactionId": "anti-addition-alkyne-hx",
+  "name": "Hydrohalogenation of Alkynes",
+  "aliases": [
+    "HX Addition to Alkynes"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Anti-Addition Reagents",
+  "reactants": [
+    "Alkyne (RC≡CH or RC≡CR')"
+  ],
+  "reagents": [
+    "HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Acetic acid / neat HX (or radical HBr/peroxide)"
+  ],
+  "products": [
+    "Haloalkene (vinyl halide) -> gem-Dihalide with excess HX"
+  ],
+  "equation": "RC≡CR + HX ──▶ (E)-RC(X)=CHR (predominant under AdE3) / E-Z mixture via vinyl cation",
+  "structures": {
+    "reactantDiagram": {
+      "title": "But-2-yne",
+      "width": 155,
+      "height": 65,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 34
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 60,
+          "y": 34
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 34
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 34
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 3
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "AdE3 Anti TS / Vinyl Cation",
+      "width": 155,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 24
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 60,
+          "y": 44,
+          "charge": "+"
+        },
+        {
+          "id": "c3",
+          "label": "CH",
+          "x": 98,
+          "y": 44
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 64
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        }
+      ],
+      "annotations": [
+        {
+          "x": 78,
+          "y": 78,
+          "text": "Not universally anti (E/Z mix)",
+          "color": "#DC2626"
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "(E)-2-Bromobut-2-ene (AdE3)",
+      "width": 155,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 20
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 58,
+          "y": 44
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 98,
+          "y": 44
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 130,
+          "y": 68
+        },
+        {
+          "id": "br",
+          "label": "Br",
+          "x": 40,
+          "y": 70
+        },
+        {
+          "id": "h",
+          "label": "H",
+          "x": 112,
+          "y": 20
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "br",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "SCIENTIFICALLY VERIFIED NOTE: Alkyne hydrohalogenation is NOT universally anti-stereospecific. At high [HX] in non-polar/AcOH media, concerted termolecular AdE3 favors anti-addition ((E)-haloalkene); however, aryl/terminal alkynes often proceed via an open vinyl cation (AdE2) giving E/Z mixtures.",
+    "electronMovement": "AdE3: Concerted anti H⁺ & X⁻ delivery; AdE2: Vinyl cation + X⁻.",
+    "intermediates": [
+      "Termolecular AdE3 TS or open Vinyl Carbocation (AdE2)"
+    ],
+    "stereochemistry": "Condition-dependent: predominantly ANTI under AdE3 (e.g. but-2-yne + HBr/AcOH), but NOT universally stereospecific (CAR/TAM does not strictly apply).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Protonation / Termolecular Addition",
+        "description": "Alkyne reacts via AdE3 anti TS or vinyl cation.",
+        "electronMovement": "AdE3: Concerted anti H⁺ & X⁻ delivery; AdE2: Vinyl cation + X⁻."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Vinyl Halide Product",
+        "description": "Markovnikov haloalkene forms (gem-dihalide with 2 equiv HX).",
+        "electronMovement": "AdE3: Concerted anti H⁺ & X⁻ delivery; AdE2: Vinyl cation + X⁻."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "anti-addition-alkyne-hx-ex-1",
+      "title": "Propyne + 1 equiv HBr",
+      "question": "Predict the stereochemical and major product when CH3C≡CH reacts with HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide).",
+      "reactant": "CH3C≡CH",
+      "reagent": "HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide)",
+      "conditions": "Acetic acid / neat HX (or radical HBr/peroxide)",
+      "expectedProduct": "2-Bromopropene",
+      "equation": "CH3C≡CH --(HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide))--> 2-Bromopropene",
+      "stepByStepSolution": [
+        "Treat CH3C≡CH with HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide).",
+        "Product: 2-Bromopropene."
+      ],
+      "explanation": "Markovnikov regioselectivity.",
+      "relevantConcept": "Propyne + 1 equiv HBr",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Hydrohalogenation of Alkynes.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "anti-addition-alkyne-hx-ex-2",
+      "title": "Propyne + 2 equiv HBr",
+      "question": "Predict the stereochemical and major product when CH3C≡CH reacts with HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide).",
+      "reactant": "CH3C≡CH",
+      "reagent": "HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide)",
+      "conditions": "Acetic acid / neat HX (or radical HBr/peroxide)",
+      "expectedProduct": "2,2-Dibromopropane (gem-dihalide)",
+      "equation": "CH3C≡CH --(HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide))--> 2,2-Dibromopropane (gem-dihalide)",
+      "stepByStepSolution": [
+        "Treat CH3C≡CH with HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide).",
+        "Product: 2,2-Dibromopropane (gem-dihalide)."
+      ],
+      "explanation": "Second HX adds via resonance-stabilized α-halo carbocation.",
+      "relevantConcept": "Propyne + 2 equiv HBr",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Hydrohalogenation of Alkynes.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "anti-addition-alkyne-hx-ex-3",
+      "title": "Stereochemical Caveat (AdE3 vs AdE2)",
+      "question": "Predict the stereochemical and major product when 1-Phenylpropyne + HCl reacts with HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide).",
+      "reactant": "1-Phenylpropyne + HCl",
+      "reagent": "HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide)",
+      "conditions": "Acetic acid / neat HX (or radical HBr/peroxide)",
+      "expectedProduct": "Mixture of (E)- and (Z)-1-chloro-1-phenylpropene",
+      "equation": "1-Phenylpropyne + HCl --(HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide))--> Mixture of (E)- and (Z)-1-chloro-1-phenylpropene",
+      "stepByStepSolution": [
+        "Treat 1-Phenylpropyne + HCl with HX (HCl, HBr) — 1 equiv (or 2 equiv for gem-dihalide).",
+        "Product: Mixture of (E)- and (Z)-1-chloro-1-phenylpropene."
+      ],
+      "explanation": "Benzylic vinyl cation allows syn and anti attack.",
+      "relevantConcept": "Stereochemical Caveat (AdE3 vs AdE2)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Hydrohalogenation of Alkynes.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Not universally anti-stereospecific; avoid applying CAR/TAM indiscriminately here."
+  ],
+  "exceptions": [
+    "HBr + Peroxide gives anti-Markovnikov vinyl bromide as an E/Z mixture."
+  ],
+  "importantObservations": [
+    "Verified flag: anti-addition dominates under AdE3, while vinyl cation AdE2 gives E/Z mixtures."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "March Advanced Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

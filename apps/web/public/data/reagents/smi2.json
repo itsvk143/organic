@@ -1,0 +1,123 @@
+{
+  "reagentId": "smi2",
+  "name": "Samarium(II) Iodide (Kagan's Reagent)",
+  "formula": "SmI2",
+  "abbreviation": "SmI2 / THF",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Single-Electron Transfer Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "α-Halo Ketone",
+    "Alkyl Halide",
+    "Aldehyde/Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α-Bromo Ketone",
+      "startingExample": "PhCOCH2Br",
+      "product": "Parent Ketone",
+      "productExample": "PhCOCH3",
+      "conditions": "SmI2 / THF, MeOH"
+    },
+    {
+      "startingGroup": "Halo-Ketone (Intramolecular Barbier)",
+      "startingExample": "ω-Iodo ketone",
+      "product": "Cyclic Alcohol",
+      "productExample": "Cycloalkanol",
+      "conditions": "SmI2 / THF"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF, often with MeOH or HMPA"
+  ],
+  "mechanismSummary": "Soluble 1-electron lanthanide reductant cleaves α-halo C–X bonds to form samarium enolates or organosamarium species.",
+  "selectivity": {
+    "chemoselectivity": "Mild, selective SET reductant.",
+    "regioselectivity": "Cleaves α-halo / α-heteroatom bonds cleanly.",
+    "stereoselectivity": "Chelation-controlled Barbier & pinacol couplings."
+  },
+  "exceptions": [
+    "Air/moisture sensitive (deep blue THF solution)."
+  ],
+  "commonExamTraps": [
+    "Thinking SmI2 reduces simple esters at 25 °C."
+  ],
+  "examples": [
+    {
+      "exampleId": "smi2-ex-1",
+      "title": "α-Bromoacetophenone Dehalogenation",
+      "question": "Predict the product: PhCOCH2Br + SmI2 / THF, MeOH.",
+      "reactant": "2-Bromoacetophenone",
+      "reagent": "SmI2 / THF",
+      "conditions": "THF, MeOH",
+      "expectedProduct": "Acetophenone (PhCOCH3)",
+      "equation": "PhCOCH2Br ──(SmI2, MeOH)──▶ PhCOCH3",
+      "stepByStepSolution": [
+        "2× SET gives Sm-enolate, protonated by MeOH."
+      ],
+      "explanation": "Clean α-dehalogenation.",
+      "relevantConcept": "SET enolate formation",
+      "commonMistake": "Reducing C=O.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "smi2-ex-2",
+      "title": "Intramolecular Barbier",
+      "question": "How does SmI2 cyclise 6-iodohexan-2-one?",
+      "reactant": "I(CH2)4COCH3",
+      "reagent": "SmI2 / THF",
+      "conditions": "SmI2 / THF",
+      "expectedProduct": "1-Methylcyclopentanol",
+      "equation": "I(CH2)4COCH3 ──(SmI2)──▶ 1-Methylcyclopentanol",
+      "stepByStepSolution": [
+        "C–I reduces to organosamarium which attacks C=O intramolecularly."
+      ],
+      "explanation": "Samarium-mediated Barbier.",
+      "relevantConcept": "Intramolecular Barbier",
+      "commonMistake": "Expecting Wurtz dimer.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "smi2-ex-3",
+      "title": "Deoxygenation of α-Hydroxy Ketone",
+      "question": "What does SmI2 / MeOH do to benzoin (PhCH(OH)COPh)?",
+      "reactant": "Benzoin",
+      "reagent": "SmI2 / THF",
+      "conditions": "SmI2, MeOH",
+      "expectedProduct": "Deoxybenzoin (PhCH2COPh)",
+      "equation": "PhCH(OH)COPh ──(SmI2)──▶ PhCH2COPh",
+      "stepByStepSolution": [
+        "Cleaves α-C–OH bond cleanly."
+      ],
+      "explanation": "Selective α-heteroatom cleavage.",
+      "relevantConcept": "α-Deoxygenation",
+      "commonMistake": "Reducing to 1,2-diol.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 251,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

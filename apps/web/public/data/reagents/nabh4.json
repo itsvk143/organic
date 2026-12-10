@@ -1,0 +1,140 @@
+{
+  "reagentId": "nabh4",
+  "name": "Sodium Borohydride",
+  "formula": "NaBH4",
+  "abbreviation": "NaBH4",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Chemoselective Hydride Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone",
+    "Acid Chloride"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde",
+      "startingExample": "RCHO",
+      "product": "Primary alcohol",
+      "productExample": "RCH2OH",
+      "conditions": "MeOH or EtOH, 298 K"
+    },
+    {
+      "startingGroup": "Ketone",
+      "startingExample": "RCOR′",
+      "product": "Secondary alcohol",
+      "productExample": "RCH(OH)R′",
+      "conditions": "MeOH or EtOH, 298 K"
+    },
+    {
+      "startingGroup": "Acid chloride",
+      "startingExample": "RCOCl",
+      "product": "Primary alcohol",
+      "productExample": "RCH2OH",
+      "conditions": "THF/diglyme"
+    },
+    {
+      "startingGroup": "Carboxylic acid / Ester / Amide / Nitrile",
+      "startingExample": "RCOOR′",
+      "product": "No Reaction",
+      "productExample": "No Reaction",
+      "conditions": "MeOH / EtOH, 298 K"
+    }
+  ],
+  "reactionConditions": [
+    "Protic solvents (CH3OH, C2H5OH, or aq. NaOH)",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "BH4⁻ transfers a hydride ion to the electrophilic carbonyl carbon of aldehydes or ketones; the protic solvent protonates the resulting alkoxide.",
+  "selectivity": {
+    "chemoselectivity": "Reduces aldehydes & ketones in the presence of esters, carboxylic acids, amides, nitriles, nitro groups, and alkenes.",
+    "regioselectivity": "1,2-reduction of α,β-unsaturated carbonyls predominantly.",
+    "stereoselectivity": "Equatorial attack on unhindered cyclohexanones."
+  },
+  "exceptions": [
+    "α,β-Unsaturated esters can sometimes undergo conjugate reduction under forced conditions, but normal esters do not react."
+  ],
+  "commonExamTraps": [
+    "Thinking NaBH4 reduces esters or carboxylic acids."
+  ],
+  "examples": [
+    {
+      "exampleId": "nabh-ex-1",
+      "title": "Selective Keto-Ester Reduction",
+      "question": "Predict the product of CH3COCH2COOC2H5 + NaBH4 in ethanol.",
+      "reactant": "Ethyl acetoacetate",
+      "reagent": "NaBH4 / EtOH",
+      "conditions": "298 K",
+      "expectedProduct": "Ethyl 3-hydroxybutanoate (CH3CH(OH)CH2COOC2H5)",
+      "equation": "CH3COCH2COOC2H5 ──(NaBH4/EtOH)──▶ CH3CH(OH)CH2COOC2H5",
+      "stepByStepSolution": [
+        "NaBH4 reduces the ketone selectively while leaving the ester group intact."
+      ],
+      "explanation": "Classic chemoselectivity demonstration.",
+      "relevantConcept": "Chemoselectivity of NaBH4",
+      "commonMistake": "Reducing the ester as well.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nabh-ex-2",
+      "title": "Cinnamaldehyde with NaBH4",
+      "question": "What is the product when cinnamaldehyde reacts with NaBH4 in methanol?",
+      "reactant": "Ph–CH=CH–CHO",
+      "reagent": "NaBH4 / MeOH",
+      "conditions": "298 K",
+      "expectedProduct": "Cinnamyl alcohol (Ph–CH=CH–CH2OH)",
+      "equation": "PhCH=CHCHO ──(NaBH4/MeOH)──▶ PhCH=CHCH2OH",
+      "stepByStepSolution": [
+        "NaBH4 reduces only –CHO and leaves C=C untouched."
+      ],
+      "explanation": "Contrast with LiAlH4 which reduces both.",
+      "relevantConcept": "1,2-selective reduction",
+      "commonMistake": "Reducing C=C.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nabh-ex-3",
+      "title": "p-Nitrobenzaldehyde Reduction",
+      "question": "Predict the product when 4-nitrobenzaldehyde reacts with NaBH4 in ethanol.",
+      "reactant": "O2N–C6H4–CHO",
+      "reagent": "NaBH4 / EtOH",
+      "conditions": "298 K",
+      "expectedProduct": "4-Nitrobenzyl alcohol (O2N–C6H4–CH2OH)",
+      "equation": "O2N–C6H4–CHO ──(NaBH4/EtOH)──▶ O2N–C6H4–CH2OH",
+      "stepByStepSolution": [
+        "–NO2 is not reduced by NaBH4; only –CHO is reduced to –CH2OH."
+      ],
+      "explanation": "Nitro group requires Sn/HCl, Fe/HCl, or H2/Pd.",
+      "relevantConcept": "Functional group tolerance",
+      "commonMistake": "Reducing –NO2 to –NH2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 11"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z",
+  "examSequence": 46,
+  "examTier": "NCERT_CORE"
+}

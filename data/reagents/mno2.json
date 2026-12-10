@@ -1,0 +1,123 @@
+{
+  "reagentId": "mno2",
+  "name": "Activated Manganese Dioxide",
+  "formula": "MnO2 (active)",
+  "abbreviation": "Active MnO2",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Allylic/Benzylic Alcohol Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Allylic Alcohol",
+    "Benzylic Alcohol",
+    "Propargylic Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzylic + Saturated 1° Diol",
+      "startingExample": "PhCH(OH)CH2CH2OH",
+      "product": "Only Benzylic OH Oxidised",
+      "productExample": "PhCOCH2CH2OH",
+      "conditions": "CH2Cl2 or acetone, 25 °C"
+    },
+    {
+      "startingGroup": "Allylic Alcohol",
+      "startingExample": "CH2=CHCH2OH",
+      "product": "α,β-Unsaturated Aldehyde",
+      "productExample": "CH2=CHCHO",
+      "conditions": "CH2Cl2, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Neutral CH2Cl2, hexane, or acetone, 25 °C"
+  ],
+  "mechanismSummary": "Heterogeneous radical/surface oxidation requires π-stabilisation (allylic/benzylic/propargylic) of the C–H cleavage transition state; saturated alcohols are untouched.",
+  "selectivity": {
+    "chemoselectivity": "Oxidises ONLY allylic, benzylic, and propargylic alcohols; saturated 1°/2° alcohols do NOT react.",
+    "regioselectivity": "Activated –OH only.",
+    "stereoselectivity": "Preserves E/Z geometry of allylic double bonds (unlike acidic oxidants)."
+  },
+  "exceptions": [
+    "Requires freshly precipitated/activated MnO2 (commercial battery MnO2 is inactive)."
+  ],
+  "commonExamTraps": [
+    "Oxidising a saturated 1°/2° alcohol with MnO2."
+  ],
+  "examples": [
+    {
+      "exampleId": "mno2-ex-1",
+      "title": "Benzylic vs Saturated Diol",
+      "question": "Predict the product: PhCH(OH)CH2CH2OH + active MnO2 / CH2Cl2.",
+      "reactant": "1-Phenylpropane-1,3-diol",
+      "reagent": "Active MnO2",
+      "conditions": "CH2Cl2, 25 °C",
+      "expectedProduct": "3-Hydroxy-1-phenylpropan-1-one",
+      "equation": "PhCH(OH)CH2CH2OH ──(MnO2)──▶ PhCOCH2CH2OH",
+      "stepByStepSolution": [
+        "Only the benzylic 2° –OH is oxidised; 1° saturated –OH is untouched."
+      ],
+      "explanation": "Hallmark selectivity of MnO2.",
+      "relevantConcept": "Benzylic selectivity",
+      "commonMistake": "Oxidising both –OH groups.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mno2-ex-2",
+      "title": "Geraniol to Geranial",
+      "question": "Why is MnO2 preferred for oxidising (E)-geraniol to geranial (citral)?",
+      "reactant": "Geraniol",
+      "reagent": "Active MnO2",
+      "conditions": "Hexane, 25 °C",
+      "expectedProduct": "Geranial (preserves E-geometry)",
+      "equation": "Geraniol ──(MnO2)──▶ Geranial",
+      "stepByStepSolution": [
+        "Neutral conditions prevent E/Z isomerisation of the α,β-unsaturated aldehyde."
+      ],
+      "explanation": "Preserves double-bond stereochemistry.",
+      "relevantConcept": "Allylic alcohol oxidation",
+      "commonMistake": "Using Jones reagent (gives acid + isomerisation).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mno2-ex-3",
+      "title": "Propargylic Alcohol",
+      "question": "Predict the product: HC≡C–CH2OH + active MnO2.",
+      "reactant": "Propargyl alcohol",
+      "reagent": "Active MnO2",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "Propynal (HC≡C–CHO)",
+      "equation": "HC≡CCH2OH ──(MnO2)──▶ HC≡CCHO",
+      "stepByStepSolution": [
+        "Propargylic –OH is activated by adjacent C≡C."
+      ],
+      "explanation": "Clean propynal synthesis.",
+      "relevantConcept": "Propargylic oxidation",
+      "commonMistake": "Predicting no reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 155,
+  "examTier": "JEE_MAIN_ADV"
+}

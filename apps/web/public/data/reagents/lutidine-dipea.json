@@ -1,0 +1,130 @@
+{
+  "reagentId": "lutidine-dipea",
+  "name": "2,6-Lutidine / DIPEA (Hünig's Base)",
+  "formula": "2,6-Me2C5H3N / i-Pr2NEt",
+  "abbreviation": "2,6-Lutidine / DIPEA",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Acid Scavenger",
+    "Non-Nucleophilic Base"
+  ],
+  "compatibleFunctionalGroups": [
+    "Silyl Triflate",
+    "Acyl Halide",
+    "Peptide Coupling"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alcohol + TBSOTf",
+      "startingExample": "Alcohol + TBSOTf",
+      "product": "TBS silyl ether + Lutidinium triflate",
+      "productExample": "TBS silyl ether + Lutidinium triflate",
+      "conditions": "2,6-Lutidine, CH2Cl2, 0 °C"
+    },
+    {
+      "startingGroup": "Amine + RBr / Coupling",
+      "startingExample": "Amine + RBr / Coupling",
+      "product": "N-Alkylated amine / Amide (scavenges H+)",
+      "productExample": "N-Alkylated amine / Amide (scavenges H+)",
+      "conditions": "DIPEA, DMF, RT"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2 or DMF",
+    "0 °C to RT"
+  ],
+  "mechanismSummary": "Sterically hindered tertiary amine bases whose bulky ortho-methyl (2,6-lutidine) or isopropyl (DIPEA) substituents prevent nucleophilic attack on carbon, allowing selective proton scavenging.",
+  "selectivity": {
+    "chemoselectivity": "Scavenges HCl/HOTf without competing with primary amines or alcohols as a nucleophile.",
+    "regioselectivity": "Proton transfer only.",
+    "stereoselectivity": "Prevents epimerization in peptide coupling."
+  },
+  "exceptions": [
+    "Weaker than DBU/LDA; will not deprotonate simple ketones or alcohols."
+  ],
+  "commonExamTraps": [
+    "Using Et3N instead of 2,6-lutidine with strong silyl triflates—Et3N can react directly with triflates, whereas 2,6-lutidine does not."
+  ],
+  "examples": [
+    {
+      "exampleId": "lutidine-dipea-ex-1",
+      "title": "TBS Protection with TBSOTf",
+      "question": "Predict the major product when 2° Alcohol + TBSOTf is treated with DIPEA / 2,6-Lutidine.",
+      "reactant": "2° Alcohol + TBSOTf",
+      "reagent": "2,6-Lutidine / DIPEA",
+      "conditions": "DIPEA / 2,6-Lutidine",
+      "expectedProduct": "TBS ether",
+      "equation": "2° Alcohol + TBSOTf --(DIPEA / 2,6-Lutidine)--> TBS ether",
+      "stepByStepSolution": [
+        "Apply DIPEA / 2,6-Lutidine under standard conditions to 2° Alcohol + TBSOTf.",
+        "Obtain TBS ether."
+      ],
+      "explanation": "2,6-Lutidine scavenges TfOH without attacking silicon.",
+      "relevantConcept": "TBS Protection with TBSOTf",
+      "commonMistake": "Confusing selectivity or stoichiometry of DIPEA / 2,6-Lutidine.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lutidine-dipea-ex-2",
+      "title": "Peptide Coupling Acid Scavenger",
+      "question": "Predict the major product when Boc-Ala-OH + H-Gly-OEt + EDC is treated with DIPEA / 2,6-Lutidine.",
+      "reactant": "Boc-Ala-OH + H-Gly-OEt + EDC",
+      "reagent": "2,6-Lutidine / DIPEA",
+      "conditions": "DIPEA / 2,6-Lutidine",
+      "expectedProduct": "Boc-Ala-Gly-OEt",
+      "equation": "Boc-Ala-OH + H-Gly-OEt + EDC --(DIPEA / 2,6-Lutidine)--> Boc-Ala-Gly-OEt",
+      "stepByStepSolution": [
+        "Apply DIPEA / 2,6-Lutidine under standard conditions to Boc-Ala-OH + H-Gly-OEt + EDC.",
+        "Obtain Boc-Ala-Gly-OEt."
+      ],
+      "explanation": "DIPEA neutralizes amine hydrochloride salt without nucleophilicity.",
+      "relevantConcept": "Peptide Coupling Acid Scavenger",
+      "commonMistake": "Confusing selectivity or stoichiometry of DIPEA / 2,6-Lutidine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lutidine-dipea-ex-3",
+      "title": "Selective Amine Alkylation",
+      "question": "Predict the major product when Aniline + PhCH2Br is treated with DIPEA / 2,6-Lutidine.",
+      "reactant": "Aniline + PhCH2Br",
+      "reagent": "2,6-Lutidine / DIPEA",
+      "conditions": "DIPEA / 2,6-Lutidine",
+      "expectedProduct": "N-Benzylaniline",
+      "equation": "Aniline + PhCH2Br --(DIPEA / 2,6-Lutidine)--> N-Benzylaniline",
+      "stepByStepSolution": [
+        "Apply DIPEA / 2,6-Lutidine under standard conditions to Aniline + PhCH2Br.",
+        "Obtain N-Benzylaniline."
+      ],
+      "explanation": "DIPEA traps HBr without getting benzylated itself.",
+      "relevantConcept": "Selective Amine Alkylation",
+      "commonMistake": "Confusing selectivity or stoichiometry of DIPEA / 2,6-Lutidine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 276,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

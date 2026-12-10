@@ -1,0 +1,122 @@
+{
+  "reagentId": "tpap-nmo",
+  "name": "TPAP / NMO (Ley-Griffith Oxidation)",
+  "formula": "Pr4N⁺ RuO4⁻ (cat.) / NMO",
+  "abbreviation": "TPAP / NMO",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Catalytic Ruthenium(VII) Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "RCH2OH",
+      "product": "Aldehyde",
+      "productExample": "RCHO",
+      "conditions": "TPAP (5 mol%), NMO, 4Å MS, CH2Cl2"
+    },
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "R2CHOH",
+      "product": "Ketone",
+      "productExample": "R2C=O",
+      "conditions": "TPAP / NMO, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2 or MeCN, 4Å molecular sieves (remove H2O), 25 °C"
+  ],
+  "mechanismSummary": "Catalytic perruthenate (RuO4⁻) oxidises alcohols at room temp under neutral conditions; 4Å molecular sieves trap water so 1° alcohols stop cleanly at aldehydes, and NMO regenerates Ru(VII).",
+  "selectivity": {
+    "chemoselectivity": "Tolerates double bonds, acetals, silyl ethers, and epoxides.",
+    "regioselectivity": "Carbinol carbon.",
+    "stereoselectivity": "No epimerisation."
+  },
+  "exceptions": [
+    "Without 4Å molecular sieves, water causes hydrate formation and over-oxidation to carboxylic acid!"
+  ],
+  "commonExamTraps": [
+    "Forgetting the role of 4Å molecular sieves."
+  ],
+  "examples": [
+    {
+      "exampleId": "tpap-nmo-ex-1",
+      "title": "Ley Oxidation of 1° Alcohol",
+      "question": "Predict the product: RCH2OH + TPAP (cat.) / NMO / 4Å MS.",
+      "reactant": "1° Alcohol",
+      "reagent": "TPAP / NMO",
+      "conditions": "CH2Cl2, 25 °C",
+      "expectedProduct": "Aldehyde (RCHO)",
+      "equation": "RCH2OH ──(TPAP/NMO, 4Å MS)──▶ RCHO",
+      "stepByStepSolution": [
+        "4Å MS removes water to prevent acid formation."
+      ],
+      "explanation": "Mild catalytic oxidation.",
+      "relevantConcept": "Ley-Griffith oxidation",
+      "commonMistake": "Writing RCOOH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "tpap-nmo-ex-2",
+      "title": "Role of Molecular Sieves",
+      "question": "What happens if 4Å molecular sieves are omitted in TPAP/NMO oxidation of a 1° alcohol?",
+      "reactant": "RCH2OH",
+      "reagent": "TPAP / NMO",
+      "conditions": "Wet CH2Cl2",
+      "expectedProduct": "Carboxylic acid (RCOOH)",
+      "equation": "RCHO + H2O ──(TPAP)──▶ RCOOH",
+      "stepByStepSolution": [
+        "Water forms aldehyde hydrate, which TPAP oxidises to acid."
+      ],
+      "explanation": "Water control.",
+      "relevantConcept": "Hydrate over-oxidation",
+      "commonMistake": "Saying sieves are a catalyst.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "tpap-nmo-ex-3",
+      "title": "2° Alcohol to Ketone",
+      "question": "Predict the product: Menthol + TPAP / NMO.",
+      "reactant": "Menthol",
+      "reagent": "TPAP / NMO",
+      "conditions": "CH2Cl2, 25 °C",
+      "expectedProduct": "Menthone",
+      "equation": "Menthol ──(TPAP/NMO)──▶ Menthone",
+      "stepByStepSolution": [
+        "Clean 2° oxidation."
+      ],
+      "explanation": "High yield.",
+      "relevantConcept": "Catalytic Ru oxidation",
+      "commonMistake": "Expecting C–C cleavage.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 231,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

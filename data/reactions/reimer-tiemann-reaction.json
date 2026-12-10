@@ -1,0 +1,363 @@
+{
+  "reactionId": "reimer-tiemann-reaction",
+  "name": "Reimer-Tiemann Reaction",
+  "aliases": [
+    "Ortho-Formylation of Phenols"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "Phenol (C6H5OH)"
+  ],
+  "reagents": [
+    "CHCl3 (Chloroform) + aq. NaOH",
+    "followed by H3O⁺"
+  ],
+  "catalysts": [
+    "OH⁻ (generates :CCl2 carbene)"
+  ],
+  "conditions": [
+    "340 K (60–70 °C)",
+    "Acidification with dil. HCl"
+  ],
+  "products": [
+    "Salicylaldehyde (2-Hydroxybenzaldehyde) as major product",
+    "4-Hydroxybenzaldehyde (minor)"
+  ],
+  "equation": "C6H5OH + CHCl3 + 3 NaOH ──(340 K)──▶ o-(NaO)C6H4CHCl2 ──(NaOH / H3O⁺)──▶ o-(HO)C6H4CHO (Salicylaldehyde)",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Phenol",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "OH",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Salicylaldehyde",
+      "width": 185,
+      "height": 128,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 61
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 95
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 112
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 95
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 61
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 118.44,
+          "y": 42
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 118.44,
+          "y": 6,
+          "lonePairs": 2
+        },
+        {
+          "id": "rg",
+          "label": "H",
+          "x": 151.44,
+          "y": 61
+        },
+        {
+          "id": "ortho",
+          "label": "OH",
+          "x": 56,
+          "y": 8
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "rg",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "ortho",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Chloroform reacts with strong base to generate electrophilic dichlorocarbene (:CCl2), which undergoes electrophilic aromatic substitution at the ortho position of phenoxide ion, followed by hydrolysis and acidification.",
+    "electronMovement": "OH⁻ + CHCl3 → :CCl2 → Phenoxide ortho-C attacks :CCl2 → Rearomatisation → Hydrolysis of –CHCl2 to –CHO.",
+    "intermediates": [
+      "Dichlorocarbene (:CCl2)",
+      "Phenoxide ion",
+      "Benzal chloride intermediate"
+    ],
+    "rateDeterminingStep": "Electrophilic attack of :CCl2 on phenoxide ring",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Generation of Dichlorocarbene",
+        "description": "OH⁻ abstracts H⁺ from CHCl3 to form CCl3⁻, which loses Cl⁻ to generate neutral electrophile :CCl2.",
+        "electronMovement": "HO⁻ → H–CCl3; C–Cl → Cl⁻",
+        "intermediate": ":CCl2 (singlet carbene)"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Electrophilic Attack on Phenoxide",
+        "description": "Phenoxide ion attacks :CCl2 predominantly at the ortho position (stabilised by Na⁺ chelation/H-bonding).",
+        "electronMovement": "Phenoxide π-bond → :CCl2",
+        "intermediate": "o-HO–C6H4–CHCl2"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Hydrolysis & Acidification",
+        "description": "Basic hydrolysis converts –CHCl2 to –CHO, and acidification with H3O⁺ yields salicylaldehyde.",
+        "electronMovement": "2 OH⁻ displace 2 Cl⁻ → –CHO on dehydration"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "rt-ex-1",
+      "title": "Standard Phenol to Salicylaldehyde",
+      "question": "What is the major product when phenol is heated with CHCl3 and aqueous NaOH followed by acidification?",
+      "reactant": "Phenol",
+      "reagent": "1. CHCl3 + aq. NaOH  2. H⁺",
+      "conditions": "340 K",
+      "expectedProduct": "Salicylaldehyde (2-hydroxybenzaldehyde)",
+      "equation": "Phenol + CHCl3 + NaOH ──(340 K, H⁺)──▶ Salicylaldehyde",
+      "stepByStepSolution": [
+        "CHCl3 + NaOH generates :CCl2.",
+        "Ortho attack on phenoxide gives major ortho-substituted intermediate.",
+        "Hydrolysis + H⁺ yields salicylaldehyde."
+      ],
+      "explanation": "Ortho isomer is major due to intramolecular H-bonding in salicylaldehyde and ion-pair proximity.",
+      "relevantConcept": "Dichlorocarbene EAS on phenoxide",
+      "commonMistake": "Writing para-hydroxybenzaldehyde as the major product.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "rt-ex-2",
+      "title": "Using CCl4 instead of CHCl3",
+      "question": "What is the major product if CCl4 is used instead of CHCl3 in the Reimer-Tiemann reaction with phenol?",
+      "reactant": "Phenol",
+      "reagent": "1. CCl4 + aq. NaOH  2. H⁺",
+      "conditions": "340 K",
+      "expectedProduct": "Salicylic acid (2-hydroxybenzoic acid)",
+      "equation": "C6H5OH + CCl4 + NaOH ──(H⁺)──▶ o-(HO)C6H4COOH",
+      "stepByStepSolution": [
+        "With CCl4, the ortho-trichloromethyl intermediate (–CCl3) is formed.",
+        "Hydrolysis of –CCl3 with NaOH followed by acidification yields –COOH (salicylic acid)."
+      ],
+      "explanation": "CCl4 introduces a carboxylic acid group instead of an aldehyde group.",
+      "relevantConcept": "Reimer-Tiemann variation with CCl4",
+      "commonMistake": "Confusing CCl4 product (salicylic acid) with CHCl3 product (salicylaldehyde).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "rt-ex-3",
+      "title": "Blocked Ortho/Para: 4-Methylphenol (Abnormal Product)",
+      "question": "When 4-methylphenol is treated with CHCl3 and NaOH, an abnormal non-aromatic cyclohexadienone is isolated alongside the aldehyde. Why?",
+      "reactant": "4-Methylphenol",
+      "reagent": "CHCl3 + aq. NaOH",
+      "conditions": "340 K",
+      "expectedProduct": "2-Hydroxy-5-methylbenzaldehyde + 4-dichloromethyl-4-methylcyclohexa-2,5-dien-1-one",
+      "equation": "p-Cresol + :CCl2 ──▶ 4-(CHCl2)-4-methylcyclohexa-2,5-dienone (cannot rearomatise)",
+      "stepByStepSolution": [
+        ":CCl2 attacks the para-position (C-4) bearing the methyl group.",
+        "Because C-4 has no hydrogen to lose, tautomerisation/rearomatisation cannot occur.",
+        "The gem-dichloromethyl cyclohexadienone is trapped as an abnormal product."
+      ],
+      "explanation": "Lack of an ipso-H at C-4 prevents rearomatisation, demonstrating the carbene addition intermediate.",
+      "relevantConcept": "Abnormal Reimer-Tiemann product",
+      "commonMistake": "Assuming only ortho substitution occurs when para is blocked by CH3.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Yields are moderate (typically 30–40%) due to competing carbene hydrolysis.",
+    "Requires strongly activated aromatic ring (phenols/phenoxides); benzene does not react."
+  ],
+  "exceptions": [
+    "When para position is blocked by an alkyl group, an abnormal cyclohexadienone product forms."
+  ],
+  "importantObservations": [
+    "Electrophile is neutral dichlorocarbene (:CCl2), which has a vacant p-orbital and 6 valence electrons."
+  ],
+  "relatedReactions": [
+    "kolbe-schmitt-reaction",
+    "gattermann-reaction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 11"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

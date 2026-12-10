@@ -1,0 +1,354 @@
+{
+  "reactionId": "pinacol-pinacolone-rearrangement",
+  "name": "Pinacol–Pinacolone Rearrangement",
+  "aliases": [
+    "Acid-Catalyzed 1,2-Diol Rearrangement"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "1,2-Diol (Vicinal diol, e.g. Pinacol)"
+  ],
+  "reagents": [
+    "Conc. H2SO4 or H+"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Heat (Δ)"
+  ],
+  "products": [
+    "Ketone or Aldehyde (Pinacolone) + H2O"
+  ],
+  "equation": "(CH3)2C(OH)-C(OH)(CH3)2 ──(H⁺, Δ)──▶ CH3COC(CH3)3 + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Pinacol (1,2-Diol)",
+      "width": 210,
+      "height": 122,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 74,
+          "y": 60
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 136,
+          "y": 60
+        },
+        {
+          "id": "m1",
+          "label": "H3C",
+          "x": 28,
+          "y": 26
+        },
+        {
+          "id": "m2",
+          "label": "CH3",
+          "x": 28,
+          "y": 94
+        },
+        {
+          "id": "o1",
+          "label": "OH",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "m3",
+          "label": "CH3",
+          "x": 182,
+          "y": 26
+        },
+        {
+          "id": "m4",
+          "label": "CH3",
+          "x": 182,
+          "y": 94
+        },
+        {
+          "id": "o2",
+          "label": "OH",
+          "x": 136,
+          "y": 102
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "m1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "m2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "o1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "m3",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "m4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o2",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Pinacolone",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "t-Bu",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "CH3",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Pinacolone",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "t-Bu",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "CH3",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Water",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Protonation and loss of the -OH that forms the MORE stable carbocation, followed by 1,2-migration (H > Ar > 3° > 2° > 1° > Me) to form a resonance-stabilized oxocarbenium ion -> ketone.",
+    "electronMovement": "C–OH2⁺ → C⁺ + H2O; 1,2-shift of R⁻ → C=OH⁺ → Ketone.",
+    "intermediates": [
+      "Carbocation",
+      "Protonated ketone"
+    ],
+    "stereochemistry": "Anti-periplanar migration in conformationally locked cyclic diols.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Carbocation Formation",
+        "description": "Most stable carbocation forms via loss of H2O.",
+        "electronMovement": "C–OH2⁺ → C⁺ + H2O; 1,2-shift of R⁻ → C=OH⁺ → Ketone.",
+        "intermediate": "R2C⁺-C(OH)R2"
+      },
+      {
+        "stepNumber": 2,
+        "title": "1,2-Shift",
+        "description": "Adjacent group shifts to give protonated ketone.",
+        "electronMovement": "C–OH2⁺ → C⁺ + H2O; 1,2-shift of R⁻ → C=OH⁺ → Ketone."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "pinacol-pinacolone-rearrangement-ex-1",
+      "title": "Pinacol to Pinacolone",
+      "question": "Predict the major product when 2,3-Dimethylbutane-2,3-diol undergoes Pinacol–Pinacolone Rearrangement with Conc. H2SO4 or H+.",
+      "reactant": "2,3-Dimethylbutane-2,3-diol",
+      "reagent": "Conc. H2SO4 or H+",
+      "conditions": "Heat (Δ)",
+      "expectedProduct": "3,3-Dimethylbutan-2-one",
+      "equation": "2,3-Dimethylbutane-2,3-diol --(Conc. H2SO4 or H+)--> 3,3-Dimethylbutan-2-one",
+      "stepByStepSolution": [
+        "Treat 2,3-Dimethylbutane-2,3-diol with Conc. H2SO4 or H+.",
+        "Major product: 3,3-Dimethylbutan-2-one."
+      ],
+      "explanation": "Classic 1,2-methyl shift.",
+      "relevantConcept": "Pinacol to Pinacolone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Pinacol–Pinacolone Rearrangement.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pinacol-pinacolone-rearrangement-ex-2",
+      "title": "Unsymmetrical Diol Rule",
+      "question": "Predict the major product when Ph2C(OH)-CH(OH)CH3 undergoes Pinacol–Pinacolone Rearrangement with Conc. H2SO4 or H+.",
+      "reactant": "Ph2C(OH)-CH(OH)CH3",
+      "reagent": "Conc. H2SO4 or H+",
+      "conditions": "Heat (Δ)",
+      "expectedProduct": "Ph2CHCOCH3",
+      "equation": "Ph2C(OH)-CH(OH)CH3 --(Conc. H2SO4 or H+)--> Ph2CHCOCH3",
+      "stepByStepSolution": [
+        "Treat Ph2C(OH)-CH(OH)CH3 with Conc. H2SO4 or H+.",
+        "Major product: Ph2CHCOCH3."
+      ],
+      "explanation": "Benzylic Ph2C+ forms first, then H shifts faster than Me.",
+      "relevantConcept": "Unsymmetrical Diol Rule",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Pinacol–Pinacolone Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "pinacol-pinacolone-rearrangement-ex-3",
+      "title": "Spiro Ring Expansion",
+      "question": "Predict the major product when 1,1'-Bicyclopentyl-1,1'-diol undergoes Pinacol–Pinacolone Rearrangement with Conc. H2SO4 or H+.",
+      "reactant": "1,1'-Bicyclopentyl-1,1'-diol",
+      "reagent": "Conc. H2SO4 or H+",
+      "conditions": "Heat (Δ)",
+      "expectedProduct": "Spiro[4.5]decan-6-one",
+      "equation": "1,1'-Bicyclopentyl-1,1'-diol --(Conc. H2SO4 or H+)--> Spiro[4.5]decan-6-one",
+      "stepByStepSolution": [
+        "Treat 1,1'-Bicyclopentyl-1,1'-diol with Conc. H2SO4 or H+.",
+        "Major product: Spiro[4.5]decan-6-one."
+      ],
+      "explanation": "Relieves 5-membered ring eclipsing strain.",
+      "relevantConcept": "Spiro Ring Expansion",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Pinacol–Pinacolone Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Pinacols with poor leaving ability or competing elimination give diene byproducts."
+  ],
+  "exceptions": [
+    "Carbocation stability ALWAYS takes priority over migratory aptitude when choosing which -OH leaves!"
+  ],
+  "importantObservations": [
+    "Driving force is formation of the strong C=O double bond."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,123 @@
+{
+  "reagentId": "mpv-reagent",
+  "name": "Aluminium Isopropoxide (MPV Reduction)",
+  "formula": "Al(O-i-Pr)3 / i-PrOH",
+  "abbreviation": "Al(O-i-Pr)3 / i-PrOH",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Meerwein-Ponndorf-Verley Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α,β-Unsaturated Aldehyde",
+      "startingExample": "CH3CH=CHCHO",
+      "product": "Allylic Alcohol (C=C intact)",
+      "productExample": "CH3CH=CHCH2OH",
+      "conditions": "i-PrOH, distill acetone"
+    },
+    {
+      "startingGroup": "Ketone",
+      "startingExample": "RCOR′",
+      "product": "Secondary Alcohol",
+      "productExample": "RCH(OH)R′",
+      "conditions": "Al(O-i-Pr)3 / i-PrOH"
+    }
+  ],
+  "reactionConditions": [
+    "Isopropanol, distilling out acetone (bp 56 °C)"
+  ],
+  "mechanismSummary": "Reversible hydride transfer from isopropoxide α-C–H to carbonyl carbon via a 6-membered cyclic transition state coordinated to Al(III).",
+  "selectivity": {
+    "chemoselectivity": "Completely inert to C=C, C≡C, esters, nitro, and halo groups.",
+    "regioselectivity": "Exclusive 1,2-reduction of enones.",
+    "stereoselectivity": "Reversible; thermodynamic alcohol."
+  },
+  "exceptions": [
+    "Reverse reaction is Oppenauer Oxidation (ketone + Al(O-t-Bu)3 + excess acetone)."
+  ],
+  "commonExamTraps": [
+    "Forgetting why acetone must be distilled off (reaction is reversible!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "mpv-reagent-ex-1",
+      "title": "Crotonaldehyde Reduction",
+      "question": "Predict the product: CH3CH=CHCHO + Al(O-i-Pr)3 / i-PrOH.",
+      "reactant": "But-2-enal",
+      "reagent": "Al(O-i-Pr)3 / i-PrOH",
+      "conditions": "Distill acetone",
+      "expectedProduct": "But-2-en-1-ol",
+      "equation": "CH3CH=CHCHO + (CH3)2CHOH ──(Al(O-i-Pr)3)──▶ CH3CH=CHCH2OH + (CH3)2C=O↑",
+      "stepByStepSolution": [
+        "Selective 1,2-hydride transfer via 6-membered TS."
+      ],
+      "explanation": "C=C untouched.",
+      "relevantConcept": "MPV reduction",
+      "commonMistake": "Reducing C=C.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mpv-reagent-ex-2",
+      "title": "Equilibrium Shift",
+      "question": "How is equilibrium shifted to completion in MPV reduction?",
+      "reactant": "Carbonyl + i-PrOH",
+      "reagent": "Al(O-i-Pr)3 / i-PrOH",
+      "conditions": "56 °C",
+      "expectedProduct": "Continuous removal of acetone by distillation",
+      "equation": "R2C=O + i-PrOH ⇌ R2CHOH + Me2C=O↑",
+      "stepByStepSolution": [
+        "Acetone has the lowest bp (56 °C) and distills off."
+      ],
+      "explanation": "Le Chatelier principle.",
+      "relevantConcept": "MPV equilibrium",
+      "commonMistake": "Saying Al(O-i-Pr)3 is consumed irreversibly.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mpv-reagent-ex-3",
+      "title": "Deuterium Labelling Proof",
+      "question": "If (CH3)2C(D)OH is used in MPV reduction of PhCHO, where does D end up?",
+      "reactant": "PhCHO + (CH3)2C(D)OH",
+      "reagent": "Al(O-i-Pr)3 / i-PrOH",
+      "conditions": "Al(O-i-Pr)3",
+      "expectedProduct": "PhCH(D)OH",
+      "equation": "PhCHO + Me2C(D)OH ──▶ PhCH(D)OH + Me2C=O",
+      "stepByStepSolution": [
+        "Direct C–D hydride transfer from α-carbon of isopropanol."
+      ],
+      "explanation": "Proves cyclic hydride transfer mechanism.",
+      "relevantConcept": "MPV mechanism",
+      "commonMistake": "Placing D on oxygen (–OD).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 249,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

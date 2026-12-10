@@ -1,0 +1,125 @@
+{
+  "reagentId": "br2-koh-hofmann",
+  "name": "Bromine & Aqueous KOH (Hofmann)",
+  "formula": "Br2 / aq. KOH",
+  "abbreviation": "Br2 / KOH (Hofmann)",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Hofmann Bromamide Degradation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Primary Amide (RCONH2)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Primary Amide",
+      "startingExample": "CH3CONH2",
+      "product": "Primary Amine (1 C less)",
+      "productExample": "CH3NH2 + K2CO3",
+      "conditions": "aq. KOH, 343 K"
+    },
+    {
+      "startingGroup": "Benzamide",
+      "startingExample": "PhCONH2",
+      "product": "Aniline",
+      "productExample": "PhNH2",
+      "conditions": "Br2 / KOH"
+    }
+  ],
+  "reactionConditions": [
+    "Br2 + 4 eq aq. KOH/NaOH, 343 K"
+  ],
+  "mechanismSummary": "N-bromination → deprotonation → concerted 1,2-alkyl shift with retention to isocyanate (RN=C=O) → hydrolysis & decarboxylation to RNH2.",
+  "selectivity": {
+    "chemoselectivity": "Works ONLY on 1° amides (RCONH2).",
+    "regioselectivity": "Removes carbonyl carbon as CO3²⁻.",
+    "stereoselectivity": "100% Retention of configuration at migrating chiral carbon."
+  },
+  "exceptions": [
+    "2° and 3° amides do not undergo Hofmann degradation."
+  ],
+  "commonExamTraps": [
+    "Keeping the same number of carbons instead of stepping down by 1."
+  ],
+  "examples": [
+    {
+      "exampleId": "br2-koh-hofmann-ex-1",
+      "title": "Acetamide to Methanamine",
+      "question": "Predict the product: CH3CONH2 + Br2 + 4 KOH.",
+      "reactant": "Ethanamide",
+      "reagent": "Br2 / KOH (Hofmann)",
+      "conditions": "Warm",
+      "expectedProduct": "Methanamine + K2CO3 + 2 KBr + 2 H2O",
+      "equation": "CH3CONH2 + Br2 + 4 KOH ──▶ CH3NH2 + K2CO3 + 2 KBr + 2 H2O",
+      "stepByStepSolution": [
+        "Carbonyl C lost as K2CO3."
+      ],
+      "explanation": "NCERT Unit 13.",
+      "relevantConcept": "Hofmann bromamide",
+      "commonMistake": "Writing ethanamine.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-koh-hofmann-ex-2",
+      "title": "Benzamide to Aniline",
+      "question": "Predict the product: C6H5CONH2 + Br2 / NaOH.",
+      "reactant": "Benzamide",
+      "reagent": "Br2 / KOH (Hofmann)",
+      "conditions": "Warm",
+      "expectedProduct": "Aniline",
+      "equation": "PhCONH2 ──(Br2/NaOH)──▶ PhNH2",
+      "stepByStepSolution": [
+        "Phenyl migrates to N."
+      ],
+      "explanation": "Clean arylamine prep.",
+      "relevantConcept": "Aryl Hofmann degradation",
+      "commonMistake": "Writing benzylamine.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "br2-koh-hofmann-ex-3",
+      "title": "Retention of Configuration",
+      "question": "Predict configuration: (S)-2-methylbutanamide + Br2 / KOH.",
+      "reactant": "(S)-2-Methylbutanamide",
+      "reagent": "Br2 / KOH (Hofmann)",
+      "conditions": "Warm",
+      "expectedProduct": "(S)-Butan-2-amine",
+      "equation": "(S)-EtCH(Me)CONH2 ──(Br2/KOH)──▶ (S)-EtCH(Me)NH2",
+      "stepByStepSolution": [
+        "Intramolecular 1,2-shift retains stereochemistry."
+      ],
+      "explanation": "Concerted migration.",
+      "relevantConcept": "Stereochemical retention",
+      "commonMistake": "Predicting inversion.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "hofmann-bromamide-degradation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 10,
+  "examTier": "NCERT_CORE"
+}

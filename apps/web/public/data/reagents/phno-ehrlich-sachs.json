@@ -1,0 +1,129 @@
+{
+  "reagentId": "phno-ehrlich-sachs",
+  "name": "Nitrosobenzene (Ehrlich-Sachs / Diels-Alder)",
+  "formula": "C6H5NO",
+  "abbreviation": "PhNO",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Ehrlich-Sachs Condensation",
+    "Hetero-Diels-Alder"
+  ],
+  "compatibleFunctionalGroups": [
+    "Active Methylene Compound",
+    "Conjugated Diene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2,4-Dinitrotoluene / Active CH2",
+      "startingExample": "2,4-Dinitrotoluene / Active CH2",
+      "product": "Imine / Nitrone (Ehrlich-Sachs)",
+      "productExample": "Imine / Nitrone (Ehrlich-Sachs)",
+      "conditions": "PhNO, base/EtOH"
+    },
+    {
+      "startingGroup": "Conjugated diene",
+      "startingExample": "Conjugated diene",
+      "product": "Oxazine [4+2] cycloadduct",
+      "productExample": "Oxazine [4+2] cycloadduct",
+      "conditions": "PhNO, CH2Cl2, 0 °C"
+    }
+  ],
+  "reactionConditions": [
+    "EtOH / trace base (Ehrlich-Sachs)",
+    "CH2Cl2 (cycloaddition)"
+  ],
+  "mechanismSummary": "Electrophilic -N=O group condenses with active methyl/methylene carbanions to form imines (hydrolyzable to aldehydes) and acts as a reactive heterodienophile in [4+2] cycloadditions to form 1,2-oxazines.",
+  "selectivity": {
+    "chemoselectivity": "N=O is far more electrophilic than typical C=O.",
+    "regioselectivity": "Adds to active CH2 at nitrogen.",
+    "stereoselectivity": "Syn-cycloaddition with dienes."
+  },
+  "exceptions": [
+    "Can dimerize as a colorless solid; reacts as green monomer in solution."
+  ],
+  "commonExamTraps": [
+    "Confusing nitrosobenzene (PhNO, green monomer) with nitrobenzene (PhNO2)."
+  ],
+  "examples": [
+    {
+      "exampleId": "phno-ehrlich-sachs-ex-1",
+      "title": "Ehrlich-Sachs Aldehyde Route",
+      "question": "Predict the major product when 2,4-Dinitrotoluene + PhNO / Base is treated with PhNO.",
+      "reactant": "2,4-Dinitrotoluene + PhNO / Base",
+      "reagent": "PhNO",
+      "conditions": "PhNO",
+      "expectedProduct": "2,4-Dinitrobenzaldehyde imine",
+      "equation": "2,4-Dinitrotoluene + PhNO / Base --(PhNO)--> 2,4-Dinitrobenzaldehyde imine",
+      "stepByStepSolution": [
+        "Apply PhNO under standard conditions to 2,4-Dinitrotoluene + PhNO / Base.",
+        "Obtain 2,4-Dinitrobenzaldehyde imine."
+      ],
+      "explanation": "Hydrolysis gives 2,4-dinitrobenzaldehyde.",
+      "relevantConcept": "Ehrlich-Sachs Aldehyde Route",
+      "commonMistake": "Confusing selectivity or stoichiometry of PhNO.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "phno-ehrlich-sachs-ex-2",
+      "title": "Hetero-Diels-Alder",
+      "question": "Predict the major product when Cyclohexa-1,3-diene + PhNO is treated with PhNO.",
+      "reactant": "Cyclohexa-1,3-diene + PhNO",
+      "reagent": "PhNO",
+      "conditions": "PhNO",
+      "expectedProduct": "2-Phenyl-3-oxa-2-azabicyclo[2.2.2]oct-5-ene",
+      "equation": "Cyclohexa-1,3-diene + PhNO --(PhNO)--> 2-Phenyl-3-oxa-2-azabicyclo[2.2.2]oct-5-ene",
+      "stepByStepSolution": [
+        "Apply PhNO under standard conditions to Cyclohexa-1,3-diene + PhNO.",
+        "Obtain 2-Phenyl-3-oxa-2-azabicyclo[2.2.2]oct-5-ene."
+      ],
+      "explanation": "Rapid [4+2] addition to N=O.",
+      "relevantConcept": "Hetero-Diels-Alder",
+      "commonMistake": "Confusing selectivity or stoichiometry of PhNO.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "phno-ehrlich-sachs-ex-3",
+      "title": "Condensation with Phenylacetonitrile",
+      "question": "Predict the major product when PhCH2CN + PhNO / NaOEt is treated with PhNO.",
+      "reactant": "PhCH2CN + PhNO / NaOEt",
+      "reagent": "PhNO",
+      "conditions": "PhNO",
+      "expectedProduct": "PhC(=NPh)CN",
+      "equation": "PhCH2CN + PhNO / NaOEt --(PhNO)--> PhC(=NPh)CN",
+      "stepByStepSolution": [
+        "Apply PhNO under standard conditions to PhCH2CN + PhNO / NaOEt.",
+        "Obtain PhC(=NPh)CN."
+      ],
+      "explanation": "Active methylene condenses at N=O.",
+      "relevantConcept": "Condensation with Phenylacetonitrile",
+      "commonMistake": "Confusing selectivity or stoichiometry of PhNO.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 300,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

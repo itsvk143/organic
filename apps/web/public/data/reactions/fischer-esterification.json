@@ -1,0 +1,390 @@
+{
+  "reactionId": "fischer-esterification",
+  "name": "Fischer Esterification",
+  "aliases": [
+    "Acid-Catalyzed Esterification"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Carboxylic acid (RCOOH)",
+    "Alcohol (R'OH)"
+  ],
+  "reagents": [
+    "Conc. H2SO4 or dry HCl gas"
+  ],
+  "catalysts": [
+    "H+"
+  ],
+  "conditions": [
+    "Reflux (remove H2O to drive equilibrium)"
+  ],
+  "products": [
+    "Ester (RCOOR') + H2O"
+  ],
+  "equation": "CH3COOH + C2H5OH ──(H⁺, Δ)──▶ CH3COOC2H5 + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Carboxylic Acid",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "OH",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "reactantDiagrams": [
+      {
+        "title": "Carboxylic Acid",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "R",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "OH",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Alcohol",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R'",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ],
+    "productDiagram": {
+      "title": "Ester",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "OR'",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Ester",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "R",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "OR'",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Water",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Acid protonates the carbonyl oxygen; alcohol attacks to form a tetrahedral intermediate; proton transfer and loss of H2O yield the ester. 18O labeling proves -OH comes from RCOOH and -H from R'OH.",
+    "electronMovement": "C=O + H⁺ → C=OH⁺ → R'OH attacks → Proton transfer → -H2O → RCOOR'.",
+    "intermediates": [
+      "Protonated carboxylic acid",
+      "Tetrahedral orthoester intermediate"
+    ],
+    "rateDeterminingStep": "Nucleophilic attack of alcohol on protonated acid (or breakdown of tetrahedral intermediate)",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Protonation & Attack",
+        "description": "R'OH attacks protonated RCOOH.",
+        "electronMovement": "C=O + H⁺ → C=OH⁺ → R'OH attacks → Proton transfer → -H2O → RCOOR'.",
+        "intermediate": "RC(OH)2OR'"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Dehydration",
+        "description": "Loss of H2O and H⁺ yields ester.",
+        "electronMovement": "C=O + H⁺ → C=OH⁺ → R'OH attacks → Proton transfer → -H2O → RCOOR'."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "fischer-esterification-ex-1",
+      "title": "Ethyl Acetate Synthesis",
+      "question": "Predict the major product when CH3COOH + C2H5OH undergoes this reaction with Conc. H2SO4, Δ.",
+      "reactant": "CH3COOH + C2H5OH",
+      "reagent": "Conc. H2SO4, Δ",
+      "conditions": "Conc. H2SO4, Δ",
+      "expectedProduct": "CH3COOC2H5 + H2O",
+      "equation": "CH3COOH + C2H5OH --(Conc. H2SO4, Δ)--> CH3COOC2H5 + H2O",
+      "stepByStepSolution": [
+        "Treat CH3COOH + C2H5OH with Conc. H2SO4, Δ.",
+        "Major product formed: CH3COOC2H5 + H2O."
+      ],
+      "explanation": "Reversible esterification.",
+      "relevantConcept": "Ethyl Acetate Synthesis",
+      "commonMistake": "Misidentifying product or stereochemistry for Conc. H2SO4, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "fischer-esterification-ex-2",
+      "title": "18O Isotopic Labeling",
+      "question": "Predict the major product when CH3COOH + CH3(18OH) undergoes this reaction with Conc. H2SO4, Δ.",
+      "reactant": "CH3COOH + CH3(18OH)",
+      "reagent": "Conc. H2SO4, Δ",
+      "conditions": "Conc. H2SO4, Δ",
+      "expectedProduct": "CH3CO(18O)CH3 + H2O",
+      "equation": "CH3COOH + CH3(18OH) --(Conc. H2SO4, Δ)--> CH3CO(18O)CH3 + H2O",
+      "stepByStepSolution": [
+        "Treat CH3COOH + CH3(18OH) with Conc. H2SO4, Δ.",
+        "Major product formed: CH3CO(18O)CH3 + H2O."
+      ],
+      "explanation": "Alcohol oxygen stays in the ester; acid -OH leaves as H2O.",
+      "relevantConcept": "18O Isotopic Labeling",
+      "commonMistake": "Misidentifying product or stereochemistry for Conc. H2SO4, Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fischer-esterification-ex-3",
+      "title": "Steric Reactivity Order",
+      "question": "Predict the major product when CH3OH > 1° ROH > 2° ROH > 3° ROH undergoes this reaction with Conc. H2SO4, Δ.",
+      "reactant": "CH3OH > 1° ROH > 2° ROH > 3° ROH",
+      "reagent": "Conc. H2SO4, Δ",
+      "conditions": "Conc. H2SO4, Δ",
+      "expectedProduct": "Methanol reacts fastest",
+      "equation": "CH3OH > 1° ROH > 2° ROH > 3° ROH --(Conc. H2SO4, Δ)--> Methanol reacts fastest",
+      "stepByStepSolution": [
+        "Treat CH3OH > 1° ROH > 2° ROH > 3° ROH with Conc. H2SO4, Δ.",
+        "Major product formed: Methanol reacts fastest."
+      ],
+      "explanation": "Bulky 3° alcohols fail/eliminate.",
+      "relevantConcept": "Steric Reactivity Order",
+      "commonMistake": "Misidentifying product or stereochemistry for Conc. H2SO4, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Reversible equilibrium",
+    "3° alcohols undergo E1 elimination instead"
+  ],
+  "exceptions": [
+    "2,4,6-Trimethylbenzoic acid (mesitoic acid) fails due to steric hindrance."
+  ],
+  "importantObservations": [
+    "Fruity smell of ester confirms reaction."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

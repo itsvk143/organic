@@ -1,0 +1,221 @@
+[
+  {
+    "questionId": "q-aldol-01",
+    "question": "Which of the following aldehydes will NOT undergo self-Aldol condensation?",
+    "options": [
+      "Ethanal (CH3CHO)",
+      "Propanal (CH3CH2CHO)",
+      "2,2-Dimethylpropanal ((CH3)3CCHO)",
+      "Butanal (CH3CH2CH2CHO)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "2,2-Dimethylpropanal lacks an α-hydrogen, which is essential for enolate formation in Aldol condensation. Instead, it undergoes Cannizzaro reaction with conc. alkali.",
+    "topic": "Aldol Condensation",
+    "chapter": "Organic Compounds Containing Oxygen",
+    "reactionId": "aldol-condensation",
+    "difficulty": "Easy",
+    "examType": "NEET",
+    "questionType": "PREDICT_PRODUCT",
+    "sourceReference": "NCERT Class 12 Unit 12",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-reag-02",
+    "question": "Which reagent selectively reduces the ketone group in ethyl 3-oxobutanoate (CH3COCH2COOC2H5) without affecting the ester group?",
+    "options": [
+      "LiAlH4 / dry ether",
+      "NaBH4 / ethanol",
+      "H2 / Ni, Δ",
+      "B2H6 / THF"
+    ],
+    "correctAnswer": 1,
+    "explanation": "NaBH4 is a mild, chemoselective reducing agent that reduces aldehydes and ketones to alcohols while leaving esters, carboxylic acids, and amides untouched.",
+    "topic": "Reducing Agents",
+    "chapter": "Organic Compounds Containing Oxygen",
+    "reagentId": "nabh4",
+    "difficulty": "Easy",
+    "examType": "JEE_MAIN",
+    "questionType": "IDENTIFY_REAGENT",
+    "sourceReference": "NCERT Class 12 Unit 11",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-rt-03",
+    "question": "Heating phenol with CHCl3 and aqueous NaOH at 340 K followed by acidification yields salicylaldehyde. Identify this reaction and its reactive electrophile.",
+    "options": [
+      "Kolbe reaction; CO2",
+      "Reimer-Tiemann reaction; :CCl2 (dichlorocarbene)",
+      "Gattermann-Koch reaction; HCO⁺",
+      "Friedel-Crafts reaction; CHCl2⁺"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Reimer-Tiemann reaction proceeds via generation of neutral singlet dichlorocarbene (:CCl2) from CHCl3 + NaOH, which attacks phenoxide predominantly at the ortho position.",
+    "topic": "Phenols",
+    "chapter": "Organic Compounds Containing Oxygen",
+    "reactionId": "reimer-tiemann-reaction",
+    "difficulty": "Easy",
+    "examType": "NEET",
+    "questionType": "IDENTIFY_REACTION_NAME",
+    "sourceReference": "NCERT Class 12 Unit 11",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-will-04",
+    "question": "Complete the reaction to obtain tert-butyl methyl ether in high yield:\n(CH3)3CONa + ________ ──▶ (CH3)3C–O–CH3 + NaBr",
+    "options": [
+      "CH3Br",
+      "CH3OH",
+      "CH3MgBr",
+      "(CH3)3CBr"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Williamson ether synthesis proceeds via SN2. Therefore, the alkyl halide must be 1° or methyl (CH3Br), while the bulky 3° group must be the alkoxide ((CH3)3CONa).",
+    "topic": "Ethers",
+    "chapter": "Organic Compounds Containing Oxygen",
+    "reactionId": "williamson-ether-synthesis",
+    "difficulty": "Easy",
+    "examType": "NEET",
+    "questionType": "COMPLETE_REACTION",
+    "sourceReference": "NCERT Class 12 Unit 11",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-inc-05",
+    "question": "Identify the INCORRECT statement regarding organic reactions:",
+    "options": [
+      "Gabriel phthalimide synthesis cannot be used to prepare aniline.",
+      "In crossed Cannizzaro between HCHO and PhCHO, HCHO is oxidised to formate.",
+      "PCC oxidises primary alcohols to carboxylic acids in CH2Cl2.",
+      "Hofmann bromamide degradation proceeds with retention of configuration at the migrating chiral carbon."
+    ],
+    "correctAnswer": 2,
+    "explanation": "PCC in anhydrous CH2Cl2 oxidises primary alcohols ONLY up to the aldehyde stage and stops there; it does NOT oxidise them to carboxylic acids.",
+    "topic": "Reagent Selectivity",
+    "chapter": "Organic Compounds Containing Oxygen",
+    "reagentId": "pcc",
+    "difficulty": "Moderate",
+    "examType": "JEE_MAIN",
+    "questionType": "IDENTIFY_INCORRECT",
+    "sourceReference": "NCERT Class 12 Units 11–13",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-arr-06",
+    "question": "Arrange the correct sequence of reagents to convert Benzene → Phenol:\n(I) Sn / HCl   (II) NaNO2 + HCl (273–278 K)   (III) conc. HNO3 + H2SO4   (IV) Warm H2O",
+    "options": [
+      "(III) → (I) → (II) → (IV)",
+      "(I) → (III) → (II) → (IV)",
+      "(III) → (II) → (I) → (IV)",
+      "(II) → (III) → (I) → (IV)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Benzene →(HNO3/H2SO4) Nitrobenzene →(Sn/HCl) Aniline →(NaNO2/HCl, 0-5°C) Benzenediazonium chloride →(Warm H2O) Phenol.",
+    "topic": "Aromatic Conversions",
+    "chapter": "Organic Compounds Containing Nitrogen",
+    "difficulty": "Moderate",
+    "examType": "JEE_MAIN",
+    "questionType": "ARRANGE_STEPS",
+    "sourceReference": "NCERT Class 12 Unit 13",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-match-07",
+    "question": "Match the reagent with the transformation of Propene (CH3CH=CH2):\nA. BH3/THF, H2O2/OH⁻  →  (i) Propan-2-ol\nB. Hg(OAc)2/H2O, NaBH4 →  (ii) Propan-1-ol\nC. O3, Zn/H2O          →  (iii) Ethanal + Methanal",
+    "options": [
+      "A-(ii), B-(i), C-(iii)",
+      "A-(i), B-(ii), C-(iii)",
+      "A-(ii), B-(iii), C-(i)",
+      "A-(iii), B-(i), C-(ii)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hydroboration-oxidation gives anti-Markovnikov propan-1-ol; Oxymercuration-demercuration gives Markovnikov propan-2-ol; Reductive ozonolysis cleaves propene to CH3CHO + HCHO.",
+    "topic": "Alkene Reactions",
+    "chapter": "Hydrocarbons",
+    "reactionId": "hydroboration-oxidation",
+    "difficulty": "Moderate",
+    "examType": "JEE_MAIN",
+    "questionType": "MATCH_TRANSFORMATION",
+    "sourceReference": "NCERT Class 11 & 12",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-multi-08",
+    "question": "In the sequence: Toluene ──(KMnO4/KOH, Δ, H3O⁺)──▶ A ──(SOCl2)──▶ B ──(H2 / Pd-BaSO4)──▶ C.\nIdentify C:",
+    "options": [
+      "Benzyl alcohol",
+      "Benzaldehyde",
+      "Acetophenone",
+      "Chlorobenzene"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Toluene oxidises to Benzoic acid (A), which with SOCl2 gives Benzoyl chloride (B). Rosenmund reduction (H2 / Pd-BaSO4) converts B to Benzaldehyde (C).",
+    "topic": "Multi-step Synthesis",
+    "chapter": "Organic Compounds Containing Oxygen",
+    "reactionId": "rosenmund-reduction",
+    "difficulty": "Moderate",
+    "examType": "JEE_MAIN",
+    "questionType": "MULTI_STEP_CONVERSION",
+    "sourceReference": "NCERT Class 12 Unit 12",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-ar-09",
+    "question": "Assertion (A): Aniline does not undergo Friedel-Crafts acylation.\nReason (R): The –NH2 group of aniline forms a salt with the Lewis acid AlCl3, strongly deactivating the benzene ring.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is NOT the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Aniline is a Lewis base and reacts with AlCl3 to form C6H5NH2⁺AlCl3⁻, which carries a positive charge on nitrogen and strongly deactivates the ring toward EAS.",
+    "topic": "Aromatic Amines",
+    "chapter": "Organic Compounds Containing Nitrogen",
+    "reactionId": "friedel-crafts-acylation",
+    "difficulty": "Easy",
+    "examType": "NEET",
+    "questionType": "ASSERTION_REASON",
+    "sourceReference": "NCERT Class 12 Unit 13",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  },
+  {
+    "questionId": "q-mech-10",
+    "question": "When (R)-butan-2-ol is treated with SOCl2 in the presence of pyridine, the major product is:",
+    "options": [
+      "(R)-2-chlorobutane (retention via SNi)",
+      "(S)-2-chlorobutane (inversion via SN2)",
+      "Racemic 2-chlorobutane (via SN1)",
+      "But-2-ene (via E1)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "With pyridine, HCl is trapped as pyridinium chloride, liberating free Cl⁻ ions which attack the chlorosulfite from the backside (SN2), resulting in Walden inversion to (S)-2-chlorobutane.",
+    "topic": "Substitution Mechanisms",
+    "chapter": "Organic Compounds Containing Halogens",
+    "reagentId": "socl2",
+    "difficulty": "Difficult",
+    "examType": "JEE_ADVANCED",
+    "questionType": "MECHANISM_BASED",
+    "sourceReference": "Morrison & Boyd / JEE Advanced Archive",
+    "verificationStatus": "VERIFIED",
+    "contentVersion": 1,
+    "isPublished": true
+  }
+]

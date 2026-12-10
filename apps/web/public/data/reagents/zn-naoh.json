@@ -1,0 +1,121 @@
+{
+  "reagentId": "zn-naoh",
+  "name": "Zinc in Alkaline NaOH",
+  "formula": "Zn / NaOH",
+  "abbreviation": "Zn / NaOH",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Bimolecular Nitro Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aromatic Nitro"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Nitrobenzene (Zn / NaOH, MeOH)",
+      "startingExample": "2 PhNO2",
+      "product": "Azobenzene",
+      "productExample": "Ph–N=N–Ph",
+      "conditions": "Zn / NaOH, MeOH, Δ"
+    },
+    {
+      "startingGroup": "Nitrobenzene (excess Zn / aq. NaOH)",
+      "startingExample": "2 PhNO2",
+      "product": "Hydrazobenzene",
+      "productExample": "Ph–NH–NH–Ph",
+      "conditions": "Excess Zn / aq. NaOH, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous or methanolic NaOH, reflux"
+  ],
+  "mechanismSummary": "In base, nitrosobenzene and phenylhydroxylamine intermediates condense bimolecularly to azoxybenzene, which is further reduced to azobenzene and hydrazobenzene.",
+  "selectivity": {
+    "chemoselectivity": "Gives dimeric N–N coupled products instead of aniline.",
+    "regioselectivity": "N–N coupling.",
+    "stereoselectivity": "trans-Azobenzene is favoured."
+  },
+  "exceptions": [
+    "Acidifying hydrazobenzene (PhNHNHPh) triggers Benzidine Rearrangement to 4,4′-diaminobiphenyl!"
+  ],
+  "commonExamTraps": [
+    "Writing aniline instead of azobenzene/hydrazobenzene."
+  ],
+  "examples": [
+    {
+      "exampleId": "zn-naoh-ex-1",
+      "title": "Nitrobenzene to Hydrazobenzene",
+      "question": "Predict the product: 2 PhNO2 + excess Zn / aq. NaOH.",
+      "reactant": "PhNO2",
+      "reagent": "Zn / NaOH",
+      "conditions": "aq. NaOH, Δ",
+      "expectedProduct": "Hydrazobenzene (PhNHNHPh)",
+      "equation": "2 PhNO2 + 10 [H] ──(Zn/NaOH)──▶ PhNHNHPh + 4 H2O",
+      "stepByStepSolution": [
+        "Bimolecular condensation followed by reduction."
+      ],
+      "explanation": "Alkaline nitro reduction.",
+      "relevantConcept": "Bimolecular nitro reduction",
+      "commonMistake": "Writing aniline.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "zn-naoh-ex-2",
+      "title": "Benzidine Rearrangement",
+      "question": "What is formed when PhNHNHPh is treated with HCl?",
+      "reactant": "Hydrazobenzene",
+      "reagent": "Zn / NaOH",
+      "conditions": "HCl",
+      "expectedProduct": "Benzidine (4,4′-diaminobiphenyl)",
+      "equation": "PhNHNHPh ──(H⁺)──▶ H2N–C6H4–C6H4–NH2",
+      "stepByStepSolution": [
+        "[5,5]-sigmatropic rearrangement of diprotonated hydrazobenzene."
+      ],
+      "explanation": "Classic JEE Advanced sequence.",
+      "relevantConcept": "Benzidine rearrangement",
+      "commonMistake": "Expecting simple salt formation only.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "zn-naoh-ex-3",
+      "title": "Azobenzene Synthesis",
+      "question": "How is azobenzene prepared from nitrobenzene?",
+      "reactant": "PhNO2",
+      "reagent": "Zn / NaOH",
+      "conditions": "Zn / NaOH, MeOH",
+      "expectedProduct": "Azobenzene (Ph–N=N–Ph)",
+      "equation": "2 PhNO2 ──(Zn/NaOH, MeOH)──▶ Ph–N=N–Ph",
+      "stepByStepSolution": [
+        "Controlled reduction in methanolic NaOH."
+      ],
+      "explanation": "Orange-red crystals of azobenzene.",
+      "relevantConcept": "Azobenzene synthesis",
+      "commonMistake": "Using Sn/HCl.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 59,
+  "examTier": "NCERT_CORE"
+}

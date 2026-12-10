@@ -1,0 +1,122 @@
+{
+  "reagentId": "swern-oxidation",
+  "name": "Swern Oxidation",
+  "formula": "DMSO + (COCl)2 + Et3N",
+  "abbreviation": "Swern (-78 °C)",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Metal-Free Alcohol Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "RCH2OH",
+      "product": "Aldehyde (zero over-oxidation)",
+      "productExample": "RCHO",
+      "conditions": "DMSO, (COCl)2, Et3N, -78 °C"
+    },
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "R2CHOH",
+      "product": "Ketone",
+      "productExample": "R2C=O",
+      "conditions": "DMSO, (COCl)2, Et3N, -78 °C"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2 at -78 °C (dry ice/acetone)"
+  ],
+  "mechanismSummary": "DMSO + (COCl)2 forms chlorodimethylsulfonium ion (with CO↑ + CO2↑); alcohol forms alkoxysulfonium ion; Et3N deprotonates a methyl to trigger intramolecular elimination → RCHO + Me2S.",
+  "selectivity": {
+    "chemoselectivity": "Chromium-free; tolerates acid-sensitive groups and C=C bonds.",
+    "regioselectivity": "Carbinol carbon.",
+    "stereoselectivity": "Preserves sensitive α-chiral centres."
+  },
+  "exceptions": [
+    "Must be kept at -78 °C to avoid Pummerer rearrangement byproduct (RCH2SCH3)."
+  ],
+  "commonExamTraps": [
+    "Confusing Swern (-78 °C) with Pummerer byproduct at room temp."
+  ],
+  "examples": [
+    {
+      "exampleId": "swern-oxidation-ex-1",
+      "title": "1° Alcohol to Aldehyde",
+      "question": "Predict the product: Citronellol + DMSO, (COCl)2, Et3N at -78 °C.",
+      "reactant": "Citronellol",
+      "reagent": "Swern (-78 °C)",
+      "conditions": "-78 °C, CH2Cl2",
+      "expectedProduct": "Citronellal (C=C intact)",
+      "equation": "RCH2OH ──(Swern)──▶ RCHO + CO↑ + CO2↑ + Me2S",
+      "stepByStepSolution": [
+        "Mild chromium-free oxidation stops at aldehyde."
+      ],
+      "explanation": "Standard modern synthesis.",
+      "relevantConcept": "Swern oxidation",
+      "commonMistake": "Over-oxidising to acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "swern-oxidation-ex-2",
+      "title": "Gaseous Byproducts",
+      "question": "Identify the sulfur and carbon byproducts of Swern oxidation.",
+      "reactant": "RCH2OH + DMSO + (COCl)2 + Et3N",
+      "reagent": "Swern (-78 °C)",
+      "conditions": "-78 °C",
+      "expectedProduct": "Me2S, CO, CO2, Et3NH⁺Cl⁻",
+      "equation": "DMSO + (COCl)2 ──▶ Me2S⁺Cl + CO↑ + CO2↑",
+      "stepByStepSolution": [
+        "Oxalyl chloride decomposes to CO + CO2."
+      ],
+      "explanation": "Clean workup.",
+      "relevantConcept": "Swern mechanism",
+      "commonMistake": "Writing DMSO2.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "swern-oxidation-ex-3",
+      "title": "Why -78 °C is Essential",
+      "question": "What happens if DMSO + (COCl)2 are mixed at room temperature?",
+      "reactant": "DMSO + (COCl)2",
+      "reagent": "Swern (-78 °C)",
+      "conditions": "25 °C",
+      "expectedProduct": "Chlorodimethylsulfonium decomposes / Pummerer side reactions",
+      "equation": "Me2S⁺Cl decomposes above -60 °C",
+      "stepByStepSolution": [
+        "Low temperature stabilises the sulfonium intermediate."
+      ],
+      "explanation": "Temperature control.",
+      "relevantConcept": "Swern temperature",
+      "commonMistake": "Running Swern at 100 °C.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 227,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

@@ -1,0 +1,127 @@
+{
+  "reagentId": "strecker-synthesis-nh4cn",
+  "name": "Ammonium Cyanide / NH3 + HCN (Strecker Synthesis)",
+  "formula": "NH3 + HCN (or NH4Cl + KCN)",
+  "abbreviation": "NH3 + KCN (Strecker)",
+  "category": "Special Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Strecker Amino Acid Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde (RCHO)",
+      "startingExample": "Aldehyde (RCHO)",
+      "product": "α-Aminonitrile (RCH(NH2)CN)",
+      "productExample": "α-Aminonitrile (RCH(NH2)CN)",
+      "conditions": "NH4Cl + KCN, H2O"
+    },
+    {
+      "startingGroup": "α-Aminonitrile",
+      "startingExample": "α-Aminonitrile",
+      "product": "Racemic α-amino acid (RCH(NH2)COOH)",
+      "productExample": "Racemic α-amino acid (RCH(NH2)COOH)",
+      "conditions": "H3O+, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "1. NH4Cl + NaCN/KCN",
+    "2. Conc. HCl, Δ"
+  ],
+  "mechanismSummary": "Aldehyde + NH3 forms an imine (RCH=NH), which is attacked by CN- to give an α-aminonitrile; acid hydrolysis converts -CN to -COOH, yielding a racemic (±)-α-amino acid.",
+  "selectivity": {
+    "chemoselectivity": "Clean one-pot synthesis of α-amino acids from aldehydes (+1 C).",
+    "regioselectivity": "Adds -NH2 and -CN to the aldehyde carbonyl carbon.",
+    "stereoselectivity": "Produces racemic (±)-amino acids."
+  },
+  "exceptions": [
+    "Ketones give α,α-disubstituted amino acids."
+  ],
+  "commonExamTraps": [
+    "Forgetting that Strecker synthesis adds 1 carbon (CH3CHO -> Alanine, NOT Glycine)!"
+  ],
+  "examples": [
+    {
+      "exampleId": "strecker-synthesis-nh4cn-ex-1",
+      "title": "Acetaldehyde to Alanine",
+      "question": "Predict the major product when CH3CHO is treated with NH3 + KCN (Strecker).",
+      "reactant": "CH3CHO",
+      "reagent": "NH3 + KCN (Strecker)",
+      "conditions": "NH3 + KCN (Strecker)",
+      "expectedProduct": "(±)-Alanine (CH3CH(NH2)COOH)",
+      "equation": "CH3CHO --(NH3 + KCN (Strecker))--> (±)-Alanine (CH3CH(NH2)COOH)",
+      "stepByStepSolution": [
+        "Apply NH3 + KCN (Strecker) under standard conditions to CH3CHO.",
+        "Obtain (±)-Alanine (CH3CH(NH2)COOH)."
+      ],
+      "explanation": "Imine + CN- followed by hydrolysis.",
+      "relevantConcept": "Acetaldehyde to Alanine",
+      "commonMistake": "Confusing selectivity or stoichiometry of NH3 + KCN (Strecker).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "strecker-synthesis-nh4cn-ex-2",
+      "title": "Formaldehyde to Glycine",
+      "question": "Predict the major product when HCHO is treated with NH3 + KCN (Strecker).",
+      "reactant": "HCHO",
+      "reagent": "NH3 + KCN (Strecker)",
+      "conditions": "NH3 + KCN (Strecker)",
+      "expectedProduct": "Glycine (H2NCH2COOH)",
+      "equation": "HCHO --(NH3 + KCN (Strecker))--> Glycine (H2NCH2COOH)",
+      "stepByStepSolution": [
+        "Apply NH3 + KCN (Strecker) under standard conditions to HCHO.",
+        "Obtain Glycine (H2NCH2COOH)."
+      ],
+      "explanation": "Simplest achiral amino acid.",
+      "relevantConcept": "Formaldehyde to Glycine",
+      "commonMistake": "Confusing selectivity or stoichiometry of NH3 + KCN (Strecker).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "strecker-synthesis-nh4cn-ex-3",
+      "title": "Benzaldehyde to Phenylglycine",
+      "question": "Predict the major product when PhCHO is treated with NH3 + KCN (Strecker).",
+      "reactant": "PhCHO",
+      "reagent": "NH3 + KCN (Strecker)",
+      "conditions": "NH3 + KCN (Strecker)",
+      "expectedProduct": "(±)-Phenylglycine (PhCH(NH2)COOH)",
+      "equation": "PhCHO --(NH3 + KCN (Strecker))--> (±)-Phenylglycine (PhCH(NH2)COOH)",
+      "stepByStepSolution": [
+        "Apply NH3 + KCN (Strecker) under standard conditions to PhCHO.",
+        "Obtain (±)-Phenylglycine (PhCH(NH2)COOH)."
+      ],
+      "explanation": "Aromatic aldehyde Strecker.",
+      "relevantConcept": "Benzaldehyde to Phenylglycine",
+      "commonMistake": "Confusing selectivity or stoichiometry of NH3 + KCN (Strecker).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 195,
+  "examTier": "JEE_MAIN_ADV"
+}

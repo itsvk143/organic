@@ -1,0 +1,123 @@
+{
+  "reagentId": "pph3-cbr4",
+  "name": "Appel Bromination (PPh3 / CBr4)",
+  "formula": "PPh3 / CBr4",
+  "abbreviation": "PPh3 / CBr4",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Appel Bromination"
+  ],
+  "compatibleFunctionalGroups": [
+    "1°/2° Alcohol",
+    "Allylic Alcohol",
+    "Propargylic Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Chiral 2° Alcohol",
+      "startingExample": "(S)-Octan-2-ol",
+      "product": "(R)-2-Bromooctane (Inversion)",
+      "productExample": "(R)-2-Bromooctane",
+      "conditions": "CH2Cl2, 0–25 °C"
+    },
+    {
+      "startingGroup": "Allylic / Propargylic Alcohol",
+      "startingExample": "Geraniol",
+      "product": "Geranyl Bromide (no rearrangement)",
+      "productExample": "Geranyl bromide",
+      "conditions": "PPh3 / CBr4, 0 °C"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2, 0–25 °C, neutral"
+  ],
+  "mechanismSummary": "Neutral bromination via alkoxyphosphonium ion displaced by Br⁻ with complete SN2 inversion and Ph3P=O + CHBr3 byproducts.",
+  "selectivity": {
+    "chemoselectivity": "Preserves acid-sensitive ethers, silyl ethers, and double bonds.",
+    "regioselectivity": "No allylic SN1 scrambling.",
+    "stereoselectivity": "100% SN2 Inversion."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Predicting retention or allylic rearrangement."
+  ],
+  "examples": [
+    {
+      "exampleId": "pph3-cbr4-ex-1",
+      "title": "Octan-2-ol Bromination",
+      "question": "Predict configuration: (S)-octan-2-ol + PPh3 / CBr4.",
+      "reactant": "(S)-Octan-2-ol",
+      "reagent": "PPh3 / CBr4",
+      "conditions": "CH2Cl2, 0 °C",
+      "expectedProduct": "(R)-2-Bromooctane",
+      "equation": "(S)-Octan-2-ol ──(PPh3/CBr4)──▶ (R)-2-Bromooctane",
+      "stepByStepSolution": [
+        "Clean SN2 inversion."
+      ],
+      "explanation": "Standard Appel bromination.",
+      "relevantConcept": "Appel bromination",
+      "commonMistake": "Writing (S)-isomer.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pph3-cbr4-ex-2",
+      "title": "Geraniol to Geranyl Bromide",
+      "question": "Why use PPh3/CBr4 instead of HBr for geraniol?",
+      "reactant": "Geraniol",
+      "reagent": "PPh3 / CBr4",
+      "conditions": "CH2Cl2, 0 °C",
+      "expectedProduct": "Geranyl bromide (no C=C cyclisation or HBr addition)",
+      "equation": "Geraniol ──(PPh3/CBr4)──▶ Geranyl bromide",
+      "stepByStepSolution": [
+        "Avoids acid-catalysed cyclisation/addition to C=C."
+      ],
+      "explanation": "Neutral allylic bromination.",
+      "relevantConcept": "Allylic alcohol bromination",
+      "commonMistake": "Using HBr.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "pph3-cbr4-ex-3",
+      "title": "Byproduct Identification",
+      "question": "What are the byproducts of ROH + PPh3 + CBr4?",
+      "reactant": "ROH + PPh3 + CBr4",
+      "reagent": "PPh3 / CBr4",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "Ph3P=O + CHBr3 (bromoform)",
+      "equation": "ROH + PPh3 + CBr4 ──▶ RBr + Ph3P=O + CHBr3",
+      "stepByStepSolution": [
+        "CBr3⁻ abstracts proton from ROH."
+      ],
+      "explanation": "Appel stoichiometry.",
+      "relevantConcept": "Appel byproducts",
+      "commonMistake": "Writing HBr.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 222,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

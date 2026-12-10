@@ -1,0 +1,255 @@
+{
+  "reactionId": "dehydration-of-alcohols",
+  "name": "Acid-Catalyzed Dehydration of Alcohols",
+  "aliases": [
+    "Alcohol Dehydration to Alkene (E1 / Saytzeff)"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "Alcohol (R–CH2–CH(OH)–R′)"
+  ],
+  "reagents": [
+    "Conc. H2SO4 or H3PO4 (or Al2O3, Δ)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "443 K (170 °C) for alkenes; 413 K (140 °C) for ethers"
+  ],
+  "products": [
+    "More substituted alkene (Saytzeff product) + H2O"
+  ],
+  "equation": "CH3–CH2–OH ──(conc. H2SO4, 443 K)──▶ CH2=CH2 + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Ethanol",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH3",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "OH",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Ethene (Alkene)",
+      "width": 136,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH2",
+          "x": 34,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 102,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 2
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Ethene (Alkene)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "CH2",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "CH2",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          }
+        ]
+      },
+      {
+        "title": "Water",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Protonation of –OH forms –OH2⁺, which leaves to give a carbocation (E1 rate: 3° > 2° > 1°). Carbocation rearrangement (1,2-H⁻/alkyl shift) can occur before β-proton loss yields the more substituted Saytzeff alkene.",
+    "electronMovement": "R–OH + H⁺ → R–OH2⁺ → R⁺ → Alkene + H⁺.",
+    "intermediates": [
+      "Protonated alcohol (R–OH2⁺)",
+      "Carbocation (R⁺)"
+    ],
+    "stereochemistry": "E-alkene (trans) is major over Z-alkene (cis).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Protonation & C–O Cleavage",
+        "description": "Rate-determining carbocation formation (3° > 2° > 1°).",
+        "electronMovement": "R–OH + H⁺ → R–OH2⁺ → R⁺ → Alkene + H⁺.",
+        "intermediate": "R⁺"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Rearrangement & Deprotonation",
+        "description": "1,2-shift if more stable R⁺ forms, then β-H loss gives Saytzeff alkene.",
+        "electronMovement": "R–OH + H⁺ → R–OH2⁺ → R⁺ → Alkene + H⁺."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "dehydration-of-alcohols-ex-1",
+      "title": "3,3-Dimethylbutan-2-ol",
+      "question": "Predict the major product when (CH3)3C–CH(OH)–CH3 undergoes Acid-Catalyzed Dehydration of Alcohols with Conc. H2SO4 or H3PO4 (or Al2O3, Δ).",
+      "reactant": "(CH3)3C–CH(OH)–CH3",
+      "reagent": "Conc. H2SO4 or H3PO4 (or Al2O3, Δ)",
+      "conditions": "443 K (170 °C) for alkenes; 413 K (140 °C) for ethers",
+      "expectedProduct": "2,3-Dimethylbut-2-ene (major)",
+      "equation": "(CH3)3C–CH(OH)–CH3 --(Conc. H2SO4 or H3PO4 (or Al2O3, Δ))--> 2,3-Dimethylbut-2-ene (major)",
+      "stepByStepSolution": [
+        "Treat (CH3)3C–CH(OH)–CH3 with Conc. H2SO4 or H3PO4 (or Al2O3, Δ).",
+        "Major product: 2,3-Dimethylbut-2-ene (major)."
+      ],
+      "explanation": "2° carbocation undergoes 1,2-methyl shift to 3° carbocation before deprotonation.",
+      "relevantConcept": "3,3-Dimethylbutan-2-ol",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Acid-Catalyzed Dehydration of Alcohols.",
+      "difficulty": "Moderate",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "dehydration-of-alcohols-ex-2",
+      "title": "Temperature Control (Ethanol)",
+      "question": "Predict the major product when CH3CH2OH + conc. H2SO4 undergoes Acid-Catalyzed Dehydration of Alcohols with Conc. H2SO4 or H3PO4 (or Al2O3, Δ).",
+      "reactant": "CH3CH2OH + conc. H2SO4",
+      "reagent": "Conc. H2SO4 or H3PO4 (or Al2O3, Δ)",
+      "conditions": "443 K (170 °C) for alkenes; 413 K (140 °C) for ethers",
+      "expectedProduct": "Ethene at 443 K; Diethyl ether at 413 K",
+      "equation": "CH3CH2OH + conc. H2SO4 --(Conc. H2SO4 or H3PO4 (or Al2O3, Δ))--> Ethene at 443 K; Diethyl ether at 413 K",
+      "stepByStepSolution": [
+        "Treat CH3CH2OH + conc. H2SO4 with Conc. H2SO4 or H3PO4 (or Al2O3, Δ).",
+        "Major product: Ethene at 443 K; Diethyl ether at 413 K."
+      ],
+      "explanation": "413 K favors SN2 ether formation; 443 K favors elimination to alkene.",
+      "relevantConcept": "Temperature Control (Ethanol)",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Acid-Catalyzed Dehydration of Alcohols.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "dehydration-of-alcohols-ex-3",
+      "title": "Butan-2-ol Dehydration",
+      "question": "Predict the major product when CH3CH(OH)CH2CH3 undergoes Acid-Catalyzed Dehydration of Alcohols with Conc. H2SO4 or H3PO4 (or Al2O3, Δ).",
+      "reactant": "CH3CH(OH)CH2CH3",
+      "reagent": "Conc. H2SO4 or H3PO4 (or Al2O3, Δ)",
+      "conditions": "443 K (170 °C) for alkenes; 413 K (140 °C) for ethers",
+      "expectedProduct": "But-2-ene (major, trans > cis)",
+      "equation": "CH3CH(OH)CH2CH3 --(Conc. H2SO4 or H3PO4 (or Al2O3, Δ))--> But-2-ene (major, trans > cis)",
+      "stepByStepSolution": [
+        "Treat CH3CH(OH)CH2CH3 with Conc. H2SO4 or H3PO4 (or Al2O3, Δ).",
+        "Major product: But-2-ene (major, trans > cis)."
+      ],
+      "explanation": "Saytzeff rule favors the more substituted internal alkene.",
+      "relevantConcept": "Butan-2-ol Dehydration",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Acid-Catalyzed Dehydration of Alcohols.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "1° alcohols may undergo rearrangement or form ethers at lower temperatures."
+  ],
+  "exceptions": [
+    "Al2O3 at 623 K avoids carbocation rearrangement for sensitive 1° alcohols."
+  ],
+  "importantObservations": [
+    "Ease of dehydration: 3° > 2° > 1° (follows carbocation stability)."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Alcohols, Phenols and Ethers"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

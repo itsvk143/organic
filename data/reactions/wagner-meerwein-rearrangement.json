@@ -1,0 +1,276 @@
+{
+  "reactionId": "wagner-meerwein-rearrangement",
+  "name": "Wagner–Meerwein Rearrangement",
+  "aliases": [
+    "1,2-Alkyl / Hydride Carbocation Shift"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "Alcohol or alkyl halide forming an unstable 1°/2° carbocation (e.g., Neopentyl alcohol)"
+  ],
+  "reagents": [
+    "H⁺ (conc. H2SO4) or Lewis acid / Ag⁺"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Acidic or solvolytic conditions"
+  ],
+  "products": [
+    "Rearranged alkene or substitution product via more stable carbocation"
+  ],
+  "equation": "(CH3)3C–CH2–OH ──(H⁺, Δ)──▶ (CH3)2C=CH–CH3 + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Neopentyl Alcohol",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "(CH3)3C",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "OH",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "2-Methylbut-2-ene",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "(CH3)2C",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "CH3",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 2
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "2-Methylbut-2-ene",
+        "width": 160,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "(CH3)2C",
+            "x": 28,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "CH",
+            "x": 80,
+            "y": 36
+          },
+          {
+            "id": "c",
+            "label": "CH3",
+            "x": 132,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Water",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "A less stable 1° or 2° carbocation undergoes a concerted 1,2-hydride or 1,2-alkyl shift (or ring expansion in strained 4-/5-membered rings) to form a more stable 3° or resonance-stabilized carbocation.",
+    "electronMovement": "C–C or C–H σ-electrons migrate 1,2 to adjacent vacant p-orbital of R⁺.",
+    "intermediates": [
+      "Unrearranged R⁺",
+      "More stable rearranged R⁺"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Carbocation Generation",
+        "description": "Leaving group departs to form initial carbocation.",
+        "electronMovement": "C–C or C–H σ-electrons migrate 1,2 to adjacent vacant p-orbital of R⁺."
+      },
+      {
+        "stepNumber": 2,
+        "title": "1,2-Shift / Ring Expansion",
+        "description": "Migrating group shifts to form 3° or less-strained carbocation.",
+        "electronMovement": "C–C or C–H σ-electrons migrate 1,2 to adjacent vacant p-orbital of R⁺."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "wagner-meerwein-rearrangement-ex-1",
+      "title": "Neopentyl Alcohol Dehydration",
+      "question": "Predict the major product when (CH3)3C–CH2–OH undergoes Wagner–Meerwein Rearrangement with H⁺ (conc. H2SO4) or Lewis acid / Ag⁺.",
+      "reactant": "(CH3)3C–CH2–OH",
+      "reagent": "H⁺ (conc. H2SO4) or Lewis acid / Ag⁺",
+      "conditions": "Acidic or solvolytic conditions",
+      "expectedProduct": "2-Methylbut-2-ene",
+      "equation": "(CH3)3C–CH2–OH --(H⁺ (conc. H2SO4) or Lewis acid / Ag⁺)--> 2-Methylbut-2-ene",
+      "stepByStepSolution": [
+        "Treat (CH3)3C–CH2–OH with H⁺ (conc. H2SO4) or Lewis acid / Ag⁺.",
+        "Major product: 2-Methylbut-2-ene."
+      ],
+      "explanation": "1° neopentyl carbocation rearranges via 1,2-methyl shift to 3° tert-pentyl cation.",
+      "relevantConcept": "Neopentyl Alcohol Dehydration",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Wagner–Meerwein Rearrangement.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "wagner-meerwein-rearrangement-ex-2",
+      "title": "Cyclobutylcarbinol Ring Expansion",
+      "question": "Predict the major product when Cyclobutylmethanol + HBr undergoes Wagner–Meerwein Rearrangement with H⁺ (conc. H2SO4) or Lewis acid / Ag⁺.",
+      "reactant": "Cyclobutylmethanol + HBr",
+      "reagent": "H⁺ (conc. H2SO4) or Lewis acid / Ag⁺",
+      "conditions": "Acidic or solvolytic conditions",
+      "expectedProduct": "Bromocyclopentane (major)",
+      "equation": "Cyclobutylmethanol + HBr --(H⁺ (conc. H2SO4) or Lewis acid / Ag⁺)--> Bromocyclopentane (major)",
+      "stepByStepSolution": [
+        "Treat Cyclobutylmethanol + HBr with H⁺ (conc. H2SO4) or Lewis acid / Ag⁺.",
+        "Major product: Bromocyclopentane (major)."
+      ],
+      "explanation": "Relieves 4-membered ring strain by 1,2-C–C shift to cyclopentyl cation.",
+      "relevantConcept": "Cyclobutylcarbinol Ring Expansion",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Wagner–Meerwein Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "wagner-meerwein-rearrangement-ex-3",
+      "title": "3-Methylbutan-2-ol + HCl",
+      "question": "Predict the major product when (CH3)2CHCH(OH)CH3 undergoes Wagner–Meerwein Rearrangement with H⁺ (conc. H2SO4) or Lewis acid / Ag⁺.",
+      "reactant": "(CH3)2CHCH(OH)CH3",
+      "reagent": "H⁺ (conc. H2SO4) or Lewis acid / Ag⁺",
+      "conditions": "Acidic or solvolytic conditions",
+      "expectedProduct": "2-Chloro-2-methylbutane",
+      "equation": "(CH3)2CHCH(OH)CH3 --(H⁺ (conc. H2SO4) or Lewis acid / Ag⁺)--> 2-Chloro-2-methylbutane",
+      "stepByStepSolution": [
+        "Treat (CH3)2CHCH(OH)CH3 with H⁺ (conc. H2SO4) or Lewis acid / Ag⁺.",
+        "Major product: 2-Chloro-2-methylbutane."
+      ],
+      "explanation": "1,2-Hydride shift converts 2° carbocation to more stable 3° carbocation.",
+      "relevantConcept": "3-Methylbutan-2-ol + HCl",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Wagner–Meerwein Rearrangement.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Only occurs in reactions proceeding via carbocation intermediates (SN1, E1, acid dehydration)."
+  ],
+  "exceptions": [
+    "Migratory aptitude generally follows H > Ph > 3° > 2° > 1°."
+  ],
+  "importantObservations": [
+    "Fundamental carbocation stability principle tested across NEET and JEE."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Solomons"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

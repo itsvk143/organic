@@ -1,0 +1,129 @@
+{
+  "reagentId": "edc-hobt",
+  "name": "EDC / HOBt (Water-Soluble Peptide Coupling)",
+  "formula": "EDC·HCl + HOBt",
+  "abbreviation": "EDC / HOBt",
+  "category": "Dehydrating Agents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Peptide Coupling",
+    "Amide Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid",
+    "Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "N-Protected Amino Acid + Amine",
+      "startingExample": "N-Protected Amino Acid + Amine",
+      "product": "Peptide / Amide (minimal racemization)",
+      "productExample": "Peptide / Amide (minimal racemization)",
+      "conditions": "EDC·HCl, HOBt, DIPEA, DMF/CH2Cl2"
+    },
+    {
+      "startingGroup": "RCOOH + R'NHNH2",
+      "startingExample": "RCOOH + R'NHNH2",
+      "product": "Acyl hydrazide",
+      "productExample": "Acyl hydrazide",
+      "conditions": "EDC / HOBt, RT"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2, DMF, or aq. buffer",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Water-soluble carbodiimide (EDC) activates RCOOH; HOBt converts the O-acylisourea into an activated OBt ester that reacts rapidly with amines while suppressing oxazolone-mediated racemization. Urea byproduct washes away in water.",
+  "selectivity": {
+    "chemoselectivity": "Ideal for peptide synthesis in solution or aqueous bioconjugation.",
+    "regioselectivity": "Selective N-acylation.",
+    "stereoselectivity": "HOBt preserves α-amino acid stereochemistry."
+  },
+  "exceptions": [
+    "HOBt is sensitive when completely dry (use hydrate or Oxyma)."
+  ],
+  "commonExamTraps": [
+    "Thinking EDC gives an insoluble urea like DCC—EDC's urea byproduct is water-soluble!"
+  ],
+  "examples": [
+    {
+      "exampleId": "edc-hobt-ex-1",
+      "title": "Racemization-Free Peptide Coupling",
+      "question": "Predict the major product when Fmoc-Phe-OH + H-Val-OMe is treated with EDC / HOBt.",
+      "reactant": "Fmoc-Phe-OH + H-Val-OMe",
+      "reagent": "EDC / HOBt",
+      "conditions": "EDC / HOBt",
+      "expectedProduct": "Fmoc-Phe-Val-OMe",
+      "equation": "Fmoc-Phe-OH + H-Val-OMe --(EDC / HOBt)--> Fmoc-Phe-Val-OMe",
+      "stepByStepSolution": [
+        "Apply EDC / HOBt under standard conditions to Fmoc-Phe-OH + H-Val-OMe.",
+        "Obtain Fmoc-Phe-Val-OMe."
+      ],
+      "explanation": "HOBt suppresses epimerization at Phe.",
+      "relevantConcept": "Racemization-Free Peptide Coupling",
+      "commonMistake": "Confusing selectivity or stoichiometry of EDC / HOBt.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "edc-hobt-ex-2",
+      "title": "Aqueous Amide Coupling",
+      "question": "Predict the major product when RCOOH + R'NH2 is treated with EDC / HOBt.",
+      "reactant": "RCOOH + R'NH2",
+      "reagent": "EDC / HOBt",
+      "conditions": "EDC / HOBt",
+      "expectedProduct": "RCONHR'",
+      "equation": "RCOOH + R'NH2 --(EDC / HOBt)--> RCONHR'",
+      "stepByStepSolution": [
+        "Apply EDC / HOBt under standard conditions to RCOOH + R'NH2.",
+        "Obtain RCONHR'."
+      ],
+      "explanation": "Water-soluble urea byproduct easily removed by extraction.",
+      "relevantConcept": "Aqueous Amide Coupling",
+      "commonMistake": "Confusing selectivity or stoichiometry of EDC / HOBt.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "edc-hobt-ex-3",
+      "title": "Macrolactamization",
+      "question": "Predict the major product when ω-Amino acid is treated with EDC / HOBt.",
+      "reactant": "ω-Amino acid",
+      "reagent": "EDC / HOBt",
+      "conditions": "EDC / HOBt",
+      "expectedProduct": "Macrolactam",
+      "equation": "ω-Amino acid --(EDC / HOBt)--> Macrolactam",
+      "stepByStepSolution": [
+        "Apply EDC / HOBt under standard conditions to ω-Amino acid.",
+        "Obtain Macrolactam."
+      ],
+      "explanation": "High-dilution EDC/HOBt closes large rings cleanly.",
+      "relevantConcept": "Macrolactamization",
+      "commonMistake": "Confusing selectivity or stoichiometry of EDC / HOBt.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 278,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

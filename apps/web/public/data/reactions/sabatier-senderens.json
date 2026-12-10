@@ -1,0 +1,342 @@
+{
+  "reactionId": "sabatier-senderens",
+  "name": "Sabatier–Senderens Reaction",
+  "aliases": [
+    "Catalytic Hydrogenation"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Alkene or Alkyne"
+  ],
+  "reagents": [
+    "H2 gas"
+  ],
+  "catalysts": [
+    "Finely divided Ni, Pd, or Pt"
+  ],
+  "conditions": [
+    "523–573 K (for Ni) or RT (for Pd/Pt)"
+  ],
+  "products": [
+    "Alkane"
+  ],
+  "equation": "CH2=CH2 + H2 ──(Ni, Δ)──▶ CH3-CH3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Metal Surface Syn-Adsorption",
+      "width": 145,
+      "height": 92,
+      "nodes": [
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 52,
+          "y": 36
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 94,
+          "y": 36
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 52,
+          "y": 62
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 94,
+          "y": 62
+        },
+        {
+          "id": "m1",
+          "label": "Pd/Ni",
+          "x": 73,
+          "y": 74
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        },
+        {
+          "from": "h1",
+          "to": "m1",
+          "order": "dashed"
+        },
+        {
+          "from": "h2",
+          "to": "m1",
+          "order": "dashed"
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Alkane (Syn H2 Addition)",
+      "width": 155,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 58,
+          "y": 44
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 98,
+          "y": 44
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 44
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 58,
+          "y": 16
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 98,
+          "y": 16
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": "wedge"
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": "wedge"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Both H2 and the unsaturated π-bond adsorb onto the metal catalyst surface, delivering two hydrogen atoms to the same face (syn-addition).",
+    "electronMovement": "Surface-mediated concerted syn-transfer of H atoms across π-bond.",
+    "intermediates": [
+      "Metal-hydride and π-adsorbed alkene complex"
+    ],
+    "stereochemistry": "Strict syn-addition of H2.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Chemisorption",
+        "description": "H2 dissociates on Ni/Pd/Pt surface while alkene coordinates.",
+        "electronMovement": "Surface-mediated concerted syn-transfer of H atoms across π-bond."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Syn-Hydrogenation",
+        "description": "Two H atoms transfer sequentially to the same face, releasing alkane.",
+        "electronMovement": "Surface-mediated concerted syn-transfer of H atoms across π-bond."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "sabatier-senderens-ex-1",
+      "title": "Ethene to Ethane",
+      "question": "Predict the major product when CH2=CH2 undergoes this reaction with H2 / Ni, Δ.",
+      "reactant": "CH2=CH2",
+      "reagent": "H2 / Ni, Δ",
+      "conditions": "H2 / Ni, Δ",
+      "expectedProduct": "CH3CH3",
+      "equation": "CH2=CH2 --(H2 / Ni, Δ)--> CH3CH3",
+      "stepByStepSolution": [
+        "Treat CH2=CH2 with H2 / Ni, Δ.",
+        "Major product formed: CH3CH3."
+      ],
+      "explanation": "Standard catalytic hydrogenation.",
+      "relevantConcept": "Ethene to Ethane",
+      "commonMistake": "Misidentifying product or stereochemistry for H2 / Ni, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sabatier-senderens-ex-2",
+      "title": "Propyne to Propane",
+      "question": "Predict the major product when CH3C≡CH + 2 H2 undergoes this reaction with H2 / Ni, Δ.",
+      "reactant": "CH3C≡CH + 2 H2",
+      "reagent": "H2 / Ni, Δ",
+      "conditions": "H2 / Ni, Δ",
+      "expectedProduct": "CH3CH2CH3",
+      "equation": "CH3C≡CH + 2 H2 --(H2 / Ni, Δ)--> CH3CH2CH3",
+      "stepByStepSolution": [
+        "Treat CH3C≡CH + 2 H2 with H2 / Ni, Δ.",
+        "Major product formed: CH3CH2CH3."
+      ],
+      "explanation": "Complete saturation of triple bond.",
+      "relevantConcept": "Propyne to Propane",
+      "commonMistake": "Misidentifying product or stereochemistry for H2 / Ni, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sabatier-senderens-ex-3",
+      "title": "Syn-Addition on 1,2-Dimethylcyclohexene",
+      "question": "Predict the major product when 1,2-Dimethylcyclohexene undergoes this reaction with H2 / Ni, Δ.",
+      "reactant": "1,2-Dimethylcyclohexene",
+      "reagent": "H2 / Ni, Δ",
+      "conditions": "H2 / Ni, Δ",
+      "expectedProduct": "cis-1,2-Dimethylcyclohexane",
+      "equation": "1,2-Dimethylcyclohexene --(H2 / Ni, Δ)--> cis-1,2-Dimethylcyclohexane",
+      "stepByStepSolution": [
+        "Treat 1,2-Dimethylcyclohexene with H2 / Ni, Δ.",
+        "Major product formed: cis-1,2-Dimethylcyclohexane."
+      ],
+      "explanation": "Both H atoms add from the same face.",
+      "relevantConcept": "Syn-Addition on 1,2-Dimethylcyclohexene",
+      "commonMistake": "Misidentifying product or stereochemistry for H2 / Ni, Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Cannot stop cleanly at the alkene stage from an alkyne without poisoning (use Lindlar catalyst)."
+  ],
+  "exceptions": [
+    "Tetrasubstituted hindered alkenes hydrogenate slowly over Ni."
+  ],
+  "importantObservations": [
+    "Exothermic reaction; heat of hydrogenation measures alkene stability."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

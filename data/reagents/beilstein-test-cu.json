@@ -1,0 +1,127 @@
+{
+  "reagentId": "beilstein-test-cu",
+  "name": "Copper Wire Flame (Beilstein Test)",
+  "formula": "Cu wire / Bunsen flame",
+  "abbreviation": "Beilstein Test",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Beilstein Halogen Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Chloro/Bromo/Iodo Organic Compound"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "RCl / RBr / RI",
+      "startingExample": "RCl / RBr / RI",
+      "product": "Green/bluish-green flame (volatile CuX)",
+      "productExample": "Green/bluish-green flame (volatile CuX)",
+      "conditions": "Heated CuO wire in flame"
+    },
+    {
+      "startingGroup": "Fluoro compound (RF)",
+      "startingExample": "Fluoro compound (RF)",
+      "product": "Negative (CuF2 is non-volatile)",
+      "productExample": "Negative (CuF2 is non-volatile)",
+      "conditions": "Cu wire / flame"
+    }
+  ],
+  "reactionConditions": [
+    "Oxidized copper wire",
+    "Non-luminous Bunsen flame"
+  ],
+  "mechanismSummary": "Organic halides (Cl, Br, I) react with hot CuO on the copper wire to form volatile copper(I/II) halides that impart a bright green/blue-green flame.",
+  "selectivity": {
+    "chemoselectivity": "Detects Cl, Br, I; FAILS for fluorine (CuF2 is non-volatile).",
+    "regioselectivity": "N/A.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "False positives occur with urea, thiourea, and some pyridine derivatives that form volatile Cu(CN)2!"
+  ],
+  "commonExamTraps": [
+    "Thinking Beilstein test detects fluorine or has zero false positives—fluorine fails AND urea gives a false green flame!"
+  ],
+  "examples": [
+    {
+      "exampleId": "beilstein-test-cu-ex-1",
+      "title": "Chloroform Detection",
+      "question": "Predict the outcome when CHCl3 is treated with Beilstein Test.",
+      "reactant": "CHCl3",
+      "reagent": "Beilstein Test",
+      "conditions": "Beilstein Test",
+      "expectedProduct": "Green flame",
+      "equation": "CHCl3 --(Beilstein Test)--> Green flame",
+      "stepByStepSolution": [
+        "Treat CHCl3 with Beilstein Test.",
+        "Observe Green flame."
+      ],
+      "explanation": "Volatile CuCl2/CuCl imparts green color.",
+      "relevantConcept": "Chloroform Detection",
+      "commonMistake": "Misidentifying product or test observation for Beilstein Test.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "beilstein-test-cu-ex-2",
+      "title": "Fluorobenzene Failure",
+      "question": "Predict the outcome when C6H5F is treated with Beilstein Test.",
+      "reactant": "C6H5F",
+      "reagent": "Beilstein Test",
+      "conditions": "Beilstein Test",
+      "expectedProduct": "No green flame",
+      "equation": "C6H5F --(Beilstein Test)--> No green flame",
+      "stepByStepSolution": [
+        "Treat C6H5F with Beilstein Test.",
+        "Observe No green flame."
+      ],
+      "explanation": "CuF2 is non-volatile.",
+      "relevantConcept": "Fluorobenzene Failure",
+      "commonMistake": "Misidentifying product or test observation for Beilstein Test.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "beilstein-test-cu-ex-3",
+      "title": "Urea False Positive",
+      "question": "Predict the outcome when NH2CONH2 is treated with Beilstein Test.",
+      "reactant": "NH2CONH2",
+      "reagent": "Beilstein Test",
+      "conditions": "Beilstein Test",
+      "expectedProduct": "Green flame (false positive)",
+      "equation": "NH2CONH2 --(Beilstein Test)--> Green flame (false positive)",
+      "stepByStepSolution": [
+        "Treat NH2CONH2 with Beilstein Test.",
+        "Observe Green flame (false positive)."
+      ],
+      "explanation": "Volatile copper cyanate/cyanide forms.",
+      "relevantConcept": "Urea False Positive",
+      "commonMistake": "Misidentifying product or test observation for Beilstein Test.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Organic Chemistry – Some Basic Principles"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Vogel Qualitative Organic Analysis"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 209,
+  "examTier": "JEE_MAIN_ADV"
+}

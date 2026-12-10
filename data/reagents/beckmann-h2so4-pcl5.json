@@ -1,0 +1,128 @@
+{
+  "reagentId": "beckmann-h2so4-pcl5",
+  "name": "Beckmann Rearrangement Reagent",
+  "formula": "H2SO4, PCl5, or TsCl / Base",
+  "abbreviation": "H2SO4 / PCl5 (Beckmann)",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Beckmann Rearrangement"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ketoxime"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketoxime (R(R')C=N-OH)",
+      "startingExample": "Ketoxime (R(R')C=N-OH)",
+      "product": "N-Substituted amide (RCONHR' — anti group migrates)",
+      "productExample": "N-Substituted amide (RCONHR' — anti group migrates)",
+      "conditions": "Conc. H2SO4 or PCl5, Δ"
+    },
+    {
+      "startingGroup": "Cyclohexanone oxime",
+      "startingExample": "Cyclohexanone oxime",
+      "product": "ε-Caprolactam (Nylon-6 monomer)",
+      "productExample": "ε-Caprolactam (Nylon-6 monomer)",
+      "conditions": "Conc. H2SO4, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Conc. H2SO4, PCl5, SOCl2, or POCl3",
+    "Warm (Δ)"
+  ],
+  "mechanismSummary": "Protonation/conversion of oxime -OH into a leaving group triggers concerted 1,2-migration of the group ANTI (trans) to the leaving -OH onto nitrogen, followed by water trapping and tautomerization to an amide.",
+  "selectivity": {
+    "chemoselectivity": "Aldoximes generally dehydrate to nitriles instead of rearranging cleanly.",
+    "regioselectivity": "Strictly the group ANTI to -OH migrates (not necessarily the higher migratory aptitude group, though E/Z oximes can interconvert in strong acid!).",
+    "stereoselectivity": "Migrating chiral carbon retains 100% of its configuration."
+  },
+  "exceptions": [
+    "If the migrating group forms a very stable 3° carbocation (e.g. t-Bu), Beckmann fragmentation to a nitrile + alkene can compete."
+  ],
+  "commonExamTraps": [
+    "Migrating the syn group instead of the ANTI group relative to -OH!"
+  ],
+  "examples": [
+    {
+      "exampleId": "beckmann-h2so4-pcl5-ex-1",
+      "title": "Caprolactam for Nylon-6",
+      "question": "Predict the major product when Cyclohexanone oxime is treated with H2SO4 / PCl5 (Beckmann).",
+      "reactant": "Cyclohexanone oxime",
+      "reagent": "H2SO4 / PCl5 (Beckmann)",
+      "conditions": "H2SO4 / PCl5 (Beckmann)",
+      "expectedProduct": "ε-Caprolactam",
+      "equation": "Cyclohexanone oxime --(H2SO4 / PCl5 (Beckmann))--> ε-Caprolactam",
+      "stepByStepSolution": [
+        "Apply H2SO4 / PCl5 (Beckmann) under standard conditions to Cyclohexanone oxime.",
+        "Obtain ε-Caprolactam."
+      ],
+      "explanation": "7-membered lactam via ring expansion.",
+      "relevantConcept": "Caprolactam for Nylon-6",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2SO4 / PCl5 (Beckmann).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "beckmann-h2so4-pcl5-ex-2",
+      "title": "Anti-Migration Stereospecificity",
+      "question": "Predict the major product when (E)-Acetophenone oxime (-OH anti to Ph) is treated with H2SO4 / PCl5 (Beckmann).",
+      "reactant": "(E)-Acetophenone oxime (-OH anti to Ph)",
+      "reagent": "H2SO4 / PCl5 (Beckmann)",
+      "conditions": "H2SO4 / PCl5 (Beckmann)",
+      "expectedProduct": "Acetanilide (CH3CONHPh)",
+      "equation": "(E)-Acetophenone oxime (-OH anti to Ph) --(H2SO4 / PCl5 (Beckmann))--> Acetanilide (CH3CONHPh)",
+      "stepByStepSolution": [
+        "Apply H2SO4 / PCl5 (Beckmann) under standard conditions to (E)-Acetophenone oxime (-OH anti to Ph).",
+        "Obtain Acetanilide (CH3CONHPh)."
+      ],
+      "explanation": "Phenyl is anti to -OH and migrates to N.",
+      "relevantConcept": "Anti-Migration Stereospecificity",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2SO4 / PCl5 (Beckmann).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "beckmann-h2so4-pcl5-ex-3",
+      "title": "Retention of Chiral Migrating Group",
+      "question": "Predict the major product when (R)-2-Phenylpropanal-derived ketoxime is treated with H2SO4 / PCl5 (Beckmann).",
+      "reactant": "(R)-2-Phenylpropanal-derived ketoxime",
+      "reagent": "H2SO4 / PCl5 (Beckmann)",
+      "conditions": "H2SO4 / PCl5 (Beckmann)",
+      "expectedProduct": "Amide with (R)-configuration at N",
+      "equation": "(R)-2-Phenylpropanal-derived ketoxime --(H2SO4 / PCl5 (Beckmann))--> Amide with (R)-configuration at N",
+      "stepByStepSolution": [
+        "Apply H2SO4 / PCl5 (Beckmann) under standard conditions to (R)-2-Phenylpropanal-derived ketoxime.",
+        "Obtain Amide with (R)-configuration at N."
+      ],
+      "explanation": "Concerted 1,2-shift proceeds with retention.",
+      "relevantConcept": "Retention of Chiral Migrating Group",
+      "commonMistake": "Confusing selectivity or stoichiometry of H2SO4 / PCl5 (Beckmann).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Polymers & Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "NCERT Class 12 Polymers"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 204,
+  "examTier": "JEE_MAIN_ADV"
+}

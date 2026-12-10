@@ -1,0 +1,315 @@
+{
+  "reactionId": "rosenmund-reduction",
+  "name": "Rosenmund Reduction",
+  "aliases": [
+    "Acid Chloride to Aldehyde Hydrogenation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Acyl chloride (R–CO–Cl)"
+  ],
+  "reagents": [
+    "H2 / Pd–BaSO4 (Lindlar-type poisoned catalyst)"
+  ],
+  "catalysts": [
+    "Pd supported on BaSO4 (poisoned with S or quinoline)"
+  ],
+  "conditions": [
+    "Boiling xylene"
+  ],
+  "products": [
+    "Aldehyde (R–CHO) + HCl"
+  ],
+  "equation": "R–CO–Cl + H2  ──(Pd / BaSO4, S)──▶  R–CHO + HCl",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Acyl Chloride",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "Cl",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Aldehyde",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "H",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Aldehyde",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "R",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "H",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Hydrogen Chloride",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "Cl",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Partial catalytic hydrogenation of acid chloride on a BaSO4-poisoned Pd surface reduces RCOCl to RCHO without further reducing the aldehyde to a primary alcohol.",
+    "electronMovement": "Oxidative addition of RCOCl to Pd → Hydride transfer → Reductive elimination of RCHO.",
+    "intermediates": [
+      "Acyl-palladium complex"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Oxidative Addition",
+        "description": "Acyl chloride undergoes oxidative addition onto Pd(0) on BaSO4 to form an acyl-palladium(II) chloride intermediate.",
+        "electronMovement": "Pd inserts into C–Cl bond",
+        "intermediate": "RCO–Pd–Cl"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydride Transfer & Reductive Elimination",
+        "description": "H2 reacts with the acyl-Pd intermediate, transferring H to the acyl carbon and eliminating RCHO + HCl.",
+        "electronMovement": "H transfers to C=O carbon; HCl is expelled"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Selective Poisoning Termination",
+        "description": "Sulfur/quinoline poison attenuates Pd activity so the less electrophilic RCHO is not reduced further to RCH2OH.",
+        "electronMovement": "Aldehyde desorbs without further hydride addition"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "ros-ex-1",
+      "title": "Benzoyl Chloride to Benzaldehyde",
+      "question": "Convert benzoyl chloride to benzaldehyde in a single step.",
+      "reactant": "C6H5COCl",
+      "reagent": "H2 / Pd–BaSO4",
+      "conditions": "Boiling xylene, S poison",
+      "expectedProduct": "Benzaldehyde (C6H5CHO)",
+      "equation": "C6H5COCl + H2 ──(Pd/BaSO4)──▶ C6H5CHO + HCl",
+      "stepByStepSolution": [
+        "Poisoned Pd/BaSO4 stops reduction at benzaldehyde."
+      ],
+      "explanation": "Standard NCERT preparation of aldehydes from acid chlorides.",
+      "relevantConcept": "Controlled reduction of acid chlorides",
+      "commonMistake": "Writing benzyl alcohol (happens only with unpoisoned Pd or LiAlH4).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ros-ex-2",
+      "title": "Role of BaSO4 and Sulfur/Quinoline",
+      "question": "Why is BaSO4 (and sulfur/quinoline) added to the Pd catalyst in Rosenmund reduction?",
+      "reactant": "RCOCl",
+      "reagent": "H2 / Pd–BaSO4",
+      "conditions": "Poisoned catalyst",
+      "expectedProduct": "Prevents over-reduction of RCHO to RCH2OH",
+      "equation": "RCOCl ──(Pd/BaSO4)──▶ RCHO (stops; unpoisoned Pd → RCH2OH)",
+      "stepByStepSolution": [
+        "Poison reduces catalytic activity of Pd so it can reduce reactive RCOCl but not less reactive RCHO."
+      ],
+      "explanation": "Classic chemoselectivity question.",
+      "relevantConcept": "Catalyst poisoning",
+      "commonMistake": "Saying BaSO4 acts as a dehydrating agent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ros-ex-3",
+      "title": "Why Formaldehyde Cannot Be Prepared",
+      "question": "Why cannot formaldehyde (HCHO) be prepared by Rosenmund reduction?",
+      "reactant": "HCOCl (Formyl chloride)",
+      "reagent": "H2 / Pd–BaSO4",
+      "conditions": "Room temp",
+      "expectedProduct": "Not possible because HCOCl is unstable at room temperature",
+      "equation": "HCOCl ──▶ CO + HCl (decomposes)",
+      "stepByStepSolution": [
+        "Formyl chloride (HCOCl) is thermally unstable and decomposes into CO and HCl."
+      ],
+      "explanation": "Acetyl chloride is the smallest stable acyl chloride for Rosenmund reduction.",
+      "relevantConcept": "Instability of formyl chloride",
+      "commonMistake": "Writing HCOCl + H2 → HCHO.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Formaldehyde cannot be prepared (HCOCl is unstable)."
+  ],
+  "exceptions": [
+    "None."
+  ],
+  "importantObservations": [
+    "BaSO4 + S/quinoline poisons the Pd catalyst to stop at aldehyde."
+  ],
+  "relatedReactions": [
+    "stephen-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

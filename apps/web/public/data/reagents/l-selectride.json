@@ -1,0 +1,122 @@
+{
+  "reagentId": "l-selectride",
+  "name": "L-Selectride",
+  "formula": "LiBH(sec-Bu)3",
+  "abbreviation": "L-Selectride",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Sterically Hindered Hydride Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Cyclic Ketone",
+    "α,β-Unsaturated Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "4-tert-Butylcyclohexanone",
+      "startingExample": "4-t-Bu-cyclohexanone",
+      "product": "cis-4-t-Bu-cyclohexanol (axial OH)",
+      "productExample": "Axial alcohol (>95%)",
+      "conditions": "THF, -78 °C, then H2O"
+    },
+    {
+      "startingGroup": "α,β-Unsaturated Ketone",
+      "startingExample": "Enone",
+      "product": "1,4-Conjugate Reduction (saturated ketone)",
+      "productExample": "Saturated ketone",
+      "conditions": "THF, -78 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF, -78 °C"
+  ],
+  "mechanismSummary": "Extremely bulky tri-sec-butylborohydride approaches cyclohexanones from the less hindered equatorial trajectory, forcing –OH into the axial position.",
+  "selectivity": {
+    "chemoselectivity": "Performs 1,4-reduction on enones (opposite to Luche!).",
+    "regioselectivity": "1,4-addition on unhindered enones.",
+    "stereoselectivity": "Equatorial attack → AXIAL alcohol (>95%)."
+  },
+  "exceptions": [
+    "Small hydrides (NaBH4, LiAlH4) give mostly equatorial –OH; bulky L-Selectride gives axial –OH!"
+  ],
+  "commonExamTraps": [
+    "Predicting trans (equatorial OH) instead of cis (axial OH) for 4-t-butylcyclohexanone."
+  ],
+  "examples": [
+    {
+      "exampleId": "l-selectride-ex-1",
+      "title": "Axial Alcohol Synthesis",
+      "question": "Predict the major stereoisomer: 4-tert-butylcyclohexanone + L-Selectride (-78 °C).",
+      "reactant": "4-t-Bu-cyclohexanone",
+      "reagent": "L-Selectride",
+      "conditions": "THF, -78 °C",
+      "expectedProduct": "cis-4-tert-Butylcyclohexanol (axial –OH)",
+      "equation": "4-t-Bu-cyclohexanone ──(L-Selectride)──▶ cis-4-t-Bu-cyclohexanol",
+      "stepByStepSolution": [
+        "t-Bu locks ring; bulky L-Selectride attacks equatorially, pushing –OH axial."
+      ],
+      "explanation": "Kinetic steric-approach control.",
+      "relevantConcept": "Steric approach control",
+      "commonMistake": "Writing trans-4-t-Bu-cyclohexanol.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "l-selectride-ex-2",
+      "title": "1,4-Reduction of Enones",
+      "question": "Compare cyclohex-2-en-1-one with (a) Luche reagent and (b) L-Selectride.",
+      "reactant": "Cyclohex-2-en-1-one",
+      "reagent": "L-Selectride",
+      "conditions": "MeOH vs THF/-78°C",
+      "expectedProduct": "(a) Cyclohex-2-en-1-ol; (b) Cyclohexanone",
+      "equation": "Enone ──(L-Selectride)──▶ Saturated ketone",
+      "stepByStepSolution": [
+        "Steric hindrance at C=O and soft hydride favour 1,4-conjugate attack."
+      ],
+      "explanation": "Complementary to Luche reduction.",
+      "relevantConcept": "1,2 vs 1,4 selectivity",
+      "commonMistake": "Writing allylic alcohol for L-Selectride.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "l-selectride-ex-3",
+      "title": "2-Methylcyclohexanone Reduction",
+      "question": "What is the major product of 2-methylcyclohexanone + L-Selectride?",
+      "reactant": "2-Methylcyclohexanone",
+      "reagent": "L-Selectride",
+      "conditions": "THF, -78 °C",
+      "expectedProduct": "cis-2-Methylcyclohexanol",
+      "equation": "2-Me-cyclohexanone ──(L-Selectride)──▶ cis-2-Me-cyclohexanol",
+      "stepByStepSolution": [
+        "Equatorial attack puts –OH axial and –CH3 equatorial (cis)."
+      ],
+      "explanation": ">99% cis selectivity.",
+      "relevantConcept": "Diastereoselective ketone reduction",
+      "commonMistake": "Writing trans-isomer.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Advanced",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 253,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

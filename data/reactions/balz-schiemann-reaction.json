@@ -1,0 +1,456 @@
+{
+  "reactionId": "balz-schiemann-reaction",
+  "name": "Balz–Schiemann Reaction",
+  "aliases": [
+    "Aryl Fluoride Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Arenediazonium chloride (ArN2+Cl-)"
+  ],
+  "reagents": [
+    "HBF4 (fluoroboric acid)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "1. HBF4 (0 °C), 2. Heat (Δ)"
+  ],
+  "products": [
+    "Aryl fluoride (ArF) + BF3 + N2"
+  ],
+  "equation": "C6H5N2+Cl- ──(HBF4)──▶ C6H5N2+BF4- ──(Δ)──▶ C6H5F + BF3↑ + N2↑",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzenediazonium Tetrafluoroborate",
+      "width": 172,
+      "height": 132,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 50
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 101
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 118
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 101
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "n1",
+          "label": "N",
+          "x": 56,
+          "y": 12,
+          "charge": "+"
+        },
+        {
+          "id": "n2",
+          "label": "N",
+          "x": 104,
+          "y": 12
+        },
+        {
+          "id": "x",
+          "label": "BF4",
+          "x": 140,
+          "y": 12,
+          "charge": "−"
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "n1",
+          "order": 1
+        },
+        {
+          "from": "n1",
+          "to": "n2",
+          "order": 3
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Fluorobenzene",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "F",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Fluorobenzene",
+        "width": 160,
+        "height": 100,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 16
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 33
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 67
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 84
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 67
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 33
+          },
+          {
+            "id": "sub",
+            "label": "F",
+            "x": 117.44,
+            "y": 33
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "sub",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Boron Trifluoride",
+        "width": 124,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "s",
+            "label": "BF3↑",
+            "x": 62,
+            "y": 38
+          }
+        ],
+        "bonds": []
+      },
+      {
+        "title": "Nitrogen Gas",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "N",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "N",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Precipitation of insoluble arenediazonium tetrafluoroborate followed by gentle thermal decomposition generates an aryl cation that abstracts F- from BF4-.",
+    "electronMovement": "ArN2⁺ → Ar⁺ + N2; Ar⁺ + BF4⁻ → Ar–F + BF3.",
+    "intermediates": [
+      "Arenediazonium tetrafluoroborate (ArN2+BF4-)",
+      "Aryl cation (Ar+)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Salt Precipitation",
+        "description": "HBF4 precipitates dry ArN2+BF4-.",
+        "electronMovement": "ArN2⁺ → Ar⁺ + N2; Ar⁺ + BF4⁻ → Ar–F + BF3.",
+        "intermediate": "ArN2+BF4-"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Thermal Decomposition",
+        "description": "Heating expels N2 and BF3 to yield ArF.",
+        "electronMovement": "ArN2⁺ → Ar⁺ + N2; Ar⁺ + BF4⁻ → Ar–F + BF3."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "balz-schiemann-reaction-ex-1",
+      "title": "Fluorobenzene Synthesis",
+      "question": "Predict the major product when PhN2+Cl- undergoes this reaction with HBF4, Δ.",
+      "reactant": "PhN2+Cl-",
+      "reagent": "HBF4, Δ",
+      "conditions": "HBF4, Δ",
+      "expectedProduct": "C6H5F + BF3 + N2",
+      "equation": "PhN2+Cl- --(HBF4, Δ)--> C6H5F + BF3 + N2",
+      "stepByStepSolution": [
+        "Treat PhN2+Cl- with HBF4, Δ.",
+        "Major product formed: C6H5F + BF3 + N2."
+      ],
+      "explanation": "Standard NCERT route to aryl fluorides.",
+      "relevantConcept": "Fluorobenzene Synthesis",
+      "commonMistake": "Misidentifying product or stereochemistry for HBF4, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "balz-schiemann-reaction-ex-2",
+      "title": "p-Fluorotoluene",
+      "question": "Predict the major product when p-CH3C6H4N2+Cl- undergoes this reaction with HBF4, Δ.",
+      "reactant": "p-CH3C6H4N2+Cl-",
+      "reagent": "HBF4, Δ",
+      "conditions": "HBF4, Δ",
+      "expectedProduct": "p-Fluorotoluene",
+      "equation": "p-CH3C6H4N2+Cl- --(HBF4, Δ)--> p-Fluorotoluene",
+      "stepByStepSolution": [
+        "Treat p-CH3C6H4N2+Cl- with HBF4, Δ.",
+        "Major product formed: p-Fluorotoluene."
+      ],
+      "explanation": "Clean ipso-fluorination.",
+      "relevantConcept": "p-Fluorotoluene",
+      "commonMistake": "Misidentifying product or stereochemistry for HBF4, Δ.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "balz-schiemann-reaction-ex-3",
+      "title": "4-Nitrofluorobenzene",
+      "question": "Predict the major product when p-O2NC6H4N2+BF4- undergoes this reaction with HBF4, Δ.",
+      "reactant": "p-O2NC6H4N2+BF4-",
+      "reagent": "HBF4, Δ",
+      "conditions": "HBF4, Δ",
+      "expectedProduct": "4-Fluoronitrobenzene",
+      "equation": "p-O2NC6H4N2+BF4- --(HBF4, Δ)--> 4-Fluoronitrobenzene",
+      "stepByStepSolution": [
+        "Treat p-O2NC6H4N2+BF4- with HBF4, Δ.",
+        "Major product formed: 4-Fluoronitrobenzene."
+      ],
+      "explanation": "Key precursor for Sanger-type SNAr substrates.",
+      "relevantConcept": "4-Nitrofluorobenzene",
+      "commonMistake": "Misidentifying product or stereochemistry for HBF4, Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Dry diazonium fluoroborate salts can decompose vigorously if overheated."
+  ],
+  "exceptions": [
+    "Cannot be replaced by HF/KF directly."
+  ],
+  "importantObservations": [
+    "Only reliable NCERT method for introducing -F onto a benzene ring."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

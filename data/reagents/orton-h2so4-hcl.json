@@ -1,0 +1,127 @@
+{
+  "reagentId": "orton-h2so4-hcl",
+  "name": "Acid Catalyst (Orton Rearrangement)",
+  "formula": "HCl / H2O (or H2SO4)",
+  "abbreviation": "HCl (Orton)",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Orton Rearrangement"
+  ],
+  "compatibleFunctionalGroups": [
+    "N-Haloacetanilide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "N-Chloroacetanilide (PhN(Cl)Ac)",
+      "startingExample": "N-Chloroacetanilide (PhN(Cl)Ac)",
+      "product": "p-Chloroacetanilide (major) + o-isomer",
+      "productExample": "p-Chloroacetanilide (major) + o-isomer",
+      "conditions": "Aq. HCl, 25 °C"
+    },
+    {
+      "startingGroup": "N-Bromoacetanilide (PhN(Br)Ac)",
+      "startingExample": "N-Bromoacetanilide (PhN(Br)Ac)",
+      "product": "p-Bromoacetanilide (via Br2)",
+      "productExample": "p-Bromoacetanilide (via Br2)",
+      "conditions": "Aq. HBr, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous HCl",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Unlike the intramolecular benzidine rearrangement, Orton rearrangement in aq. HCl is INTERMOLECULAR: HCl reacts with protonated N-chloroacetanilide to release free Cl2, which then chlorinates acetanilide at the para/ortho positions via standard EAS.",
+  "selectivity": {
+    "chemoselectivity": "Requires Cl- (HCl) to generate free Cl2.",
+    "regioselectivity": "Para > ortho (identical to direct chlorination of acetanilide).",
+    "stereoselectivity": "Planar aromatic."
+  },
+  "exceptions": [
+    "Using radioactive 36Cl- in HCl incorporates 36Cl into the ring—proving the intermolecular Cl2 pathway!"
+  ],
+  "commonExamTraps": [
+    "Confusing Orton (intermolecular via Cl2) with Benzidine (intramolecular [5,5]-shift)."
+  ],
+  "examples": [
+    {
+      "exampleId": "orton-h2so4-hcl-ex-1",
+      "title": "N-Chloroacetanilide Rearrangement",
+      "question": "Predict the major product when PhN(Cl)COCH3 is treated with HCl (Orton).",
+      "reactant": "PhN(Cl)COCH3",
+      "reagent": "HCl (Orton)",
+      "conditions": "HCl (Orton)",
+      "expectedProduct": "p-ClC6H4NHCOCH3 (major)",
+      "equation": "PhN(Cl)COCH3 --(HCl (Orton))--> p-ClC6H4NHCOCH3 (major)",
+      "stepByStepSolution": [
+        "Apply HCl (Orton) under standard conditions to PhN(Cl)COCH3.",
+        "Obtain p-ClC6H4NHCOCH3 (major)."
+      ],
+      "explanation": "Free Cl2 intermediate chlorinates the ring.",
+      "relevantConcept": "N-Chloroacetanilide Rearrangement",
+      "commonMistake": "Confusing selectivity or stoichiometry of HCl (Orton).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "orton-h2so4-hcl-ex-2",
+      "title": "Isotopic Labeling Proof",
+      "question": "Predict the major product when PhN(Cl)Ac + H(36Cl) is treated with HCl (Orton).",
+      "reactant": "PhN(Cl)Ac + H(36Cl)",
+      "reagent": "HCl (Orton)",
+      "conditions": "HCl (Orton)",
+      "expectedProduct": "36Cl incorporated into p-chloroacetanilide",
+      "equation": "PhN(Cl)Ac + H(36Cl) --(HCl (Orton))--> 36Cl incorporated into p-chloroacetanilide",
+      "stepByStepSolution": [
+        "Apply HCl (Orton) under standard conditions to PhN(Cl)Ac + H(36Cl).",
+        "Obtain 36Cl incorporated into p-chloroacetanilide."
+      ],
+      "explanation": "Confirms intermolecular Cl2 release.",
+      "relevantConcept": "Isotopic Labeling Proof",
+      "commonMistake": "Confusing selectivity or stoichiometry of HCl (Orton).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "orton-h2so4-hcl-ex-3",
+      "title": "N-Bromoacetanilide",
+      "question": "Predict the major product when PhN(Br)Ac + HBr is treated with HCl (Orton).",
+      "reactant": "PhN(Br)Ac + HBr",
+      "reagent": "HCl (Orton)",
+      "conditions": "HCl (Orton)",
+      "expectedProduct": "p-Bromoacetanilide",
+      "equation": "PhN(Br)Ac + HBr --(HCl (Orton))--> p-Bromoacetanilide",
+      "stepByStepSolution": [
+        "Apply HCl (Orton) under standard conditions to PhN(Br)Ac + HBr.",
+        "Obtain p-Bromoacetanilide."
+      ],
+      "explanation": "Proceeds via Br2 intermediate.",
+      "relevantConcept": "N-Bromoacetanilide",
+      "commonMistake": "Confusing selectivity or stoichiometry of HCl (Orton).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 297,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

@@ -1,0 +1,128 @@
+{
+  "reagentId": "cope-rearrangement-heat",
+  "name": "Thermal [3,3]-Shift (Cope Rearrangement)",
+  "formula": "Δ (150–200 °C, on 1,5-Dienes)",
+  "abbreviation": "Δ (Cope)",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Cope Rearrangement",
+    "[3,3]-Sigmatropic Shift"
+  ],
+  "compatibleFunctionalGroups": [
+    "1,5-Diene",
+    "cis-Divinylcyclopropane"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "3-Methylhexa-1,5-diene",
+      "startingExample": "3-Methylhexa-1,5-diene",
+      "product": "(E)-Hepta-1,5-diene (more substituted alkene)",
+      "productExample": "(E)-Hepta-1,5-diene (more substituted alkene)",
+      "conditions": "180–200 °C"
+    },
+    {
+      "startingGroup": "cis-1,2-Divinylcyclopropane",
+      "startingExample": "cis-1,2-Divinylcyclopropane",
+      "product": "Cyclohepta-1,4-diene",
+      "productExample": "Cyclohepta-1,4-diene",
+      "conditions": "25 °C (strain-driven)"
+    }
+  ],
+  "reactionConditions": [
+    "150–250 °C (or RT for strained divinylcyclopropanes)"
+  ],
+  "mechanismSummary": "Reversible, concerted thermal [3,3]-sigmatropic rearrangement of 1,5-dienes proceeding through a 6-electron aromatic chair-like transition state; equilibrium favors the more conjugated or more substituted alkene.",
+  "selectivity": {
+    "chemoselectivity": "Purely thermal pericyclic reaction.",
+    "regioselectivity": "Drives toward the more substituted/conjugated double bond.",
+    "stereoselectivity": "Chair TS predicts (E,E) from meso-3,4-dimethylhexa-1,5-diene and (E,Z) from (±)-isomer."
+  },
+  "exceptions": [
+    "Bullvalene undergoes rapid degenerate Cope rearrangements at RT!"
+  ],
+  "commonExamTraps": [
+    "Confusing Cope rearrangement (thermal [3,3] shift of 1,5-dienes) with Cope elimination (syn-Ei of 3° amine oxides)!"
+  ],
+  "examples": [
+    {
+      "exampleId": "cope-rearrangement-heat-ex-1",
+      "title": "Thermodynamic Diene Isomerization",
+      "question": "Predict the major product when 3-Methylhexa-1,5-diene is treated with Δ (Cope).",
+      "reactant": "3-Methylhexa-1,5-diene",
+      "reagent": "Δ (Cope)",
+      "conditions": "Δ (Cope)",
+      "expectedProduct": "(E)-Hepta-1,5-diene",
+      "equation": "3-Methylhexa-1,5-diene --(Δ (Cope))--> (E)-Hepta-1,5-diene",
+      "stepByStepSolution": [
+        "Apply Δ (Cope) under standard conditions to 3-Methylhexa-1,5-diene.",
+        "Obtain (E)-Hepta-1,5-diene."
+      ],
+      "explanation": "Forms more substituted internal alkene.",
+      "relevantConcept": "Thermodynamic Diene Isomerization",
+      "commonMistake": "Confusing selectivity or stoichiometry of Δ (Cope).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cope-rearrangement-heat-ex-2",
+      "title": "cis-Divinylcyclopropane Expansion",
+      "question": "Predict the major product when cis-1,2-Divinylcyclopropane is treated with Δ (Cope).",
+      "reactant": "cis-1,2-Divinylcyclopropane",
+      "reagent": "Δ (Cope)",
+      "conditions": "Δ (Cope)",
+      "expectedProduct": "Cyclohepta-1,4-diene",
+      "equation": "cis-1,2-Divinylcyclopropane --(Δ (Cope))--> Cyclohepta-1,4-diene",
+      "stepByStepSolution": [
+        "Apply Δ (Cope) under standard conditions to cis-1,2-Divinylcyclopropane.",
+        "Obtain Cyclohepta-1,4-diene."
+      ],
+      "explanation": "Cyclopropane strain relief drives Cope at RT.",
+      "relevantConcept": "cis-Divinylcyclopropane Expansion",
+      "commonMistake": "Confusing selectivity or stoichiometry of Δ (Cope).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cope-rearrangement-heat-ex-3",
+      "title": "Chair TS Stereospecificity",
+      "question": "Predict the major product when meso-3,4-Dimethylhexa-1,5-diene is treated with Δ (Cope).",
+      "reactant": "meso-3,4-Dimethylhexa-1,5-diene",
+      "reagent": "Δ (Cope)",
+      "conditions": "Δ (Cope)",
+      "expectedProduct": "(2E,6Z)-Octa-2,6-diene",
+      "equation": "meso-3,4-Dimethylhexa-1,5-diene --(Δ (Cope))--> (2E,6Z)-Octa-2,6-diene",
+      "stepByStepSolution": [
+        "Apply Δ (Cope) under standard conditions to meso-3,4-Dimethylhexa-1,5-diene.",
+        "Obtain (2E,6Z)-Octa-2,6-diene."
+      ],
+      "explanation": "Chair TS places one Me axial and one equatorial.",
+      "relevantConcept": "Chair TS Stereospecificity",
+      "commonMistake": "Confusing selectivity or stoichiometry of Δ (Cope).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 299,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

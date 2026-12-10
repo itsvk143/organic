@@ -1,0 +1,262 @@
+{
+  "reactionId": "soda-lime-decarboxylation",
+  "name": "Soda-Lime Decarboxylation",
+  "aliases": [
+    "Alkali Decarboxylation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Sodium carboxylate (RCOONa)"
+  ],
+  "reagents": [
+    "NaOH + CaO (3:1)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Strong heating (Δ)"
+  ],
+  "products": [
+    "Alkane or Arene (R-H, 1 carbon less) + Na2CO3"
+  ],
+  "equation": "CH3COONa + NaOH ──(CaO, Δ)──▶ CH4↑ + Na2CO3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Sodium Carboxylate",
+      "width": 185,
+      "height": 84,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 70,
+          "y": 54
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 70,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "o2",
+          "label": "O",
+          "x": 114,
+          "y": 54,
+          "charge": "−"
+        },
+        {
+          "id": "cat",
+          "label": "Na",
+          "x": 156,
+          "y": 54,
+          "charge": "+"
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "o2",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Alkane (-1 C)",
+      "width": 136,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 34,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "H",
+          "x": 102,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Alkane (-1 C)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "H",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Sodium Carbonate",
+        "width": 124,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "s",
+            "label": "Na2CO3",
+            "x": 62,
+            "y": 38
+          }
+        ],
+        "bonds": []
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Thermal loss of CO2 as carbonate via a carbanion-like intermediate; rate increases dramatically when electron-withdrawing groups stabilize R-.",
+    "electronMovement": "R–COO⁻ → R⁻ + CO2 → R–H + CO3²⁻.",
+    "intermediates": [
+      "Carbanion (R⁻)"
+    ],
+    "rateDeterminingStep": "C–C bond cleavage forming R⁻",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "C–C Cleavage",
+        "description": "Heat drives loss of CO2 as Na2CO3.",
+        "electronMovement": "R–COO⁻ → R⁻ + CO2 → R–H + CO3²⁻.",
+        "intermediate": "R⁻"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Protonation",
+        "description": "Carbanion abstracts proton to give RH.",
+        "electronMovement": "R–COO⁻ → R⁻ + CO2 → R–H + CO3²⁻."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "soda-lime-decarboxylation-ex-1",
+      "title": "Methane Synthesis",
+      "question": "Predict the major product when CH3COONa undergoes this reaction with NaOH + CaO, Δ.",
+      "reactant": "CH3COONa",
+      "reagent": "NaOH + CaO, Δ",
+      "conditions": "NaOH + CaO, Δ",
+      "expectedProduct": "CH4 + Na2CO3",
+      "equation": "CH3COONa --(NaOH + CaO, Δ)--> CH4 + Na2CO3",
+      "stepByStepSolution": [
+        "Treat CH3COONa with NaOH + CaO, Δ.",
+        "Major product formed: CH4 + Na2CO3."
+      ],
+      "explanation": "Step-down by 1 carbon.",
+      "relevantConcept": "Methane Synthesis",
+      "commonMistake": "Misidentifying product or stereochemistry for NaOH + CaO, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "soda-lime-decarboxylation-ex-2",
+      "title": "Benzene Synthesis",
+      "question": "Predict the major product when PhCOONa undergoes this reaction with NaOH + CaO, Δ.",
+      "reactant": "PhCOONa",
+      "reagent": "NaOH + CaO, Δ",
+      "conditions": "NaOH + CaO, Δ",
+      "expectedProduct": "C6H6 + Na2CO3",
+      "equation": "PhCOONa --(NaOH + CaO, Δ)--> C6H6 + Na2CO3",
+      "stepByStepSolution": [
+        "Treat PhCOONa with NaOH + CaO, Δ.",
+        "Major product formed: C6H6 + Na2CO3."
+      ],
+      "explanation": "Removes -COONa from aromatic ring.",
+      "relevantConcept": "Benzene Synthesis",
+      "commonMistake": "Misidentifying product or stereochemistry for NaOH + CaO, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "soda-lime-decarboxylation-ex-3",
+      "title": "Rate with EWG",
+      "question": "Predict the major product when CCl3COONa vs CH3COONa undergoes this reaction with NaOH + CaO, Δ.",
+      "reactant": "CCl3COONa vs CH3COONa",
+      "reagent": "NaOH + CaO, Δ",
+      "conditions": "NaOH + CaO, Δ",
+      "expectedProduct": "CCl3COONa decarboxylates much faster",
+      "equation": "CCl3COONa vs CH3COONa --(NaOH + CaO, Δ)--> CCl3COONa decarboxylates much faster",
+      "stepByStepSolution": [
+        "Treat CCl3COONa vs CH3COONa with NaOH + CaO, Δ.",
+        "Major product formed: CCl3COONa decarboxylates much faster."
+      ],
+      "explanation": "-I stabilizes CCl3⁻.",
+      "relevantConcept": "Rate with EWG",
+      "commonMistake": "Misidentifying product or stereochemistry for NaOH + CaO, Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Requires high temperature for simple alkanes."
+  ],
+  "exceptions": [
+    "β-Keto acids decarboxylate on gentle warming alone without soda-lime."
+  ],
+  "importantObservations": [
+    "CaO prevents NaOH from absorbing moisture and etching glass."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 & 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

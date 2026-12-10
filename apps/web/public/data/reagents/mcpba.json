@@ -1,0 +1,126 @@
+{
+  "reagentId": "mcpba",
+  "name": "meta-Chloroperoxybenzoic Acid",
+  "formula": "m-ClC6H4CO3H",
+  "abbreviation": "mCPBA",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Prilezhaev Epoxidation",
+    "Baeyer-Villiger Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Ketone",
+    "Sulfide",
+    "3° Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkene",
+      "startingExample": "cis-But-2-ene",
+      "product": "Epoxide (Syn stereospecific)",
+      "productExample": "cis-2,3-Dimethyloxirane",
+      "conditions": "CH2Cl2, 0–25 °C"
+    },
+    {
+      "startingGroup": "Ketone (Baeyer-Villiger)",
+      "startingExample": "PhCOCH3",
+      "product": "Ester (higher migratory aptitude moves)",
+      "productExample": "CH3COOPh",
+      "conditions": "CH2Cl2, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2, 0–25 °C"
+  ],
+  "mechanismSummary": "(1) Concerted butterfly TS transfers O stereospecifically to alkenes. (2) Baeyer-Villiger: peracid adds to C=O, then group with higher migratory aptitude (H > 3° > 2° ≈ Cy > Ph > 1° > Me) migrates with retention.",
+  "selectivity": {
+    "chemoselectivity": "Attacks more electron-rich (more substituted) alkene first.",
+    "regioselectivity": "Baeyer-Villiger migratory aptitude: H > 3° > 2° > Ph > 1° > Me.",
+    "stereoselectivity": "100% Syn epoxidation; 100% Retention in Baeyer-Villiger."
+  },
+  "exceptions": [
+    "Electron-deficient enones react very slowly with mCPBA (use H2O2/NaOH instead)."
+  ],
+  "commonExamTraps": [
+    "Migrating CH3 instead of Ph in acetophenone Baeyer-Villiger (Ph > Me, giving phenyl acetate!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "mcpba-ex-1",
+      "title": "Baeyer-Villiger of Acetophenone",
+      "question": "Predict the major ester: PhCOCH3 + mCPBA.",
+      "reactant": "Acetophenone",
+      "reagent": "mCPBA",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "Phenyl acetate (CH3COOPh)",
+      "equation": "PhCOCH3 ──(mCPBA)──▶ CH3COOPh",
+      "stepByStepSolution": [
+        "Migratory aptitude: Ph > CH3, so oxygen inserts between C=O and Ph."
+      ],
+      "explanation": "Classic Baeyer-Villiger exam favourite.",
+      "relevantConcept": "Migratory aptitude",
+      "commonMistake": "Writing methyl benzoate (PhCOOCH3).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "mcpba-ex-2",
+      "title": "Epoxidation of Limonene",
+      "question": "Which C=C in limonene reacts faster with 1 eq mCPBA?",
+      "reactant": "Limonene",
+      "reagent": "mCPBA",
+      "conditions": "CH2Cl2, 0 °C",
+      "expectedProduct": "Trisubstituted endocyclic epoxide",
+      "equation": "Limonene + 1 eq mCPBA ──▶ Endocyclic 1,2-epoxide",
+      "stepByStepSolution": [
+        "Electrophilic mCPBA attacks the more electron-rich trisubstituted C=C."
+      ],
+      "explanation": "Rate increases with alkyl substitution.",
+      "relevantConcept": "Prilezhaev selectivity",
+      "commonMistake": "Epoxidising the disubstituted exocyclic alkene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "mcpba-ex-3",
+      "title": "Retention in Chiral Ketone BV",
+      "question": "Predict configuration: (R)-3-methylpentan-2-one + mCPBA.",
+      "reactant": "(R)-CH3COCH(CH3)Et",
+      "reagent": "mCPBA",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "(R)-sec-Butyl acetate (Retention)",
+      "equation": "(R)-CH3COCH(Me)Et ──(mCPBA)──▶ (R)-CH3COOCH(Me)Et",
+      "stepByStepSolution": [
+        "2° sec-butyl migrates over CH3 with 100% retention."
+      ],
+      "explanation": "Concerted 1,2-shift.",
+      "relevantConcept": "Baeyer-Villiger stereochemistry",
+      "commonMistake": "Predicting inversion.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Solomons & Fryhle"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 150,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,584 @@
+{
+  "reactionId": "ullmann-reaction",
+  "name": "Ullmann Reaction",
+  "aliases": [
+    "Ullmann Biaryl Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Halogens",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "2 equivalents Aryl iodide (Ar-I)"
+  ],
+  "reagents": [
+    "Cu powder"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "150–250 °C"
+  ],
+  "products": [
+    "Symmetrical biaryl (Ar-Ar) + Cu2I2"
+  ],
+  "equation": "2 C6H5I + 2 Cu ──(Δ)──▶ C6H5-C6H5 + Cu2I2",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aryl Iodide (Ar–I)",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "I",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "reactantDiagrams": [
+      {
+        "title": "Aryl Iodide (Ar–I)",
+        "width": 160,
+        "height": 100,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 16
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 33
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 67
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 84
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 67
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 33
+          },
+          {
+            "id": "sub",
+            "label": "I",
+            "x": 117.44,
+            "y": 33
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "sub",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Aryl Iodide (Ar–I)",
+        "width": 160,
+        "height": 100,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 16
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 33
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 67
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 84
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 67
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 33
+          },
+          {
+            "id": "sub",
+            "label": "I",
+            "x": 117.44,
+            "y": 33
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "sub",
+            "order": 1
+          }
+        ]
+      }
+    ],
+    "productDiagram": {
+      "title": "Biphenyl (Ar–Ar)",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "Ph",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Biphenyl (Ar–Ar)",
+        "width": 160,
+        "height": 100,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 16
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 33
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 67
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 84
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 67
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 33
+          },
+          {
+            "id": "sub",
+            "label": "Ph",
+            "x": 117.44,
+            "y": 33
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "sub",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Copper(I) Iodide",
+        "width": 124,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "s",
+            "label": "Cu2I2",
+            "x": 62,
+            "y": 38
+          }
+        ],
+        "bonds": []
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Copper inserts into Ar–I (reactivity: ArI > ArBr >> ArCl) to form an arylcopper(I) intermediate, which couples with a second ArI to form biaryls; strongly accelerated by ortho-NO2 groups.",
+    "electronMovement": "2 ArI + 2 Cu → [ArCu] + ArI → Ar–Ar + Cu2I2.",
+    "intermediates": [
+      "Arylcopper(I) species (ArCu)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Arylcopper Formation",
+        "description": "Cu inserts into C–I bond.",
+        "electronMovement": "2 ArI + 2 Cu → [ArCu] + ArI → Ar–Ar + Cu2I2.",
+        "intermediate": "ArCu"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Coupling",
+        "description": "Couples with second ArI to release biaryl.",
+        "electronMovement": "2 ArI + 2 Cu → [ArCu] + ArI → Ar–Ar + Cu2I2."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "ullmann-reaction-ex-1",
+      "title": "Iodobenzene to Biphenyl",
+      "question": "Predict the major product when 2 PhI undergoes Ullmann Reaction with Cu powder.",
+      "reactant": "2 PhI",
+      "reagent": "Cu powder",
+      "conditions": "150–250 °C",
+      "expectedProduct": "Biphenyl + Cu2I2",
+      "equation": "2 PhI --(Cu powder)--> Biphenyl + Cu2I2",
+      "stepByStepSolution": [
+        "Treat 2 PhI with Cu powder.",
+        "Major product: Biphenyl + Cu2I2."
+      ],
+      "explanation": "Copper analog of Fittig reaction.",
+      "relevantConcept": "Iodobenzene to Biphenyl",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Ullmann Reaction.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ullmann-reaction-ex-2",
+      "title": "o-Iodonitrobenzene Coupling",
+      "question": "Predict the major product when 2 o-O2NC6H4I undergoes Ullmann Reaction with Cu powder.",
+      "reactant": "2 o-O2NC6H4I",
+      "reagent": "Cu powder",
+      "conditions": "150–250 °C",
+      "expectedProduct": "2,2'-Dinitrobiphenyl",
+      "equation": "2 o-O2NC6H4I --(Cu powder)--> 2,2'-Dinitrobiphenyl",
+      "stepByStepSolution": [
+        "Treat 2 o-O2NC6H4I with Cu powder.",
+        "Major product: 2,2'-Dinitrobiphenyl."
+      ],
+      "explanation": "Ortho-NO2 dramatically accelerates Ullmann coupling.",
+      "relevantConcept": "o-Iodonitrobenzene Coupling",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Ullmann Reaction.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ullmann-reaction-ex-3",
+      "title": "Halide Reactivity Order",
+      "question": "Predict the major product when PhI vs PhBr vs PhCl undergoes Ullmann Reaction with Cu powder.",
+      "reactant": "PhI vs PhBr vs PhCl",
+      "reagent": "Cu powder",
+      "conditions": "150–250 °C",
+      "expectedProduct": "PhI > PhBr >> PhCl",
+      "equation": "PhI vs PhBr vs PhCl --(Cu powder)--> PhI > PhBr >> PhCl",
+      "stepByStepSolution": [
+        "Treat PhI vs PhBr vs PhCl with Cu powder.",
+        "Major product: PhI > PhBr >> PhCl."
+      ],
+      "explanation": "Aryl chlorides are largely unreactive.",
+      "relevantConcept": "Halide Reactivity Order",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Ullmann Reaction.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Unactivated aryl chlorides fail; high temperatures required without ortho-EWG."
+  ],
+  "exceptions": [
+    "Ortho-NO2 accelerates coupling (unlike normal EAS)."
+  ],
+  "importantObservations": [
+    "Copper analog of Wurtz-Fittig/Fittig reaction."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": false,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

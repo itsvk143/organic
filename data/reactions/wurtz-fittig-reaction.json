@@ -1,0 +1,420 @@
+{
+  "reactionId": "wurtz-fittig-reaction",
+  "name": "Wurtz–Fittig Reaction",
+  "aliases": [
+    "Aryl-Alkyl Coupling"
+  ],
+  "chapter": "Organic Compounds Containing Halogens",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "Aryl halide (Ar-X)",
+    "1° Alkyl halide (R-X)"
+  ],
+  "reagents": [
+    "Na metal in dry ether"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Strictly anhydrous diethyl ether"
+  ],
+  "products": [
+    "Alkylbenzene (Ar-R) + 2 NaX"
+  ],
+  "equation": "C6H5Br + CH3Br + 2 Na ──(dry ether)──▶ C6H5CH3 + 2 NaBr",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Bromobenzene",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "Br",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Toluene",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "CH3",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Toluene",
+        "width": 160,
+        "height": 100,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 16
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 33
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 67
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 84
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 67
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 33
+          },
+          {
+            "id": "sub",
+            "label": "CH3",
+            "x": 117.44,
+            "y": 33
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "sub",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Sodium Bromide (2 eq)",
+        "width": 132,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "cat",
+            "label": "Na",
+            "x": 38,
+            "y": 38,
+            "charge": "+"
+          },
+          {
+            "id": "an",
+            "label": "Br",
+            "x": 90,
+            "y": 38,
+            "charge": "−"
+          }
+        ],
+        "bonds": []
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Na reduces Ar–X faster to arylsodium (ArNa), which attacks R–X via SN2 (plus radical coupling) to give alkylarenes cleanly.",
+    "electronMovement": "ArBr + 2 Na → Ar⁻Na⁺ + NaBr; Ar⁻ + R–Br → Ar–R + Br⁻.",
+    "intermediates": [
+      "Arylsodium (ArNa)",
+      "Aryl/alkyl radicals"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Organosodium Formation",
+        "description": "Na converts aryl halide to ArNa.",
+        "electronMovement": "ArBr + 2 Na → Ar⁻Na⁺ + NaBr; Ar⁻ + R–Br → Ar–R + Br⁻.",
+        "intermediate": "ArNa"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Cross-Coupling",
+        "description": "ArNa displaces halide from 1° RX to form Ar–R.",
+        "electronMovement": "ArBr + 2 Na → Ar⁻Na⁺ + NaBr; Ar⁻ + R–Br → Ar–R + Br⁻."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "wurtz-fittig-reaction-ex-1",
+      "title": "Toluene from Bromobenzene",
+      "question": "Predict the major product when PhBr + CH3Br undergoes this reaction with Na / dry ether.",
+      "reactant": "PhBr + CH3Br",
+      "reagent": "Na / dry ether",
+      "conditions": "Na / dry ether",
+      "expectedProduct": "PhCH3 + 2 NaBr",
+      "equation": "PhBr + CH3Br --(Na / dry ether)--> PhCH3 + 2 NaBr",
+      "stepByStepSolution": [
+        "Treat PhBr + CH3Br with Na / dry ether.",
+        "Major product formed: PhCH3 + 2 NaBr."
+      ],
+      "explanation": "Standard NCERT synthesis.",
+      "relevantConcept": "Toluene from Bromobenzene",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / dry ether.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "wurtz-fittig-reaction-ex-2",
+      "title": "Ethylbenzene",
+      "question": "Predict the major product when PhCl + CH3CH2Cl undergoes this reaction with Na / dry ether.",
+      "reactant": "PhCl + CH3CH2Cl",
+      "reagent": "Na / dry ether",
+      "conditions": "Na / dry ether",
+      "expectedProduct": "PhCH2CH3 + 2 NaCl",
+      "equation": "PhCl + CH3CH2Cl --(Na / dry ether)--> PhCH2CH3 + 2 NaCl",
+      "stepByStepSolution": [
+        "Treat PhCl + CH3CH2Cl with Na / dry ether.",
+        "Major product formed: PhCH2CH3 + 2 NaCl."
+      ],
+      "explanation": "Clean cross-coupling.",
+      "relevantConcept": "Ethylbenzene",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / dry ether.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "wurtz-fittig-reaction-ex-3",
+      "title": "Minor Side Products",
+      "question": "Predict the major product when PhBr + MeBr + Na undergoes this reaction with Na / dry ether.",
+      "reactant": "PhBr + MeBr + Na",
+      "reagent": "Na / dry ether",
+      "conditions": "Na / dry ether",
+      "expectedProduct": "Toluene (major) + Biphenyl + Ethane (minor)",
+      "equation": "PhBr + MeBr + Na --(Na / dry ether)--> Toluene (major) + Biphenyl + Ethane (minor)",
+      "stepByStepSolution": [
+        "Treat PhBr + MeBr + Na with Na / dry ether.",
+        "Major product formed: Toluene (major) + Biphenyl + Ethane (minor)."
+      ],
+      "explanation": "Self-coupling occurs in small amounts.",
+      "relevantConcept": "Minor Side Products",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / dry ether.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "3° alkyl halides undergo elimination instead of coupling."
+  ],
+  "exceptions": [
+    "Fails in presence of moisture."
+  ],
+  "importantObservations": [
+    "More selective than unsymmetrical Wurtz coupling."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

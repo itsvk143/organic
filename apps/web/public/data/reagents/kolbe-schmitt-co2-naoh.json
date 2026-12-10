@@ -1,0 +1,129 @@
+{
+  "reagentId": "kolbe-schmitt-co2-naoh",
+  "name": "Kolbe-Schmitt Reagent",
+  "formula": "CO2 / NaOH (400 K, 4-7 atm)",
+  "abbreviation": "CO2 / NaOH, Δ",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Kolbe-Schmitt Carboxylation",
+    "Electrophilic Aromatic Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenoxide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Sodium phenoxide (C6H5ONa)",
+      "startingExample": "Sodium phenoxide (C6H5ONa)",
+      "product": "Salicylic acid (2-hydroxybenzoic acid)",
+      "productExample": "Salicylic acid (2-hydroxybenzoic acid)",
+      "conditions": "1. CO2, 400 K, 4–7 atm, 2. H+"
+    },
+    {
+      "startingGroup": "Potassium phenoxide (C6H5OK) at high T",
+      "startingExample": "Potassium phenoxide (C6H5OK) at high T",
+      "product": "p-Hydroxybenzoic acid (major)",
+      "productExample": "p-Hydroxybenzoic acid (major)",
+      "conditions": "1. CO2, >450 K, 2. H+"
+    }
+  ],
+  "reactionConditions": [
+    "Dry sodium phenoxide",
+    "CO2 at 400 K (125 °C), 4–7 atm",
+    "Dilute HCl acidification"
+  ],
+  "mechanismSummary": "Weak electrophile CO2 attacks the strongly activated phenoxide ring. Chelation of Na+ with both the phenolic oxygen and CO2 directs carboxylation predominantly to the ortho position to give sodium salicylate, which yields salicylic acid on acidification.",
+  "selectivity": {
+    "chemoselectivity": "Requires strongly activating -O- phenoxide; neutral phenol does not react with CO2.",
+    "regioselectivity": "NaOH favors ortho (salicylic acid); KOH at higher temperature favors para (4-hydroxybenzoic acid) because K+ is too large to chelate tightly.",
+    "stereoselectivity": "Planar sp2 -COOH."
+  },
+  "exceptions": [
+    "Using KOH instead of NaOH flips the major product from ortho to para!"
+  ],
+  "commonExamTraps": [
+    "Forgetting that acidification (H+) is needed in the final step to convert sodium salicylate into salicylic acid.",
+    "Missing the Na+ (ortho) vs K+ (para) cation effect."
+  ],
+  "examples": [
+    {
+      "exampleId": "kolbe-schmitt-co2-naoh-ex-1",
+      "title": "Synthesis of Salicylic Acid",
+      "question": "Predict the product when sodium phenoxide is heated with CO2 at 400 K and 4–7 atm followed by H+.",
+      "reactant": "C6H5ONa",
+      "reagent": "CO2 / NaOH, Δ",
+      "conditions": "1. CO2, 400 K, 4–7 atm; 2. H+",
+      "expectedProduct": "Salicylic acid (2-hydroxybenzoic acid)",
+      "equation": "C6H5ONa + CO2 -> o-HOC6H4COONa -> Salicylic acid",
+      "stepByStepSolution": [
+        "Na+ chelates phenoxide O and CO2.",
+        "Ortho EAS + tautomerization + acidification yields salicylic acid."
+      ],
+      "explanation": "Industrial precursor to aspirin.",
+      "relevantConcept": "Kolbe-Schmitt reaction.",
+      "commonMistake": "Predicting benzoic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kolbe-schmitt-co2-naoh-ex-2",
+      "title": "Kolbe-Schmitt to Aspirin Sequence",
+      "question": "Identify X and Y: Phenol --(1. NaOH, 2. CO2/400 K, 3. H+)--> X --(Ac2O / H+)--> Y.",
+      "reactant": "Phenol",
+      "reagent": "CO2 / NaOH, Δ",
+      "conditions": "Kolbe-Schmitt then Ac2O / H+",
+      "expectedProduct": "X = Salicylic acid; Y = Aspirin (acetylsalicylic acid)",
+      "equation": "Phenol -> Salicylic acid -> Aspirin",
+      "stepByStepSolution": [
+        "Kolbe-Schmitt gives salicylic acid.",
+        "Acetylation of phenolic -OH with Ac2O yields aspirin."
+      ],
+      "explanation": "Classic NCERT drug synthesis.",
+      "relevantConcept": "Salicylic acid to aspirin.",
+      "commonMistake": "Acetylating the -COOH group.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kolbe-schmitt-co2-naoh-ex-3",
+      "title": "Cation Effect: NaOH vs KOH",
+      "question": "What is the major isomer when potassium phenoxide reacts with CO2 at 470 K?",
+      "reactant": "C6H5OK",
+      "reagent": "CO2 / NaOH, Δ",
+      "conditions": "1. CO2, 470 K, 2. H+",
+      "expectedProduct": "4-Hydroxybenzoic acid (para-major)",
+      "equation": "C6H5OK + CO2 -> p-HOC6H4COOH",
+      "stepByStepSolution": [
+        "Large K+ does not chelate tightly to direct ortho, allowing thermodynamic para carboxylation."
+      ],
+      "explanation": "Cation size controls ortho/para ratio.",
+      "relevantConcept": "Counterion effect in Kolbe-Schmitt.",
+      "commonMistake": "Assuming KOH gives salicylic acid like NaOH.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 69,
+  "examTier": "NCERT_CORE"
+}

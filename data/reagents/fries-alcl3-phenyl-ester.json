@@ -1,0 +1,129 @@
+{
+  "reagentId": "fries-alcl3-phenyl-ester",
+  "name": "Anhydrous AlCl3 (Fries Rearrangement)",
+  "formula": "Anhyd. AlCl3 / PhOCOR",
+  "abbreviation": "AlCl3 (Fries)",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Lewis Acid",
+  "reactionType": [
+    "Fries Rearrangement",
+    "Acyl Migration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Phenolic Ester"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Phenyl acetate (PhOCOCH3)",
+      "startingExample": "Phenyl acetate (PhOCOCH3)",
+      "product": "o-Hydroxyacetophenone (major at ≥160 °C)",
+      "productExample": "o-Hydroxyacetophenone (major at ≥160 °C)",
+      "conditions": "1. Anhyd. AlCl3, 165 °C, 2. H2O"
+    },
+    {
+      "startingGroup": "Phenyl acetate (PhOCOCH3)",
+      "startingExample": "Phenyl acetate (PhOCOCH3)",
+      "product": "p-Hydroxyacetophenone (major at ≤60 °C)",
+      "productExample": "p-Hydroxyacetophenone (major at ≤60 °C)",
+      "conditions": "1. Anhyd. AlCl3, CS2/nitrobenzene, 25–60 °C, 2. H2O"
+    }
+  ],
+  "reactionConditions": [
+    "Stoichiometric anhydrous AlCl3",
+    "25–60 °C (para) or 160–170 °C (ortho)",
+    "H2O workup"
+  ],
+  "mechanismSummary": "Lewis-acid-catalyzed acyl migration of phenolic esters to ortho- and para-hydroxyaryl ketones. Low temperature (≤60 °C) favors the para isomer (kinetic control), whereas high temperature (≥160 °C) favors the intramolecularly chelated ortho isomer (thermodynamic control).",
+  "selectivity": {
+    "chemoselectivity": "Specific to aryl esters of phenols (RCOOAr).",
+    "regioselectivity": "Temperature-controlled: low T -> para; high T -> ortho (chelated with AlCl2 and H-bonded).",
+    "stereoselectivity": "Planar sp2 ketone."
+  },
+  "exceptions": [
+    "Photo-Fries rearrangement (hν) proceeds via a radical cage mechanism without AlCl3."
+  ],
+  "commonExamTraps": [
+    "Reversing the temperature selectivity—remember: LOW temp = PARA, HIGH temp = ORTHO (unlike sulfonation of naphthalene where high T gives β)!"
+  ],
+  "examples": [
+    {
+      "exampleId": "fries-alcl3-phenyl-ester-ex-1",
+      "title": "High-Temperature Fries Rearrangement",
+      "question": "Predict the major product when phenyl acetate is heated with AlCl3 at 165 °C followed by H2O.",
+      "reactant": "Phenyl acetate (PhOCOCH3)",
+      "reagent": "AlCl3 (Fries)",
+      "conditions": "1. Anhyd. AlCl3, 165 °C; 2. H2O",
+      "expectedProduct": "o-Hydroxyacetophenone (major)",
+      "equation": "PhOCOCH3 -> o-HOC6H4COCH3",
+      "stepByStepSolution": [
+        "AlCl3 cleaves PhO-Ac into phenoxide-AlCl2 and acylium ion.",
+        "At 165 °C, thermodynamic chelated ortho-hydroxyketone dominates."
+      ],
+      "explanation": "Chelation stabilizes the ortho product at high T.",
+      "relevantConcept": "Fries rearrangement temperature control.",
+      "commonMistake": "Predicting para isomer at 165 °C.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fries-alcl3-phenyl-ester-ex-2",
+      "title": "Low-Temperature Fries Rearrangement",
+      "question": "What is the major product of phenyl acetate + AlCl3 in CS2 at 25 °C?",
+      "reactant": "Phenyl acetate",
+      "reagent": "AlCl3 (Fries)",
+      "conditions": "1. AlCl3, CS2, 25 °C; 2. H2O",
+      "expectedProduct": "p-Hydroxyacetophenone (major)",
+      "equation": "PhOCOCH3 -> p-HOC6H4COCH3",
+      "stepByStepSolution": [
+        "At low T, less sterically hindered para position reacts faster (kinetic control)."
+      ],
+      "explanation": "Low T favors para-isomer.",
+      "relevantConcept": "Kinetic vs thermodynamic Fries.",
+      "commonMistake": "Predicting ortho isomer at 25 °C.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fries-alcl3-phenyl-ester-ex-3",
+      "title": "Separation of Ortho and Para Isomers",
+      "question": "How are o-hydroxyacetophenone and p-hydroxyacetophenone separated after Fries rearrangement?",
+      "reactant": "Mixture of o- and p-hydroxyacetophenone",
+      "reagent": "AlCl3 (Fries)",
+      "conditions": "Steam distillation",
+      "expectedProduct": "Ortho isomer is steam-volatile; para isomer is not",
+      "equation": "o-isomer (intramolecular H-bond) -> steam-volatile",
+      "stepByStepSolution": [
+        "o-Hydroxyacetophenone forms intramolecular H-bond (lower bp, steam-volatile).",
+        "p-Isomer forms intermolecular H-bonds (higher bp)."
+      ],
+      "explanation": "Same principle as o- vs p-nitrophenol separation.",
+      "relevantConcept": "Hydrogen bonding and steam volatility.",
+      "commonMistake": "Saying para is more volatile.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 189,
+  "examTier": "JEE_MAIN_ADV"
+}

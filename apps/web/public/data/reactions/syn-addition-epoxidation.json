@@ -1,0 +1,270 @@
+{
+  "reactionId": "syn-addition-epoxidation",
+  "name": "Epoxidation (Prilezhaev Reaction)",
+  "aliases": [
+    "Peracid Epoxidation"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Alkene"
+  ],
+  "reagents": [
+    "m-CPBA, CH3CO3H, or CF3CO3H"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "CH2Cl2 or CHCl3, 0–25 °C"
+  ],
+  "products": [
+    "Epoxide (Oxirane) + RCOOH"
+  ],
+  "equation": "cis-But-2-ene + m-CPBA ──▶ cis-2,3-Dimethyloxirane + m-CBA",
+  "structures": {
+    "reactantDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "cis-2,3-Dimethyloxirane",
+      "width": 145,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 50,
+          "y": 54
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 96,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 73,
+          "y": 18
+        },
+        {
+          "id": "m1",
+          "label": "CH3",
+          "x": 22,
+          "y": 68
+        },
+        {
+          "id": "m2",
+          "label": "CH3",
+          "x": 124,
+          "y": 68
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "o",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "m1",
+          "order": "wedge"
+        },
+        {
+          "from": "c2",
+          "to": "m2",
+          "order": "wedge"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Concerted butterfly transition state transfers the terminal electrophilic oxygen of the peracid simultaneously to both alkene carbons from the same face (syn-addition), completely retaining alkene geometry.",
+    "electronMovement": "Concerted butterfly TS: alkene π → O–O σ* while O–H proton transfers to C=O.",
+    "intermediates": [
+      "Concerted butterfly transition state (no carbocation)"
+    ],
+    "stereochemistry": "100% stereospecific SYN-addition (cis-alkene -> cis-epoxide; trans-alkene -> trans-epoxide).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Butterfly Transition State",
+        "description": "Peracid delivers oxygen in one concerted step.",
+        "electronMovement": "Concerted butterfly TS: alkene π → O–O σ* while O–H proton transfers to C=O."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Epoxide Release",
+        "description": "Alkene geometry is completely preserved.",
+        "electronMovement": "Concerted butterfly TS: alkene π → O–O σ* while O–H proton transfers to C=O."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "syn-addition-epoxidation-ex-1",
+      "title": "cis-But-2-ene Epoxidation",
+      "question": "Predict the stereochemical and major product when cis-But-2-ene reacts with m-CPBA, CH3CO3H, or CF3CO3H.",
+      "reactant": "cis-But-2-ene",
+      "reagent": "m-CPBA, CH3CO3H, or CF3CO3H",
+      "conditions": "CH2Cl2 or CHCl3, 0–25 °C",
+      "expectedProduct": "cis-2,3-Dimethyloxirane (meso)",
+      "equation": "cis-But-2-ene --(m-CPBA, CH3CO3H, or CF3CO3H)--> cis-2,3-Dimethyloxirane (meso)",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene with m-CPBA, CH3CO3H, or CF3CO3H.",
+        "Product: cis-2,3-Dimethyloxirane (meso)."
+      ],
+      "explanation": "Concerted syn-addition retains cis geometry.",
+      "relevantConcept": "cis-But-2-ene Epoxidation",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Epoxidation (Prilezhaev Reaction).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-epoxidation-ex-2",
+      "title": "trans-But-2-ene Epoxidation",
+      "question": "Predict the stereochemical and major product when trans-But-2-ene reacts with m-CPBA, CH3CO3H, or CF3CO3H.",
+      "reactant": "trans-But-2-ene",
+      "reagent": "m-CPBA, CH3CO3H, or CF3CO3H",
+      "conditions": "CH2Cl2 or CHCl3, 0–25 °C",
+      "expectedProduct": "trans-2,3-Dimethyloxirane (±)",
+      "equation": "trans-But-2-ene --(m-CPBA, CH3CO3H, or CF3CO3H)--> trans-2,3-Dimethyloxirane (±)",
+      "stepByStepSolution": [
+        "Treat trans-But-2-ene with m-CPBA, CH3CO3H, or CF3CO3H.",
+        "Product: trans-2,3-Dimethyloxirane (±)."
+      ],
+      "explanation": "Retains trans geometry.",
+      "relevantConcept": "trans-But-2-ene Epoxidation",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Epoxidation (Prilezhaev Reaction).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-epoxidation-ex-3",
+      "title": "Regioselectivity on Diene",
+      "question": "Predict the stereochemical and major product when Limonene (1 equiv m-CPBA) reacts with m-CPBA, CH3CO3H, or CF3CO3H.",
+      "reactant": "Limonene (1 equiv m-CPBA)",
+      "reagent": "m-CPBA, CH3CO3H, or CF3CO3H",
+      "conditions": "CH2Cl2 or CHCl3, 0–25 °C",
+      "expectedProduct": "Epoxide at trisubstituted endocyclic C=C",
+      "equation": "Limonene (1 equiv m-CPBA) --(m-CPBA, CH3CO3H, or CF3CO3H)--> Epoxide at trisubstituted endocyclic C=C",
+      "stepByStepSolution": [
+        "Treat Limonene (1 equiv m-CPBA) with m-CPBA, CH3CO3H, or CF3CO3H.",
+        "Product: Epoxide at trisubstituted endocyclic C=C."
+      ],
+      "explanation": "More electron-rich alkene reacts faster.",
+      "relevantConcept": "Regioselectivity on Diene",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Epoxidation (Prilezhaev Reaction).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Electron-poor α,β-unsaturated ketones resist m-CPBA (use H2O2/NaOH instead)."
+  ],
+  "exceptions": [
+    "If a ketone is also present, excess m-CPBA can perform Baeyer-Villiger oxidation."
+  ],
+  "importantObservations": [
+    "Concerted butterfly transition state; alkene geometry is retained."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

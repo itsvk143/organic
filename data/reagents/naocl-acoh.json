@@ -1,0 +1,122 @@
+{
+  "reagentId": "naocl-acoh",
+  "name": "Sodium Hypochlorite in Acetic Acid (Stevens)",
+  "formula": "NaOCl / CH3COOH",
+  "abbreviation": "NaOCl / AcOH",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Stevens 2° Alcohol Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "2° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "Cyclohexanol",
+      "product": "Ketone",
+      "productExample": "Cyclohexanone",
+      "conditions": "AcOH, 0–25 °C"
+    },
+    {
+      "startingGroup": "1° + 2° Diol",
+      "startingExample": "Hexane-1,5-diol",
+      "product": "2° Alcohol Oxidised Selectively (ketone)",
+      "productExample": "6-Hydroxyhexan-2-one",
+      "conditions": "NaOCl / AcOH"
+    }
+  ],
+  "reactionConditions": [
+    "Glacial AcOH, 0–25 °C"
+  ],
+  "mechanismSummary": "Generates HOCl in situ, forming an alkyl hypochlorite (R2CH–O–Cl) which undergoes E2-like elimination of HCl to yield ketones; 2° alcohols react much faster than 1° alcohols.",
+  "selectivity": {
+    "chemoselectivity": "Selectively oxidises 2° alcohols over 1° alcohols without heavy metals.",
+    "regioselectivity": "2° carbinol carbon.",
+    "stereoselectivity": "Destroys carbinol stereocentre."
+  },
+  "exceptions": [
+    "1° alcohols slowly form esters (RCOOCH2R) via hemiacetal oxidation."
+  ],
+  "commonExamTraps": [
+    "Confusing NaOCl/AcOH (2° > 1°) with TEMPO/NaOCl (1° >> 2°)."
+  ],
+  "examples": [
+    {
+      "exampleId": "naocl-acoh-ex-1",
+      "title": "Cyclohexanol to Cyclohexanone",
+      "question": "Predict the product: Cyclohexanol + NaOCl / CH3COOH.",
+      "reactant": "Cyclohexanol",
+      "reagent": "NaOCl / AcOH",
+      "conditions": "AcOH, 25 °C",
+      "expectedProduct": "Cyclohexanone",
+      "equation": "C6H11OH + HOCl ──▶ C6H10O + HCl + H2O",
+      "stepByStepSolution": [
+        "Hypochlorite ester eliminates HCl."
+      ],
+      "explanation": "Chromium-free ketone synthesis.",
+      "relevantConcept": "Stevens oxidation",
+      "commonMistake": "Expecting chlorocyclohexane.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "naocl-acoh-ex-2",
+      "title": "2° vs 1° Selectivity",
+      "question": "Which oxidises faster with NaOCl/AcOH: 1° or 2° alcohol?",
+      "reactant": "1° + 2° diol",
+      "reagent": "NaOCl / AcOH",
+      "conditions": "AcOH",
+      "expectedProduct": "2° Alcohol oxidises selectively to ketone",
+      "equation": "2° –OH >> 1° –OH with HOCl/AcOH",
+      "stepByStepSolution": [
+        "Ketone transition state is more stabilised than aldehyde TS."
+      ],
+      "explanation": "Opposite to TEMPO/NaOCl.",
+      "relevantConcept": "2° selectivity",
+      "commonMistake": "Oxidising 1° alcohol first.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "naocl-acoh-ex-3",
+      "title": "Borneol to Camphor",
+      "question": "Predict the product: Borneol + NaOCl / AcOH.",
+      "reactant": "Borneol",
+      "reagent": "NaOCl / AcOH",
+      "conditions": "AcOH, 25 °C",
+      "expectedProduct": "Camphor",
+      "equation": "Borneol ──(NaOCl/AcOH)──▶ Camphor",
+      "stepByStepSolution": [
+        "Clean 2° bicyclic alcohol oxidation."
+      ],
+      "explanation": "Classic organic lab experiment.",
+      "relevantConcept": "Terpene oxidation",
+      "commonMistake": "Ring opening.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Vogel"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 44,
+  "examTier": "NCERT_CORE"
+}

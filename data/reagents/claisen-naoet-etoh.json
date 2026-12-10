@@ -1,0 +1,135 @@
+{
+  "reagentId": "claisen-naoet-etoh",
+  "name": "Sodium Ethoxide (Claisen / Dieckmann)",
+  "formula": "NaOEt / EtOH",
+  "abbreviation": "NaOEt / EtOH",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Claisen Condensation",
+    "Dieckmann Cyclization"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ester (with 2 α-H)",
+    "1,6-Diester",
+    "1,7-Diester"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 RCH2COOEt",
+      "startingExample": "2 RCH2COOEt",
+      "product": "β-Keto ester (RCH2COCH(R)COOEt)",
+      "productExample": "β-Keto ester (RCH2COCH(R)COOEt)",
+      "conditions": "1. NaOEt / EtOH (1 equiv), 2. H3O+"
+    },
+    {
+      "startingGroup": "Diethyl adipate (1,6-diester)",
+      "startingExample": "Diethyl adipate (1,6-diester)",
+      "product": "2-(Ethoxycarbonyl)cyclopentanone (Dieckmann)",
+      "productExample": "2-(Ethoxycarbonyl)cyclopentanone (Dieckmann)",
+      "conditions": "1. NaOEt / EtOH, 2. H3O+"
+    }
+  ],
+  "reactionConditions": [
+    "Stoichiometric NaOEt in EtOH (matching ester alkoxy)",
+    "60–80 °C",
+    "Acidic workup (H3O+)"
+  ],
+  "mechanismSummary": "Alkoxide base matching the ester alkoxy group generates an ester enolate that undergoes nucleophilic acyl substitution on a second ester. The product β-keto ester must have an α-H so that irreversible deprotonation by NaOEt drives the unfavorable equilibrium forward; H3O+ workup restores the neutral β-keto ester.",
+  "selectivity": {
+    "chemoselectivity": "Matching NaOEt/EtOH avoids transesterification; esters with only ONE α-H (e.g., ethyl isobutyrate) fail with NaOEt because the product lacks an acidic α-H to drive the equilibrium.",
+    "regioselectivity": "Crossed Claisen works cleanly when one ester has NO α-H (e.g., ethyl benzoate, ethyl formate, diethyl oxalate).",
+    "stereoselectivity": "Forms racemic α-substituted β-keto esters."
+  },
+  "exceptions": [
+    "Esters with only 1 α-H fail with NaOEt (use stronger base like Ph3CNa or LDA).",
+    "1,6-diesters give 5-membered rings and 1,7-diesters give 6-membered rings (Dieckmann)."
+  ],
+  "commonExamTraps": [
+    "Omitting the final H3O+ workup step—Claisen stops at the sodium enolate salt until acidified!",
+    "Using NaOH/H2O instead of NaOEt/EtOH—NaOH saponifies the ester irreversibly."
+  ],
+  "examples": [
+    {
+      "exampleId": "claisen-naoet-etoh-ex-1",
+      "title": "Self-Claisen of Ethyl Acetate",
+      "question": "Predict the product of 2 CH3COOEt treated with NaOEt/EtOH followed by H3O+.",
+      "reactant": "CH3COOEt",
+      "reagent": "NaOEt / EtOH",
+      "conditions": "1. NaOEt / EtOH, 2. H3O+",
+      "expectedProduct": "Ethyl acetoacetate (CH3COCH2COOEt) + EtOH",
+      "equation": "2 CH3COOEt -> CH3COCH2COOEt + EtOH",
+      "stepByStepSolution": [
+        "Enolate attacks second ester, expelling EtO-.",
+        "EtO- deprotonates the doubly α-CH2 (pKa 11) irreversibly.",
+        "H3O+ protonates the enolate."
+      ],
+      "explanation": "Classic Claisen synthesis of ethyl acetoacetate.",
+      "relevantConcept": "Claisen condensation.",
+      "commonMistake": "Using catalytic NaOEt (must be stoichiometric!).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "claisen-naoet-etoh-ex-2",
+      "title": "Dieckmann Cyclization of Diethyl Adipate",
+      "question": "What cyclic β-keto ester forms from diethyl hexanedioate + 1. NaOEt, 2. H3O+?",
+      "reactant": "EtOOC(CH2)4COOEt",
+      "reagent": "NaOEt / EtOH",
+      "conditions": "1. NaOEt / EtOH, 2. H3O+",
+      "expectedProduct": "2-(Ethoxycarbonyl)cyclopentanone",
+      "equation": "EtOOC(CH2)4COOEt -> 2-(Ethoxycarbonyl)cyclopentanone + EtOH",
+      "stepByStepSolution": [
+        "C-2 enolate attacks C-6 ester carbonyl intramolecularly.",
+        "Expels EtO- to close a 5-membered ring."
+      ],
+      "explanation": "Intramolecular Claisen = Dieckmann cyclization.",
+      "relevantConcept": "Dieckmann ring closure.",
+      "commonMistake": "Drawing a 6-membered ring.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "claisen-naoet-etoh-ex-3",
+      "title": "Failure with Only One α-Hydrogen",
+      "question": "Why does ethyl isobutyrate ((CH3)2CHCOOEt) fail to undergo Claisen condensation with NaOEt?",
+      "reactant": "(CH3)2CHCOOEt",
+      "reagent": "NaOEt / EtOH",
+      "conditions": "1. NaOEt / EtOH, 2. H3O+",
+      "expectedProduct": "No Claisen product",
+      "equation": "2 (CH3)2CHCOOEt + NaOEt -> No reaction",
+      "stepByStepSolution": [
+        "Hypothetical β-keto ester product has no α-H between the two carbonyls.",
+        "Without final irreversible deprotonation, equilibrium lies far to the left."
+      ],
+      "explanation": "Two α-H requirement for NaOEt-promoted Claisen.",
+      "relevantConcept": "Thermodynamic driving force of Claisen.",
+      "commonMistake": "Predicting condensation product anyway.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 185,
+  "examTier": "JEE_MAIN_ADV"
+}

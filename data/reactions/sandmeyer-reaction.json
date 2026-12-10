@@ -1,0 +1,450 @@
+{
+  "reactionId": "sandmeyer-reaction",
+  "name": "Sandmeyer Reaction",
+  "aliases": [
+    "Diazonium Halide/Cyanide Substitution"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Arenediazonium salt (ArN2⁺X⁻)"
+  ],
+  "reagents": [
+    "CuCl/HCl",
+    "CuBr/HBr",
+    "CuCN/KCN"
+  ],
+  "catalysts": [
+    "Cu(I) salt"
+  ],
+  "conditions": [
+    "273–278 K (diazotisation), then warming with Cu(I)"
+  ],
+  "products": [
+    "Aryl chloride (ArCl)",
+    "Aryl bromide (ArBr)",
+    "Aryl cyanide (ArCN) + N2↑"
+  ],
+  "equation": "ArN2⁺Cl⁻ + CuCl / HCl  ──▶  ArCl + N2↑",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzenediazonium Chloride",
+      "width": 172,
+      "height": 132,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 50
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 101
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 118
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 101
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "n1",
+          "label": "N",
+          "x": 56,
+          "y": 12,
+          "charge": "+"
+        },
+        {
+          "id": "n2",
+          "label": "N",
+          "x": 104,
+          "y": 12
+        },
+        {
+          "id": "x",
+          "label": "Cl",
+          "x": 140,
+          "y": 12,
+          "charge": "−"
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "n1",
+          "order": 1
+        },
+        {
+          "from": "n1",
+          "to": "n2",
+          "order": 3
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Chlorobenzene",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "Cl",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Chlorobenzene",
+        "width": 160,
+        "height": 100,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 16
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 33
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 67
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 84
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 67
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 33
+          },
+          {
+            "id": "sub",
+            "label": "Cl",
+            "x": 117.44,
+            "y": 33
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "sub",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Nitrogen Gas",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "N",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "N",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Single-electron transfer (SET) from Cu(I) to the diazonium ion generates an aryl radical (Ar•) and N2 gas, followed by ligand transfer from Cu(II)X2 to yield ArX and regenerate Cu(I).",
+    "electronMovement": "Cu⁺ → ArN2⁺ → Ar• + N2 + Cu²⁺ → Ar• abstracts X• from CuX2.",
+    "intermediates": [
+      "Aryl radical (Ar•)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Single Electron Transfer",
+        "description": "Cu(I) reduces ArN2⁺ to an aryl radical with loss of N2.",
+        "electronMovement": "Cu(I) → ArN2⁺; C–N bond cleaves"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Halide/Cyanide Transfer",
+        "description": "Ar• abstracts Cl/Br/CN from Cu(II)X2, regenerating Cu(I).",
+        "electronMovement": "Ar• + Cu(II)X → Ar–X + Cu(I)"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "sand-ex-1",
+      "title": "Aniline to Bromobenzene",
+      "question": "Convert aniline to bromobenzene in two steps.",
+      "reactant": "C6H5NH2",
+      "reagent": "1. NaNO2 + HCl (273–278 K)  2. CuBr / HBr",
+      "conditions": "0–5 °C, then warm",
+      "expectedProduct": "C6H5Br (Bromobenzene)",
+      "equation": "C6H5NH2 ──(NaNO2/HCl, 0-5°C)──▶ C6H5N2⁺Cl⁻ ──(CuBr/HBr)──▶ C6H5Br + N2↑",
+      "stepByStepSolution": [
+        "Diazotisation gives benzenediazonium chloride.",
+        "Sandmeyer with CuBr/HBr replaces –N2⁺ with –Br."
+      ],
+      "explanation": "Sandmeyer is the most reliable route to aryl halides and nitriles from anilines.",
+      "relevantConcept": "Diazotisation + Sandmeyer sequence",
+      "commonMistake": "Using Br2/H2O instead (gives 2,4,6-tribromoaniline).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sand-ex-2",
+      "title": "Synthesis of Benzoic Acid from Aniline",
+      "question": "How is aniline converted to benzoic acid?",
+      "reactant": "C6H5NH2",
+      "reagent": "1. NaNO2/HCl  2. CuCN/KCN  3. H3O⁺ / Δ",
+      "conditions": "0–5 °C, then hydrolysis",
+      "expectedProduct": "Benzoic acid (C6H5COOH)",
+      "equation": "C6H5N2⁺Cl⁻ ──(CuCN/KCN)──▶ C6H5CN ──(H3O⁺, Δ)──▶ C6H5COOH",
+      "stepByStepSolution": [
+        "Sandmeyer with CuCN introduces –CN.",
+        "Complete acidic hydrolysis converts –CN to –COOH."
+      ],
+      "explanation": "Introduces a carbon onto the aromatic ring without Friedel-Crafts.",
+      "relevantConcept": "Sandmeyer cyanation + hydrolysis",
+      "commonMistake": "Trying to react C6H5Cl with KCN (aryl halides do not undergo SN2).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "sand-ex-3",
+      "title": "Sandmeyer vs Gattermann vs Balz-Schiemann",
+      "question": "Which reagent converts benzenediazonium chloride to fluorobenzene?",
+      "reactant": "C6H5N2⁺Cl⁻",
+      "reagent": "HBF4, then Δ",
+      "conditions": "Heat",
+      "expectedProduct": "Fluorobenzene (C6H5F)",
+      "equation": "C6H5N2⁺Cl⁻ + HBF4 ──▶ C6H5N2⁺BF4⁻ ──(Δ)──▶ C6H5F + BF3 + N2↑",
+      "stepByStepSolution": [
+        "Sandmeyer does NOT work for fluorine.",
+        "Balz-Schiemann reaction uses HBF4 and heat."
+      ],
+      "explanation": "ArF requires Balz-Schiemann; ArI requires simple KI without Cu(I).",
+      "relevantConcept": "Halide-specific diazonium reactions",
+      "commonMistake": "Writing CuF / HF for fluorobenzene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Does not work for ArF (use Balz-Schiemann) or ArI (use KI directly)."
+  ],
+  "exceptions": [
+    "Gattermann reaction uses Cu powder + HCl/HBr with slightly lower yield."
+  ],
+  "importantObservations": [
+    "Evolution of N2 gas drives the reaction forward irreversibly."
+  ],
+  "relatedReactions": [
+    "diazotisation",
+    "gattermann-reaction",
+    "balz-schiemann-reaction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

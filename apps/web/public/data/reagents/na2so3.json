@@ -1,0 +1,124 @@
+{
+  "reagentId": "na2so3",
+  "name": "Sodium Sulfite",
+  "formula": "Na2SO3",
+  "abbreviation": "Na2SO3",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Peroxide Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Hydroperoxide (ROOH)",
+    "Peroxide",
+    "Ozonide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Hydroperoxide",
+      "startingExample": "R–OOH",
+      "product": "Alcohol + Na2SO4",
+      "productExample": "R–OH",
+      "conditions": "H2O/MeOH, 25 °C"
+    },
+    {
+      "startingGroup": "Diacyl Peroxide / Ozonide",
+      "startingExample": "Ozonide",
+      "product": "Carbonyls",
+      "productExample": "RCHO",
+      "conditions": "aq. Na2SO3"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous or aq. MeOH, 0–25 °C"
+  ],
+  "mechanismSummary": "Sulfite ion (SO3²⁻) nucleophilically attacks the weak O–O bond, reducing ROOH to ROH while oxidising to sulfate (SO4²⁻).",
+  "selectivity": {
+    "chemoselectivity": "Reduces O–O bonds selectively without affecting C=O, C=C, or esters.",
+    "regioselectivity": "Peroxide O–O bond.",
+    "stereoselectivity": "Retention at attached carbon."
+  },
+  "exceptions": [
+    "Does not reduce simple ethers or alcohols."
+  ],
+  "commonExamTraps": [
+    "Thinking Na2SO3 reduces aldehydes/ketones (it forms bisulfite adducts with NaHSO3, not reduction!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "na2so3-ex-1",
+      "title": "Cumene Hydroperoxide Reduction",
+      "question": "Predict the product when cumene hydroperoxide is treated with Na2SO3 (instead of H3O+).",
+      "reactant": "PhC(CH3)2OOH",
+      "reagent": "Na2SO3",
+      "conditions": "aq. Na2SO3, 25 °C",
+      "expectedProduct": "2-Phenylpropan-2-ol + Na2SO4",
+      "equation": "PhC(CH3)2OOH + Na2SO3 ──▶ PhC(CH3)2OH + Na2SO4",
+      "stepByStepSolution": [
+        "O–O bond is reduced to –OH without Hock rearrangement."
+      ],
+      "explanation": "Compare with H3O+ which gives phenol + acetone.",
+      "relevantConcept": "Peroxide reduction vs Hock cleavage",
+      "commonMistake": "Writing phenol + acetone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "na2so3-ex-2",
+      "title": "Rubottom Oxidation Workup",
+      "question": "What does Na2SO3 do to an α-hydroperoxy ketone?",
+      "reactant": "RCOCH(OOH)R′",
+      "reagent": "Na2SO3",
+      "conditions": "aq. Na2SO3",
+      "expectedProduct": "α-Hydroxy ketone",
+      "equation": "RCOCH(OOH)R′ + Na2SO3 ──▶ RCOCH(OH)R′ + Na2SO4",
+      "stepByStepSolution": [
+        "Clean O–O cleavage."
+      ],
+      "explanation": "Preserves ketone.",
+      "relevantConcept": "Selective O–O reduction",
+      "commonMistake": "Reducing the ketone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "na2so3-ex-3",
+      "title": "Ether Peroxide Quench",
+      "question": "How is explosive peroxide in old diethyl ether safely destroyed?",
+      "reactant": "Et2O hydroperoxide",
+      "reagent": "Na2SO3",
+      "conditions": "aq. Na2SO3 or FeSO4",
+      "expectedProduct": "Alcohol + Na2SO4",
+      "equation": "ROOH + SO3²⁻ ──▶ ROH + SO4²⁻",
+      "stepByStepSolution": [
+        "Reduces hazardous peroxides to harmless alcohols."
+      ],
+      "explanation": "Laboratory safety application.",
+      "relevantConcept": "Peroxide quenching",
+      "commonMistake": "Distilling ether to dryness.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Vogel",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 213,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,129 @@
+{
+  "reagentId": "millons-reagent",
+  "name": "Millon's Reagent",
+  "formula": "Hg(NO3)2 + Hg2(NO3)2 in HNO3",
+  "abbreviation": "Millon's Reagent",
+  "category": "Special Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Millon's Test",
+    "Tyrosine Detection"
+  ],
+  "compatibleFunctionalGroups": [
+    "Tyrosine",
+    "Monohydric Phenol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Tyrosine-containing protein",
+      "startingExample": "Tyrosine-containing protein",
+      "product": "White ppt turning brick-red on heating",
+      "productExample": "White ppt turning brick-red on heating",
+      "conditions": "Millon's reagent, Δ"
+    },
+    {
+      "startingGroup": "Phenylalanine / Tryptophan",
+      "startingExample": "Phenylalanine / Tryptophan",
+      "product": "Negative (no phenolic -OH)",
+      "productExample": "Negative (no phenolic -OH)",
+      "conditions": "Millon's reagent"
+    }
+  ],
+  "reactionConditions": [
+    "Mercuric/mercurous nitrate in HNO3",
+    "Heat gently"
+  ],
+  "mechanismSummary": "Nitration/mercuration of the phenolic ring of tyrosine forms a red mercury-phenolate complex on heating.",
+  "selectivity": {
+    "chemoselectivity": "Specific ONLY for tyrosine (phenolic -OH); phenylalanine and tryptophan test negative! Gelatin (no Tyr) also tests negative.",
+    "regioselectivity": "Ortho to phenolic -OH.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "High Cl- concentration interferes by precipitating Hg2Cl2."
+  ],
+  "commonExamTraps": [
+    "Thinking tryptophan or phenylalanine gives a positive Millon’s test—ONLY tyrosine (phenolic -OH) is positive!"
+  ],
+  "examples": [
+    {
+      "exampleId": "millons-reagent-ex-1",
+      "title": "Tyrosine Specific Test",
+      "question": "Predict the outcome when Tyrosine is treated with Millon's Reagent.",
+      "reactant": "Tyrosine",
+      "reagent": "Millon's Reagent",
+      "conditions": "Millon's Reagent",
+      "expectedProduct": "Brick-red precipitate on heating",
+      "equation": "Tyrosine --(Millon's Reagent)--> Brick-red precipitate on heating",
+      "stepByStepSolution": [
+        "Treat Tyrosine with Millon's Reagent.",
+        "Observe Brick-red precipitate on heating."
+      ],
+      "explanation": "Phenolic ring chelates Hg2+.",
+      "relevantConcept": "Tyrosine Specific Test",
+      "commonMistake": "Misidentifying product or test observation for Millon's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "millons-reagent-ex-2",
+      "title": "Tyrosine vs Phenylalanine",
+      "question": "Predict the outcome when Tyrosine vs Phenylalanine is treated with Millon's Reagent.",
+      "reactant": "Tyrosine vs Phenylalanine",
+      "reagent": "Millon's Reagent",
+      "conditions": "Millon's Reagent",
+      "expectedProduct": "Tyrosine: red ppt; Phenylalanine: negative",
+      "equation": "Tyrosine vs Phenylalanine --(Millon's Reagent)--> Tyrosine: red ppt; Phenylalanine: negative",
+      "stepByStepSolution": [
+        "Treat Tyrosine vs Phenylalanine with Millon's Reagent.",
+        "Observe Tyrosine: red ppt; Phenylalanine: negative."
+      ],
+      "explanation": "Distinguishes phenolic Tyr from non-phenolic Phe.",
+      "relevantConcept": "Tyrosine vs Phenylalanine",
+      "commonMistake": "Misidentifying product or test observation for Millon's Reagent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "millons-reagent-ex-3",
+      "title": "Gelatin Negative Test",
+      "question": "Predict the outcome when Gelatin protein is treated with Millon's Reagent.",
+      "reactant": "Gelatin protein",
+      "reagent": "Millon's Reagent",
+      "conditions": "Millon's Reagent",
+      "expectedProduct": "Negative",
+      "equation": "Gelatin protein --(Millon's Reagent)--> Negative",
+      "stepByStepSolution": [
+        "Treat Gelatin protein with Millon's Reagent.",
+        "Observe Negative."
+      ],
+      "explanation": "Gelatin is deficient in tyrosine.",
+      "relevantConcept": "Gelatin Negative Test",
+      "commonMistake": "Misidentifying product or test observation for Millon's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Biochemistry / NCERT Lab Manual"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 114,
+  "examTier": "NCERT_CORE"
+}

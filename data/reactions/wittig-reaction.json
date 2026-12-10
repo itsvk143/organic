@@ -1,0 +1,386 @@
+{
+  "reactionId": "wittig-reaction",
+  "name": "Wittig Reaction",
+  "aliases": [
+    "Phosphorus Ylide Olefination"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Aldehyde or Ketone",
+    "Phosphonium ylide (Ph3P=CHR)"
+  ],
+  "reagents": [
+    "Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Anhydrous THF or DMSO"
+  ],
+  "products": [
+    "Alkene + Triphenylphosphine oxide (Ph3P=O)"
+  ],
+  "equation": "C6H5CHO + Ph3P=CH2 ──▶ C6H5CH=CH2 + Ph3P=O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aldehyde / Ketone",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "R'",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "reactantDiagrams": [
+      {
+        "title": "Aldehyde / Ketone",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "R",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "R'",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Phosphorus Ylide",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Ph3P",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "CH2",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          }
+        ]
+      }
+    ],
+    "productDiagram": {
+      "title": "Alkene",
+      "width": 155,
+      "height": 98,
+      "nodes": [
+        {
+          "id": "r1",
+          "label": "R",
+          "x": 28,
+          "y": 24
+        },
+        {
+          "id": "r2",
+          "label": "R'",
+          "x": 28,
+          "y": 74
+        },
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 70,
+          "y": 49
+        },
+        {
+          "id": "c2",
+          "label": "CH2",
+          "x": 122,
+          "y": 49
+        }
+      ],
+      "bonds": [
+        {
+          "from": "r1",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "r2",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 2
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Alkene",
+        "width": 155,
+        "height": 98,
+        "nodes": [
+          {
+            "id": "r1",
+            "label": "R",
+            "x": 28,
+            "y": 24
+          },
+          {
+            "id": "r2",
+            "label": "R'",
+            "x": 28,
+            "y": 74
+          },
+          {
+            "id": "c1",
+            "label": "C",
+            "x": 70,
+            "y": 49
+          },
+          {
+            "id": "c2",
+            "label": "CH2",
+            "x": 122,
+            "y": 49
+          }
+        ],
+        "bonds": [
+          {
+            "from": "r1",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "r2",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": 2
+          }
+        ]
+      },
+      {
+        "title": "Triphenylphosphine Oxide",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Ph3P",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "O",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Phosphorus ylide undergoes [2+2]-like cycloaddition with C=O to form a 4-membered oxaphosphetane, which collapses to an alkene and Ph3P=O with zero double-bond migration.",
+    "electronMovement": "Ylide C⁻ + C=O → Oxaphosphetane → Syn-cycloreversion to C=C + Ph3P=O.",
+    "intermediates": [
+      "Oxaphosphetane 4-membered ring"
+    ],
+    "stereochemistry": "Unstabilized ylides favor (Z)-alkenes; stabilized ylides (COOR, CN) favor (E)-alkenes.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Oxaphosphetane Formation",
+        "description": "Ylide and carbonyl form 4-membered P–O ring.",
+        "electronMovement": "Ylide C⁻ + C=O → Oxaphosphetane → Syn-cycloreversion to C=C + Ph3P=O.",
+        "intermediate": "Oxaphosphetane"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Syn-Cycloreversion",
+        "description": "Driven by strong P=O bond to give regiospecific alkene.",
+        "electronMovement": "Ylide C⁻ + C=O → Oxaphosphetane → Syn-cycloreversion to C=C + Ph3P=O."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "wittig-reaction-ex-1",
+      "title": "Benzaldehyde to Styrene",
+      "question": "Predict the major product when PhCHO + Ph3P=CH2 undergoes Wittig Reaction with Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi).",
+      "reactant": "PhCHO + Ph3P=CH2",
+      "reagent": "Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi)",
+      "conditions": "Anhydrous THF or DMSO",
+      "expectedProduct": "PhCH=CH2 + Ph3P=O",
+      "equation": "PhCHO + Ph3P=CH2 --(Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi))--> PhCH=CH2 + Ph3P=O",
+      "stepByStepSolution": [
+        "Treat PhCHO + Ph3P=CH2 with Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi).",
+        "Major product: PhCH=CH2 + Ph3P=O."
+      ],
+      "explanation": "Clean methylenation.",
+      "relevantConcept": "Benzaldehyde to Styrene",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Wittig Reaction.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "wittig-reaction-ex-2",
+      "title": "Cyclohexanone to Methylenecyclohexane",
+      "question": "Predict the major product when Cyclohexanone + Ph3P=CH2 undergoes Wittig Reaction with Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi).",
+      "reactant": "Cyclohexanone + Ph3P=CH2",
+      "reagent": "Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi)",
+      "conditions": "Anhydrous THF or DMSO",
+      "expectedProduct": "Methylenecyclohexane",
+      "equation": "Cyclohexanone + Ph3P=CH2 --(Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi))--> Methylenecyclohexane",
+      "stepByStepSolution": [
+        "Treat Cyclohexanone + Ph3P=CH2 with Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi).",
+        "Major product: Methylenecyclohexane."
+      ],
+      "explanation": "Exocyclic alkene without isomerization.",
+      "relevantConcept": "Cyclohexanone to Methylenecyclohexane",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Wittig Reaction.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "wittig-reaction-ex-3",
+      "title": "Z vs E Selectivity",
+      "question": "Predict the major product when PhCHO + Ph3P=CHMe vs Ph3P=CHCOOEt undergoes Wittig Reaction with Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi).",
+      "reactant": "PhCHO + Ph3P=CHMe vs Ph3P=CHCOOEt",
+      "reagent": "Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi)",
+      "conditions": "Anhydrous THF or DMSO",
+      "expectedProduct": "(Z)-1-Phenylpropene vs (E)-Ethyl cinnamate",
+      "equation": "PhCHO + Ph3P=CHMe vs Ph3P=CHCOOEt --(Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi))--> (Z)-1-Phenylpropene vs (E)-Ethyl cinnamate",
+      "stepByStepSolution": [
+        "Treat PhCHO + Ph3P=CHMe vs Ph3P=CHCOOEt with Ph3P=CR2 (from Ph3P+CHR2 X- + n-BuLi).",
+        "Major product: (Z)-1-Phenylpropene vs (E)-Ethyl cinnamate."
+      ],
+      "explanation": "Unstabilized gives Z; stabilized gives E.",
+      "relevantConcept": "Z vs E Selectivity",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Wittig Reaction.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Sterically hindered ketones react sluggishly with stabilized ylides (use HWE)."
+  ],
+  "exceptions": [
+    "Esters, amides, and nitriles are unaffected."
+  ],
+  "importantObservations": [
+    "100% regiospecific C=C placement."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,123 @@
+{
+  "reagentId": "dmp",
+  "name": "Dess-Martin Periodinane",
+  "formula": "C13H13IO8",
+  "abbreviation": "DMP",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Hypervalent Iodine(V) Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Chiral β-Hydroxy Ester"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "RCH2OH",
+      "product": "Aldehyde (neutral, 25 °C)",
+      "productExample": "RCHO",
+      "conditions": "CH2Cl2, 25 °C"
+    },
+    {
+      "startingGroup": "Chiral α/β-Hydroxy Carbonyl",
+      "startingExample": "Chiral β-hydroxy ester",
+      "product": "Chiral β-Keto Ester (no epimerisation)",
+      "productExample": "Chiral β-keto ester",
+      "conditions": "DMP / CH2Cl2, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2, room temperature (25 °C), neutral"
+  ],
+  "mechanismSummary": "Hypervalent iodine(V) triacetate exchanges one acetate for the alcohol, followed by intramolecular acetate-assisted H-abstraction at 25 °C.",
+  "selectivity": {
+    "chemoselectivity": "Ultra-mild, neutral, room-temperature oxidation; no Cr waste, no -78 °C needed.",
+    "regioselectivity": "Carbinol carbon.",
+    "stereoselectivity": "Zero epimerisation of adjacent chiral centres."
+  },
+  "exceptions": [
+    "Shock/heat sensitive in pure solid form."
+  ],
+  "commonExamTraps": [
+    "Thinking DMP oxidises 1° alcohols to carboxylic acids."
+  ],
+  "examples": [
+    {
+      "exampleId": "dmp-ex-1",
+      "title": "Chiral β-Hydroxy Ester",
+      "question": "Which reagent oxidises a chiral α-substituted alcohol at 25 °C without racemisation?",
+      "reactant": "Chiral β-hydroxy ester",
+      "reagent": "DMP",
+      "conditions": "CH2Cl2, 25 °C",
+      "expectedProduct": "Chiral β-keto ester (using DMP)",
+      "equation": "Chiral ROH ──(DMP, 25°C)──▶ Chiral Ketone",
+      "stepByStepSolution": [
+        "Neutral room-temp conditions avoid enolisation."
+      ],
+      "explanation": "Gold-standard mild oxidant.",
+      "relevantConcept": "Dess-Martin oxidation",
+      "commonMistake": "Using Jones reagent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "dmp-ex-2",
+      "title": "1° Alcohol to Aldehyde",
+      "question": "Predict the product: PhCH2CH2OH + DMP in CH2Cl2.",
+      "reactant": "2-Phenylethanol",
+      "reagent": "DMP",
+      "conditions": "25 °C",
+      "expectedProduct": "Phenylacetaldehyde",
+      "equation": "PhCH2CH2OH ──(DMP)──▶ PhCH2CHO",
+      "stepByStepSolution": [
+        "Stops cleanly at aldehyde."
+      ],
+      "explanation": "No over-oxidation.",
+      "relevantConcept": "DMP selectivity",
+      "commonMistake": "Writing phenylacetic acid.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "dmp-ex-3",
+      "title": "Oxidation State of Iodine",
+      "question": "What is the oxidation state of iodine in Dess-Martin periodinane?",
+      "reactant": "DMP",
+      "reagent": "DMP",
+      "conditions": "N/A",
+      "expectedProduct": "+5 (I(V) reduces to I(III))",
+      "equation": "I(V) + 2 e⁻ ──▶ I(III)",
+      "stepByStepSolution": [
+        "Three acetates + two aryl/acyloxy bonds = +5."
+      ],
+      "explanation": "Hypervalent iodine redox.",
+      "relevantConcept": "Hypervalent iodine",
+      "commonMistake": "Saying +3 or +7.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 228,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

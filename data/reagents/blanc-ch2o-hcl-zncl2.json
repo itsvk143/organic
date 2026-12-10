@@ -1,0 +1,131 @@
+{
+  "reagentId": "blanc-ch2o-hcl-zncl2",
+  "name": "Blanc Chloromethylation Reagent",
+  "formula": "CH2O + HCl / ZnCl2",
+  "abbreviation": "CH2O, HCl / ZnCl2",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Blanc Chloromethylation",
+    "Electrophilic Aromatic Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arene",
+    "Alkylbenzene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzene",
+      "startingExample": "Benzene",
+      "product": "Benzyl chloride (C6H5CH2Cl)",
+      "productExample": "Benzyl chloride (C6H5CH2Cl)",
+      "conditions": "HCHO, HCl, ZnCl2, 60 °C"
+    },
+    {
+      "startingGroup": "2-Methoxynaphthalene / Arenes",
+      "startingExample": "2-Methoxynaphthalene / Arenes",
+      "product": "Chloromethylarene (ArCH2Cl)",
+      "productExample": "Chloromethylarene (ArCH2Cl)",
+      "conditions": "HCHO, HCl, ZnCl2"
+    }
+  ],
+  "reactionConditions": [
+    "Paraformaldehyde or formalin + HCl gas",
+    "Anhydrous ZnCl2",
+    "50–70 °C"
+  ],
+  "mechanismSummary": "Protonated formaldehyde ([CH2=OH]+) attacks the aromatic ring via EAS to form a benzyl alcohol intermediate, which HCl + ZnCl2 immediately converts into a chloromethylated arene (ArCH2Cl).",
+  "selectivity": {
+    "chemoselectivity": "Works on benzene, alkylbenzenes, and moderately activated rings; strongly deactivated rings (-NO2) fail.",
+    "regioselectivity": "Ortho/para directing (predominantly para on monosubstituted alkylbenzenes).",
+    "stereoselectivity": "Achiral primary -CH2Cl group."
+  },
+  "exceptions": [
+    "Bis(chloromethyl) ether (a potent carcinogen) can form as a side product from HCHO + HCl."
+  ],
+  "commonExamTraps": [
+    "Stopping at benzyl alcohol (ArCH2OH) instead of ArCH2Cl—HCl/ZnCl2 rapidly converts the benzylic alcohol to the chloride."
+  ],
+  "examples": [
+    {
+      "exampleId": "blanc-ch2o-hcl-zncl2-ex-1",
+      "title": "Benzene to Benzyl Chloride",
+      "question": "Predict the product of benzene + HCHO + HCl in the presence of ZnCl2.",
+      "reactant": "C6H6",
+      "reagent": "CH2O, HCl / ZnCl2",
+      "conditions": "HCHO, HCl / ZnCl2, 60 °C",
+      "expectedProduct": "Benzyl chloride (C6H5CH2Cl) + H2O",
+      "equation": "C6H6 + HCHO + HCl -> C6H5CH2Cl + H2O",
+      "stepByStepSolution": [
+        "HCHO + H+ -> CH2=OH+.",
+        "Benzene attacks to form PhCH2OH.",
+        "HCl/ZnCl2 converts PhCH2OH to PhCH2Cl."
+      ],
+      "explanation": "Direct chloromethylation of arenes.",
+      "relevantConcept": "Blanc chloromethylation.",
+      "commonMistake": "Writing benzaldehyde or benzyl alcohol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "blanc-ch2o-hcl-zncl2-ex-2",
+      "title": "Toluene Chloromethylation",
+      "question": "What is the major product of toluene + HCHO + HCl / ZnCl2?",
+      "reactant": "Toluene",
+      "reagent": "CH2O, HCl / ZnCl2",
+      "conditions": "HCHO, HCl / ZnCl2",
+      "expectedProduct": "4-Methylbenzyl chloride (major)",
+      "equation": "PhCH3 + HCHO + HCl -> p-CH3C6H4CH2Cl + H2O",
+      "stepByStepSolution": [
+        "Methyl directs para > ortho."
+      ],
+      "explanation": "Para-selective chloromethylation.",
+      "relevantConcept": "EAS regioselectivity in Blanc reaction.",
+      "commonMistake": "Substituting on the methyl group (side-chain).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "blanc-ch2o-hcl-zncl2-ex-3",
+      "title": "Two-Step Route to Phenylacetic Acid",
+      "question": "Identify X and Y: Benzene --(HCHO, HCl/ZnCl2)--> X --(1. KCN, 2. H3O+)--> Y.",
+      "reactant": "C6H6",
+      "reagent": "CH2O, HCl / ZnCl2",
+      "conditions": "1. HCHO, HCl/ZnCl2; 2. KCN; 3. H3O+",
+      "expectedProduct": "X = PhCH2Cl; Y = Phenylacetic acid (PhCH2COOH)",
+      "equation": "C6H6 -> PhCH2Cl -> PhCH2CN -> PhCH2COOH",
+      "stepByStepSolution": [
+        "Blanc reaction gives PhCH2Cl.",
+        "SN2 with KCN gives PhCH2CN, which hydrolyzes to PhCH2COOH."
+      ],
+      "explanation": "Classic synthetic sequence using Blanc chloromethylation.",
+      "relevantConcept": "Benzyl chloride homologation.",
+      "commonMistake": "Confusing benzoic acid with phenylacetic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 179,
+  "examTier": "JEE_MAIN_ADV"
+}

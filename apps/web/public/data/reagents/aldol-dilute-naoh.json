@@ -1,0 +1,130 @@
+{
+  "reagentId": "aldol-dilute-naoh",
+  "name": "Dilute Aqueous Sodium Hydroxide (Aldol)",
+  "formula": "Dil. NaOH (aq.)",
+  "abbreviation": "Dil. NaOH",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Aldol Addition",
+    "Aldol Condensation",
+    "Intramolecular Aldol"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde (with α-H)",
+    "Ketone (with α-H)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 RCH2CHO",
+      "startingExample": "2 RCH2CHO",
+      "product": "β-Hydroxy aldehyde (RT) -> α,β-Unsaturated aldehyde (Δ)",
+      "productExample": "β-Hydroxy aldehyde (RT) -> α,β-Unsaturated aldehyde (Δ)",
+      "conditions": "Dil. NaOH, 5 °C (addition) or Δ (condensation)"
+    },
+    {
+      "startingGroup": "1,4- or 1,5-Diketone",
+      "startingExample": "1,4- or 1,5-Diketone",
+      "product": "Cyclopentenone or Cyclohexenone",
+      "productExample": "Cyclopentenone or Cyclohexenone",
+      "conditions": "Dil. NaOH, Δ (intramolecular)"
+    }
+  ],
+  "reactionConditions": [
+    "Dilute aq. NaOH (5–10%) or NaOH/EtOH",
+    "0–25 °C for aldol; Δ for condensation"
+  ],
+  "mechanismSummary": "Reversible enolate generation from aldehydes/ketones with at least one α-H. The enolate attacks an electrophilic carbonyl to give a β-hydroxy carbonyl (aldol), which dehydrates on warming via an E1cb pathway to form a conjugated α,β-unsaturated carbonyl.",
+  "selectivity": {
+    "chemoselectivity": "Crossed aldol is clean when one partner has NO α-H (e.g., ArCHO, HCHO) and is mixed with an enolizable ketone/aldehyde.",
+    "regioselectivity": "Aldehydes act as the electrophile in crossed aldehyde-ketone aldol (Claisen-Schmidt) because aldehydes are less hindered and more electrophilic.",
+    "stereoselectivity": "Dehydration strongly favors the (E)-α,β-unsaturated carbonyl to minimize steric clash."
+  },
+  "exceptions": [
+    "Carbonyls with NO α-H (HCHO, ArCHO, Me3CCHO) undergo Cannizzaro disproportionation in conc. NaOH instead of aldol."
+  ],
+  "commonExamTraps": [
+    "Connecting the α-carbon of one aldehyde to the α-carbon of the other—always connect the α-carbon of the enolate to the carbonyl carbon (C=O) of the acceptor!"
+  ],
+  "examples": [
+    {
+      "exampleId": "aldol-dilute-naoh-ex-1",
+      "title": "Acetaldehyde to Crotonaldehyde",
+      "question": "Predict the product when acetaldehyde is warmed with dilute NaOH.",
+      "reactant": "CH3CHO",
+      "reagent": "Dil. NaOH",
+      "conditions": "Dil. NaOH, Δ",
+      "expectedProduct": "But-2-enal (Crotonaldehyde, CH3CH=CHCHO)",
+      "equation": "2 CH3CHO -> CH3CH(OH)CH2CHO -> CH3CH=CHCHO + H2O",
+      "stepByStepSolution": [
+        "Enolate of CH3CHO attacks second CH3CHO to form 3-hydroxybutanal.",
+        "Heating drives E1cb dehydration to crotonaldehyde."
+      ],
+      "explanation": "Classic NCERT aldol condensation.",
+      "relevantConcept": "Aldol addition + dehydration.",
+      "commonMistake": "Stopping at 3-hydroxybutanal when Δ is specified.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "aldol-dilute-naoh-ex-2",
+      "title": "Claisen-Schmidt Condensation",
+      "question": "What is the major product of benzaldehyde + acetophenone with dil. NaOH/EtOH?",
+      "reactant": "PhCHO + PhCOCH3",
+      "reagent": "Dil. NaOH",
+      "conditions": "Dil. NaOH / EtOH, Δ",
+      "expectedProduct": "Chalcone ((E)-PhCH=CHCOPh)",
+      "equation": "PhCHO + PhCOCH3 -> (E)-PhCH=CHCOPh + H2O",
+      "stepByStepSolution": [
+        "Only acetophenone has α-H and forms an enolate.",
+        "Attacks more electrophilic PhCHO and dehydrates to chalcone."
+      ],
+      "explanation": "Crossed aldol between aromatic aldehyde and ketone.",
+      "relevantConcept": "Claisen-Schmidt condensation.",
+      "commonMistake": "Expecting Cannizzaro of PhCHO.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "aldol-dilute-naoh-ex-3",
+      "title": "Intramolecular Aldol of Hexane-2,5-dione",
+      "question": "Predict the cyclic product of hexane-2,5-dione with NaOH, Δ.",
+      "reactant": "CH3COCH2CH2COCH3",
+      "reagent": "Dil. NaOH",
+      "conditions": "Dil. NaOH, Δ",
+      "expectedProduct": "3-Methylcyclopent-2-en-1-one",
+      "equation": "CH3CO(CH2)2COCH3 -> 3-Methylcyclopent-2-en-1-one",
+      "stepByStepSolution": [
+        "Terminal methyl enolate (C-1) attacks C-5 carbonyl to form a 5-membered ring (preferred over strained 3-membered ring from C-3).",
+        "Dehydration gives conjugated cyclopentenone."
+      ],
+      "explanation": "5-membered ring closure dominates over 3-membered ring.",
+      "relevantConcept": "Intramolecular aldol regioselectivity.",
+      "commonMistake": "Forming a cyclopropenone from C-3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 71,
+  "examTier": "NCERT_CORE"
+}

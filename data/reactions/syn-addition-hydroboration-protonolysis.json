@@ -1,0 +1,327 @@
+{
+  "reactionId": "syn-addition-hydroboration-protonolysis",
+  "name": "Alkyne Hydroboration–Protonolysis",
+  "aliases": [
+    "BH3/THF then CH3COOH Reduction"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Internal alkyne"
+  ],
+  "reagents": [
+    "1. BH3 / THF (or R2BH)",
+    "2. CH3COOH"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "THF (0–25 °C), then glacial AcOH"
+  ],
+  "products": [
+    "cis-Alkene (Z-alkene)"
+  ],
+  "equation": "RC≡CR ──(1. BH3/THF 2. CH3COOH)──▶ cis-RCH=CHR",
+  "structures": {
+    "reactantDiagram": {
+      "title": "But-2-yne",
+      "width": 155,
+      "height": 65,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 34
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 60,
+          "y": 34
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 34
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 34
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 3
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "cis-Vinylborane",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 20
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 44
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 20
+        },
+        {
+          "id": "b",
+          "label": "BR2",
+          "x": 40,
+          "y": 70
+        },
+        {
+          "id": "h",
+          "label": "H",
+          "x": 112,
+          "y": 70
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "cis-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 46
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 46
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 22
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 72
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "4-centered concerted syn-addition of B–H across the alkyne forms a cis-vinylborane intermediate, followed by stereoretentive protonolysis of C–B with acetic acid (CH3COOH) to yield a cis-(Z)-alkene.",
+    "electronMovement": "4-membered syn B–H addition → cis-vinylborane → retentive AcOH protonolysis.",
+    "intermediates": [
+      "cis-Vinylborane intermediate"
+    ],
+    "stereochemistry": "100% stereospecific SYN-addition yielding cis-(Z)-alkenes.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Syn-Hydroboration",
+        "description": "B–H adds syn across the alkyne to give cis-vinylborane.",
+        "electronMovement": "4-membered syn B–H addition → cis-vinylborane → retentive AcOH protonolysis.",
+        "intermediate": "cis-Vinylborane"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Retentive Protonolysis",
+        "description": "CH3COOH cleaves C–B with retention of configuration.",
+        "electronMovement": "4-membered syn B–H addition → cis-vinylborane → retentive AcOH protonolysis."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "syn-addition-hydroboration-protonolysis-ex-1",
+      "title": "Diphenylacetylene + BH3/THF then AcOH",
+      "question": "Predict the stereochemical and major product when PhC≡CPh reacts with 1. BH3 / THF (or R2BH), 2. CH3COOH.",
+      "reactant": "PhC≡CPh",
+      "reagent": "1. BH3 / THF (or R2BH), 2. CH3COOH",
+      "conditions": "THF (0–25 °C), then glacial AcOH",
+      "expectedProduct": "(Z)-Stilbene",
+      "equation": "PhC≡CPh --(1. BH3 / THF (or R2BH), 2. CH3COOH)--> (Z)-Stilbene",
+      "stepByStepSolution": [
+        "Treat PhC≡CPh with 1. BH3 / THF (or R2BH), 2. CH3COOH.",
+        "Product: (Z)-Stilbene."
+      ],
+      "explanation": "Syn-hydroboration + retentive protonolysis.",
+      "relevantConcept": "Diphenylacetylene + BH3/THF then AcOH",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Alkyne Hydroboration–Protonolysis.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "syn-addition-hydroboration-protonolysis-ex-2",
+      "title": "Hex-3-yne + R2BH then AcOH",
+      "question": "Predict the stereochemical and major product when Hex-3-yne reacts with 1. BH3 / THF (or R2BH), 2. CH3COOH.",
+      "reactant": "Hex-3-yne",
+      "reagent": "1. BH3 / THF (or R2BH), 2. CH3COOH",
+      "conditions": "THF (0–25 °C), then glacial AcOH",
+      "expectedProduct": "(Z)-Hex-3-ene",
+      "equation": "Hex-3-yne --(1. BH3 / THF (or R2BH), 2. CH3COOH)--> (Z)-Hex-3-ene",
+      "stepByStepSolution": [
+        "Treat Hex-3-yne with 1. BH3 / THF (or R2BH), 2. CH3COOH.",
+        "Product: (Z)-Hex-3-ene."
+      ],
+      "explanation": "Clean cis-alkene without H2 gas.",
+      "relevantConcept": "Hex-3-yne + R2BH then AcOH",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Alkyne Hydroboration–Protonolysis.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-hydroboration-protonolysis-ex-3",
+      "title": "Terminal Alkyne Scope",
+      "question": "Predict the stereochemical and major product when Hex-1-yne + Sia2BH then AcOH reacts with 1. BH3 / THF (or R2BH), 2. CH3COOH.",
+      "reactant": "Hex-1-yne + Sia2BH then AcOH",
+      "reagent": "1. BH3 / THF (or R2BH), 2. CH3COOH",
+      "conditions": "THF (0–25 °C), then glacial AcOH",
+      "expectedProduct": "Hex-1-ene",
+      "equation": "Hex-1-yne + Sia2BH then AcOH --(1. BH3 / THF (or R2BH), 2. CH3COOH)--> Hex-1-ene",
+      "stepByStepSolution": [
+        "Treat Hex-1-yne + Sia2BH then AcOH with 1. BH3 / THF (or R2BH), 2. CH3COOH.",
+        "Product: Hex-1-ene."
+      ],
+      "explanation": "Bulky R2BH prevents dihydroboration of terminal alkynes.",
+      "relevantConcept": "Terminal Alkyne Scope",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Alkyne Hydroboration–Protonolysis.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Terminal alkynes require hindered dialkylboranes (Sia2BH, 9-BBN) instead of BH3 to stop at monohydroboration."
+  ],
+  "exceptions": [
+    "Oxidizing vinylborane with H2O2/OH- instead of AcOH gives an aldehyde/ketone instead of an alkene!"
+  ],
+  "importantObservations": [
+    "Stoichiometric chemical alternative to catalytic H2 / Lindlar or P-2 Ni2B."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,123 @@
+{
+  "reagentId": "agcn",
+  "name": "Silver Cyanide (Ethanolic)",
+  "formula": "AgCN / EtOH-H2O",
+  "abbreviation": "AgCN (alc.)",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Isocyanide Formation (Ambident Nucleophile)"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkyl Halide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkyl Halide",
+      "startingExample": "CH3CH2Br",
+      "product": "Alkyl Isocyanide + AgBr↓",
+      "productExample": "CH3CH2NC",
+      "conditions": "EtOH-H2O, Δ"
+    },
+    {
+      "startingGroup": "Methyl Iodide",
+      "startingExample": "CH3I",
+      "product": "Methyl Isocyanide",
+      "productExample": "CH3NC",
+      "conditions": "AgCN, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous ethanol, reflux"
+  ],
+  "mechanismSummary": "AgCN is predominantly covalent (Ag–C≡N:), so the carbon lone pair is tied up; the nitrogen lone pair attacks R–X (assisted by Ag⁺ pulling X⁻) to form isocyanide (R–N⁺≡C⁻).",
+  "selectivity": {
+    "chemoselectivity": "Gives N-attack (isocyanide) exclusively.",
+    "regioselectivity": "Halogen-bearing carbon.",
+    "stereoselectivity": "SN2 Inversion."
+  },
+  "exceptions": [
+    "Reduction of R–NC with LiAlH4 gives a 2° amine (R–NH–CH3), whereas R–CN gives a 1° amine (R–CH2NH2)!"
+  ],
+  "commonExamTraps": [
+    "Thinking R–NC reduces to RCH2NH2 (it reduces to RNHCH3!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "agcn-ex-1",
+      "title": "Bromoethane to Ethyl Isocyanide",
+      "question": "Predict the product: CH3CH2Br + AgCN / EtOH-H2O.",
+      "reactant": "Bromoethane",
+      "reagent": "AgCN (alc.)",
+      "conditions": "Reflux",
+      "expectedProduct": "Ethyl isocyanide (CH3CH2NC) + AgBr↓",
+      "equation": "CH3CH2Br + AgCN ──▶ CH3CH2NC + AgBr↓",
+      "stepByStepSolution": [
+        "N-lone pair attacks C-1."
+      ],
+      "explanation": "NCERT Unit 10.",
+      "relevantConcept": "AgCN N-attack",
+      "commonMistake": "Writing propanenitrile.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "agcn-ex-2",
+      "title": "Isocyanide Reduction to 2° Amine",
+      "question": "Predict B: CH3CH2Br ──(AgCN)──▶ A ──(LiAlH4)──▶ B.",
+      "reactant": "Bromoethane",
+      "reagent": "AgCN (alc.)",
+      "conditions": "Two-step",
+      "expectedProduct": "N-Methylethanamine (CH3CH2NHCH3)",
+      "equation": "EtBr ──(AgCN)──▶ EtNC ──(LiAlH4)──▶ EtNHCH3",
+      "stepByStepSolution": [
+        "–NC reduces to –NHCH3."
+      ],
+      "explanation": "NCERT Unit 13 2° amine synthesis.",
+      "relevantConcept": "Isocyanide reduction",
+      "commonMistake": "Writing propan-1-amine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "agcn-ex-3",
+      "title": "Isocyanide Hydrolysis",
+      "question": "What are the products of acidic hydrolysis of CH3CH2NC?",
+      "reactant": "CH3CH2NC",
+      "reagent": "AgCN (alc.)",
+      "conditions": "H3O⁺, Δ",
+      "expectedProduct": "Ethanamine + Formic acid",
+      "equation": "EtNC + 2 H2O ──(H⁺)──▶ EtNH2 + HCOOH",
+      "stepByStepSolution": [
+        "Terminal C becomes HCOOH (not lost as NH3!)."
+      ],
+      "explanation": "Contrast with RCN → RCOOH + NH3.",
+      "relevantConcept": "Isocyanide hydrolysis",
+      "commonMistake": "Writing propanoic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Units 10 & 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 20,
+  "examTier": "NCERT_CORE"
+}

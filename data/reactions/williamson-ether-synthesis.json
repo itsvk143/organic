@@ -1,0 +1,312 @@
+{
+  "reactionId": "williamson-ether-synthesis",
+  "name": "Williamson Ether Synthesis",
+  "aliases": [
+    "SN2 Alkoxide-Alkyl Halide Coupling"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "Sodium alkoxide (R–O⁻Na⁺)",
+    "Primary alkyl halide (R′–X)"
+  ],
+  "reagents": [
+    "R–ONa + R′–X (or ROH + Na, then R′–X)"
+  ],
+  "catalysts": [
+    "None"
+  ],
+  "conditions": [
+    "Dry ether / aprotic solvent, gentle heating"
+  ],
+  "products": [
+    "Symmetrical or unsymmetrical ether (R–O–R′) + NaX"
+  ],
+  "equation": "R–O⁻Na⁺ + R′–X  ──▶  R–O–R′ + NaX   (R′ must be 1° or CH3)",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Sodium Alkoxide",
+      "width": 132,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "cat",
+          "label": "R-O",
+          "x": 38,
+          "y": 38,
+          "charge": "−"
+        },
+        {
+          "id": "an",
+          "label": "Na",
+          "x": 90,
+          "y": 38,
+          "charge": "+"
+        }
+      ],
+      "bonds": []
+    },
+    "reactantDiagrams": [
+      {
+        "title": "Sodium Alkoxide",
+        "width": 132,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "cat",
+            "label": "R-O",
+            "x": 38,
+            "y": 38,
+            "charge": "−"
+          },
+          {
+            "id": "an",
+            "label": "Na",
+            "x": 90,
+            "y": 38,
+            "charge": "+"
+          }
+        ],
+        "bonds": []
+      },
+      {
+        "title": "1° Alkyl Halide",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R'",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "X",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ],
+    "productDiagram": {
+      "title": "Ether",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "O",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "R'",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Ether",
+        "width": 160,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 28,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "O",
+            "x": 80,
+            "y": 36
+          },
+          {
+            "id": "c",
+            "label": "R'",
+            "x": 132,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Sodium Halide",
+        "width": 132,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "cat",
+            "label": "Na",
+            "x": 38,
+            "y": 38,
+            "charge": "+"
+          },
+          {
+            "id": "an",
+            "label": "X",
+            "x": 90,
+            "y": 38,
+            "charge": "−"
+          }
+        ],
+        "bonds": []
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Bimolecular nucleophilic substitution (SN2) where the alkoxide ion attacks the unhindered primary alkyl halide from the backside with inversion of configuration.",
+    "electronMovement": "RO⁻ → R′–X carbon (backside); C–X bond → X⁻.",
+    "intermediates": [
+      "Pentacoordinate SN2 transition state (no intermediate)"
+    ],
+    "stereochemistry": "Complete inversion (Walden inversion) at the alkyl halide carbon if chiral.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Alkoxide Generation",
+        "description": "Alcohol or phenol reacts with Na or NaOH to form RO⁻Na⁺.",
+        "electronMovement": "ROH + Na → RO⁻Na⁺ + ½H2"
+      },
+      {
+        "stepNumber": 2,
+        "title": "SN2 Backside Attack",
+        "description": "Alkoxide attacks 1° alkyl halide in a single concerted step, displacing X⁻.",
+        "electronMovement": "RO⁻ → C–X; C–X → X⁻"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "will-ex-1",
+      "title": "Synthesis of tert-Butyl Methyl Ether (MTBE)",
+      "question": "Which pair of reactants gives tert-butyl methyl ether in high yield?",
+      "reactant": "(CH3)3CONa + CH3Br",
+      "reagent": "Sodium tert-butoxide + Bromomethane",
+      "conditions": "Warm",
+      "expectedProduct": "(CH3)3C–O–CH3",
+      "equation": "(CH3)3CONa + CH3Br ──▶ (CH3)3COCH3 + NaBr",
+      "stepByStepSolution": [
+        "Alkoxide can be 3° ((CH3)3CO⁻), while alkyl halide MUST be 1°/methyl (CH3Br).",
+        "Using (CH3)3CBr + CH3ONa gives 2-methylpropene (E2 elimination) instead!"
+      ],
+      "explanation": "Always choose the MORE substituted part as the alkoxide and the LESS substituted part as the alkyl halide.",
+      "relevantConcept": "SN2 vs E2 competition in Williamson synthesis",
+      "commonMistake": "Using (CH3)3C–Br + CH3ONa (yields alkene, not ether).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "will-ex-2",
+      "title": "Synthesis of Anisole (Methoxybenzene)",
+      "question": "How is anisole prepared by Williamson ether synthesis?",
+      "reactant": "Sodium phenoxide (C6H5ONa) + CH3I",
+      "reagent": "Phenol + NaOH, then CH3I",
+      "conditions": "Room temp / warm",
+      "expectedProduct": "Anisole (C6H5OCH3)",
+      "equation": "C6H5ONa + CH3I ──▶ C6H5OCH3 + NaI",
+      "stepByStepSolution": [
+        "C6H5Br cannot undergo SN2 due to partial double-bond character of C–Br.",
+        "Therefore, use sodium phenoxide + methyl iodide."
+      ],
+      "explanation": "Aryl and vinyl halides do not undergo SN2.",
+      "relevantConcept": "Aryl ether synthesis",
+      "commonMistake": "Using bromobenzene + sodium methoxide.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "will-ex-3",
+      "title": "Stereochemical Inversion in Chiral Ether",
+      "question": "Predict the stereochemistry of the product when (R)-2-bromobutane reacts with sodium ethoxide? Wait: 2° halide gives E2 + SN2, what about (R)-1-deuterio-1-bromobutane + EtONa?",
+      "reactant": "(R)-CH3CH2CH2CH(D)Br",
+      "reagent": "EtONa / EtOH",
+      "conditions": "SN2",
+      "expectedProduct": "(S)-1-deuterio-1-ethoxybutane",
+      "equation": "(R)-RCH(D)Br + EtO⁻ ──▶ (S)-RCH(D)OEt + Br⁻",
+      "stepByStepSolution": [
+        "Concerted SN2 backside attack inverts configuration from (R) to (S)."
+      ],
+      "explanation": "Williamson synthesis proceeds with 100% Walden inversion at the electrophilic carbon.",
+      "relevantConcept": "SN2 stereochemical inversion",
+      "commonMistake": "Predicting racemisation.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Tertiary alkyl halides undergo E2 elimination exclusively instead of SN2.",
+    "Aryl and vinyl halides do not react."
+  ],
+  "exceptions": [
+    "2° alkyl halides give a mixture of ether (SN2) and alkene (E2), with E2 dominating when alkoxide is bulky."
+  ],
+  "importantObservations": [
+    "Best yields with CH3X or 1° RCH2X."
+  ],
+  "relatedReactions": [
+    "sn2-mechanism",
+    "e2-mechanism"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 11"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

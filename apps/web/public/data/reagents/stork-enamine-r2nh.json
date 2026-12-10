@@ -1,0 +1,132 @@
+{
+  "reagentId": "stork-enamine-r2nh",
+  "name": "Secondary Amine (Stork Enamine Reagent)",
+  "formula": "R2NH (e.g., Pyrrolidine)",
+  "abbreviation": "Pyrrolidine / H+",
+  "category": "Special Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Stork Enamine Synthesis",
+    "Mono-α-Alkylation / Acylation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone + 1. Pyrrolidine, 2. RX/RCOCl, 3. H3O+",
+      "startingExample": "Ketone + 1. Pyrrolidine, 2. RX/RCOCl, 3. H3O+",
+      "product": "Mono-α-alkylated/acylated ketone",
+      "productExample": "Mono-α-alkylated/acylated ketone",
+      "conditions": "cat. H+ (Dean-Stark), then H3O+"
+    },
+    {
+      "startingGroup": "Ketone + 1. Pyrrolidine, 2. CH2=CHCOOR, 3. H3O+",
+      "startingExample": "Ketone + 1. Pyrrolidine, 2. CH2=CHCOOR, 3. H3O+",
+      "product": "1,5-Diketone / γ-keto ester (Michael)",
+      "productExample": "1,5-Diketone / γ-keto ester (Michael)",
+      "conditions": "THF, then H3O+"
+    }
+  ],
+  "reactionConditions": [
+    "Pyrrolidine, piperidine, or morpholine",
+    "Trace p-TsOH, Dean-Stark (-H2O)",
+    "Reactive halide (MeI, allylic, benzylic, α-halo ester, RCOCl) + H3O+"
+  ],
+  "mechanismSummary": "Secondary amine condenses with a ketone/aldehyde to form a neutral nucleophilic enamine (preferentially at the less hindered α-carbon). The enamine attacks reactive electrophiles (MeI, allyl/benzyl halides, Michael acceptors, RCOCl) once cleanly without polyalkylation or self-aldol; hydrolysis regenerates the ketone.",
+  "selectivity": {
+    "chemoselectivity": "Neutral enamine avoids strong base aldol side reactions and polyalkylation.",
+    "regioselectivity": "Unsymmetrical ketones (e.g., 2-methylcyclohexanone) form the less substituted enamine to minimize A(1,3) allylic strain, giving alkylation at the LESS hindered α-carbon (C-6).",
+    "stereoselectivity": "Axial attack on cyclohexanone enamines gives diastereoselective α-substitution."
+  },
+  "exceptions": [
+    "Unreactive 1°/2° alkyl halides (e.g., EtBr, i-PrBr) often undergo N-alkylation instead of C-alkylation—use reactive MeI, allylic/benzylic halides, or Michael acceptors."
+  ],
+  "commonExamTraps": [
+    "Thinking Stork enamine alkylation of 2-methylcyclohexanone occurs at C-2 (more substituted)—it occurs at C-6 (less substituted)!"
+  ],
+  "examples": [
+    {
+      "exampleId": "stork-enamine-r2nh-ex-1",
+      "title": "Mono-α-Methylation of Cyclohexanone",
+      "question": "Predict the product of cyclohexanone treated with (1) pyrrolidine/H+, (2) CH3I, (3) H3O+.",
+      "reactant": "Cyclohexanone",
+      "reagent": "Pyrrolidine / H+",
+      "conditions": "1. Pyrrolidine, H+; 2. CH3I; 3. H3O+",
+      "expectedProduct": "2-Methylcyclohexanone (clean monoalkylation)",
+      "equation": "Cyclohexanone -> Enamine -> Iminium salt -> 2-Methylcyclohexanone",
+      "stepByStepSolution": [
+        "Pyrrolidine forms 1-(cyclohex-1-enyl)pyrrolidine.",
+        "SN2 on CH3I gives α-methyl iminium salt (cannot react a second time).",
+        "H3O+ hydrolyzes iminium to 2-methylcyclohexanone."
+      ],
+      "explanation": "Prevents polyalkylation completely.",
+      "relevantConcept": "Stork enamine monoalkylation.",
+      "commonMistake": "Predicting 2,6-dimethylcyclohexanone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "stork-enamine-r2nh-ex-2",
+      "title": "Regioselective Alkylation of 2-Methylcyclohexanone",
+      "question": "Where does benzyl bromide alkylate 2-methylcyclohexanone via its pyrrolidine enamine?",
+      "reactant": "2-Methylcyclohexanone",
+      "reagent": "Pyrrolidine / H+",
+      "conditions": "1. Pyrrolidine, H+; 2. PhCH2Br; 3. H3O+",
+      "expectedProduct": "2-Benzyl-6-methylcyclohexanone",
+      "equation": "2-Methylcyclohexanone -> 2-Benzyl-6-methylcyclohexanone",
+      "stepByStepSolution": [
+        "Less substituted enamine avoids steric clash between C-2 methyl and pyrrolidine ring.",
+        "C-6 attacks PhCH2Br."
+      ],
+      "explanation": "A(1,3) strain favors the less substituted enamine.",
+      "relevantConcept": "Regioselectivity of unsymmetrical enamines.",
+      "commonMistake": "Alkylating at C-2 to give 2-benzyl-2-methylcyclohexanone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "stork-enamine-r2nh-ex-3",
+      "title": "Enamine Michael Addition",
+      "question": "Predict the product of cyclohexanone + (1) morpholine, (2) CH2=CHCN, (3) H3O+.",
+      "reactant": "Cyclohexanone",
+      "reagent": "Pyrrolidine / H+",
+      "conditions": "1. Morpholine, 2. Acrylonitrile, 3. H3O+",
+      "expectedProduct": "3-(2-Oxocyclohexyl)propanenitrile",
+      "equation": "Cyclohexanone -> 2-(2-Cyanoethyl)cyclohexanone",
+      "stepByStepSolution": [
+        "Enamine performs 1,4-Michael addition to acrylonitrile.",
+        "Hydrolysis restores the ketone."
+      ],
+      "explanation": "Mild Michael addition without base-catalyzed polymerization.",
+      "relevantConcept": "Stork enamine Michael reaction.",
+      "commonMistake": "Expecting 1,2-attack on the nitrile.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 270,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

@@ -1,0 +1,322 @@
+{
+  "reactionId": "perkin-reaction",
+  "name": "Perkin Reaction",
+  "aliases": [
+    "Cinnamic Acid Synthesis"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "Aromatic aldehyde (e.g., C6H5CHO)"
+  ],
+  "reagents": [
+    "Acid anhydride ((RCH2CO)2O)",
+    "Sodium salt of corresponding acid (RCH2COONa)"
+  ],
+  "catalysts": [
+    "Carboxylate ion (RCH2COO⁻)"
+  ],
+  "conditions": [
+    "453 K (180 °C), followed by H3O⁺"
+  ],
+  "products": [
+    "α,β-Unsaturated carboxylic acid (e.g., Cinnamic acid)"
+  ],
+  "equation": "C6H5CHO + (CH3CO)2O ──(CH3COONa, 453 K, then H3O⁺)──▶ C6H5CH=CHCOOH (Cinnamic acid) + CH3COOH",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzaldehyde",
+      "width": 185,
+      "height": 128,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 61
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 95
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 112
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 95
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 61
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 118.44,
+          "y": 42
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 118.44,
+          "y": 6,
+          "lonePairs": 2
+        },
+        {
+          "id": "rg",
+          "label": "H",
+          "x": 151.44,
+          "y": 61
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "rg",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Cinnamic Acid",
+      "width": 240,
+      "height": 92,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "Ph",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "id": "b",
+          "label": "CH",
+          "x": 66,
+          "y": 58
+        },
+        {
+          "id": "c",
+          "label": "CH",
+          "x": 112,
+          "y": 58
+        },
+        {
+          "id": "d",
+          "label": "C",
+          "x": 158,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 158,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "e",
+          "label": "OH",
+          "x": 206,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 1
+        },
+        {
+          "from": "d",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "d",
+          "to": "e",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Carboxylate ion abstracts an α-H from the acid anhydride to form an enolate, which attacks the aromatic aldehyde. Intramolecular acyl transfer and dehydration yield the α,β-unsaturated acid.",
+    "electronMovement": "CH3COO⁻ → α-H of (CH3CO)2O → Enolate attacks PhCHO → Dehydration & hydrolysis.",
+    "intermediates": [
+      "Anhydride enolate",
+      "β-Acetoxy acid"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Anhydride Enolisation",
+        "description": "Acetate ion abstracts α-H from acetic anhydride.",
+        "electronMovement": "AcO⁻ → α-H"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Nucleophilic Addition & Dehydration",
+        "description": "Enolate attacks PhCHO; heating + hydrolysis gives trans-cinnamic acid.",
+        "electronMovement": "Enolate → C=O; -H2O"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "perk-ex-1",
+      "title": "Benzaldehyde to Cinnamic Acid",
+      "question": "What is the major product when benzaldehyde is heated with acetic anhydride and sodium acetate?",
+      "reactant": "C6H5CHO",
+      "reagent": "(CH3CO)2O + CH3COONa",
+      "conditions": "453 K, then H3O⁺",
+      "expectedProduct": "trans-Cinnamic acid (C6H5CH=CHCOOH)",
+      "equation": "PhCHO + (CH3CO)2O ──(CH3COONa, Δ)──▶ PhCH=CHCOOH",
+      "stepByStepSolution": [
+        "Acetic anhydride provides the 2-carbon α,β-unit.",
+        "Product is (E)-3-phenylprop-2-enoic acid (cinnamic acid)."
+      ],
+      "explanation": "Classic route to α,β-unsaturated aromatic acids.",
+      "relevantConcept": "Perkin condensation",
+      "commonMistake": "Using aliphatic aldehydes (they undergo self-aldol instead).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "perk-ex-2",
+      "title": "Propanoic Anhydride in Perkin Reaction",
+      "question": "Predict the product of benzaldehyde + propanoic anhydride + sodium propanoate at 453 K.",
+      "reactant": "C6H5CHO",
+      "reagent": "(CH3CH2CO)2O + CH3CH2COONa",
+      "conditions": "453 K, H3O⁺",
+      "expectedProduct": "α-Methylcinnamic acid (PhCH=C(CH3)COOH)",
+      "equation": "PhCHO + (CH3CH2CO)2O ──▶ PhCH=C(CH3)COOH",
+      "stepByStepSolution": [
+        "The α-carbon of propanoic anhydride (C-2) attacks PhCHO, leaving the methyl group at the α-position of the acid."
+      ],
+      "explanation": "Always condense at the α-carbon of the anhydride.",
+      "relevantConcept": "Regiochemistry of substituted anhydrides",
+      "commonMistake": "Attaching the β-methyl carbon.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "perk-ex-3",
+      "title": "Substituent Effect on Benzaldehyde",
+      "question": "Which reacts faster in Perkin reaction: p-nitrobenzaldehyde or p-methoxybenzaldehyde?",
+      "reactant": "p-NO2-C6H4CHO vs p-MeO-C6H4CHO",
+      "reagent": "(CH3CO)2O / CH3COONa",
+      "conditions": "453 K",
+      "expectedProduct": "p-Nitrobenzaldehyde reacts much faster",
+      "equation": "EWG (–NO2) increases electrophilicity of –CHO",
+      "stepByStepSolution": [
+        "Rate depends on nucleophilic attack of weak anhydride enolate on aldehyde carbonyl.",
+        "–NO2 withdraws electrons, making carbonyl more electrophilic."
+      ],
+      "explanation": "Electron-withdrawing groups on the aromatic aldehyde accelerate Perkin reaction.",
+      "relevantConcept": "Electronic effects in carbonyl addition",
+      "commonMistake": "Thinking –OCH3 accelerates nucleophilic attack.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Aliphatic aldehydes do not work well because they undergo self-aldol condensation."
+  ],
+  "exceptions": [
+    "Salicylaldehyde gives coumarin via intramolecular lactonisation."
+  ],
+  "importantObservations": [
+    "Requires high temperature (453 K) because carboxylate is a weak base."
+  ],
+  "relatedReactions": [
+    "aldol-condensation",
+    "knoevenagel-condensation"
+  ],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "isImportant": false,
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Solomons & Fryhle"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

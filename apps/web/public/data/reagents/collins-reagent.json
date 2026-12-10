@@ -1,0 +1,122 @@
+{
+  "reagentId": "collins-reagent",
+  "name": "Collins Reagent",
+  "formula": "CrO3·2Py",
+  "abbreviation": "CrO3·2Py",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Neutral/Basic Cr(VI) Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol (with acid-labile groups)",
+    "2° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol with Acetal",
+      "startingExample": "HOCH2CH2CH(OCH3)2",
+      "product": "Aldehyde (acetal intact)",
+      "productExample": "OHC–CH2CH(OCH3)2",
+      "conditions": "CH2Cl2, 25 °C"
+    },
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "R2CHOH",
+      "product": "Ketone",
+      "productExample": "R2C=O",
+      "conditions": "CH2Cl2, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous CH2Cl2, 25 °C (basic/neutral)"
+  ],
+  "mechanismSummary": "Dipyridine-chromium(VI) oxide complex oxidises alcohols via chromate ester elimination under basic/neutral conditions without acid.",
+  "selectivity": {
+    "chemoselectivity": "Preserves acid-sensitive acetals, ketals, THP ethers, and epoxides.",
+    "regioselectivity": "Stops cleanly at aldehyde for 1° alcohols.",
+    "stereoselectivity": "Preserves adjacent epoxide/acetal stereocentres."
+  },
+  "exceptions": [
+    "Hygroscopic; requires 6 equivalents of reagent."
+  ],
+  "commonExamTraps": [
+    "Using Jones or acidic CrO3 on an acetal-containing alcohol (which hydrolyses the acetal)."
+  ],
+  "examples": [
+    {
+      "exampleId": "collins-reagent-ex-1",
+      "title": "Acetal-Containing Alcohol",
+      "question": "Predict the product: HOCH2CH2CH(OCH3)2 + CrO3·2Py in CH2Cl2.",
+      "reactant": "3,3-Dimethoxypropan-1-ol",
+      "reagent": "CrO3·2Py",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "3,3-Dimethoxypropanal",
+      "equation": "HOCH2CH2CH(OMe)2 ──(Collins)──▶ OHCCH2CH(OMe)2",
+      "stepByStepSolution": [
+        "Basic pyridine medium preserves the acid-labile acetal."
+      ],
+      "explanation": "Ideal for acid-sensitive substrates.",
+      "relevantConcept": "Acid-free Cr(VI) oxidation",
+      "commonMistake": "Hydrolysing the acetal.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "collins-reagent-ex-2",
+      "title": "Epoxy-Alcohol Oxidation",
+      "question": "Which Cr(VI) reagent oxidises 2,3-epoxypropan-1-ol without opening the epoxide?",
+      "reactant": "Glycidol",
+      "reagent": "CrO3·2Py",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "Glycidaldehyde (Collins reagent)",
+      "equation": "Glycidol ──(CrO3·2Py)──▶ Glycidaldehyde",
+      "stepByStepSolution": [
+        "Avoids acid-catalysed epoxide ring opening."
+      ],
+      "explanation": "Neutral/basic conditions.",
+      "relevantConcept": "Protecting group tolerance",
+      "commonMistake": "Using Jones reagent.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "collins-reagent-ex-3",
+      "title": "2° Alcohol to Ketone",
+      "question": "Predict the product: Menthol + Collins reagent.",
+      "reactant": "Menthol",
+      "reagent": "CrO3·2Py",
+      "conditions": "CH2Cl2",
+      "expectedProduct": "Menthone",
+      "equation": "Menthol ──(CrO3·2Py)──▶ Menthone",
+      "stepByStepSolution": [
+        "Clean 2° alcohol oxidation."
+      ],
+      "explanation": "No epimerisation.",
+      "relevantConcept": "Ketone synthesis",
+      "commonMistake": "Dehydrating menthol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 147,
+  "examTier": "JEE_MAIN_ADV"
+}

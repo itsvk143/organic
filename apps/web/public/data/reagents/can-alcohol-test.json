@@ -1,0 +1,129 @@
+{
+  "reagentId": "can-alcohol-test",
+  "name": "Ceric Ammonium Nitrate (Alcohol Test)",
+  "formula": "(NH4)2[Ce(NO3)6]",
+  "abbreviation": "CAN (Alcohol Test)",
+  "category": "Special Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Alcohol Identification Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "3° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alcohol (ROH, 1°/2°/3°)",
+      "startingExample": "Alcohol (ROH, 1°/2°/3°)",
+      "product": "Red coloration ([Ce(NO3)5(OR)]2-)",
+      "productExample": "Red coloration ([Ce(NO3)5(OR)]2-)",
+      "conditions": "Aq. CAN solution, RT"
+    },
+    {
+      "startingGroup": "Ether / Ketone",
+      "startingExample": "Ether / Ketone",
+      "product": "Remains yellow (negative)",
+      "productExample": "Remains yellow (negative)",
+      "conditions": "Aq. CAN solution, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous ceric ammonium nitrate (yellow)",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Ligand exchange replaces a nitrate ligand on yellow Ce(IV) with an alkoxide (RO-) to form a transient wine-red Ce(IV)-alkoxide complex, which slowly fades on warming as Ce(IV) oxidizes the alcohol.",
+  "selectivity": {
+    "chemoselectivity": "Positive for 1°, 2°, and 3° alcohols; phenols give a brown/black precipitate instead of clean red.",
+    "regioselectivity": "Coordinates -OH oxygen.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Distinguishes alcohols (red) from ethers/ketones (no color) and phenols (brown/black ppt)."
+  ],
+  "commonExamTraps": [
+    "Thinking 3° alcohols fail CAN test—3° alcohols ALSO give red color because complexation does not require an α-H!"
+  ],
+  "examples": [
+    {
+      "exampleId": "can-alcohol-test-ex-1",
+      "title": "Ethanol vs Diethyl Ether",
+      "question": "Predict the outcome when EtOH vs Et2O is treated with CAN (Alcohol Test).",
+      "reactant": "EtOH vs Et2O",
+      "reagent": "CAN (Alcohol Test)",
+      "conditions": "CAN (Alcohol Test)",
+      "expectedProduct": "EtOH gives red color; Et2O stays yellow",
+      "equation": "EtOH vs Et2O --(CAN (Alcohol Test))--> EtOH gives red color; Et2O stays yellow",
+      "stepByStepSolution": [
+        "Treat EtOH vs Et2O with CAN (Alcohol Test).",
+        "Observe EtOH gives red color; Et2O stays yellow."
+      ],
+      "explanation": "Standard NCERT lab test for -OH.",
+      "relevantConcept": "Ethanol vs Diethyl Ether",
+      "commonMistake": "Misidentifying product or test observation for CAN (Alcohol Test).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "can-alcohol-test-ex-2",
+      "title": "tert-Butanol with CAN",
+      "question": "Predict the outcome when (CH3)3COH is treated with CAN (Alcohol Test).",
+      "reactant": "(CH3)3COH",
+      "reagent": "CAN (Alcohol Test)",
+      "conditions": "CAN (Alcohol Test)",
+      "expectedProduct": "Red coloration",
+      "equation": "(CH3)3COH --(CAN (Alcohol Test))--> Red coloration",
+      "stepByStepSolution": [
+        "Treat (CH3)3COH with CAN (Alcohol Test).",
+        "Observe Red coloration."
+      ],
+      "explanation": "Ligand exchange works even for 3° alcohols.",
+      "relevantConcept": "tert-Butanol with CAN",
+      "commonMistake": "Misidentifying product or test observation for CAN (Alcohol Test).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "can-alcohol-test-ex-3",
+      "title": "Phenol with CAN",
+      "question": "Predict the outcome when Phenol is treated with CAN (Alcohol Test).",
+      "reactant": "Phenol",
+      "reagent": "CAN (Alcohol Test)",
+      "conditions": "CAN (Alcohol Test)",
+      "expectedProduct": "Brown/black precipitate",
+      "equation": "Phenol --(CAN (Alcohol Test))--> Brown/black precipitate",
+      "stepByStepSolution": [
+        "Treat Phenol with CAN (Alcohol Test).",
+        "Observe Brown/black precipitate."
+      ],
+      "explanation": "Phenols are oxidized to polymeric quinonoid products.",
+      "relevantConcept": "Phenol with CAN",
+      "commonMistake": "Misidentifying product or test observation for CAN (Alcohol Test).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Lab Manual"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 107,
+  "examTier": "NCERT_CORE"
+}

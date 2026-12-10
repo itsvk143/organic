@@ -1,0 +1,128 @@
+{
+  "reagentId": "tishchenko-aloet3",
+  "name": "Aluminium Ethoxide (Tishchenko)",
+  "formula": "Al(OEt)3",
+  "abbreviation": "Al(OEt)3",
+  "category": "Special Reagents",
+  "redoxProperty": "Lewis Acid",
+  "reactionType": [
+    "Tishchenko Reaction",
+    "Aldehyde Disproportionation to Ester"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde (with or without α-H)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 CH3CHO",
+      "startingExample": "2 CH3CHO",
+      "product": "Ethyl acetate (CH3COOCH2CH3)",
+      "productExample": "Ethyl acetate (CH3COOCH2CH3)",
+      "conditions": "Al(OEt)3 (cat.), RT"
+    },
+    {
+      "startingGroup": "2 PhCHO",
+      "startingExample": "2 PhCHO",
+      "product": "Benzyl benzoate (PhCOOCH2Ph)",
+      "productExample": "Benzyl benzoate (PhCOOCH2Ph)",
+      "conditions": "Al(OEt)3"
+    }
+  ],
+  "reactionConditions": [
+    "Catalytic Al(OEt)3 or Al(O-i-Pr)3",
+    "Anhydrous, 0–25 °C"
+  ],
+  "mechanismSummary": "Lewis-acidic Al(OEt)3 coordinates two aldehyde molecules and mediates intramolecular hydride transfer (Cannizzaro-like), directly coupling the oxidized and reduced halves into an ester (RCOOCH2R).",
+  "selectivity": {
+    "chemoselectivity": "Works on ALL aldehydes (even those WITH α-H like CH3CHO!) without triggering aldol condensation.",
+    "regioselectivity": "Forms symmetrical ester RCOOCH2R.",
+    "stereoselectivity": "Evans-Tishchenko with β-hydroxy ketones gives anti-1,3-diol monoesters."
+  },
+  "exceptions": [
+    "Requires anhydrous conditions so Al(OEt)3 does not hydrolyze."
+  ],
+  "commonExamTraps": [
+    "Thinking Tishchenko only works on aldehydes without α-H like Cannizzaro—Tishchenko works on CH3CHO too!"
+  ],
+  "examples": [
+    {
+      "exampleId": "tishchenko-aloet3-ex-1",
+      "title": "Acetaldehyde to Ethyl Acetate",
+      "question": "Predict the major product when 2 CH3CHO is treated with Al(OEt)3.",
+      "reactant": "2 CH3CHO",
+      "reagent": "Al(OEt)3",
+      "conditions": "Al(OEt)3",
+      "expectedProduct": "CH3COOCH2CH3",
+      "equation": "2 CH3CHO --(Al(OEt)3)--> CH3COOCH2CH3",
+      "stepByStepSolution": [
+        "Apply Al(OEt)3 under standard conditions to 2 CH3CHO.",
+        "Obtain CH3COOCH2CH3."
+      ],
+      "explanation": "Industrial Tishchenko synthesis of ethyl acetate.",
+      "relevantConcept": "Acetaldehyde to Ethyl Acetate",
+      "commonMistake": "Confusing selectivity or stoichiometry of Al(OEt)3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "tishchenko-aloet3-ex-2",
+      "title": "Benzaldehyde to Benzyl Benzoate",
+      "question": "Predict the major product when 2 PhCHO is treated with Al(OEt)3.",
+      "reactant": "2 PhCHO",
+      "reagent": "Al(OEt)3",
+      "conditions": "Al(OEt)3",
+      "expectedProduct": "PhCOOCH2Ph",
+      "equation": "2 PhCHO --(Al(OEt)3)--> PhCOOCH2Ph",
+      "stepByStepSolution": [
+        "Apply Al(OEt)3 under standard conditions to 2 PhCHO.",
+        "Obtain PhCOOCH2Ph."
+      ],
+      "explanation": "Esterification via Tishchenko disproportionation.",
+      "relevantConcept": "Benzaldehyde to Benzyl Benzoate",
+      "commonMistake": "Confusing selectivity or stoichiometry of Al(OEt)3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "tishchenko-aloet3-ex-3",
+      "title": "Contrast with Cannizzaro",
+      "question": "Predict the major product when 2 CH3CH2CHO is treated with Al(OEt)3.",
+      "reactant": "2 CH3CH2CHO",
+      "reagent": "Al(OEt)3",
+      "conditions": "Al(OEt)3",
+      "expectedProduct": "CH3CH2COOCH2CH2CH3",
+      "equation": "2 CH3CH2CHO --(Al(OEt)3)--> CH3CH2COOCH2CH2CH3",
+      "stepByStepSolution": [
+        "Apply Al(OEt)3 under standard conditions to 2 CH3CH2CHO.",
+        "Obtain CH3CH2COOCH2CH2CH3."
+      ],
+      "explanation": "No aldol condensation occurs under neutral Al(OEt)3.",
+      "relevantConcept": "Contrast with Cannizzaro",
+      "commonMistake": "Confusing selectivity or stoichiometry of Al(OEt)3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 192,
+  "examTier": "JEE_MAIN_ADV"
+}

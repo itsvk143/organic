@@ -1,0 +1,483 @@
+{
+  "reactionId": "diazotization-reaction",
+  "name": "Diazotization",
+  "aliases": [
+    "Arenediazonium Salt Formation"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "1° Aromatic amine (e.g., Aniline)"
+  ],
+  "reagents": [
+    "NaNO2 + conc. HCl (HNO2)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "273–278 K (0–5 °C)"
+  ],
+  "products": [
+    "Arenediazonium chloride (ArN2+Cl-) + 2 H2O"
+  ],
+  "equation": "C6H5NH2 + NaNO2 + 2 HCl ──(273–278 K)──▶ C6H5N2+Cl- + NaCl + 2 H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Aniline",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "NH2",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Benzenediazonium Chloride",
+      "width": 172,
+      "height": 132,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 50
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 101
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 118
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 101
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "n1",
+          "label": "N",
+          "x": 56,
+          "y": 12,
+          "charge": "+"
+        },
+        {
+          "id": "n2",
+          "label": "N",
+          "x": 104,
+          "y": 12
+        },
+        {
+          "id": "x",
+          "label": "Cl",
+          "x": 140,
+          "y": 12,
+          "charge": "−"
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "n1",
+          "order": 1
+        },
+        {
+          "from": "n1",
+          "to": "n2",
+          "order": 3
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Benzenediazonium Chloride",
+        "width": 172,
+        "height": 132,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 50
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 67
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 101
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 118
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 101
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 67
+          },
+          {
+            "id": "n1",
+            "label": "N",
+            "x": 56,
+            "y": 12,
+            "charge": "+"
+          },
+          {
+            "id": "n2",
+            "label": "N",
+            "x": 104,
+            "y": 12
+          },
+          {
+            "id": "x",
+            "label": "Cl",
+            "x": 140,
+            "y": 12,
+            "charge": "−"
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c1",
+            "to": "n1",
+            "order": 1
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "order": 3
+          }
+        ]
+      },
+      {
+        "title": "Sodium Chloride",
+        "width": 132,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "cat",
+            "label": "Na",
+            "x": 38,
+            "y": 38,
+            "charge": "+"
+          },
+          {
+            "id": "an",
+            "label": "Cl",
+            "x": 90,
+            "y": 38,
+            "charge": "−"
+          }
+        ],
+        "bonds": []
+      },
+      {
+        "title": "Water (2 eq)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "HNO2 generates nitrosonium ion (NO+), which nitrosates ArNH2; tautomerization and dehydration yield the resonance-stabilized arenediazonium salt.",
+    "electronMovement": "ArNH2 + NO⁺ → ArNH-N=O → ArN=N-OH → ArN≡N⁺ + H2O.",
+    "intermediates": [
+      "N-Nitrosoamine",
+      "Diazohydroxide"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "N-Nitrosation",
+        "description": "Aniline attacks NO⁺ from NaNO2/HCl.",
+        "electronMovement": "ArNH2 + NO⁺ → ArNH-N=O → ArN=N-OH → ArN≡N⁺ + H2O.",
+        "intermediate": "PhNH-N=O"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Dehydration at 0–5 °C",
+        "description": "Forms stable PhN2+Cl-.",
+        "electronMovement": "ArNH2 + NO⁺ → ArNH-N=O → ArN=N-OH → ArN≡N⁺ + H2O."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "diazotization-reaction-ex-1",
+      "title": "Aniline Diazotization",
+      "question": "Predict the major product when C6H5NH2 undergoes this reaction with NaNO2 + HCl (273–278 K).",
+      "reactant": "C6H5NH2",
+      "reagent": "NaNO2 + HCl (273–278 K)",
+      "conditions": "NaNO2 + HCl (273–278 K)",
+      "expectedProduct": "C6H5N2+Cl-",
+      "equation": "C6H5NH2 --(NaNO2 + HCl (273–278 K))--> C6H5N2+Cl-",
+      "stepByStepSolution": [
+        "Treat C6H5NH2 with NaNO2 + HCl (273–278 K).",
+        "Major product formed: C6H5N2+Cl-."
+      ],
+      "explanation": "Resonance stabilizes aromatic diazonium.",
+      "relevantConcept": "Aniline Diazotization",
+      "commonMistake": "Misidentifying product or stereochemistry for NaNO2 + HCl (273–278 K).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "diazotization-reaction-ex-2",
+      "title": "1° Aliphatic Amine",
+      "question": "Predict the major product when CH3CH2NH2 undergoes this reaction with NaNO2 + HCl (273–278 K).",
+      "reactant": "CH3CH2NH2",
+      "reagent": "NaNO2 + HCl (273–278 K)",
+      "conditions": "NaNO2 + HCl (273–278 K)",
+      "expectedProduct": "CH3CH2OH + N2↑",
+      "equation": "CH3CH2NH2 --(NaNO2 + HCl (273–278 K))--> CH3CH2OH + N2↑",
+      "stepByStepSolution": [
+        "Treat CH3CH2NH2 with NaNO2 + HCl (273–278 K).",
+        "Major product formed: CH3CH2OH + N2↑."
+      ],
+      "explanation": "Aliphatic diazonium is unstable and loses N2.",
+      "relevantConcept": "1° Aliphatic Amine",
+      "commonMistake": "Misidentifying product or stereochemistry for NaNO2 + HCl (273–278 K).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "diazotization-reaction-ex-3",
+      "title": "2° Amine Reaction",
+      "question": "Predict the major product when PhNHCH3 undergoes this reaction with NaNO2 + HCl (273–278 K).",
+      "reactant": "PhNHCH3",
+      "reagent": "NaNO2 + HCl (273–278 K)",
+      "conditions": "NaNO2 + HCl (273–278 K)",
+      "expectedProduct": "Yellow oily N-methyl-N-nitrosoaniline",
+      "equation": "PhNHCH3 --(NaNO2 + HCl (273–278 K))--> Yellow oily N-methyl-N-nitrosoaniline",
+      "stepByStepSolution": [
+        "Treat PhNHCH3 with NaNO2 + HCl (273–278 K).",
+        "Major product formed: Yellow oily N-methyl-N-nitrosoaniline."
+      ],
+      "explanation": "Stops at N-nitrosoamine.",
+      "relevantConcept": "2° Amine Reaction",
+      "commonMistake": "Misidentifying product or stereochemistry for NaNO2 + HCl (273–278 K).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Temperature must stay 0–5 °C; above 283 K it hydrolyzes to phenol."
+  ],
+  "exceptions": [
+    "3° aromatic amines (PhNMe2) undergo green para-C-nitrosation."
+  ],
+  "importantObservations": [
+    "Gateway intermediate to ArCl, ArBr, ArI, ArF, ArCN, ArOH, and azo dyes."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

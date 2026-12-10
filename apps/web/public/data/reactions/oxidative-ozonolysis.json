@@ -1,0 +1,475 @@
+{
+  "reactionId": "oxidative-ozonolysis",
+  "name": "Oxidative Ozonolysis of Alkenes",
+  "aliases": [
+    "Ozonolysis (Oxidative Workup)",
+    "O3 / H2O2 Cleavage"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "Alkene (R1R2C=CR3R4)"
+  ],
+  "reagents": [
+    "1. O3 (Ozone)",
+    "2. H2O2 (aq)"
+  ],
+  "catalysts": [
+    "None"
+  ],
+  "conditions": [
+    "CH2Cl2, 195 K (-78 °C)"
+  ],
+  "products": [
+    "Carboxylic acids (RCOOH) and/or Ketones (R2C=O)",
+    "CO2 + H2O (from terminal =CH2)"
+  ],
+  "equation": "RCH=CR′R″ ──(1. O3, 2. H2O2)──▶ RCOOH + O=CR′R″",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Alkene (RCH=CR3R4)",
+      "width": 160,
+      "height": 96,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 56,
+          "y": 48
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 104,
+          "y": 48
+        },
+        {
+          "id": "r1",
+          "label": "R",
+          "x": 24,
+          "y": 22
+        },
+        {
+          "id": "r2",
+          "label": "H",
+          "x": 24,
+          "y": 74
+        },
+        {
+          "id": "r3",
+          "label": "R3",
+          "x": 136,
+          "y": 22
+        },
+        {
+          "id": "r4",
+          "label": "R4",
+          "x": 136,
+          "y": 74
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 2
+        },
+        {
+          "from": "c1",
+          "to": "r1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "r2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "r3",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "r4",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Ozonide (1,2,4-Trioxolane)",
+      "width": 170,
+      "height": 112,
+      "nodes": [
+        {
+          "id": "oTop",
+          "label": "O",
+          "x": 85,
+          "y": 20
+        },
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 52,
+          "y": 52
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 118,
+          "y": 52
+        },
+        {
+          "id": "oL",
+          "label": "O",
+          "x": 64,
+          "y": 92
+        },
+        {
+          "id": "oR",
+          "label": "O",
+          "x": 106,
+          "y": 92
+        },
+        {
+          "id": "r1",
+          "label": "R1",
+          "x": 20,
+          "y": 34
+        },
+        {
+          "id": "r2",
+          "label": "R2",
+          "x": 20,
+          "y": 72
+        },
+        {
+          "id": "r3",
+          "label": "R3",
+          "x": 150,
+          "y": 34
+        },
+        {
+          "id": "r4",
+          "label": "R4",
+          "x": 150,
+          "y": 72
+        }
+      ],
+      "bonds": [
+        {
+          "from": "oTop",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "oTop",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "oL",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "oR",
+          "order": 1
+        },
+        {
+          "from": "oL",
+          "to": "oR",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "r1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "r2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "r3",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "r4",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Carboxylic Acid (RCOOH)",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "OH",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Carboxylic Acid (RCOOH)",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "R",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "OH",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Ketone (R3R4C=O)",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "R3",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "R4",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Ozone undergoes [3+2] cycloaddition with the alkene to form a molozonide, which rearranges via the Criegee mechanism into a 1,2,4-trioxolane ozonide. Oxidative workup with H2O2 hydrolyses and oxidises any aldehyde fragments (RCHO) into carboxylic acids (RCOOH) and terminal =CH2 fragments via HCHO/HCOOH into CO2 + H2O, while ketone fragments remain ketones.",
+    "electronMovement": "Concerted [3+2] cycloaddition → retro-[3+2] → [3+2] to ozonide → H2O2 oxidises C–H of aldehyde/ozonide to C–OH (carboxylic acid).",
+    "intermediates": [
+      "Molozonide (1,2,3-trioxolane)",
+      "Carbonyl oxide (Criegee intermediate)",
+      "Ozonide (1,2,4-trioxolane)"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Molozonide Formation",
+        "description": "O3 adds across the C=C bond via concerted [3+2] cycloaddition.",
+        "electronMovement": "Concerted 6-electron ring formation"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Ozonide Rearrangement",
+        "description": "Molozonide fragments and recombines into the secondary ozonide (1,2,4-trioxolane).",
+        "electronMovement": "Retro-[3+2] then [3+2]"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Oxidative Cleavage (H2O2)",
+        "description": "H2O2 cleaves the ozonide and oxidises aldehyde intermediates (–CHO) to carboxylic acids (–COOH); terminal =CH2 oxidises completely to CO2 + H2O, while ketones remain unchanged.",
+        "electronMovement": "H2O2 oxidises aldehydic C–H bond to carboxylic acid"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "ox-ozo-ex-1",
+      "title": "Oxidative Ozonolysis of Pent-2-ene",
+      "question": "Predict the products when pent-2-ene undergoes ozonolysis followed by H2O2 workup.",
+      "reactant": "CH3CH=CHCH2CH3",
+      "reagent": "1. O3  2. H2O2",
+      "conditions": "-78 °C, then aq. H2O2",
+      "expectedProduct": "Ethanoic acid (CH3COOH) + Propanoic acid (CH3CH2COOH)",
+      "equation": "CH3CH=CHCH2CH3 ──(1. O3, 2. H2O2)──▶ CH3COOH + CH3CH2COOH",
+      "stepByStepSolution": [
+        "Cleave the C=C bond: CH3CH= and =CHCH2CH3 initially correspond to aldehydes.",
+        "Under oxidative H2O2 workup, both aldehyde fragments oxidise to carboxylic acids: CH3COOH and CH3CH2COOH."
+      ],
+      "explanation": "Disubstituted internal alkenes with one H on each C=C carbon yield two carboxylic acids.",
+      "relevantConcept": "Oxidative cleavage of internal alkenes",
+      "commonMistake": "Stopping at ethanal and propanal (which only happens with reductive Zn/H2O or Me2S).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ox-ozo-ex-2",
+      "title": "Oxidative Ozonolysis of Propene (Terminal Alkene)",
+      "question": "What are the final products when propene undergoes ozonolysis followed by H2O2 workup?",
+      "reactant": "CH3CH=CH2",
+      "reagent": "1. O3  2. H2O2",
+      "conditions": "Room temp H2O2 workup",
+      "expectedProduct": "Acetic acid (CH3COOH) + CO2 + H2O",
+      "equation": "CH3CH=CH2 ──(1. O3, 2. H2O2)──▶ CH3COOH + CO2 + H2O",
+      "stepByStepSolution": [
+        "CH3CH= oxidises via ethanal to acetic acid (CH3COOH).",
+        "Terminal =CH2 oxidises via formaldehyde (HCHO) → formic acid (HCOOH) → CO2 + H2O."
+      ],
+      "explanation": "Formic acid formed from terminal =CH2 is further oxidised by H2O2 to CO2 and H2O.",
+      "relevantConcept": "Fate of terminal =CH2 under oxidative ozonolysis",
+      "commonMistake": "Stopping at HCHO or HCOOH instead of CO2 + H2O.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ox-ozo-ex-3",
+      "title": "Oxidative Ozonolysis of 2-Methylbut-2-ene (Ketone + Acid)",
+      "question": "Predict the products of oxidative ozonolysis of 2-methylbut-2-ene.",
+      "reactant": "(CH3)2C=CHCH3",
+      "reagent": "1. O3  2. H2O2",
+      "conditions": "-78 °C, then H2O2",
+      "expectedProduct": "Propanone (CH3COCH3) + Ethanoic acid (CH3COOH)",
+      "equation": "(CH3)2C=CHCH3 ──(1. O3, 2. H2O2)──▶ (CH3)2C=O + CH3COOH",
+      "stepByStepSolution": [
+        "The trisubstituted carbon (CH3)2C= has no attached hydrogen, so it forms propanone (ketone), which resists oxidation by H2O2.",
+        "The =CHCH3 carbon has one hydrogen, so its aldehyde fragment oxidises to ethanoic acid (CH3COOH)."
+      ],
+      "explanation": "Ketone fragments survive oxidative workup unchanged, whereas aldehyde fragments oxidise to carboxylic acids.",
+      "relevantConcept": "Ketone vs carboxylic acid formation in oxidative ozonolysis",
+      "commonMistake": "Attempting to oxidise propanone further with H2O2.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Oxidises sensitive groups such as alcohols, sulfides, and amines in addition to cleaving C=C."
+  ],
+  "exceptions": [
+    "Ketones do not oxidise further with H2O2; terminal =CH2 oxidises completely to CO2 + H2O."
+  ],
+  "importantObservations": [
+    "H2O2 converts =CH–R fragments to RCOOH and =CH2 fragments to CO2 + H2O, while =CR1R2 remains R1R2C=O."
+  ],
+  "relatedReactions": [
+    "reductive-ozonolysis",
+    "hydroboration-oxidation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry Part II, Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

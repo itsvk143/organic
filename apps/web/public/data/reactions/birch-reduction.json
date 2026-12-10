@@ -1,0 +1,309 @@
+{
+  "reactionId": "birch-reduction",
+  "name": "Birch Reduction",
+  "aliases": [
+    "Dissolving Metal Reduction"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Anti-Addition Reagents",
+  "reactants": [
+    "Internal alkyne or Arene"
+  ],
+  "reagents": [
+    "Na or Li / liquid NH3",
+    "EtOH or t-BuOH (for arenes)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "-33 °C (liquid NH3)"
+  ],
+  "products": [
+    "trans-Alkene (from internal alkyne)",
+    "1,4-Cyclohexadiene (from benzene)"
+  ],
+  "equation": "CH3C≡CCH3 ──(Na / liq. NH3)──▶ trans-CH3CH=CHCH3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "But-2-yne",
+      "width": 155,
+      "height": 65,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 34
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 60,
+          "y": 34
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 34
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 132,
+          "y": 34
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 3
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "trans-Vinyl Radical Anion",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 20
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 44,
+          "charge": "•"
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 44,
+          "charge": "-"
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 68
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "trans-But-2-ene",
+      "width": 150,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "CH3",
+          "x": 24,
+          "y": 20
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c3",
+          "label": "C",
+          "x": 96,
+          "y": 44
+        },
+        {
+          "id": "c4",
+          "label": "CH3",
+          "x": 128,
+          "y": 68
+        },
+        {
+          "id": "h1",
+          "label": "H",
+          "x": 40,
+          "y": 70
+        },
+        {
+          "id": "h2",
+          "label": "H",
+          "x": 112,
+          "y": 20
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "h1",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "h2",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Solvated electrons transfer to the π* orbital to form a radical anion, which adopts the less hindered trans geometry (for alkynes) before protonation; on arenes, EDGs stay on double-bond carbons while EWGs sit on sp3 carbons.",
+    "electronMovement": "e⁻ transfer → radical anion → protonation by NH3/EtOH → 2nd e⁻ → protonation.",
+    "intermediates": [
+      "Vinyl radical anion",
+      "Cyclohexadienyl radical & anion"
+    ],
+    "stereochemistry": "Anti-addition gives trans-alkenes from internal alkynes.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Electron Transfer",
+        "description": "Solvated electron forms trans-vinyl radical anion.",
+        "electronMovement": "e⁻ transfer → radical anion → protonation by NH3/EtOH → 2nd e⁻ → protonation.",
+        "intermediate": "trans-[R-C•=C⁻-R]"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Protonation & Second Reduction",
+        "description": "Sequential protonation and reduction yield the trans-alkene.",
+        "electronMovement": "e⁻ transfer → radical anion → protonation by NH3/EtOH → 2nd e⁻ → protonation."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "birch-reduction-ex-1",
+      "title": "But-2-yne to trans-But-2-ene",
+      "question": "Predict the major product when CH3C≡CCH3 undergoes this reaction with Na / liq. NH3.",
+      "reactant": "CH3C≡CCH3",
+      "reagent": "Na / liq. NH3",
+      "conditions": "Na / liq. NH3",
+      "expectedProduct": "trans-But-2-ene",
+      "equation": "CH3C≡CCH3 --(Na / liq. NH3)--> trans-But-2-ene",
+      "stepByStepSolution": [
+        "Treat CH3C≡CCH3 with Na / liq. NH3.",
+        "Major product formed: trans-But-2-ene."
+      ],
+      "explanation": "Anti-addition avoids steric clash.",
+      "relevantConcept": "But-2-yne to trans-But-2-ene",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / liq. NH3.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "birch-reduction-ex-2",
+      "title": "Anisole Birch Reduction",
+      "question": "Predict the major product when Anisole (PhOCH3) undergoes this reaction with Na / liq. NH3.",
+      "reactant": "Anisole (PhOCH3)",
+      "reagent": "Na / liq. NH3",
+      "conditions": "Na / liq. NH3",
+      "expectedProduct": "1-Methoxycyclohexa-1,4-diene",
+      "equation": "Anisole (PhOCH3) --(Na / liq. NH3)--> 1-Methoxycyclohexa-1,4-diene",
+      "stepByStepSolution": [
+        "Treat Anisole (PhOCH3) with Na / liq. NH3.",
+        "Major product formed: 1-Methoxycyclohexa-1,4-diene."
+      ],
+      "explanation": "EDG (-OMe) remains on sp2 alkene carbon.",
+      "relevantConcept": "Anisole Birch Reduction",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / liq. NH3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "birch-reduction-ex-3",
+      "title": "Benzoic Acid Birch Reduction",
+      "question": "Predict the major product when PhCOOH undergoes this reaction with Na / liq. NH3.",
+      "reactant": "PhCOOH",
+      "reagent": "Na / liq. NH3",
+      "conditions": "Na / liq. NH3",
+      "expectedProduct": "Cyclohexa-2,5-diene-1-carboxylic acid",
+      "equation": "PhCOOH --(Na / liq. NH3)--> Cyclohexa-2,5-diene-1-carboxylic acid",
+      "stepByStepSolution": [
+        "Treat PhCOOH with Na / liq. NH3.",
+        "Major product formed: Cyclohexa-2,5-diene-1-carboxylic acid."
+      ],
+      "explanation": "EWG (-COOH) sits on reduced sp3 carbon.",
+      "relevantConcept": "Benzoic Acid Birch Reduction",
+      "commonMistake": "Misidentifying product or stereochemistry for Na / liq. NH3.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Terminal alkynes are deprotonated to acetylides instead of being reduced unless NH4Cl is added."
+  ],
+  "exceptions": [
+    "Terminal alkynes fail to reduce under standard Na/NH3 without proton source."
+  ],
+  "importantObservations": [
+    "Deep blue color of solvated electrons discharges upon completion."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

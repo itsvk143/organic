@@ -1,0 +1,131 @@
+{
+  "reagentId": "perkin-ac2o-naoac",
+  "name": "Perkin Condensation System",
+  "formula": "(CH3CO)2O / CH3COONa",
+  "abbreviation": "Ac2O / NaOAc, Δ",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Perkin Condensation",
+    "Aldol-Type Condensation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aromatic Aldehyde",
+    "Acid Anhydride"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "ArCHO + (CH3CO)2O",
+      "startingExample": "ArCHO + (CH3CO)2O",
+      "product": "α,β-Unsaturated aromatic acid (ArCH=CHCOOH)",
+      "productExample": "α,β-Unsaturated aromatic acid (ArCH=CHCOOH)",
+      "conditions": "1. CH3COONa, 180 °C, 2. H3O+"
+    },
+    {
+      "startingGroup": "Salicylaldehyde + Ac2O/NaOAc",
+      "startingExample": "Salicylaldehyde + Ac2O/NaOAc",
+      "product": "Coumarin",
+      "productExample": "Coumarin",
+      "conditions": "180 °C (intramolecular lactonization)"
+    }
+  ],
+  "reactionConditions": [
+    "Acetic anhydride (or (RCH2CO)2O)",
+    "Corresponding sodium carboxylate (CH3COONa)",
+    "170–180 °C, then H3O+"
+  ],
+  "mechanismSummary": "Sodium acetate deprotonates an α-proton of acetic anhydride to generate an anhydride enolate, which attacks an aromatic aldehyde (lacking α-H), undergoes intramolecular acyl transfer/dehydration, and hydrolyzes upon H3O+ workup to an α,β-unsaturated carboxylic acid.",
+  "selectivity": {
+    "chemoselectivity": "Requires an aromatic (or non-enolizable) aldehyde and an anhydride with at least two α-hydrogens.",
+    "regioselectivity": "Anhydride α-carbon bonds to the aldehyde carbonyl carbon.",
+    "stereoselectivity": "Predominantly forms the (E)-cinnamic acid isomer."
+  },
+  "exceptions": [
+    "Salicylaldehyde gives the cyclic lactone coumarin instead of open-chain o-hydroxycinnamic acid."
+  ],
+  "commonExamTraps": [
+    "Using a different carboxylate salt (e.g., EtCOONa with Ac2O)—causes anhydride exchange and mixed products; always match the salt to the anhydride!"
+  ],
+  "examples": [
+    {
+      "exampleId": "perkin-ac2o-naoac-ex-1",
+      "title": "Synthesis of Cinnamic Acid",
+      "question": "Predict the product of benzaldehyde + acetic anhydride with CH3COONa at 180 °C followed by H3O+.",
+      "reactant": "PhCHO",
+      "reagent": "Ac2O / NaOAc, Δ",
+      "conditions": "1. (CH3CO)2O / CH3COONa, 180 °C; 2. H3O+",
+      "expectedProduct": "(E)-Cinnamic acid (PhCH=CHCOOH)",
+      "equation": "PhCHO + (CH3CO)2O -> PhCH=CHCOOH + CH3COOH",
+      "stepByStepSolution": [
+        "NaOAc forms enolate of Ac2O.",
+        "Adds to PhCHO, dehydrates, and hydrolyzes to cinnamic acid."
+      ],
+      "explanation": "Classic Perkin synthesis of cinnamic acid.",
+      "relevantConcept": "Perkin condensation.",
+      "commonMistake": "Writing benzyl alcohol (Cannizzaro) or ethyl cinnamate.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "perkin-ac2o-naoac-ex-2",
+      "title": "Coumarin from Salicylaldehyde",
+      "question": "What heterocycle forms when salicylaldehyde is heated with Ac2O and NaOAc?",
+      "reactant": "Salicylaldehyde",
+      "reagent": "Ac2O / NaOAc, Δ",
+      "conditions": "Ac2O / NaOAc, 180 °C",
+      "expectedProduct": "Coumarin",
+      "equation": "Salicylaldehyde + Ac2O/NaOAc -> Coumarin",
+      "stepByStepSolution": [
+        "Perkin condensation forms o-hydroxycinnamic acid derivative.",
+        "Intramolecular lactonization closes the α-pyrone ring of coumarin."
+      ],
+      "explanation": "Important heterocyclic application of Perkin.",
+      "relevantConcept": "Perkin-coumarin synthesis.",
+      "commonMistake": "Stopping at open-chain acid.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "perkin-ac2o-naoac-ex-3",
+      "title": "Propionic Anhydride Perkin Condensation",
+      "question": "Predict the product of PhCHO + (CH3CH2CO)2O / CH3CH2COONa at 180 °C.",
+      "reactant": "PhCHO",
+      "reagent": "Ac2O / NaOAc, Δ",
+      "conditions": "1. (CH3CH2CO)2O / CH3CH2COONa, 180 °C; 2. H3O+",
+      "expectedProduct": "α-Methylcinnamic acid (PhCH=C(CH3)COOH)",
+      "equation": "PhCHO + (EtCO)2O -> PhCH=C(CH3)COOH",
+      "stepByStepSolution": [
+        "Enolate forms at the α-CH2 of propionic anhydride.",
+        "Adds to PhCHO and dehydrates to α-methylcinnamic acid."
+      ],
+      "explanation": "Substitution always occurs at the α-carbon of the anhydride.",
+      "relevantConcept": "Perkin condensation with substituted anhydrides.",
+      "commonMistake": "Attacking via the β-methyl group.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 184,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,138 @@
+{
+  "reagentId": "nano2-hcl-diazotization",
+  "name": "Nitrous Acid (Diazotization)",
+  "formula": "NaNO2 + HCl (273–278 K)",
+  "abbreviation": "NaNO2 + HCl (0–5 °C)",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Diazotization",
+    "Amine Differentiation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Aromatic Amine",
+    "1° Aliphatic Amine",
+    "2° Amine",
+    "3° Aromatic Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Aromatic amine (ArNH2)",
+      "startingExample": "1° Aromatic amine (ArNH2)",
+      "product": "Arenediazonium chloride (ArN2+Cl-)",
+      "productExample": "Arenediazonium chloride (ArN2+Cl-)",
+      "conditions": "NaNO2 + HCl, 273–278 K"
+    },
+    {
+      "startingGroup": "1° Aliphatic amine (RNH2)",
+      "startingExample": "1° Aliphatic amine (RNH2)",
+      "product": "Alcohol (ROH) + N2↑ (unstable RN2+)",
+      "productExample": "Alcohol (ROH) + N2↑ (unstable RN2+)",
+      "conditions": "NaNO2 + HCl, 273 K"
+    },
+    {
+      "startingGroup": "2° Amine (R2NH)",
+      "startingExample": "2° Amine (R2NH)",
+      "product": "Yellow oily N-nitrosoamine (R2N-N=O)",
+      "productExample": "Yellow oily N-nitrosoamine (R2N-N=O)",
+      "conditions": "NaNO2 + HCl"
+    }
+  ],
+  "reactionConditions": [
+    "NaNO2 + conc. HCl",
+    "273–278 K (0–5 °C)"
+  ],
+  "mechanismSummary": "Generates HONO / NO+ in situ. Converts 1° aromatic amines into resonance-stabilized arenediazonium salts at 0–5 °C; 1° aliphatic amines lose N2 immediately via carbocations; 2° amines give yellow N-nitrosoamines (Liebermann nitroso test).",
+  "selectivity": {
+    "chemoselectivity": "3° aromatic amines (PhNMe2) undergo green p-nitrosation on the benzene ring!",
+    "regioselectivity": "Diazotization at -NH2; C-nitrosation para on PhNMe2.",
+    "stereoselectivity": "Aliphatic diazotization gives carbocation rearrangement and racemization."
+  },
+  "exceptions": [
+    "Above 283 K, aqueous ArN2+Cl- hydrolyzes to phenol!"
+  ],
+  "commonExamTraps": [
+    "Thinking 1° aliphatic amines form stable diazonium salts at 0 °C—only aromatic diazonium salts are stable at 0–5 °C!"
+  ],
+  "examples": [
+    {
+      "exampleId": "nano2-hcl-diazotization-ex-1",
+      "title": "Aniline Diazotization",
+      "question": "Predict the major product when Aniline is treated with NaNO2 + HCl (0–5 °C).",
+      "reactant": "Aniline",
+      "reagent": "NaNO2 + HCl (0–5 °C)",
+      "conditions": "NaNO2 + HCl (0–5 °C)",
+      "expectedProduct": "Benzenediazonium chloride (PhN2+Cl-)",
+      "equation": "Aniline --(NaNO2 + HCl (0–5 °C))--> Benzenediazonium chloride (PhN2+Cl-)",
+      "stepByStepSolution": [
+        "Apply NaNO2 + HCl (0–5 °C) under standard conditions to Aniline.",
+        "Obtain Benzenediazonium chloride (PhN2+Cl-)."
+      ],
+      "explanation": "Stable in cold aqueous solution at 273–278 K.",
+      "relevantConcept": "Aniline Diazotization",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNO2 + HCl (0–5 °C).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nano2-hcl-diazotization-ex-2",
+      "title": "1° Aliphatic Amine",
+      "question": "Predict the major product when CH3CH2NH2 is treated with NaNO2 + HCl (0–5 °C).",
+      "reactant": "CH3CH2NH2",
+      "reagent": "NaNO2 + HCl (0–5 °C)",
+      "conditions": "NaNO2 + HCl (0–5 °C)",
+      "expectedProduct": "CH3CH2OH + N2↑",
+      "equation": "CH3CH2NH2 --(NaNO2 + HCl (0–5 °C))--> CH3CH2OH + N2↑",
+      "stepByStepSolution": [
+        "Apply NaNO2 + HCl (0–5 °C) under standard conditions to CH3CH2NH2.",
+        "Obtain CH3CH2OH + N2↑."
+      ],
+      "explanation": "Alkyl diazonium ion loses N2 immediately.",
+      "relevantConcept": "1° Aliphatic Amine",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNO2 + HCl (0–5 °C).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nano2-hcl-diazotization-ex-3",
+      "title": "2° Amine N-Nitrosation",
+      "question": "Predict the major product when N-Methylaniline is treated with NaNO2 + HCl (0–5 °C).",
+      "reactant": "N-Methylaniline",
+      "reagent": "NaNO2 + HCl (0–5 °C)",
+      "conditions": "NaNO2 + HCl (0–5 °C)",
+      "expectedProduct": "N-Methyl-N-nitrosoaniline (yellow oil)",
+      "equation": "N-Methylaniline --(NaNO2 + HCl (0–5 °C))--> N-Methyl-N-nitrosoaniline (yellow oil)",
+      "stepByStepSolution": [
+        "Apply NaNO2 + HCl (0–5 °C) under standard conditions to N-Methylaniline.",
+        "Obtain N-Methyl-N-nitrosoaniline (yellow oil)."
+      ],
+      "explanation": "Diagnostic behavior of 2° amines.",
+      "relevantConcept": "2° Amine N-Nitrosation",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNO2 + HCl (0–5 °C).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 75,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,222 @@
+{
+  "reactionId": "stevens-rearrangement",
+  "name": "Stevens Rearrangement",
+  "aliases": [
+    "[1,2]-Shift of Quaternary Ammonium Ylides"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Quaternary ammonium salt with α-EWG (e.g., R–CO–CH2–N⁺Me2–CH2Ph)"
+  ],
+  "reagents": [
+    "Strong base (NaOH, NaNH2, or NaOR)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Anhydrous / basic conditions, mild heating"
+  ],
+  "products": [
+    "Rearranged 3° amine (migration of alkyl/benzyl group from N to α-C)"
+  ],
+  "equation": "PhCOCH2–N⁺(Me2)–CH2Ph ──(Base)──▶ PhCOCH(CH2Ph)–NMe2",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Quat. Ammonium Ylide",
+      "width": 175,
+      "height": 70,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "PhCO",
+          "x": 24,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH",
+          "x": 66,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "N+Me2",
+          "x": 108,
+          "y": 36
+        },
+        {
+          "id": "d",
+          "label": "CH2Ph",
+          "x": 150,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Rearranged 3° Amine",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "PhCO",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH(CH2Ph)",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "NMe2",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Base deprotonates the acidic α-C–H to form an ammonium ylide; homolytic cleavage to a tight radical pair followed by rapid recombination gives the [1,2]-migrated 3° amine with retention of configuration.",
+    "electronMovement": "α-Deprotonation → Ammonium ylide → Radical pair → [1,2]-recombination.",
+    "intermediates": [
+      "Nitrogen ylide",
+      "Tight radical pair"
+    ],
+    "stereochemistry": "High retention of configuration at migrating chiral carbon due to solvent-cage radical recombination.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Ylide Formation",
+        "description": "Base removes acidic proton adjacent to N⁺ and EWG.",
+        "electronMovement": "α-Deprotonation → Ammonium ylide → Radical pair → [1,2]-recombination."
+      },
+      {
+        "stepNumber": 2,
+        "title": "[1,2]-Shift",
+        "description": "Benzyl/allyl group migrates from N to carbanionic carbon.",
+        "electronMovement": "α-Deprotonation → Ammonium ylide → Radical pair → [1,2]-recombination."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "stevens-rearrangement-ex-1",
+      "title": "Phenacyl Ammonium Ylide",
+      "question": "Predict the major product when PhCOCH2N⁺(Me2)CH2Ph Br⁻ undergoes Stevens Rearrangement with Strong base (NaOH, NaNH2, or NaOR).",
+      "reactant": "PhCOCH2N⁺(Me2)CH2Ph Br⁻",
+      "reagent": "Strong base (NaOH, NaNH2, or NaOR)",
+      "conditions": "Anhydrous / basic conditions, mild heating",
+      "expectedProduct": "PhCOCH(CH2Ph)NMe2",
+      "equation": "PhCOCH2N⁺(Me2)CH2Ph Br⁻ --(Strong base (NaOH, NaNH2, or NaOR))--> PhCOCH(CH2Ph)NMe2",
+      "stepByStepSolution": [
+        "Treat PhCOCH2N⁺(Me2)CH2Ph Br⁻ with Strong base (NaOH, NaNH2, or NaOR).",
+        "Major product: PhCOCH(CH2Ph)NMe2."
+      ],
+      "explanation": "Benzyl group migrates selectively from N to the phenacyl α-carbon.",
+      "relevantConcept": "Phenacyl Ammonium Ylide",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Stevens Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "stevens-rearrangement-ex-2",
+      "title": "Sulfonium Ylide Analog",
+      "question": "Predict the major product when PhCOCH2S⁺(Me)CH2Ph undergoes Stevens Rearrangement with Strong base (NaOH, NaNH2, or NaOR).",
+      "reactant": "PhCOCH2S⁺(Me)CH2Ph",
+      "reagent": "Strong base (NaOH, NaNH2, or NaOR)",
+      "conditions": "Anhydrous / basic conditions, mild heating",
+      "expectedProduct": "PhCOCH(CH2Ph)SMe",
+      "equation": "PhCOCH2S⁺(Me)CH2Ph --(Strong base (NaOH, NaNH2, or NaOR))--> PhCOCH(CH2Ph)SMe",
+      "stepByStepSolution": [
+        "Treat PhCOCH2S⁺(Me)CH2Ph with Strong base (NaOH, NaNH2, or NaOR).",
+        "Major product: PhCOCH(CH2Ph)SMe."
+      ],
+      "explanation": "Sulfonium ylides undergo the same [1,2]-Stevens rearrangement.",
+      "relevantConcept": "Sulfonium Ylide Analog",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Stevens Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "stevens-rearrangement-ex-3",
+      "title": "Allyl Ammonium Ylide",
+      "question": "Predict the major product when PhCOCH2N⁺(Me2)CH2CH=CH2 undergoes Stevens Rearrangement with Strong base (NaOH, NaNH2, or NaOR).",
+      "reactant": "PhCOCH2N⁺(Me2)CH2CH=CH2",
+      "reagent": "Strong base (NaOH, NaNH2, or NaOR)",
+      "conditions": "Anhydrous / basic conditions, mild heating",
+      "expectedProduct": "PhCOCH(CH2CH=CH2)NMe2",
+      "equation": "PhCOCH2N⁺(Me2)CH2CH=CH2 --(Strong base (NaOH, NaNH2, or NaOR))--> PhCOCH(CH2CH=CH2)NMe2",
+      "stepByStepSolution": [
+        "Treat PhCOCH2N⁺(Me2)CH2CH=CH2 with Strong base (NaOH, NaNH2, or NaOR).",
+        "Major product: PhCOCH(CH2CH=CH2)NMe2."
+      ],
+      "explanation": "Allyl group migrates via radical-pair [1,2]-shift.",
+      "relevantConcept": "Allyl Ammonium Ylide",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Stevens Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires an electron-withdrawing group (e.g., –COR, –COOR) to stabilize the ylide; competes with Sommelet–Hauser rearrangement."
+  ],
+  "exceptions": [
+    "Unlike [3,3]-sigmatropic shifts, [1,2]-Stevens is radical-pair mediated yet retains configuration."
+  ],
+  "importantObservations": [
+    "Supplementary advanced rearrangement; not in NEET or JEE Main."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": false,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

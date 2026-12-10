@@ -1,0 +1,128 @@
+{
+  "reagentId": "glaser-hay-cucl-o2",
+  "name": "Glaser-Hay Coupling Catalyst",
+  "formula": "CuCl / O2, TMEDA",
+  "abbreviation": "CuCl / O2 / TMEDA",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Oxidative Alkyne Coupling",
+    "Catalytic Homocoupling"
+  ],
+  "compatibleFunctionalGroups": [
+    "Terminal Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Terminal alkyne (2 RC≡CH)",
+      "startingExample": "Terminal alkyne (2 RC≡CH)",
+      "product": "Symmetrical 1,3-diyne (RC≡C-C≡CR)",
+      "productExample": "Symmetrical 1,3-diyne (RC≡C-C≡CR)",
+      "conditions": "CuCl (cat.), TMEDA, O2, RT"
+    },
+    {
+      "startingGroup": "Propargyl alcohol (2 HC≡CCH2OH)",
+      "startingExample": "Propargyl alcohol (2 HC≡CCH2OH)",
+      "product": "Hexa-2,4-diyne-1,6-diol",
+      "productExample": "Hexa-2,4-diyne-1,6-diol",
+      "conditions": "CuCl (cat.), TMEDA, O2, acetone, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Catalytic CuCl (5–10 mol%)",
+    "TMEDA ligand",
+    "O2 (air) oxidant, RT"
+  ],
+  "mechanismSummary": "Catalytic Cu(I) complexed with bidentate TMEDA (increasing solubility and basicity) uses atmospheric O2 as the terminal oxidant to dimerize terminal alkynes cleanly into conjugated 1,3-diynes at room temperature.",
+  "selectivity": {
+    "chemoselectivity": "Selective for terminal alkynes; mild RT conditions tolerate sensitive functional groups.",
+    "regioselectivity": "Couples exclusively at the terminal sp carbons.",
+    "stereoselectivity": "Retains all remote stereocenters."
+  },
+  "exceptions": [
+    "Needs O2 to reoxidize Cu(I) to active Cu(II) catalytic species."
+  ],
+  "commonExamTraps": [
+    "Forgetting that Hay modification uses TMEDA + catalytic CuCl + O2 in organic solvents, whereas original Glaser used aqueous NH4OH/CuCl."
+  ],
+  "examples": [
+    {
+      "exampleId": "glaser-hay-cucl-o2-ex-1",
+      "title": "Room-Temperature Diyne Synthesis",
+      "question": "Predict the product of oct-1-yne with catalytic CuCl, TMEDA, and O2 at 25 °C.",
+      "reactant": "Hexylacetylene (oct-1-yne)",
+      "reagent": "CuCl / O2 / TMEDA",
+      "conditions": "CuCl (cat.), TMEDA, O2, acetone/THF, RT",
+      "expectedProduct": "Hexadeca-7,9-diyne",
+      "equation": "2 C6H13C≡CH + 0.5 O2 -> C6H13-C≡C-C≡C-C6H13 + H2O",
+      "stepByStepSolution": [
+        "TMEDA solubilizes CuCl and deprotonates oct-1-yne.",
+        "O2 reoxidizes copper to drive catalytic C-C coupling."
+      ],
+      "explanation": "Hay modification of Glaser coupling.",
+      "relevantConcept": "Catalytic aerobic alkyne homocoupling.",
+      "commonMistake": "Predicting hydration to octan-2-one.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "glaser-hay-cucl-o2-ex-2",
+      "title": "Role of O2 in Glaser-Hay Coupling",
+      "question": "What is the stoichiometric oxidant and byproduct in Glaser-Hay coupling?",
+      "reactant": "2 RC≡CH",
+      "reagent": "CuCl / O2 / TMEDA",
+      "conditions": "CuCl (cat.), TMEDA, O2",
+      "expectedProduct": "RC≡C-C≡CR + H2O",
+      "equation": "2 RC≡CH + 1/2 O2 -> RC≡C-C≡CR + H2O",
+      "stepByStepSolution": [
+        "O2 oxidizes Cu(I) back to Cu(II), forming water as the only stoichiometric byproduct."
+      ],
+      "explanation": "Atom-economical aerobic oxidation.",
+      "relevantConcept": "Terminal oxidant role of O2.",
+      "commonMistake": "Thinking O2 adds across the triple bond.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "glaser-hay-cucl-o2-ex-3",
+      "title": "Propargyl Alcohol Coupling",
+      "question": "What forms when propargyl alcohol (HC≡CCH2OH) undergoes Glaser-Hay coupling?",
+      "reactant": "HC≡CCH2OH",
+      "reagent": "CuCl / O2 / TMEDA",
+      "conditions": "CuCl, TMEDA, O2",
+      "expectedProduct": "Hexa-2,4-diyne-1,6-diol",
+      "equation": "2 HC≡CCH2OH -> HOCH2-C≡C-C≡C-CH2OH",
+      "stepByStepSolution": [
+        "Primary -OH is tolerated; terminal alkyne carbons couple cleanly."
+      ],
+      "explanation": "High functional group tolerance.",
+      "relevantConcept": "Chemoselective diyne-diol synthesis.",
+      "commonMistake": "Expecting oxidation of -CH2OH to -CHO.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 263,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

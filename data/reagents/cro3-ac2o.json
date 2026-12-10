@@ -1,0 +1,123 @@
+{
+  "reagentId": "cro3-ac2o",
+  "name": "Chromium Trioxide in Acetic Anhydride",
+  "formula": "CrO3 / (CH3CO)2O, then H3O⁺",
+  "abbreviation": "CrO3 / Ac2O",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Gem-Diacetate Trapping Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Methylarene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Toluene / Nitrotoluene",
+      "startingExample": "p-NO2C6H4CH3",
+      "product": "Aldehyde (via gem-diacetate)",
+      "productExample": "p-NO2C6H4CHO",
+      "conditions": "1. CrO3/Ac2O (273 K), 2. H3O⁺"
+    },
+    {
+      "startingGroup": "Benzylidene Diacetate",
+      "startingExample": "PhCH(OAc)2",
+      "product": "Benzaldehyde",
+      "productExample": "PhCHO",
+      "conditions": "H3O⁺, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "273–283 K in (CH3CO)2O, followed by aq. H3O⁺"
+  ],
+  "mechanismSummary": "CrO3 oxidises benzylic methyl; acetic anhydride immediately traps the aldehyde as oxidation-resistant benzylidene diacetate, which hydrolyses to benzaldehyde.",
+  "selectivity": {
+    "chemoselectivity": "Stops at aldehyde without forming benzoic acid.",
+    "regioselectivity": "Benzylic methyl.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Writing benzoic acid because CrO3 is present (Ac2O traps the intermediate!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "cro3-ac2o-ex-1",
+      "title": "Toluene to Benzaldehyde",
+      "question": "Predict the product: C6H5CH3 + 1. CrO3/(CH3CO)2O (273 K), 2. H3O⁺.",
+      "reactant": "Toluene",
+      "reagent": "CrO3 / Ac2O",
+      "conditions": "273 K, then H3O⁺",
+      "expectedProduct": "Benzaldehyde",
+      "equation": "PhCH3 ──(CrO3/Ac2O)──▶ PhCH(OAc)2 ──(H3O⁺)──▶ PhCHO",
+      "stepByStepSolution": [
+        "Gem-diacetate prevents over-oxidation."
+      ],
+      "explanation": "NCERT Unit 12 method.",
+      "relevantConcept": "Gem-diacetate trapping",
+      "commonMistake": "Writing benzoic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "cro3-ac2o-ex-2",
+      "title": "p-Nitrotoluene Oxidation",
+      "question": "Predict the product: p-NO2C6H4CH3 + CrO3/Ac2O, then H3O⁺.",
+      "reactant": "4-Nitrotoluene",
+      "reagent": "CrO3 / Ac2O",
+      "conditions": "273 K",
+      "expectedProduct": "4-Nitrobenzaldehyde",
+      "equation": "p-NO2C6H4CH3 ──(CrO3/Ac2O, H3O⁺)──▶ p-NO2C6H4CHO",
+      "stepByStepSolution": [
+        "Works cleanly even with EWG –NO2."
+      ],
+      "explanation": "High yield aromatic aldehyde.",
+      "relevantConcept": "Substituted toluene oxidation",
+      "commonMistake": "Writing 4-nitrobenzoic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "cro3-ac2o-ex-3",
+      "title": "Intermediate Structure",
+      "question": "What is the oxidation-resistant intermediate isolated before H3O⁺ hydrolysis?",
+      "reactant": "ArCH3 + CrO3/Ac2O",
+      "reagent": "CrO3 / Ac2O",
+      "conditions": "273 K",
+      "expectedProduct": "Benzylidene diacetate (ArCH(OCOCH3)2)",
+      "equation": "ArCHO + Ac2O ──▶ ArCH(OAc)2",
+      "stepByStepSolution": [
+        "Acetic anhydride converts aldehyde to gem-diacetate."
+      ],
+      "explanation": "NCERT Unit 12 intermediate.",
+      "relevantConcept": "Gem-diacetate intermediate",
+      "commonMistake": "Writing hemiacetal.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 38,
+  "examTier": "NCERT_CORE"
+}

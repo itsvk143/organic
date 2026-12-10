@@ -1,0 +1,124 @@
+{
+  "reagentId": "pdc",
+  "name": "Pyridinium Dichromate (Cornforth Reagent)",
+  "formula": "(C5H5NH)2Cr2O7",
+  "abbreviation": "PDC",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Solvent-Dependent Cr(VI) Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Allylic Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol (in CH2Cl2)",
+      "startingExample": "RCH2OH",
+      "product": "Aldehyde",
+      "productExample": "RCHO",
+      "conditions": "Anhydrous CH2Cl2, 25 °C"
+    },
+    {
+      "startingGroup": "1° Alcohol (in wet DMF)",
+      "startingExample": "RCH2OH",
+      "product": "Carboxylic Acid",
+      "productExample": "RCOOH",
+      "conditions": "DMF, 25 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous CH2Cl2 (→ RCHO) or DMF (→ RCOOH)"
+  ],
+  "mechanismSummary": "Less acidic than PCC. Chromate ester formation followed by proton elimination yields carbonyls; in wet DMF, non-conjugated aldehydes hydrate and oxidise further to acids.",
+  "selectivity": {
+    "chemoselectivity": "Tolerates acid-sensitive protecting groups better than PCC.",
+    "regioselectivity": "Allylic/benzylic 1° alcohols stop at aldehydes even in DMF.",
+    "stereoselectivity": "Destroys carbinol stereocentre (sp³ → sp²)."
+  },
+  "exceptions": [
+    "Conjugated aldehydes (allylic/benzylic) resist over-oxidation in DMF."
+  ],
+  "commonExamTraps": [
+    "Ignoring the solvent switch between CH2Cl2 (aldehyde) and DMF (carboxylic acid)."
+  ],
+  "examples": [
+    {
+      "exampleId": "pdc-ex-1",
+      "title": "1° Alcohol in DMF",
+      "question": "Predict the product: Hexan-1-ol + PDC in DMF.",
+      "reactant": "CH3(CH2)4CH2OH",
+      "reagent": "PDC",
+      "conditions": "DMF, 25 °C",
+      "expectedProduct": "Hexanoic acid",
+      "equation": "RCH2OH ──(PDC / DMF)──▶ RCOOH",
+      "stepByStepSolution": [
+        "Wet DMF promotes aldehyde hydrate oxidation to acid."
+      ],
+      "explanation": "Solvent-controlled oxidation.",
+      "relevantConcept": "PDC solvent effect",
+      "commonMistake": "Writing hexanal.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "pdc-ex-2",
+      "title": "1° Alcohol in CH2Cl2",
+      "question": "Predict the product: Octan-1-ol + PDC in anhydrous CH2Cl2.",
+      "reactant": "Octan-1-ol",
+      "reagent": "PDC",
+      "conditions": "CH2Cl2, 25 °C",
+      "expectedProduct": "Octanal",
+      "equation": "C7H15CH2OH ──(PDC / CH2Cl2)──▶ C7H15CHO",
+      "stepByStepSolution": [
+        "Anhydrous CH2Cl2 stops at aldehyde."
+      ],
+      "explanation": "Mild neutral alternative to PCC.",
+      "relevantConcept": "Controlled oxidation",
+      "commonMistake": "Writing octanoic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "pdc-ex-3",
+      "title": "Allylic Alcohol in DMF",
+      "question": "What is formed when cinnamyl alcohol reacts with PDC in DMF?",
+      "reactant": "PhCH=CHCH2OH",
+      "reagent": "PDC",
+      "conditions": "DMF",
+      "expectedProduct": "Cinnamaldehyde (stops at aldehyde)",
+      "equation": "PhCH=CHCH2OH ──(PDC / DMF)──▶ PhCH=CHCHO",
+      "stepByStepSolution": [
+        "Conjugated aldehyde is reluctant to form hydrate."
+      ],
+      "explanation": "Conjugation halts over-oxidation.",
+      "relevantConcept": "Conjugated aldehyde stability",
+      "commonMistake": "Writing cinnamic acid.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 146,
+  "examTier": "JEE_MAIN_ADV"
+}

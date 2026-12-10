@@ -1,0 +1,129 @@
+{
+  "reagentId": "acetyl-nitrate",
+  "name": "Acetyl Nitrate",
+  "formula": "CH3COONO2",
+  "abbreviation": "AcONO2 (HNO3 / Ac2O)",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Mild Ortho-Selective Nitration"
+  ],
+  "compatibleFunctionalGroups": [
+    "Anisole",
+    "Acetanilide",
+    "Phenol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Anisole",
+      "startingExample": "Anisole",
+      "product": "o-Nitroanisole (major)",
+      "productExample": "o-Nitroanisole (major)",
+      "conditions": "HNO3 / Ac2O, 0–25 °C"
+    },
+    {
+      "startingGroup": "Acetanilide",
+      "startingExample": "Acetanilide",
+      "product": "o-Nitroacetanilide (major)",
+      "productExample": "o-Nitroacetanilide (major)",
+      "conditions": "HNO3 / Ac2O"
+    }
+  ],
+  "reactionConditions": [
+    "Fuming HNO3 in Ac2O",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Mild nitrating agent generated from HNO3 + Ac2O. Coordination of the Lewis-acidic nitrating species to the oxygen/amide lone pair delivers NO2+ intramolecularly to the ortho position.",
+  "selectivity": {
+    "chemoselectivity": "Mild enough to nitrate sensitive rings without polynitration or oxidation.",
+    "regioselectivity": "Unusually high ortho-selectivity on anisole and acetanilide.",
+    "stereoselectivity": "Planar aromatic."
+  },
+  "exceptions": [
+    "Can be shock-sensitive if isolated neat; always generate in situ."
+  ],
+  "commonExamTraps": [
+    "Thinking HNO3/Ac2O gives para-nitroacetanilide—classic HNO3/H2SO4 gives para, whereas Ac2O/HNO3 favors ortho!"
+  ],
+  "examples": [
+    {
+      "exampleId": "acetyl-nitrate-ex-1",
+      "title": "Ortho-Nitration of Anisole",
+      "question": "Predict the major product when Anisole is treated with CH3COONO2 (HNO3 / Ac2O).",
+      "reactant": "Anisole",
+      "reagent": "AcONO2 (HNO3 / Ac2O)",
+      "conditions": "CH3COONO2 (HNO3 / Ac2O)",
+      "expectedProduct": "o-Nitroanisole (major)",
+      "equation": "Anisole --(CH3COONO2 (HNO3 / Ac2O))--> o-Nitroanisole (major)",
+      "stepByStepSolution": [
+        "Apply CH3COONO2 (HNO3 / Ac2O) under standard conditions to Anisole.",
+        "Obtain o-Nitroanisole (major)."
+      ],
+      "explanation": "Coordination to -OMe directs ortho delivery.",
+      "relevantConcept": "Ortho-Nitration of Anisole",
+      "commonMistake": "Confusing selectivity or stoichiometry of CH3COONO2 (HNO3 / Ac2O).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "acetyl-nitrate-ex-2",
+      "title": "Ortho-Nitration of Acetanilide",
+      "question": "Predict the major product when Acetanilide is treated with CH3COONO2 (HNO3 / Ac2O).",
+      "reactant": "Acetanilide",
+      "reagent": "AcONO2 (HNO3 / Ac2O)",
+      "conditions": "CH3COONO2 (HNO3 / Ac2O)",
+      "expectedProduct": "o-Nitroacetanilide (major)",
+      "equation": "Acetanilide --(CH3COONO2 (HNO3 / Ac2O))--> o-Nitroacetanilide (major)",
+      "stepByStepSolution": [
+        "Apply CH3COONO2 (HNO3 / Ac2O) under standard conditions to Acetanilide.",
+        "Obtain o-Nitroacetanilide (major)."
+      ],
+      "explanation": "Contrast with HNO3/H2SO4 (gives para).",
+      "relevantConcept": "Ortho-Nitration of Acetanilide",
+      "commonMistake": "Confusing selectivity or stoichiometry of CH3COONO2 (HNO3 / Ac2O).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "acetyl-nitrate-ex-3",
+      "title": "Furan Nitration",
+      "question": "Predict the major product when Furan is treated with CH3COONO2 (HNO3 / Ac2O).",
+      "reactant": "Furan",
+      "reagent": "AcONO2 (HNO3 / Ac2O)",
+      "conditions": "CH3COONO2 (HNO3 / Ac2O)",
+      "expectedProduct": "2-Nitrofuran",
+      "equation": "Furan --(CH3COONO2 (HNO3 / Ac2O))--> 2-Nitrofuran",
+      "stepByStepSolution": [
+        "Apply CH3COONO2 (HNO3 / Ac2O) under standard conditions to Furan.",
+        "Obtain 2-Nitrofuran."
+      ],
+      "explanation": "Mild non-acidic medium avoids acid polymerization of furan.",
+      "relevantConcept": "Furan Nitration",
+      "commonMistake": "Confusing selectivity or stoichiometry of CH3COONO2 (HNO3 / Ac2O).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 285,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

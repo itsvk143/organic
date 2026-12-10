@@ -1,0 +1,130 @@
+{
+  "reagentId": "hcn-oh-cyanohydrin",
+  "name": "Hydrogen Cyanide + Trace Base",
+  "formula": "HCN / OH- (trace)",
+  "abbreviation": "HCN / cat. OH-",
+  "category": "Addition Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Nucleophilic Addition",
+    "Cyanohydrin Formation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Unhindered Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "Aldehyde / Ketone",
+      "product": "Cyanohydrin (α-hydroxynitrile)",
+      "productExample": "Cyanohydrin (α-hydroxynitrile)",
+      "conditions": "HCN, trace OH- (pH 9–10)"
+    },
+    {
+      "startingGroup": "Cyanohydrin",
+      "startingExample": "Cyanohydrin",
+      "product": "α-Hydroxy acid (with H3O+) or β-amino alcohol (with LiAlH4)",
+      "productExample": "α-Hydroxy acid (with H3O+) or β-amino alcohol (with LiAlH4)",
+      "conditions": "H3O+ or LiAlH4"
+    }
+  ],
+  "reactionConditions": [
+    "HCN (or NaCN/KCN + controlled acid)",
+    "Trace OH- (pH ~9–10)",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Pure HCN is too weakly acidic to provide enough CN-. Catalytic OH- generates nucleophilic CN-, which attacks aldehydes and unhindered ketones reversibly to give a tetrahedral alkoxide that is protonated by HCN to form a cyanohydrin and regenerate CN-.",
+  "selectivity": {
+    "chemoselectivity": "Aldehydes > methyl ketones > dialkyl ketones; diaryl ketones (benzophenone) and bulky ketones do NOT form cyanohydrins.",
+    "regioselectivity": "Attacks the carbonyl carbon (1,2-addition); on enones at higher T, thermodynamic 1,4-hydrocyanation occurs.",
+    "stereoselectivity": "Forms racemic cyanohydrins from prochiral aldehydes/ketones (unless chiral oxynitrilase enzyme is used)."
+  },
+  "exceptions": [
+    "Too much base (excess OH-) reverses the equilibrium or triggers aldol condensation; too much acid protonates CN- back to unreactive HCN."
+  ],
+  "commonExamTraps": [
+    "Thinking pure HCN reacts rapidly without trace base—pH 9–10 is required to maintain both CN- and HCN!"
+  ],
+  "examples": [
+    {
+      "exampleId": "hcn-oh-cyanohydrin-ex-1",
+      "title": "Acetaldehyde Cyanohydrin",
+      "question": "Predict the product of CH3CHO + HCN with trace OH-.",
+      "reactant": "CH3CHO",
+      "reagent": "HCN / cat. OH-",
+      "conditions": "HCN, trace OH-",
+      "expectedProduct": "2-Hydroxypropanenitrile (CH3CH(OH)CN)",
+      "equation": "CH3CHO + HCN -> CH3CH(OH)CN",
+      "stepByStepSolution": [
+        "OH- generates CN-.",
+        "CN- attacks CH3CHO.",
+        "HCN protonates alkoxide to yield lactonitrile."
+      ],
+      "explanation": "Classic NCERT nucleophilic addition.",
+      "relevantConcept": "Cyanohydrin formation.",
+      "commonMistake": "Attaching via N (isonitrile) instead of C.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hcn-oh-cyanohydrin-ex-2",
+      "title": "Lactic Acid Synthesis via Cyanohydrin",
+      "question": "How is racemic lactic acid prepared from acetaldehyde?",
+      "reactant": "CH3CHO",
+      "reagent": "HCN / cat. OH-",
+      "conditions": "1. HCN / trace OH-, 2. H3O+, Δ",
+      "expectedProduct": "(±)-Lactic acid (CH3CH(OH)COOH)",
+      "equation": "CH3CHO -> CH3CH(OH)CN -> CH3CH(OH)COOH",
+      "stepByStepSolution": [
+        "Cyanohydrin formation adds 1 carbon.",
+        "Complete acid hydrolysis converts -CN to -COOH."
+      ],
+      "explanation": "Standard route to α-hydroxy acids.",
+      "relevantConcept": "Cyanohydrin hydrolysis.",
+      "commonMistake": "Missing the extra carbon added by CN.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hcn-oh-cyanohydrin-ex-3",
+      "title": "Reactivity Order of Carbonyls with HCN",
+      "question": "Arrange HCHO, CH3CHO, CH3COCH3, PhCOPh in decreasing rate/equilibrium of cyanohydrin formation.",
+      "reactant": "Carbonyl series",
+      "reagent": "HCN / cat. OH-",
+      "conditions": "HCN / trace OH-",
+      "expectedProduct": "HCHO > CH3CHO > CH3COCH3 > PhCOPh",
+      "equation": "Aldehydes > Methyl ketones > Hindered/Aryl ketones",
+      "stepByStepSolution": [
+        "Both steric hindrance and +I/+R electron donation decrease carbonyl electrophilicity and destabilize the tetrahedral adduct."
+      ],
+      "explanation": "Benzophenone gives virtually zero cyanohydrin.",
+      "relevantConcept": "Carbonyl reactivity in nucleophilic addition.",
+      "commonMistake": "Putting acetone above acetaldehyde.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 72,
+  "examTier": "NCERT_CORE"
+}

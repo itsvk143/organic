@@ -1,0 +1,123 @@
+{
+  "reagentId": "ki-diazonium",
+  "name": "Aqueous Potassium Iodide (Diazonium)",
+  "formula": "KI (aq., Δ)",
+  "abbreviation": "KI / Δ",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Iododediazoniation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Arenediazonium Salt"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzenediazonium Chloride",
+      "startingExample": "PhN2⁺Cl⁻",
+      "product": "Iodobenzene + N2↑ + KCl",
+      "productExample": "PhI",
+      "conditions": "aq. KI, warm"
+    },
+    {
+      "startingGroup": "Substituted Diazonium Salt",
+      "startingExample": "p-NO2C6H4N2⁺Cl⁻",
+      "product": "1-Iodo-4-nitrobenzene",
+      "productExample": "p-NO2C6H4I",
+      "conditions": "aq. KI, warm"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous KI, gentle warming (NO Cu catalyst needed)"
+  ],
+  "mechanismSummary": "I⁻ is a strong enough nucleophile/reductant to displace N2 directly from ArN2⁺ upon warming without any Cu(I) catalyst.",
+  "selectivity": {
+    "chemoselectivity": "Direct route to aryl iodides.",
+    "regioselectivity": "Ipso carbon.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "No copper salt is required (unlike Cl/Br)."
+  ],
+  "commonExamTraps": [
+    "Adding CuI as a mandatory catalyst when simple KI works cleanly."
+  ],
+  "examples": [
+    {
+      "exampleId": "ki-diazonium-ex-1",
+      "title": "Iodobenzene Synthesis",
+      "question": "Predict the product: PhN2⁺Cl⁻ + aq. KI (warm).",
+      "reactant": "Benzenediazonium chloride",
+      "reagent": "KI / Δ",
+      "conditions": "Warm",
+      "expectedProduct": "Iodobenzene + N2↑ + KCl",
+      "equation": "PhN2⁺Cl⁻ + KI ──(Δ)──▶ PhI + N2↑ + KCl",
+      "stepByStepSolution": [
+        "Direct displacement of N2 by I⁻."
+      ],
+      "explanation": "NCERT Unit 10 & 13.",
+      "relevantConcept": "Aryl iodide synthesis",
+      "commonMistake": "Saying no reaction without Cu.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ki-diazonium-ex-2",
+      "title": "Aniline to 4-Iodoaniline? (m-Iodonitrobenzene)",
+      "question": "How is 1-iodo-3-nitrobenzene prepared from m-nitroaniline?",
+      "reactant": "m-NO2C6H4NH2",
+      "reagent": "KI / Δ",
+      "conditions": "1. NaNO2/HCl, 2. KI",
+      "expectedProduct": "1-Iodo-3-nitrobenzene",
+      "equation": "m-NO2C6H4NH2 ──(HNO2, KI)──▶ m-NO2C6H4I",
+      "stepByStepSolution": [
+        "Diazotisation + KI."
+      ],
+      "explanation": "Clean meta-iodoarene synthesis.",
+      "relevantConcept": "Diazonium iodination",
+      "commonMistake": "Attempting I2/FeI3 EAS.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ki-diazonium-ex-3",
+      "title": "4-Bromoaniline to 1-Bromo-4-iodobenzene",
+      "question": "Predict the product: p-BrC6H4NH2 + 1. NaNO2/HCl (0°C), 2. KI.",
+      "reactant": "4-Bromoaniline",
+      "reagent": "KI / Δ",
+      "conditions": "0 °C, then KI",
+      "expectedProduct": "1-Bromo-4-iodobenzene",
+      "equation": "p-BrC6H4N2⁺Cl⁻ + KI ──▶ p-BrC6H4I + N2↑",
+      "stepByStepSolution": [
+        "–Br is untouched; –N2⁺ replaced by –I."
+      ],
+      "explanation": "Mixed dihalobenzene prep.",
+      "relevantConcept": "Selective diazonium replacement",
+      "commonMistake": "Replacing –Br with –I.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Units 10 & 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 13,
+  "examTier": "NCERT_CORE"
+}

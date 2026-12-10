@@ -1,0 +1,130 @@
+{
+  "reagentId": "pocl3-pyridine",
+  "name": "Phosphorus Oxychloride + Pyridine",
+  "formula": "POCl3 / Pyridine",
+  "abbreviation": "POCl3 / Pyridine",
+  "category": "Dehydrating Agents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "E2 Dehydration",
+    "Mild Alcohol Dehydration"
+  ],
+  "compatibleFunctionalGroups": [
+    "2° Alcohol",
+    "3° Alcohol",
+    "Amide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2° or 3° Alcohol",
+      "startingExample": "2° or 3° Alcohol",
+      "product": "Alkene (no carbocation rearrangement)",
+      "productExample": "Alkene (no carbocation rearrangement)",
+      "conditions": "POCl3, Pyridine, 0–25 °C"
+    },
+    {
+      "startingGroup": "Primary amide (RCONH2)",
+      "startingExample": "Primary amide (RCONH2)",
+      "product": "Nitrile (RCN)",
+      "productExample": "Nitrile (RCN)",
+      "conditions": "POCl3 / Pyridine, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Pyridine solvent",
+    "0 °C to 25 °C"
+  ],
+  "mechanismSummary": "Converts -OH into a dichlorophosphate leaving group (-OPOCl2), which pyridine immediately eliminates via concerted anti-periplanar E2 without forming free carbocations.",
+  "selectivity": {
+    "chemoselectivity": "Avoids acid-catalyzed rearrangements and Wagner-Meerwein shifts.",
+    "regioselectivity": "Zaitsev E2 alkene (subject to anti-periplanar geometry).",
+    "stereoselectivity": "Strict anti-periplanar E2."
+  },
+  "exceptions": [
+    "In 1° alcohols without branching, SN2 chlorination can compete slightly at higher temperature."
+  ],
+  "commonExamTraps": [
+    "Predicting rearranged alkenes with POCl3/Py—it proceeds via E2, so NO carbocation rearrangement occurs!"
+  ],
+  "examples": [
+    {
+      "exampleId": "pocl3-pyridine-ex-1",
+      "title": "No Rearrangement Dehydration",
+      "question": "Predict the major product when 3,3-Dimethylbutan-2-ol is treated with POCl3 / Pyridine.",
+      "reactant": "3,3-Dimethylbutan-2-ol",
+      "reagent": "POCl3 / Pyridine",
+      "conditions": "POCl3 / Pyridine",
+      "expectedProduct": "3,3-Dimethylbut-1-ene",
+      "equation": "3,3-Dimethylbutan-2-ol --(POCl3 / Pyridine)--> 3,3-Dimethylbut-1-ene",
+      "stepByStepSolution": [
+        "Apply POCl3 / Pyridine under standard conditions to 3,3-Dimethylbutan-2-ol.",
+        "Obtain 3,3-Dimethylbut-1-ene."
+      ],
+      "explanation": "Concerted E2 avoids 1,2-methyl shift.",
+      "relevantConcept": "No Rearrangement Dehydration",
+      "commonMistake": "Confusing selectivity or stoichiometry of POCl3 / Pyridine.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "pocl3-pyridine-ex-2",
+      "title": "2-Methylcyclohexanol E2",
+      "question": "Predict the major product when cis-2-Methylcyclohexanol is treated with POCl3 / Pyridine.",
+      "reactant": "cis-2-Methylcyclohexanol",
+      "reagent": "POCl3 / Pyridine",
+      "conditions": "POCl3 / Pyridine",
+      "expectedProduct": "1-Methylcyclohexene",
+      "equation": "cis-2-Methylcyclohexanol --(POCl3 / Pyridine)--> 1-Methylcyclohexene",
+      "stepByStepSolution": [
+        "Apply POCl3 / Pyridine under standard conditions to cis-2-Methylcyclohexanol.",
+        "Obtain 1-Methylcyclohexene."
+      ],
+      "explanation": "Axial -OPOCl2 is anti to C-2 H.",
+      "relevantConcept": "2-Methylcyclohexanol E2",
+      "commonMistake": "Confusing selectivity or stoichiometry of POCl3 / Pyridine.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "pocl3-pyridine-ex-3",
+      "title": "Amide to Nitrile",
+      "question": "Predict the major product when Benzamide is treated with POCl3 / Pyridine.",
+      "reactant": "Benzamide",
+      "reagent": "POCl3 / Pyridine",
+      "conditions": "POCl3 / Pyridine",
+      "expectedProduct": "Benzonitrile",
+      "equation": "Benzamide --(POCl3 / Pyridine)--> Benzonitrile",
+      "stepByStepSolution": [
+        "Apply POCl3 / Pyridine under standard conditions to Benzamide.",
+        "Obtain Benzonitrile."
+      ],
+      "explanation": "Dehydration of primary amide.",
+      "relevantConcept": "Amide to Nitrile",
+      "commonMistake": "Confusing selectivity or stoichiometry of POCl3 / Pyridine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 200,
+  "examTier": "JEE_MAIN_ADV"
+}

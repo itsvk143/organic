@@ -1,0 +1,126 @@
+{
+  "reagentId": "nh2nh2-koh",
+  "name": "Hydrazine & KOH (Wolff-Kishner)",
+  "formula": "NH2NH2 / KOH, Glycol",
+  "abbreviation": "NH2NH2 / KOH",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Wolff-Kishner Deoxygenation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone / Aldehyde",
+      "startingExample": "p-HO-C6H4COCH3",
+      "product": "Alkane / Methylene",
+      "productExample": "p-HO-C6H4CH2CH3",
+      "conditions": "Ethylene glycol, 180–200 °C"
+    },
+    {
+      "startingGroup": "Alkyl Halide / Ester",
+      "startingExample": "R–X / RCOOR′",
+      "product": "E2 Elimination / Saponification",
+      "productExample": "Alkene / RCOO⁻",
+      "conditions": "KOH, 200 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Ethylene glycol, 453–473 K (180–200 °C)"
+  ],
+  "mechanismSummary": "Hydrazone formation followed by base-catalysed tautomerisation and N2 expulsion.",
+  "selectivity": {
+    "chemoselectivity": "Preserves acid-sensitive –OH, acetals, and isolated C=C; incompatible with base-sensitive halides/esters.",
+    "regioselectivity": "Carbonyl carbon.",
+    "stereoselectivity": "Can epimerise adjacent α-chiral centres."
+  },
+  "exceptions": [
+    "α-Halo ketones undergo elimination."
+  ],
+  "commonExamTraps": [
+    "Using Wolff-Kishner on base-sensitive alkyl halides or esters."
+  ],
+  "examples": [
+    {
+      "exampleId": "nh2nh2-koh-ex-1",
+      "title": "Phenolic Ketone Reduction",
+      "question": "Predict the product: p-HO-C6H4COCH3 + NH2NH2 / KOH, glycol, Δ.",
+      "reactant": "4-Hydroxyacetophenone",
+      "reagent": "NH2NH2 / KOH",
+      "conditions": "190 °C",
+      "expectedProduct": "4-Ethylphenol",
+      "equation": "p-HO-C6H4COCH3 ──(NH2NH2/KOH, Δ)──▶ p-HO-C6H4CH2CH3",
+      "stepByStepSolution": [
+        "Phenolic –OH is unaffected by base; C=O reduces to CH2."
+      ],
+      "explanation": "Ideal for acid-sensitive or phenolic substrates.",
+      "relevantConcept": "Wolff-Kishner reduction",
+      "commonMistake": "Reducing the aromatic ring.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nh2nh2-koh-ex-2",
+      "title": "Base-Sensitive Halide Trap",
+      "question": "What happens when 4-bromobutan-2-one is heated with NH2NH2/KOH?",
+      "reactant": "BrCH2CH2COCH3",
+      "reagent": "NH2NH2 / KOH",
+      "conditions": "KOH, 190 °C",
+      "expectedProduct": "E2 elimination of HBr occurs",
+      "equation": "R–Br + KOH/Δ ──▶ Alkene",
+      "stepByStepSolution": [
+        "Strong hot KOH causes E2 dehydrohalogenation."
+      ],
+      "explanation": "Use Clemmensen or Caglioti instead.",
+      "relevantConcept": "Base sensitivity",
+      "commonMistake": "Writing 1-bromobutane.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nh2nh2-koh-ex-3",
+      "title": "Driving Force",
+      "question": "What is the thermodynamic driving force of Wolff-Kishner?",
+      "reactant": "Hydrazone",
+      "reagent": "NH2NH2 / KOH",
+      "conditions": "KOH, Δ",
+      "expectedProduct": "Evolution of N2 gas",
+      "equation": "R2C=NNH2 ──(KOH)──▶ R2CH2 + N2↑",
+      "stepByStepSolution": [
+        "Irreversible N2 gas loss drives the reaction."
+      ],
+      "explanation": "High entropy gain.",
+      "relevantConcept": "N2 expulsion",
+      "commonMistake": "Thinking H2O loss is the main driver.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [
+    "wolff-kishner-reduction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 54,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,129 @@
+{
+  "reagentId": "edmans-reagent-pitc",
+  "name": "Edman's Reagent (Phenyl Isothiocyanate)",
+  "formula": "C6H5N=C=S",
+  "abbreviation": "Edman's Reagent (PITC)",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Edman Degradation",
+    "Sequential Peptide Sequencing"
+  ],
+  "compatibleFunctionalGroups": [
+    "N-Terminal Polypeptide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Peptide (AA1-AA2-...-AAn)",
+      "startingExample": "Peptide (AA1-AA2-...-AAn)",
+      "product": "PTH-AA1 + intact shortened peptide (AA2-...-AAn)",
+      "productExample": "PTH-AA1 + intact shortened peptide (AA2-...-AAn)",
+      "conditions": "1. PhN=C=S (pH 8–9), 2. CF3COOH (anhydrous)"
+    },
+    {
+      "startingGroup": "N-Blocked peptide (Ac-AA1-...)",
+      "startingExample": "N-Blocked peptide (Ac-AA1-...)",
+      "product": "No reaction (requires free -NH2)",
+      "productExample": "No reaction (requires free -NH2)",
+      "conditions": "PhN=C=S, pH 8–9"
+    }
+  ],
+  "reactionConditions": [
+    "1. Mild base (pH 8–9)",
+    "2. Anhydrous TFA (cleaves only 1st peptide bond)"
+  ],
+  "mechanismSummary": "N-Terminal -NH2 attacks PITC to form a phenylthiourea; anhydrous TFA triggers intramolecular cyclization of sulfur onto the first peptide carbonyl, selectively cleaving ONLY the N-terminal amino acid as a phenylthiohydantoin (PTH) while leaving the remaining peptide intact for the next cycle!",
+  "selectivity": {
+    "chemoselectivity": "Selective sequential cleavage of the N-terminal residue without hydrolyzing internal amide bonds.",
+    "regioselectivity": "N-Terminal amino acid only.",
+    "stereoselectivity": "PTH derivative analyzed by HPLC."
+  },
+  "exceptions": [
+    "Fails if the N-terminus is blocked (e.g., N-acetylated or pyroglutamate)."
+  ],
+  "commonExamTraps": [
+    "Thinking Edman's reagent uses 6M HCl like Sanger's—it uses mild anhydrous TFA so the remaining peptide stays intact!"
+  ],
+  "examples": [
+    {
+      "exampleId": "edmans-reagent-pitc-ex-1",
+      "title": "Sequential Cleavage of Ala-Gly-Val",
+      "question": "Predict the outcome when Ala-Gly-Val is treated with Edman's Reagent (PITC).",
+      "reactant": "Ala-Gly-Val",
+      "reagent": "Edman's Reagent (PITC)",
+      "conditions": "Edman's Reagent (PITC)",
+      "expectedProduct": "PTH-Ala + intact Gly-Val",
+      "equation": "Ala-Gly-Val --(Edman's Reagent (PITC))--> PTH-Ala + intact Gly-Val",
+      "stepByStepSolution": [
+        "Treat Ala-Gly-Val with Edman's Reagent (PITC).",
+        "Observe PTH-Ala + intact Gly-Val."
+      ],
+      "explanation": "Remaining dipeptide can enter cycle 2.",
+      "relevantConcept": "Sequential Cleavage of Ala-Gly-Val",
+      "commonMistake": "Misidentifying product or test observation for Edman's Reagent (PITC).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "edmans-reagent-pitc-ex-2",
+      "title": "PTH Derivative Formation",
+      "question": "Predict the outcome when N-Terminal residue + PhNCS + TFA is treated with Edman's Reagent (PITC).",
+      "reactant": "N-Terminal residue + PhNCS + TFA",
+      "reagent": "Edman's Reagent (PITC)",
+      "conditions": "Edman's Reagent (PITC)",
+      "expectedProduct": "Phenylthiohydantoin (PTH-amino acid)",
+      "equation": "N-Terminal residue + PhNCS + TFA --(Edman's Reagent (PITC))--> Phenylthiohydantoin (PTH-amino acid)",
+      "stepByStepSolution": [
+        "Treat N-Terminal residue + PhNCS + TFA with Edman's Reagent (PITC).",
+        "Observe Phenylthiohydantoin (PTH-amino acid)."
+      ],
+      "explanation": "Identified by chromatography.",
+      "relevantConcept": "PTH Derivative Formation",
+      "commonMistake": "Misidentifying product or test observation for Edman's Reagent (PITC).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "edmans-reagent-pitc-ex-3",
+      "title": "Blocked N-Terminus",
+      "question": "Predict the outcome when Ac-Ala-Gly-Val is treated with Edman's Reagent (PITC).",
+      "reactant": "Ac-Ala-Gly-Val",
+      "reagent": "Edman's Reagent (PITC)",
+      "conditions": "Edman's Reagent (PITC)",
+      "expectedProduct": "No reaction",
+      "equation": "Ac-Ala-Gly-Val --(Edman's Reagent (PITC))--> No reaction",
+      "stepByStepSolution": [
+        "Treat Ac-Ala-Gly-Val with Edman's Reagent (PITC).",
+        "Observe No reaction."
+      ],
+      "explanation": "Requires a free nucleophilic N-terminal -NH2.",
+      "relevantConcept": "Blocked N-Terminus",
+      "commonMistake": "Misidentifying product or test observation for Edman's Reagent (PITC).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Lehninger Biochemistry",
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 220,
+  "examTier": "JEE_MAIN_ADV"
+}

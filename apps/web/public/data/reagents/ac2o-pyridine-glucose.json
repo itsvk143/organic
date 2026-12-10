@@ -1,0 +1,130 @@
+{
+  "reagentId": "ac2o-pyridine-glucose",
+  "name": "Acetic Anhydride + Pyridine (Carbohydrate Acetylation)",
+  "formula": "(CH3CO)2O / Pyridine",
+  "abbreviation": "Ac2O / Pyridine",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Exhaustive Acetylation",
+    "Structure Elucidation of Glucose"
+  ],
+  "compatibleFunctionalGroups": [
+    "Monosaccharide",
+    "Alcohol",
+    "Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "D-Glucose",
+      "startingExample": "D-Glucose",
+      "product": "D-Glucose pentaacetate (5 -OAc groups)",
+      "productExample": "D-Glucose pentaacetate (5 -OAc groups)",
+      "conditions": "Excess Ac2O / Pyridine"
+    },
+    {
+      "startingGroup": "D-Gluconic acid",
+      "startingExample": "D-Gluconic acid",
+      "product": "Tetra-O-acetyl-D-gluconic acid? (lactone) / confirms 5 -OH in glucose",
+      "productExample": "Tetra-O-acetyl-D-gluconic acid? (lactone) / confirms 5 -OH in glucose",
+      "conditions": "Ac2O / Pyridine"
+    }
+  ],
+  "reactionConditions": [
+    "Excess Ac2O + Pyridine",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Exhaustively acetylates all five -OH groups of D-glucose (including the anomeric -OH), forming glucose pentaacetate; confirms the presence of 5 -OH groups in glucose.",
+  "selectivity": {
+    "chemoselectivity": "Acetylates all 1°, 2°, and anomeric -OH groups cleanly without ring opening.",
+    "regioselectivity": "O-Acetylation at every free -OH.",
+    "stereoselectivity": "α-D-Glucose gives α-pentaacetate; β-D-glucose gives β-pentaacetate at 0 °C."
+  },
+  "exceptions": [
+    "Glucose pentaacetate does NOT react with NH2OH (confirming absence of free -CHO in the cyclic form!)."
+  ],
+  "commonExamTraps": [
+    "Forgetting the NCERT proof: glucose pentaacetate fails to react with NH2OH, proving the C-1 -OH is part of the cyclic hemiacetal!"
+  ],
+  "examples": [
+    {
+      "exampleId": "ac2o-pyridine-glucose-ex-1",
+      "title": "Glucose Pentaacetate Formation",
+      "question": "Predict the outcome when D-Glucose is treated with Ac2O / Pyridine.",
+      "reactant": "D-Glucose",
+      "reagent": "Ac2O / Pyridine",
+      "conditions": "Ac2O / Pyridine",
+      "expectedProduct": "Glucose pentaacetate (consumes 5 mol Ac2O)",
+      "equation": "D-Glucose --(Ac2O / Pyridine)--> Glucose pentaacetate (consumes 5 mol Ac2O)",
+      "stepByStepSolution": [
+        "Treat D-Glucose with Ac2O / Pyridine.",
+        "Observe Glucose pentaacetate (consumes 5 mol Ac2O)."
+      ],
+      "explanation": "Proves presence of 5 -OH groups.",
+      "relevantConcept": "Glucose Pentaacetate Formation",
+      "commonMistake": "Misidentifying product or test observation for Ac2O / Pyridine.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ac2o-pyridine-glucose-ex-2",
+      "title": "Proof of Cyclic Structure",
+      "question": "Predict the outcome when Glucose pentaacetate + NH2OH is treated with Ac2O / Pyridine.",
+      "reactant": "Glucose pentaacetate + NH2OH",
+      "reagent": "Ac2O / Pyridine",
+      "conditions": "Ac2O / Pyridine",
+      "expectedProduct": "No oxime formed",
+      "equation": "Glucose pentaacetate + NH2OH --(Ac2O / Pyridine)--> No oxime formed",
+      "stepByStepSolution": [
+        "Treat Glucose pentaacetate + NH2OH with Ac2O / Pyridine.",
+        "Observe No oxime formed."
+      ],
+      "explanation": "Absence of free -CHO group.",
+      "relevantConcept": "Proof of Cyclic Structure",
+      "commonMistake": "Misidentifying product or test observation for Ac2O / Pyridine.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ac2o-pyridine-glucose-ex-3",
+      "title": "Sucrose Octaacetate",
+      "question": "Predict the outcome when Sucrose + excess Ac2O / Py is treated with Ac2O / Pyridine.",
+      "reactant": "Sucrose + excess Ac2O / Py",
+      "reagent": "Ac2O / Pyridine",
+      "conditions": "Ac2O / Pyridine",
+      "expectedProduct": "Sucrose octaacetate",
+      "equation": "Sucrose + excess Ac2O / Py --(Ac2O / Pyridine)--> Sucrose octaacetate",
+      "stepByStepSolution": [
+        "Treat Sucrose + excess Ac2O / Py with Ac2O / Pyridine.",
+        "Observe Sucrose octaacetate."
+      ],
+      "explanation": "Confirms 8 free -OH groups in sucrose.",
+      "relevantConcept": "Sucrose Octaacetate",
+      "commonMistake": "Misidentifying product or test observation for Ac2O / Pyridine.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 93,
+  "examTier": "NCERT_CORE"
+}

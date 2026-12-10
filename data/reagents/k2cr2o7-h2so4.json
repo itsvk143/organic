@@ -1,0 +1,126 @@
+{
+  "reagentId": "k2cr2o7-h2so4",
+  "name": "Acidified Potassium Dichromate",
+  "formula": "K2Cr2O7 / H2SO4",
+  "abbreviation": "K2Cr2O7 / H+ ",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Vigorous Cr(VI) Oxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Aldehyde",
+    "Hydroquinone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol / Aldehyde",
+      "startingExample": "CH3CH2OH",
+      "product": "Carboxylic Acid",
+      "productExample": "CH3COOH",
+      "conditions": "aq. H2SO4, Δ"
+    },
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "CH3CH(OH)CH3",
+      "product": "Ketone",
+      "productExample": "CH3COCH3",
+      "conditions": "aq. H2SO4, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous H2SO4, warming/reflux"
+  ],
+  "mechanismSummary": "Vigorous aqueous Cr(VI) oxidant; converts 1° alcohols to carboxylic acids and 2° alcohols to ketones, turning orange Cr2O7²⁻ into green Cr³⁺.",
+  "selectivity": {
+    "chemoselectivity": "Strong aqueous oxidant; can dehydrate/cleave 3° alcohols under harsh heat.",
+    "regioselectivity": "Oxidises –CH2OH → –COOH.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "With immediate distillation of low-boiling acetaldehyde from ethanol, partial aldehyde isolation is possible."
+  ],
+  "commonExamTraps": [
+    "Stopping at aldehyde under reflux conditions."
+  ],
+  "examples": [
+    {
+      "exampleId": "k2cr2o7-h2so4-ex-1",
+      "title": "Propan-2-ol to Propanone",
+      "question": "Predict the product: CH3CH(OH)CH3 + K2Cr2O7 / H2SO4, Δ.",
+      "reactant": "Propan-2-ol",
+      "reagent": "K2Cr2O7 / H+ ",
+      "conditions": "Reflux",
+      "expectedProduct": "Propanone",
+      "equation": "CH3CH(OH)CH3 ──(K2Cr2O7/H+)──▶ CH3COCH3",
+      "stepByStepSolution": [
+        "2° alcohol oxidises to ketone."
+      ],
+      "explanation": "NCERT Unit 11 standard reaction.",
+      "relevantConcept": "Alcohol oxidation",
+      "commonMistake": "Oxidising further to acetic acid under mild conditions.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "k2cr2o7-h2so4-ex-2",
+      "title": "Ethanol Breathalyzer Chemistry",
+      "question": "What is the colour change in K2Cr2O7/H2SO4 on reacting with ethanol?",
+      "reactant": "CH3CH2OH",
+      "reagent": "K2Cr2O7 / H+ ",
+      "conditions": "H2SO4",
+      "expectedProduct": "Orange (Cr2O7²⁻) → Green (Cr³⁺) + CH3COOH",
+      "equation": "3 EtOH + 2 Cr2O7²⁻ + 16 H⁺ ──▶ 3 AcOH + 4 Cr³⁺ + 11 H2O",
+      "stepByStepSolution": [
+        "Cr(+6) reduces to Cr(+3)."
+      ],
+      "explanation": "Classic redox breathalyzer reaction.",
+      "relevantConcept": "Dichromate redox",
+      "commonMistake": "Writing Cr(+2).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "k2cr2o7-h2so4-ex-3",
+      "title": "Aniline to p-Benzoquinone",
+      "question": "What is formed when aniline is oxidised with Na2Cr2O7 / H2SO4?",
+      "reactant": "C6H5NH2",
+      "reagent": "K2Cr2O7 / H+ ",
+      "conditions": "H2SO4, 0–5 °C",
+      "expectedProduct": "p-Benzoquinone",
+      "equation": "C6H5NH2 ──(Na2Cr2O7/H2SO4)──▶ p-Benzoquinone",
+      "stepByStepSolution": [
+        "Aromatic ring oxidises at para position."
+      ],
+      "explanation": "Direct NCERT Unit 13 fact!",
+      "relevantConcept": "Aniline oxidation",
+      "commonMistake": "Writing nitrobenzene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Units 11 & 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 25,
+  "examTier": "NCERT_CORE"
+}

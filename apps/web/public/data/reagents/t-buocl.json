@@ -1,0 +1,123 @@
+{
+  "reagentId": "t-buocl",
+  "name": "tert-Butyl Hypochlorite",
+  "formula": "(CH3)3COCl",
+  "abbreviation": "t-BuOCl / hν",
+  "category": "Halogenation Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Selective Radical Chlorination"
+  ],
+  "compatibleFunctionalGroups": [
+    "Benzylic C–H",
+    "Allylic C–H",
+    "3° C–H"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Cumene",
+      "startingExample": "PhCH(CH3)2",
+      "product": "2-Chloro-2-phenylpropane",
+      "productExample": "PhC(Cl)(CH3)2",
+      "conditions": "hν, 25 °C"
+    },
+    {
+      "startingGroup": "Cyclohexene",
+      "startingExample": "C6H10",
+      "product": "3-Chlorocyclohexene",
+      "productExample": "3-Chlorocyclohexene",
+      "conditions": "t-BuOCl, hν"
+    }
+  ],
+  "reactionConditions": [
+    "hν or AIBN, 0–25 °C"
+  ],
+  "mechanismSummary": "Homolysis of weak O–Cl bond gives t-BuO• radical, which abstracts H• with much higher 3° > 2° > 1° selectivity than Cl•.",
+  "selectivity": {
+    "chemoselectivity": "Chlorinates allylic/benzylic C–H without adding across C=C.",
+    "regioselectivity": "3° > 2° > 1° (more selective than Cl2/hν).",
+    "stereoselectivity": "Racemic."
+  },
+  "exceptions": [
+    "Also used for N-chlorination of amides/amines."
+  ],
+  "commonExamTraps": [
+    "Expecting Cl2-like low selectivity."
+  ],
+  "examples": [
+    {
+      "exampleId": "t-buocl-ex-1",
+      "title": "Cumene Chlorination",
+      "question": "Predict the product: PhCH(CH3)2 + t-BuOCl / hν.",
+      "reactant": "Cumene",
+      "reagent": "t-BuOCl / hν",
+      "conditions": "hν",
+      "expectedProduct": "2-Chloro-2-phenylpropane",
+      "equation": "PhCH(CH3)2 + t-BuOCl ──(hν)──▶ PhC(Cl)(CH3)2 + t-BuOH",
+      "stepByStepSolution": [
+        "t-BuO• abstracts 3° benzylic H• selectively."
+      ],
+      "explanation": "High radical selectivity.",
+      "relevantConcept": "t-BuO• H-abstraction",
+      "commonMistake": "Chlorinating the methyl groups.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "t-buocl-ex-2",
+      "title": "Allylic Chlorination",
+      "question": "Predict the product: Cyclohexene + t-BuOCl / hν.",
+      "reactant": "Cyclohexene",
+      "reagent": "t-BuOCl / hν",
+      "conditions": "hν",
+      "expectedProduct": "3-Chlorocyclohexene",
+      "equation": "Cyclohexene + t-BuOCl ──(hν)──▶ 3-Chlorocyclohexene",
+      "stepByStepSolution": [
+        "Allylic H• abstraction."
+      ],
+      "explanation": "Chlorine analogue of NBS.",
+      "relevantConcept": "Allylic chlorination",
+      "commonMistake": "Writing 1,2-dichlorocyclohexane.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "t-buocl-ex-3",
+      "title": "Propagation Carrier",
+      "question": "Which radical abstracts H• in the chain propagation of t-BuOCl?",
+      "reactant": "R–H + t-BuOCl",
+      "reagent": "t-BuOCl / hν",
+      "conditions": "hν",
+      "expectedProduct": "t-BuO• (tert-butoxy radical)",
+      "equation": "t-BuO• + R–H ──▶ t-BuOH + R•",
+      "stepByStepSolution": [
+        "O–H bond formed is stronger than C–H."
+      ],
+      "explanation": "Explains higher selectivity over Cl•.",
+      "relevantConcept": "Radical chain mechanism",
+      "commonMistake": "Saying Cl• is the main abstractor.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 128,
+  "examTier": "JEE_MAIN_ADV"
+}

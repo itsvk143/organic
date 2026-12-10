@@ -1,0 +1,129 @@
+{
+  "reagentId": "nabh4-aldose-alditol",
+  "name": "Sodium Borohydride (Aldose to Alditol)",
+  "formula": "NaBH4 / H2O (on Carbohydrates)",
+  "abbreviation": "NaBH4 (on Aldoses)",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Aldose Reduction to Alditol"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldose",
+    "Ketose"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "D-Glucose",
+      "startingExample": "D-Glucose",
+      "product": "D-Glucitol (Sorbitol, optically active)",
+      "productExample": "D-Glucitol (Sorbitol, optically active)",
+      "conditions": "NaBH4, H2O, RT"
+    },
+    {
+      "startingGroup": "D-Fructose",
+      "startingExample": "D-Fructose",
+      "product": "D-Glucitol + D-Mannitol (C-2 epimers)",
+      "productExample": "D-Glucitol + D-Mannitol (C-2 epimers)",
+      "conditions": "NaBH4, H2O"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous NaBH4",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Reduces the open-chain aldehyde/ketone form of monosaccharides in water to polyhydric alcohols (alditols); D-galactose and D-allose give optically INACTIVE meso-alditols.",
+  "selectivity": {
+    "chemoselectivity": "Leaves all existing stereocenters untouched; non-reducing glycosides (sucrose) are unreactive.",
+    "regioselectivity": "Reduces C-1 (aldose) or C-2 (ketose).",
+    "stereoselectivity": "Aldose gives a single alditol; ketose gives a pair of C-2 epimeric alditols."
+  },
+  "exceptions": [
+    "D-Galactose -> Dulcitol (meso, optically inactive); D-Glucose -> Sorbitol (optically active)."
+  ],
+  "commonExamTraps": [
+    "Thinking D-glucose gives an optically inactive meso-alditol—D-glucose gives optically ACTIVE D-glucitol, whereas D-galactose gives meso-galactitol!"
+  ],
+  "examples": [
+    {
+      "exampleId": "nabh4-aldose-alditol-ex-1",
+      "title": "D-Glucose to Sorbitol",
+      "question": "Predict the outcome when D-Glucose is treated with NaBH4 (on Aldoses).",
+      "reactant": "D-Glucose",
+      "reagent": "NaBH4 (on Aldoses)",
+      "conditions": "NaBH4 (on Aldoses)",
+      "expectedProduct": "D-Glucitol (Sorbitol, optically active)",
+      "equation": "D-Glucose --(NaBH4 (on Aldoses))--> D-Glucitol (Sorbitol, optically active)",
+      "stepByStepSolution": [
+        "Treat D-Glucose with NaBH4 (on Aldoses).",
+        "Observe D-Glucitol (Sorbitol, optically active)."
+      ],
+      "explanation": "C-1 -CHO becomes -CH2OH.",
+      "relevantConcept": "D-Glucose to Sorbitol",
+      "commonMistake": "Misidentifying product or test observation for NaBH4 (on Aldoses).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nabh4-aldose-alditol-ex-2",
+      "title": "D-Galactose to meso-Galactitol",
+      "question": "Predict the outcome when D-Galactose is treated with NaBH4 (on Aldoses).",
+      "reactant": "D-Galactose",
+      "reagent": "NaBH4 (on Aldoses)",
+      "conditions": "NaBH4 (on Aldoses)",
+      "expectedProduct": "Galactitol (meso, optically inactive)",
+      "equation": "D-Galactose --(NaBH4 (on Aldoses))--> Galactitol (meso, optically inactive)",
+      "stepByStepSolution": [
+        "Treat D-Galactose with NaBH4 (on Aldoses).",
+        "Observe Galactitol (meso, optically inactive)."
+      ],
+      "explanation": "Symmetric ends create an internal mirror plane.",
+      "relevantConcept": "D-Galactose to meso-Galactitol",
+      "commonMistake": "Misidentifying product or test observation for NaBH4 (on Aldoses).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "nabh4-aldose-alditol-ex-3",
+      "title": "D-Fructose Reduction",
+      "question": "Predict the outcome when D-Fructose is treated with NaBH4 (on Aldoses).",
+      "reactant": "D-Fructose",
+      "reagent": "NaBH4 (on Aldoses)",
+      "conditions": "NaBH4 (on Aldoses)",
+      "expectedProduct": "Mixture of D-Glucitol + D-Mannitol",
+      "equation": "D-Fructose --(NaBH4 (on Aldoses))--> Mixture of D-Glucitol + D-Mannitol",
+      "stepByStepSolution": [
+        "Treat D-Fructose with NaBH4 (on Aldoses).",
+        "Observe Mixture of D-Glucitol + D-Mannitol."
+      ],
+      "explanation": "New chiral center forms at C-2.",
+      "relevantConcept": "D-Fructose Reduction",
+      "commonMistake": "Misidentifying product or test observation for NaBH4 (on Aldoses).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "Morrison & Boyd",
+    "NCERT Class 12 Biomolecules"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 62,
+  "examTier": "NCERT_CORE"
+}

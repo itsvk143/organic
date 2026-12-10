@@ -1,0 +1,121 @@
+{
+  "reagentId": "ag-o2-250c",
+  "name": "Silver Catalyst & Oxygen (250 °C)",
+  "formula": "O2 / Ag (523 K)",
+  "abbreviation": "O2 / Ag, 523 K",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Industrial Ethylene Epoxidation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ethene (Ethylene)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ethene",
+      "startingExample": "CH2=CH2",
+      "product": "Oxirane (Ethylene Oxide)",
+      "productExample": "Oxirane",
+      "conditions": "O2, Ag, 523 K (250 °C)"
+    },
+    {
+      "startingGroup": "Higher Alkenes (with allylic H)",
+      "startingExample": "Propene",
+      "product": "Combustion / Poor Epoxidation",
+      "productExample": "CO2 + H2O",
+      "conditions": "O2 / Ag"
+    }
+  ],
+  "reactionConditions": [
+    "Ag catalyst, 523 K (250 °C), pressure"
+  ],
+  "mechanismSummary": "Molecular oxygen adsorbs on Ag surface as a peroxide-like species that transfers O to ethylene (lacking allylic C–H bonds) to form ethylene oxide.",
+  "selectivity": {
+    "chemoselectivity": "Unique to ethylene; higher alkenes undergo allylic H-abstraction and combustion.",
+    "regioselectivity": "C=C of ethylene.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Propene cannot be epoxidised efficiently with O2/Ag because of allylic hydrogens."
+  ],
+  "commonExamTraps": [
+    "Writing acetaldehyde (that is Wacker PdCl2/CuCl2, whereas O2/Ag gives ethylene oxide!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "ag-o2-250c-ex-1",
+      "title": "Ethene to Oxirane",
+      "question": "Predict the product: 2 CH2=CH2 + O2 over Ag at 523 K.",
+      "reactant": "Ethene",
+      "reagent": "O2 / Ag, 523 K",
+      "conditions": "Ag, 523 K",
+      "expectedProduct": "Ethylene oxide (Oxirane)",
+      "equation": "2 CH2=CH2 + O2 ──(Ag, 523 K)──▶ 2 Oxirane",
+      "stepByStepSolution": [
+        "Direct catalytic epoxidation."
+      ],
+      "explanation": "NCERT Unit 11 ether/epoxide prep.",
+      "relevantConcept": "Industrial epoxidation",
+      "commonMistake": "Writing ethanal.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "ag-o2-250c-ex-2",
+      "title": "Why Propene Fails",
+      "question": "Why is O2/Ag ineffective for propene epoxidation?",
+      "reactant": "CH3CH=CH2",
+      "reagent": "O2 / Ag, 523 K",
+      "conditions": "O2, Ag, 523 K",
+      "expectedProduct": "Allylic oxidation / combustion to CO2",
+      "equation": "Allylic C–H reacts faster than C=C",
+      "stepByStepSolution": [
+        "Ethene has no allylic C–H bonds."
+      ],
+      "explanation": "Substrate scope.",
+      "relevantConcept": "Allylic C–H interference",
+      "commonMistake": "Writing propylene oxide.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "ag-o2-250c-ex-3",
+      "title": "Ethylene Glycol Follow-up",
+      "question": "How is oxirane converted industrially to ethane-1,2-diol?",
+      "reactant": "Oxirane",
+      "reagent": "O2 / Ag, 523 K",
+      "conditions": "H2O / H⁺",
+      "expectedProduct": "Ethylene glycol",
+      "equation": "Oxirane + H2O ──(H⁺)──▶ HOCH2CH2OH",
+      "stepByStepSolution": [
+        "Acid-catalysed epoxide hydrolysis."
+      ],
+      "explanation": "Antifreeze manufacture.",
+      "relevantConcept": "Epoxide hydration",
+      "commonMistake": "Writing ethanol.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": false,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 & 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 41,
+  "examTier": "NCERT_CORE"
+}

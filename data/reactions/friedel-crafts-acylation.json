@@ -1,0 +1,471 @@
+{
+  "reactionId": "friedel-crafts-acylation",
+  "name": "Friedel-Crafts Acylation",
+  "aliases": [
+    "Aromatic Acylation"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Aromatic Chemistry",
+  "reactants": [
+    "Arene (e.g., Benzene)"
+  ],
+  "reagents": [
+    "Acyl chloride (RCOCl) or Acid anhydride ((RCO)2O)"
+  ],
+  "catalysts": [
+    "Anhydrous AlCl3 (≥ 1.1 eq)"
+  ],
+  "conditions": [
+    "Anhydrous conditions",
+    "Room temp to reflux"
+  ],
+  "products": [
+    "Aryl ketone (Ar–CO–R) + HCl"
+  ],
+  "equation": "C6H6 + CH3COCl ──(anhyd. AlCl3)──▶ C6H5COCH3 (Acetophenone) + HCl",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Benzene",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Acetophenone",
+      "width": 185,
+      "height": 128,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 61
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 95
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 112
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 95
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 61
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 118.44,
+          "y": 42
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 118.44,
+          "y": 6,
+          "lonePairs": 2
+        },
+        {
+          "id": "rg",
+          "label": "CH3",
+          "x": 151.44,
+          "y": 61
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "rg",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Acetophenone",
+        "width": 185,
+        "height": 128,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 44
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 61
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 95
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 112
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 95
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 61
+          },
+          {
+            "id": "carb",
+            "label": "C",
+            "x": 118.44,
+            "y": 42
+          },
+          {
+            "id": "o1",
+            "label": "O",
+            "x": 118.44,
+            "y": 6,
+            "lonePairs": 2
+          },
+          {
+            "id": "rg",
+            "label": "CH3",
+            "x": 151.44,
+            "y": 61
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "carb",
+            "order": 1
+          },
+          {
+            "from": "carb",
+            "to": "o1",
+            "order": 2
+          },
+          {
+            "from": "carb",
+            "to": "rg",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Hydrogen Chloride",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "Cl",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "AlCl3 abstracts Cl⁻ from RCOCl to form a resonance-stabilised acylium ion (R–C≡O⁺), which undergoes electrophilic aromatic substitution with the arene without carbocation rearrangement.",
+    "electronMovement": "RCOCl + AlCl3 → R–C≡O⁺ + AlCl4⁻ → Arene π-bond attacks acylium C → Arenium ion → Deprotonation.",
+    "intermediates": [
+      "Acylium ion (R–C≡O⁺)",
+      "Arenium (σ-complex) ion"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Acylium Ion Generation",
+        "description": "AlCl3 coordinates with Cl and generates linear resonance-stabilised acylium ion.",
+        "electronMovement": "C–Cl → AlCl4⁻"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Electrophilic Attack",
+        "description": "Arene π-electrons attack the acylium carbon to form σ-complex.",
+        "electronMovement": "Arene π → C≡O⁺"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Deprotonation",
+        "description": "AlCl4⁻ removes H⁺ to restore aromaticity; workup frees ketone from AlCl3.",
+        "electronMovement": "C–H → ring; H⁺ → HCl"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "fca-ex-1",
+      "title": "Benzene to Acetophenone",
+      "question": "What is the product when benzene reacts with acetyl chloride in the presence of anhydrous AlCl3?",
+      "reactant": "Benzene",
+      "reagent": "CH3COCl",
+      "conditions": "Anhyd. AlCl3",
+      "expectedProduct": "Acetophenone",
+      "equation": "C6H6 + CH3COCl ──(anhyd. AlCl3)──▶ C6H5COCH3 + HCl",
+      "stepByStepSolution": [
+        "CH3CO⁺ acylium ion is formed.",
+        "EAS on benzene gives acetophenone."
+      ],
+      "explanation": "Unlike alkylation, acylation introduces a deactivating –COR group, preventing polyacylation.",
+      "relevantConcept": "Mono-substitution in Friedel-Crafts acylation",
+      "commonMistake": "Predicting di-acylation.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "fca-ex-2",
+      "title": "Synthesis of n-Propylbenzene without Rearrangement",
+      "question": "How do you prepare n-propylbenzene cleanly from benzene?",
+      "reactant": "Benzene",
+      "reagent": "1. CH3CH2COCl / AlCl3  2. Zn-Hg / HCl",
+      "conditions": "Anhydrous, then Clemmensen reduction",
+      "expectedProduct": "n-Propylbenzene",
+      "equation": "C6H6 ──(CH3CH2COCl/AlCl3)──▶ C6H5COCH2CH3 ──(Zn-Hg/HCl)──▶ C6H5CH2CH2CH3",
+      "stepByStepSolution": [
+        "Direct FC alkylation with n-PrCl gives isopropylbenzene due to 1°→2° carbocation rearrangement.",
+        "Acylation with propanoyl chloride gives propiophenone (no rearrangement), then Clemmensen reduces C=O to CH2."
+      ],
+      "explanation": "Acylation + Clemmensen/Wolff-Kishner is the standard method for primary alkylbenzenes.",
+      "relevantConcept": "Avoiding carbocation rearrangement via FC acylation",
+      "commonMistake": "Using CH3CH2CH2Cl / AlCl3 directly (gives cumene).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fca-ex-3",
+      "title": "Failure with Aniline & Nitrobenzene",
+      "question": "Why does aniline NOT undergo Friedel-Crafts acylation with AlCl3?",
+      "reactant": "Aniline (C6H5NH2)",
+      "reagent": "CH3COCl / AlCl3",
+      "conditions": "Anhydrous",
+      "expectedProduct": "No ring acylation (Lewis acid-base salt forms)",
+      "equation": "C6H5NH2 + AlCl3 ──▶ C6H5NH2⁺–AlCl3⁻ (strongly deactivating)",
+      "stepByStepSolution": [
+        "Basic –NH2 forms a salt with Lewis acid AlCl3.",
+        "The resulting –NH2⁺AlCl3⁻ group is strongly electron-withdrawing and meta-directing, deactivating the ring."
+      ],
+      "explanation": "Strongly deactivated rings (–NO2, –NR3⁺, –COR) and basic amines (–NH2) fail Friedel-Crafts reactions.",
+      "relevantConcept": "Friedel-Crafts failure on aniline",
+      "commonMistake": "Predicting ortho/para-aminoacetophenone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Fails on strongly deactivated rings (–NO2, –CF3, –COR, –SO3H) and basic amines (–NH2, –NHR, –NR2).",
+    "Requires > 1 equivalent of AlCl3 because the ketone product complexes with AlCl3."
+  ],
+  "exceptions": [
+    "No carbocation rearrangement occurs because acylium ion is resonance-stabilised."
+  ],
+  "importantObservations": [
+    "No polyacylation occurs because the –COR product deactivates the ring."
+  ],
+  "relatedReactions": [
+    "friedel-crafts-alkylation",
+    "clemmensen-reduction",
+    "gattermann-koch-reaction"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry Part II, Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

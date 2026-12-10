@@ -1,0 +1,127 @@
+{
+  "reagentId": "tollens-reagent",
+  "name": "Tollens' Reagent",
+  "formula": "[Ag(NH3)2]⁺ OH⁻",
+  "abbreviation": "Tollens' Reagent",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Silver Mirror Aldehyde Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aliphatic Aldehyde",
+    "Aromatic Aldehyde",
+    "α-Hydroxy Ketone",
+    "Formic Acid"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde (Aliphatic or Aromatic)",
+      "startingExample": "PhCHO",
+      "product": "Carboxylate + Ag↓ (Silver Mirror)",
+      "productExample": "PhCOO⁻ + 2 Ag↓",
+      "conditions": "Warm, aq. NH3"
+    },
+    {
+      "startingGroup": "Simple Ketone",
+      "startingExample": "CH3COCH3",
+      "product": "No Reaction",
+      "productExample": "No Reaction",
+      "conditions": "Warm"
+    }
+  ],
+  "reactionConditions": [
+    "Ammoniacal AgNO3, warming"
+  ],
+  "mechanismSummary": "Diamminesilver(I) oxidises all aldehydes (both aliphatic and aromatic) to carboxylate ions while Ag⁺ reduces to metallic Ag mirror.",
+  "selectivity": {
+    "chemoselectivity": "Does NOT oxidise C=C bonds or simple ketones; DOES oxidise α-hydroxy ketones (fructose) via enediol tautomerism.",
+    "regioselectivity": "Aldehyde –CHO only.",
+    "stereoselectivity": "Preserves α-chiral centres under mild conditions."
+  },
+  "exceptions": [
+    "Formic acid (HCOOH), phenylhydroxylamine (PhNHOH), and α-hydroxy ketones also give positive Tollens test!"
+  ],
+  "commonExamTraps": [
+    "Thinking benzaldehyde fails Tollens test (it FAILS Fehling, NOT Tollens!).",
+    "Thinking fructose fails Tollens test (it gives positive due to base-catalysed isomerisation to glucose/mannose)."
+  ],
+  "examples": [
+    {
+      "exampleId": "tollens-reagent-ex-1",
+      "title": "Benzaldehyde vs Acetophenone",
+      "question": "Which test distinguishes benzaldehyde from acetophenone?",
+      "reactant": "PhCHO vs PhCOCH3",
+      "reagent": "Tollens' Reagent",
+      "conditions": "Tollens' reagent, warm",
+      "expectedProduct": "PhCHO gives silver mirror; PhCOCH3 gives no reaction",
+      "equation": "PhCHO + 2 [Ag(NH3)2]⁺ + 3 OH⁻ ──▶ PhCOO⁻ + 2 Ag↓ + 4 NH3 + 2 H2O",
+      "stepByStepSolution": [
+        "Aromatic aldehydes give positive Tollens test."
+      ],
+      "explanation": "NCERT Unit 12.",
+      "relevantConcept": "Tollens test",
+      "commonMistake": "Using Fehling test (both fail Fehling!).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "tollens-reagent-ex-2",
+      "title": "Fructose Positive Tollens Test",
+      "question": "Why does D-fructose (a ketose) give a positive Tollens test?",
+      "reactant": "D-Fructose",
+      "reagent": "Tollens' Reagent",
+      "conditions": "Alkaline Tollens",
+      "expectedProduct": "Silver mirror (via enediol tautomerism)",
+      "equation": "Fructose ⇌ Enediol ⇌ Glucose/Mannose ──▶ Silver mirror",
+      "stepByStepSolution": [
+        "Alkaline medium isomerises α-hydroxy ketone to aldose."
+      ],
+      "explanation": "NCERT Biomolecules.",
+      "relevantConcept": "Lobry de Bruyn–van Ekenstein",
+      "commonMistake": "Calling fructose a non-reducing sugar.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "tollens-reagent-ex-3",
+      "title": "Formic Acid vs Acetic Acid",
+      "question": "How can formic acid be distinguished from acetic acid using Tollens reagent?",
+      "reactant": "HCOOH vs CH3COOH",
+      "reagent": "Tollens' Reagent",
+      "conditions": "Warm",
+      "expectedProduct": "HCOOH reduces Tollens to Ag↓ + CO3²⁻; CH3COOH does not",
+      "equation": "HCOOH + 2 [Ag(NH3)2]⁺ + 4 OH⁻ ──▶ CO3²⁻ + 2 Ag↓ + 4 NH3 + 3 H2O",
+      "stepByStepSolution": [
+        "HCOOH contains an aldehydic H–C=O moiety."
+      ],
+      "explanation": "Classic carboxylic acid distinction.",
+      "relevantConcept": "Formic acid reducing nature",
+      "commonMistake": "Saying no carboxylic acid reacts with Tollens.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 31,
+  "examTier": "NCERT_CORE"
+}

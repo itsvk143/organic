@@ -1,0 +1,123 @@
+{
+  "reagentId": "oxone",
+  "name": "Oxone (Potassium Peroxymonosulfate)",
+  "formula": "2 KHSO5·KHSO4·K2SO4",
+  "abbreviation": "Oxone",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Sulfide Oxidation",
+    "In-situ DMDO Generation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Sulfide (RSR′)",
+    "Ketone + Alkene (generates DMDO)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Sulfide (2 eq Oxone)",
+      "startingExample": "Ph–S–CH3",
+      "product": "Sulfone",
+      "productExample": "Ph–SO2–CH3",
+      "conditions": "MeOH/H2O, 25 °C"
+    },
+    {
+      "startingGroup": "Sulfide (1 eq Oxone)",
+      "startingExample": "Ph–S–CH3",
+      "product": "Sulfoxide",
+      "productExample": "Ph–S(=O)–CH3",
+      "conditions": "MeOH/H2O, 0 °C"
+    }
+  ],
+  "reactionConditions": [
+    "MeOH / H2O or acetone / NaHCO3, 0–25 °C"
+  ],
+  "mechanismSummary": "Nucleophilic sulfur attacks the weak O–O bond of HSO5⁻; stoichiometry controls sulfoxide (1 eq) vs sulfone (2 eq). With acetone/NaHCO3 it generates DMDO.",
+  "selectivity": {
+    "chemoselectivity": "Selective for sulfur oxidation in presence of ketones/esters.",
+    "regioselectivity": "Sulfur atom.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "None."
+  ],
+  "commonExamTraps": [
+    "Over-oxidising to sulfone when 1 eq at 0 °C is specified."
+  ],
+  "examples": [
+    {
+      "exampleId": "oxone-ex-1",
+      "title": "Thioanisole to Sulfone",
+      "question": "Predict the product: PhSCH3 + excess Oxone in MeOH/H2O.",
+      "reactant": "Methyl phenyl sulfide",
+      "reagent": "Oxone",
+      "conditions": "25 °C",
+      "expectedProduct": "Methyl phenyl sulfone (PhSO2CH3)",
+      "equation": "PhSCH3 ──(2 eq Oxone)──▶ PhSO2CH3",
+      "stepByStepSolution": [
+        "Two sequential O-transfers to sulfur."
+      ],
+      "explanation": "Clean sulfone synthesis.",
+      "relevantConcept": "Oxone sulfide oxidation",
+      "commonMistake": "Cleaving the C–S bond.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "oxone-ex-2",
+      "title": "DMDO Generation",
+      "question": "What reactive epoxidising agent forms when Oxone reacts with acetone and NaHCO3?",
+      "reactant": "Acetone + Oxone",
+      "reagent": "Oxone",
+      "conditions": "NaHCO3",
+      "expectedProduct": "Dimethyldioxirane (DMDO)",
+      "equation": "Me2CO + HSO5⁻ ──▶ DMDO + HSO4⁻",
+      "stepByStepSolution": [
+        "Nucleophilic addition + ring closure forms 3-membered dioxirane."
+      ],
+      "explanation": "Standard DMDO prep.",
+      "relevantConcept": "In-situ DMDO",
+      "commonMistake": "Expecting Baeyer-Villiger.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "oxone-ex-3",
+      "title": "Julia-Kocienski Sulfone Prep",
+      "question": "Why is Oxone used in preparing Julia olefination reagents?",
+      "reactant": "Heteroaryl sulfide",
+      "reagent": "Oxone",
+      "conditions": "Oxone, MeOH/H2O",
+      "expectedProduct": "Heteroaryl sulfone",
+      "equation": "Het-S-CH2R ──(Oxone)──▶ Het-SO2-CH2R",
+      "stepByStepSolution": [
+        "Mild, avoids mCPBA acid byproducts."
+      ],
+      "explanation": "Synthetic application.",
+      "relevantConcept": "Sulfone synthesis",
+      "commonMistake": "Stopping at sulfoxide.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 238,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

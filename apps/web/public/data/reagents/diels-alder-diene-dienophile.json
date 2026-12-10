@@ -1,0 +1,130 @@
+{
+  "reagentId": "diels-alder-diene-dienophile",
+  "name": "Diels-Alder Cycloaddition System",
+  "formula": "Conjugated Diene + Dienophile / Δ",
+  "abbreviation": "Diene + Dienophile / Δ",
+  "category": "Special Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Diels-Alder Cycloaddition",
+    "[4+2] Pericyclic Reaction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Conjugated Diene",
+    "Electron-Poor Alkene",
+    "Electron-Poor Alkyne"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Buta-1,3-diene + Maleic anhydride",
+      "startingExample": "Buta-1,3-diene + Maleic anhydride",
+      "product": "cis-Cyclohex-4-ene-1,2-dicarboxylic anhydride",
+      "productExample": "cis-Cyclohex-4-ene-1,2-dicarboxylic anhydride",
+      "conditions": "Δ (thermal [4+2])"
+    },
+    {
+      "startingGroup": "Cyclopentadiene + Maleic anhydride",
+      "startingExample": "Cyclopentadiene + Maleic anhydride",
+      "product": "Endo-norbornene anhydride (major)",
+      "productExample": "Endo-norbornene anhydride (major)",
+      "conditions": "RT to 40 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Thermal (RT to 150 °C)",
+    "Optional Lewis acid (AlCl3, BF3) to accelerate"
+  ],
+  "mechanismSummary": "Concerted, stereospecific [4π + 2π] thermal cycloaddition requiring the diene in the s-cis conformation. Accelerated by electron-donating groups (EDG) on the diene and electron-withdrawing groups (EWG) on the dienophile (normal electron demand).",
+  "selectivity": {
+    "chemoselectivity": "Cyclic dienes locked in s-cis (cyclopentadiene, furan) react rapidly; dienes locked in s-trans fail completely.",
+    "regioselectivity": "1,2- (ortho) and 1,4- (para) products strongly favored over 1,3- (meta) products.",
+    "stereoselectivity": "100% syn-stereospecific (cis-dienophile -> cis-adduct; trans-dienophile -> trans-adduct); favors the kinetic ENDO adduct in bicyclic systems via secondary orbital overlap."
+  },
+  "exceptions": [
+    "Furan Diels-Alder adduct can equilibrate to the thermodynamic exo adduct upon prolonged heating (retro-Diels-Alder)."
+  ],
+  "commonExamTraps": [
+    "Trying Diels-Alder on a diene locked in the s-trans conformation.",
+    "Choosing the exo product over the kinetic endo product for cyclopentadiene + maleic anhydride."
+  ],
+  "examples": [
+    {
+      "exampleId": "diels-alder-diene-dienophile-ex-1",
+      "title": "Buta-1,3-diene + Maleic Anhydride",
+      "question": "Predict the product of buta-1,3-diene + maleic anhydride on heating.",
+      "reactant": "Buta-1,3-diene + Maleic anhydride",
+      "reagent": "Diene + Dienophile / Δ",
+      "conditions": "Δ (benzene or neat)",
+      "expectedProduct": "cis-Cyclohex-4-ene-1,2-dicarboxylic anhydride",
+      "equation": "Buta-1,3-diene + Maleic anhydride -> cis-Cyclohexene anhydride",
+      "stepByStepSolution": [
+        "Concerted [4+2] syn-addition preserves cis geometry of maleic anhydride."
+      ],
+      "explanation": "Classic stereospecific Diels-Alder reaction.",
+      "relevantConcept": "Syn-stereospecificity in [4+2] cycloaddition.",
+      "commonMistake": "Drawing the trans anhydride adduct.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "diels-alder-diene-dienophile-ex-2",
+      "title": "Endo Rule with Cyclopentadiene",
+      "question": "What is the major stereoisomer from cyclopentadiene + maleic anhydride at 25 °C?",
+      "reactant": "Cyclopentadiene + Maleic anhydride",
+      "reagent": "Diene + Dienophile / Δ",
+      "conditions": "25 °C",
+      "expectedProduct": "Endo-bicyclo[2.2.1]hept-5-ene-2,3-dicarboxylic anhydride",
+      "equation": "Cyclopentadiene + Maleic anhydride -> Endo adduct (major)",
+      "stepByStepSolution": [
+        "Secondary orbital interactions between anhydride carbonyl π-orbitals and diene C2-C3 stabilize the endo TS."
+      ],
+      "explanation": "Kinetic endo selectivity.",
+      "relevantConcept": "Alder endo rule.",
+      "commonMistake": "Predicting the less hindered exo adduct as major at 25 °C.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "diels-alder-diene-dienophile-ex-3",
+      "title": "Ortho/Para Regioselectivity",
+      "question": "Predict the major regioisomer of 2-methoxybuta-1,3-diene + methyl acrylate.",
+      "reactant": "2-Methoxybuta-1,3-diene + CH2=CHCOOMe",
+      "reagent": "Diene + Dienophile / Δ",
+      "conditions": "Δ",
+      "expectedProduct": "Methyl 4-methoxycyclohex-3-ene-1-carboxylate (\"para\")",
+      "equation": "2-OMe-diene + CH2=CHCOOMe -> 1,4-(\"para\")-adduct",
+      "stepByStepSolution": [
+        "C-1 of 2-OMe-diene is most nucleophilic (δ-); β-carbon of acrylate is most electrophilic (δ+).",
+        "Aligning them gives the 1,4-disubstituted cyclohexene."
+      ],
+      "explanation": "1,4-(\"para\") rule for 2-EDG-diene + EWG-dienophile.",
+      "relevantConcept": "Diels-Alder regioselectivity.",
+      "commonMistake": "Drawing the 1,3-(\"meta\") isomer.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 188,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,272 @@
+{
+  "reactionId": "finkelstein-reaction",
+  "name": "Finkelstein Reaction",
+  "aliases": [
+    "Halide Exchange to Alkyl Iodide"
+  ],
+  "chapter": "Organic Compounds Containing Halogens",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "Alkyl chloride (R-Cl) or Alkyl bromide (R-Br)"
+  ],
+  "reagents": [
+    "NaI in dry acetone"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Dry acetone, warm"
+  ],
+  "products": [
+    "Alkyl iodide (R-I) + NaCl↓ / NaBr↓"
+  ],
+  "equation": "CH3CH2Br + NaI ──(dry acetone)──▶ CH3CH2I + NaBr↓",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Alkyl Bromide",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "Br",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Alkyl Iodide",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "I",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Alkyl Iodide",
+        "width": 160,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 28,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "CH2",
+            "x": 80,
+            "y": 36
+          },
+          {
+            "id": "c",
+            "label": "I",
+            "x": 132,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Sodium Bromide (ppt)",
+        "width": 132,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "cat",
+            "label": "Na",
+            "x": 38,
+            "y": 38,
+            "charge": "+"
+          },
+          {
+            "id": "an",
+            "label": "Br",
+            "x": 90,
+            "y": 38,
+            "charge": "−"
+          }
+        ],
+        "bonds": []
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "SN2 halide exchange driven forward by Le Chatelier’s principle: NaI is soluble in dry acetone whereas NaCl and NaBr precipitate out.",
+    "electronMovement": "I⁻ attacks α-carbon from backside, displacing Cl⁻/Br⁻ in one step.",
+    "intermediates": [
+      "Pentacoordinate SN2 transition state"
+    ],
+    "rateDeterminingStep": "Bimolecular SN2 displacement",
+    "stereochemistry": "100% Walden inversion at chiral centers.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Backside Attack",
+        "description": "Nucleophilic I⁻ attacks R–X via SN2.",
+        "electronMovement": "I⁻ attacks α-carbon from backside, displacing Cl⁻/Br⁻ in one step."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Precipitation",
+        "description": "NaCl/NaBr precipitates in acetone, driving equilibrium to completion.",
+        "electronMovement": "I⁻ attacks α-carbon from backside, displacing Cl⁻/Br⁻ in one step."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "finkelstein-reaction-ex-1",
+      "title": "Bromoethane to Iodoethane",
+      "question": "Predict the major product when CH3CH2Br undergoes this reaction with NaI / dry acetone.",
+      "reactant": "CH3CH2Br",
+      "reagent": "NaI / dry acetone",
+      "conditions": "NaI / dry acetone",
+      "expectedProduct": "CH3CH2I + NaBr↓",
+      "equation": "CH3CH2Br --(NaI / dry acetone)--> CH3CH2I + NaBr↓",
+      "stepByStepSolution": [
+        "Treat CH3CH2Br with NaI / dry acetone.",
+        "Major product formed: CH3CH2I + NaBr↓."
+      ],
+      "explanation": "Standard NCERT halide exchange.",
+      "relevantConcept": "Bromoethane to Iodoethane",
+      "commonMistake": "Misidentifying product or stereochemistry for NaI / dry acetone.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "finkelstein-reaction-ex-2",
+      "title": "Walden Inversion",
+      "question": "Predict the major product when (R)-2-Bromobutane undergoes this reaction with NaI / dry acetone.",
+      "reactant": "(R)-2-Bromobutane",
+      "reagent": "NaI / dry acetone",
+      "conditions": "NaI / dry acetone",
+      "expectedProduct": "(S)-2-Iodobutane",
+      "equation": "(R)-2-Bromobutane --(NaI / dry acetone)--> (S)-2-Iodobutane",
+      "stepByStepSolution": [
+        "Treat (R)-2-Bromobutane with NaI / dry acetone.",
+        "Major product formed: (S)-2-Iodobutane."
+      ],
+      "explanation": "Clean SN2 inversion.",
+      "relevantConcept": "Walden Inversion",
+      "commonMistake": "Misidentifying product or stereochemistry for NaI / dry acetone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "finkelstein-reaction-ex-3",
+      "title": "3° Halide Failure",
+      "question": "Predict the major product when (CH3)3CBr undergoes this reaction with NaI / dry acetone.",
+      "reactant": "(CH3)3CBr",
+      "reagent": "NaI / dry acetone",
+      "conditions": "NaI / dry acetone",
+      "expectedProduct": "No SN2 product",
+      "equation": "(CH3)3CBr --(NaI / dry acetone)--> No SN2 product",
+      "stepByStepSolution": [
+        "Treat (CH3)3CBr with NaI / dry acetone.",
+        "Major product formed: No SN2 product."
+      ],
+      "explanation": "3° halides block SN2 backside attack.",
+      "relevantConcept": "3° Halide Failure",
+      "commonMistake": "Misidentifying product or stereochemistry for NaI / dry acetone.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Fails for 3° alkyl halides and aryl/vinyl halides."
+  ],
+  "exceptions": [
+    "Requires dry acetone so NaCl/NaBr remains insoluble."
+  ],
+  "importantObservations": [
+    "White precipitate of NaCl or NaBr confirms progress."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

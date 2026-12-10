@@ -1,0 +1,127 @@
+{
+  "reagentId": "barfoeds-reagent",
+  "name": "Barfoed's Reagent",
+  "formula": "Cu(OAc)2 / dil. CH3COOH",
+  "abbreviation": "Barfoed's Reagent",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Monosaccharide vs Disaccharide Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Reducing Monosaccharide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Reducing monosaccharide (glucose, fructose)",
+      "startingExample": "Reducing monosaccharide (glucose, fructose)",
+      "product": "Brick-red Cu2O ppt within 2–3 min",
+      "productExample": "Brick-red Cu2O ppt within 2–3 min",
+      "conditions": "Barfoed's reagent, boiling water bath"
+    },
+    {
+      "startingGroup": "Reducing disaccharide (maltose, lactose)",
+      "startingExample": "Reducing disaccharide (maltose, lactose)",
+      "product": "No ppt in 3 min (slow >10 min after hydrolysis)",
+      "productExample": "No ppt in 3 min (slow >10 min after hydrolysis)",
+      "conditions": "Barfoed's reagent, 100 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Cupric acetate in dilute acetic acid (weakly acidic)",
+    "Boiling water bath (2–3 min)"
+  ],
+  "mechanismSummary": "Weakly acidic Cu2+ is a much milder oxidant than alkaline Fehling’s/Benedict’s solution, so only fast-reacting reducing monosaccharides reduce Cu2+ to brick-red Cu2O within 2–3 minutes.",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes reducing monosaccharides (glucose) from reducing disaccharides (maltose, lactose).",
+    "regioselectivity": "Oxidizes hemiacetal/reducing end.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Prolonged boiling (>10 min) hydrolyzes disaccharides and gives a false positive."
+  ],
+  "commonExamTraps": [
+    "Confusing Fehling’s/Benedict’s (positive for BOTH glucose and maltose) with Barfoed’s (fast positive ONLY for monosaccharides)!"
+  ],
+  "examples": [
+    {
+      "exampleId": "barfoeds-reagent-ex-1",
+      "title": "Glucose vs Maltose",
+      "question": "Predict the outcome when D-Glucose vs Maltose is treated with Barfoed's Reagent.",
+      "reactant": "D-Glucose vs Maltose",
+      "reagent": "Barfoed's Reagent",
+      "conditions": "Barfoed's Reagent",
+      "expectedProduct": "Glucose gives red Cu2O ppt in 2 min; Maltose does not",
+      "equation": "D-Glucose vs Maltose --(Barfoed's Reagent)--> Glucose gives red Cu2O ppt in 2 min; Maltose does not",
+      "stepByStepSolution": [
+        "Treat D-Glucose vs Maltose with Barfoed's Reagent.",
+        "Observe Glucose gives red Cu2O ppt in 2 min; Maltose does not."
+      ],
+      "explanation": "Key test separating monosaccharides from disaccharides.",
+      "relevantConcept": "Glucose vs Maltose",
+      "commonMistake": "Misidentifying product or test observation for Barfoed's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "barfoeds-reagent-ex-2",
+      "title": "Fructose with Barfoed’s",
+      "question": "Predict the outcome when D-Fructose is treated with Barfoed's Reagent.",
+      "reactant": "D-Fructose",
+      "reagent": "Barfoed's Reagent",
+      "conditions": "Barfoed's Reagent",
+      "expectedProduct": "Red Cu2O ppt in 2 min",
+      "equation": "D-Fructose --(Barfoed's Reagent)--> Red Cu2O ppt in 2 min",
+      "stepByStepSolution": [
+        "Treat D-Fructose with Barfoed's Reagent.",
+        "Observe Red Cu2O ppt in 2 min."
+      ],
+      "explanation": "Ketose monosaccharides also test positive.",
+      "relevantConcept": "Fructose with Barfoed’s",
+      "commonMistake": "Misidentifying product or test observation for Barfoed's Reagent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "barfoeds-reagent-ex-3",
+      "title": "Sucrose",
+      "question": "Predict the outcome when Sucrose is treated with Barfoed's Reagent.",
+      "reactant": "Sucrose",
+      "reagent": "Barfoed's Reagent",
+      "conditions": "Barfoed's Reagent",
+      "expectedProduct": "Negative (non-reducing)",
+      "equation": "Sucrose --(Barfoed's Reagent)--> Negative (non-reducing)",
+      "stepByStepSolution": [
+        "Treat Sucrose with Barfoed's Reagent.",
+        "Observe Negative (non-reducing)."
+      ],
+      "explanation": "No free anomeric -OH.",
+      "relevantConcept": "Sucrose",
+      "commonMistake": "Misidentifying product or test observation for Barfoed's Reagent.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Lab Manual"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 109,
+  "examTier": "NCERT_CORE"
+}

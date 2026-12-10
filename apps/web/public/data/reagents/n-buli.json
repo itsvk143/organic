@@ -1,0 +1,135 @@
+{
+  "reagentId": "n-buli",
+  "name": "n-Butyllithium",
+  "formula": "CH3(CH2)3Li",
+  "abbreviation": "n-BuLi",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Deprotonation",
+    "Lithium-Halogen Exchange",
+    "Ortho-Lithiation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Terminal Alkyne",
+    "1,3-Dithiane",
+    "Aryl Bromide",
+    "Aryl Iodide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aryl bromide (ArBr)",
+      "startingExample": "Aryl bromide (ArBr)",
+      "product": "Aryllithium (ArLi) -> ArCOOH with CO2",
+      "productExample": "Aryllithium (ArLi) -> ArCOOH with CO2",
+      "conditions": "1. n-BuLi / THF, -78 °C, 2. CO2, 3. H3O+"
+    },
+    {
+      "startingGroup": "Terminal alkyne (RC≡CH)",
+      "startingExample": "Terminal alkyne (RC≡CH)",
+      "product": "Lithium acetylide (RC≡CLi)",
+      "productExample": "Lithium acetylide (RC≡CLi)",
+      "conditions": "n-BuLi / THF, -78 °C"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF or hexane",
+    "-78 °C (dry ice/acetone)",
+    "Inert N2/Ar atmosphere"
+  ],
+  "mechanismSummary": "Extremely strong base (conjugate acid butane pKa ≈ 50) that quantitatively deprotonates terminal alkynes (pKa ≈ 25), 1,3-dithianes (pKa ≈ 31), and ortho-protons adjacent to directing groups. Performs rapid lithium-halogen exchange on ArBr/ArI at -78 °C.",
+  "selectivity": {
+    "chemoselectivity": "Lithium-halogen exchange at -78 °C outcompetes nucleophilic attack on many electrophiles and generates n-BuBr.",
+    "regioselectivity": "Directed ortho-metallation (DoM) places Li ortho to -OMe, -CONR2, or -NHBoc groups.",
+    "stereoselectivity": "Vinyl halides undergo lithium-halogen exchange with complete retention of double-bond geometry."
+  },
+  "exceptions": [
+    "Reacts violently with air and moisture; THF itself is slowly deprotonated above 0 °C."
+  ],
+  "commonExamTraps": [
+    "Thinking n-BuLi acts as a nucleophile on ArBr via SN2—instead it performs rapid Li-Br exchange to give ArLi + n-BuBr."
+  ],
+  "examples": [
+    {
+      "exampleId": "n-buli-ex-1",
+      "title": "Lithium-Halogen Exchange + Carboxylation",
+      "question": "Convert bromobenzene to benzoic acid using n-BuLi.",
+      "reactant": "PhBr",
+      "reagent": "n-BuLi",
+      "conditions": "1. n-BuLi / THF, -78 °C; 2. CO2; 3. H3O+",
+      "expectedProduct": "Benzoic acid (PhCOOH)",
+      "equation": "PhBr -> PhLi -> PhCOOLi -> PhCOOH",
+      "stepByStepSolution": [
+        "n-BuLi exchanges with PhBr at -78 °C to form PhLi.",
+        "PhLi attacks solid CO2 (dry ice).",
+        "Acid workup yields benzoic acid."
+      ],
+      "explanation": "Equilibrium favors the more stable sp2 carbanion (PhLi) over sp3 (n-BuLi).",
+      "relevantConcept": "Lithium-halogen exchange driven by carbanion stability.",
+      "commonMistake": "Writing butylbenzene (Wurtz-like coupling) at -78 °C.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "n-buli-ex-2",
+      "title": "1,3-Dithiane Deprotonation",
+      "question": "What role does n-BuLi play in Corey-Seebach umpolung?",
+      "reactant": "2-Phenyl-1,3-dithiane",
+      "reagent": "n-BuLi",
+      "conditions": "n-BuLi / THF, -30 °C",
+      "expectedProduct": "2-Lithio-2-phenyl-1,3-dithiane",
+      "equation": "PhCH(S2C3H6) + n-BuLi -> PhCLi(S2C3H6) + BuH",
+      "stepByStepSolution": [
+        "n-BuLi removes the acidic C-2 proton stabilized by two sulfur atoms.",
+        "Generates an acyl anion equivalent."
+      ],
+      "explanation": "pKa of dithiane C-2 H (~31) is far lower than butane (~50).",
+      "relevantConcept": "Umpolung carbanion generation.",
+      "commonMistake": "Expecting ring opening of the dithiane.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "n-buli-ex-3",
+      "title": "Terminal Alkyne Alkylation",
+      "question": "Predict the product of HC≡CCH3 + 1. n-BuLi, 2. CH3CH2Br.",
+      "reactant": "Propyne",
+      "reagent": "n-BuLi",
+      "conditions": "1. n-BuLi / THF, -78 °C; 2. EtBr",
+      "expectedProduct": "Pent-2-yne (CH3C≡CCH2CH3)",
+      "equation": "CH3C≡CH + n-BuLi + EtBr -> CH3C≡CCH2CH3",
+      "stepByStepSolution": [
+        "n-BuLi deprotonates terminal alkyne.",
+        "Acetylide performs SN2 on ethyl bromide."
+      ],
+      "explanation": "Clean C-C bond formation on terminal alkynes.",
+      "relevantConcept": "Alkyne deprotonation and SN2 alkylation.",
+      "commonMistake": "Deprotonating the methyl group instead of the sp C-H.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 170,
+  "examTier": "JEE_MAIN_ADV"
+}

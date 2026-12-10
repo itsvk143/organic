@@ -1,0 +1,377 @@
+{
+  "reactionId": "fries-rearrangement",
+  "name": "Fries Rearrangement",
+  "aliases": [
+    "Phenolic Ester Acyl Migration"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "Phenyl ester (ArOCOR)"
+  ],
+  "reagents": [
+    "Anhydrous AlCl3"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "25–60 °C (para major) or ≥ 160 °C (ortho major), then H2O"
+  ],
+  "products": [
+    "o- and p-Hydroxyaryl ketones"
+  ],
+  "equation": "C6H5OCOCH3 ──(AlCl3, Δ)──▶ o- & p-HOC6H4COCH3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Phenyl Acetate",
+      "width": 205,
+      "height": 128,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 61
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 95
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 112
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 95
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 61
+        },
+        {
+          "id": "o_link",
+          "label": "O",
+          "x": 117.44,
+          "y": 61
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 149.44,
+          "y": 43
+        },
+        {
+          "id": "o_carb",
+          "label": "O",
+          "x": 149.44,
+          "y": 9,
+          "lonePairs": 2
+        },
+        {
+          "id": "rg",
+          "label": "CH3",
+          "x": 181.44,
+          "y": 61
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o_link",
+          "order": 1
+        },
+        {
+          "from": "o_link",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o_carb",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "rg",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "o-Hydroxyacetophenone",
+      "width": 185,
+      "height": 128,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 44
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 61
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 95
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 112
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 95
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 61
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 118.44,
+          "y": 42
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 118.44,
+          "y": 6,
+          "lonePairs": 2
+        },
+        {
+          "id": "rg",
+          "label": "CH3",
+          "x": 151.44,
+          "y": 61
+        },
+        {
+          "id": "ortho",
+          "label": "OH",
+          "x": 56,
+          "y": 8
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "rg",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "ortho",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "AlCl3 cleaves the phenolic ester into an acylium-AlCl3 complex and aluminium phenoxide, which recombine via EAS; low temp favors kinetic para, high temp favors chelated ortho.",
+    "electronMovement": "ArO–COR + AlCl3 → ArOAlCl2 + RCO⁺ → EAS at ortho/para → H2O.",
+    "intermediates": [
+      "Acylium ion (RCO+)",
+      "Phenoxide-AlCl2 complex"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Cleavage",
+        "description": "AlCl3 generates acylium ion from phenyl ester.",
+        "electronMovement": "ArO–COR + AlCl3 → ArOAlCl2 + RCO⁺ → EAS at ortho/para → H2O.",
+        "intermediate": "RCO+"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Acyl Migration",
+        "description": "Ring attacks acylium at ortho (high T) or para (low T).",
+        "electronMovement": "ArO–COR + AlCl3 → ArOAlCl2 + RCO⁺ → EAS at ortho/para → H2O."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "fries-rearrangement-ex-1",
+      "title": "High-Temp Ortho Selectivity",
+      "question": "Predict the major product when Phenyl acetate (165 °C) undergoes this reaction with Anhyd. AlCl3, Δ.",
+      "reactant": "Phenyl acetate (165 °C)",
+      "reagent": "Anhyd. AlCl3, Δ",
+      "conditions": "Anhyd. AlCl3, Δ",
+      "expectedProduct": "o-Hydroxyacetophenone (major)",
+      "equation": "Phenyl acetate (165 °C) --(Anhyd. AlCl3, Δ)--> o-Hydroxyacetophenone (major)",
+      "stepByStepSolution": [
+        "Treat Phenyl acetate (165 °C) with Anhyd. AlCl3, Δ.",
+        "Major product formed: o-Hydroxyacetophenone (major)."
+      ],
+      "explanation": "Thermodynamic chelation control.",
+      "relevantConcept": "High-Temp Ortho Selectivity",
+      "commonMistake": "Misidentifying product or stereochemistry for Anhyd. AlCl3, Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fries-rearrangement-ex-2",
+      "title": "Low-Temp Para Selectivity",
+      "question": "Predict the major product when Phenyl acetate (25 °C, CS2) undergoes this reaction with Anhyd. AlCl3, Δ.",
+      "reactant": "Phenyl acetate (25 °C, CS2)",
+      "reagent": "Anhyd. AlCl3, Δ",
+      "conditions": "Anhyd. AlCl3, Δ",
+      "expectedProduct": "p-Hydroxyacetophenone (major)",
+      "equation": "Phenyl acetate (25 °C, CS2) --(Anhyd. AlCl3, Δ)--> p-Hydroxyacetophenone (major)",
+      "stepByStepSolution": [
+        "Treat Phenyl acetate (25 °C, CS2) with Anhyd. AlCl3, Δ.",
+        "Major product formed: p-Hydroxyacetophenone (major)."
+      ],
+      "explanation": "Kinetic steric control.",
+      "relevantConcept": "Low-Temp Para Selectivity",
+      "commonMistake": "Misidentifying product or stereochemistry for Anhyd. AlCl3, Δ.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "fries-rearrangement-ex-3",
+      "title": "Separation by Steam Distillation",
+      "question": "Predict the major product when o- + p-Hydroxyacetophenone undergoes this reaction with Anhyd. AlCl3, Δ.",
+      "reactant": "o- + p-Hydroxyacetophenone",
+      "reagent": "Anhyd. AlCl3, Δ",
+      "conditions": "Anhyd. AlCl3, Δ",
+      "expectedProduct": "o-Isomer distills over",
+      "equation": "o- + p-Hydroxyacetophenone --(Anhyd. AlCl3, Δ)--> o-Isomer distills over",
+      "stepByStepSolution": [
+        "Treat o- + p-Hydroxyacetophenone with Anhyd. AlCl3, Δ.",
+        "Major product formed: o-Isomer distills over."
+      ],
+      "explanation": "Intramolecular H-bonding lowers bp of ortho.",
+      "relevantConcept": "Separation by Steam Distillation",
+      "commonMistake": "Misidentifying product or stereochemistry for Anhyd. AlCl3, Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Fails if strongly deactivating groups (-NO2) are on the phenolic ring."
+  ],
+  "exceptions": [
+    "Photo-Fries (UV light) works without AlCl3."
+  ],
+  "importantObservations": [
+    "Temperature-controlled regioselectivity (low T = para, high T = ortho)."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

@@ -1,0 +1,447 @@
+{
+  "reactionId": "cumene-process",
+  "name": "Cumene Process (Hock Process)",
+  "aliases": [
+    "Industrial Phenol Synthesis from Cumene"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Alcohols, Ethers and Phenols",
+  "reactants": [
+    "Cumene (Isopropylbenzene, C6H5CH(CH3)2)"
+  ],
+  "reagents": [
+    "1. O2 (air oxidation)",
+    "2. Dilute H2SO4 / H3O+"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "363–403 K air oxidation, then acid hydrolysis"
+  ],
+  "products": [
+    "Phenol (C6H5OH)",
+    "Acetone (CH3COCH3)"
+  ],
+  "equation": "C6H5CH(CH3)2 + O2 ──▶ C6H5C(CH3)2OOH ──(H3O⁺)──▶ C6H5OH + CH3COCH3",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Cumene (Isopropylbenzene)",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "CH(CH3)2",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Phenol",
+      "width": 160,
+      "height": 100,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 33
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 67
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 67
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 33
+        },
+        {
+          "id": "sub",
+          "label": "OH",
+          "x": 117.44,
+          "y": 33
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": "aromatic"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": "aromatic"
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": "aromatic"
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Phenol",
+        "width": 160,
+        "height": 100,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 56,
+            "y": 16
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 85.44,
+            "y": 33
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 85.44,
+            "y": 67
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 56,
+            "y": 84
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 26.56,
+            "y": 67
+          },
+          {
+            "id": "c6",
+            "label": "•",
+            "x": 26.56,
+            "y": 33
+          },
+          {
+            "id": "sub",
+            "label": "OH",
+            "x": 117.44,
+            "y": 33
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": "aromatic"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": "aromatic"
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "order": "aromatic"
+          },
+          {
+            "from": "c6",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "sub",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Acetone",
+        "width": 150,
+        "height": 80,
+        "nodes": [
+          {
+            "id": "l",
+            "label": "CH3",
+            "x": 26,
+            "y": 54
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 74,
+            "y": 54
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 74,
+            "y": 18
+          },
+          {
+            "id": "r",
+            "label": "CH3",
+            "x": 122,
+            "y": 54
+          }
+        ],
+        "bonds": [
+          {
+            "from": "l",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Benzylic autoxidation forms cumene hydroperoxide; acid-catalyzed protonation of the terminal –OH and 1,2-phenyl migration to the electron-deficient oxygen (eliminating H2O) yields a resonance-stabilized oxocarbenium ion, which hydrolyzes to phenol and acetone.",
+    "electronMovement": "Autoxidation at benzylic C–H → Cumene hydroperoxide → 1,2-Ph shift → PhOH + Me2C=O.",
+    "intermediates": [
+      "Cumene hydroperoxide",
+      "Hemiacetal intermediate"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Air Oxidation",
+        "description": "Benzylic radical oxidation inserts O2 into tertiary C–H.",
+        "electronMovement": "Autoxidation at benzylic C–H → Cumene hydroperoxide → 1,2-Ph shift → PhOH + Me2C=O.",
+        "intermediate": "Cumene hydroperoxide"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Acid-Catalyzed Hock Cleavage",
+        "description": "1,2-Phenyl migration + hydrolysis yields phenol and acetone.",
+        "electronMovement": "Autoxidation at benzylic C–H → Cumene hydroperoxide → 1,2-Ph shift → PhOH + Me2C=O."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "cumene-process-ex-1",
+      "title": "Industrial Phenol & Acetone",
+      "question": "Predict the major product when Isopropylbenzene (Cumene) undergoes Cumene Process (Hock Process) with 1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+.",
+      "reactant": "Isopropylbenzene (Cumene)",
+      "reagent": "1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+",
+      "conditions": "363–403 K air oxidation, then acid hydrolysis",
+      "expectedProduct": "Phenol + Propanone (Acetone)",
+      "equation": "Isopropylbenzene (Cumene) --(1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+)--> Phenol + Propanone (Acetone)",
+      "stepByStepSolution": [
+        "Treat Isopropylbenzene (Cumene) with 1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+.",
+        "Major product: Phenol + Propanone (Acetone)."
+      ],
+      "explanation": "Primary industrial method for manufacturing both phenol and acetone simultaneously.",
+      "relevantConcept": "Industrial Phenol & Acetone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cumene Process (Hock Process).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "cumene-process-ex-2",
+      "title": "18O-Labeling Proof",
+      "question": "Predict the major product when Cumene + 18O2 undergoes Cumene Process (Hock Process) with 1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+.",
+      "reactant": "Cumene + 18O2",
+      "reagent": "1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+",
+      "conditions": "363–403 K air oxidation, then acid hydrolysis",
+      "expectedProduct": "Phenol (18OH) + Acetone",
+      "equation": "Cumene + 18O2 --(1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+)--> Phenol (18OH) + Acetone",
+      "stepByStepSolution": [
+        "Treat Cumene + 18O2 with 1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+.",
+        "Major product: Phenol (18OH) + Acetone."
+      ],
+      "explanation": "Phenyl migrates onto the labeled peroxide oxygen, so 18O ends up in phenol.",
+      "relevantConcept": "18O-Labeling Proof",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cumene Process (Hock Process).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "cumene-process-ex-3",
+      "title": "Synthesis of Cumene",
+      "question": "Predict the major product when Benzene + Propene (H3PO4) undergoes Cumene Process (Hock Process) with 1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+.",
+      "reactant": "Benzene + Propene (H3PO4)",
+      "reagent": "1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+",
+      "conditions": "363–403 K air oxidation, then acid hydrolysis",
+      "expectedProduct": "Cumene (Isopropylbenzene)",
+      "equation": "Benzene + Propene (H3PO4) --(1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+)--> Cumene (Isopropylbenzene)",
+      "stepByStepSolution": [
+        "Treat Benzene + Propene (H3PO4) with 1. O2 (air oxidation), 2. Dilute H2SO4 / H3O+.",
+        "Major product: Cumene (Isopropylbenzene)."
+      ],
+      "explanation": "Friedel–Crafts alkylation of benzene with propene generates the cumene feedstock.",
+      "relevantConcept": "Synthesis of Cumene",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Cumene Process (Hock Process).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "limitations": [
+    "Requires tertiary benzylic C–H for selective hydroperoxide formation."
+  ],
+  "exceptions": [
+    "Produces two valuable NCERT products (phenol + acetone) in 1:1 molar ratio."
+  ],
+  "importantObservations": [
+    "NCERT Class 12 Alcohols, Phenols and Ethers cornerstone industrial process."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Alcohols, Phenols and Ethers"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

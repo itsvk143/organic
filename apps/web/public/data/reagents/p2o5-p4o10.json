@@ -1,0 +1,131 @@
+{
+  "reagentId": "p2o5-p4o10",
+  "name": "Phosphorus Pentoxide",
+  "formula": "P4O10 (P2O5)",
+  "abbreviation": "P2O5 / P4O10",
+  "category": "Dehydrating Agents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Dehydration",
+    "Nitrile Synthesis",
+    "Anhydride Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Primary Amide",
+    "Carboxylic Acid",
+    "Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Primary amide (RCONH2)",
+      "startingExample": "Primary amide (RCONH2)",
+      "product": "Nitrile (RCN)",
+      "productExample": "Nitrile (RCN)",
+      "conditions": "P2O5, Δ"
+    },
+    {
+      "startingGroup": "2 Carboxylic acid (RCOOH)",
+      "startingExample": "2 Carboxylic acid (RCOOH)",
+      "product": "Acid anhydride ((RCO)2O)",
+      "productExample": "Acid anhydride ((RCO)2O)",
+      "conditions": "P2O5, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous P4O10",
+    "Heat (Δ)"
+  ],
+  "mechanismSummary": "Powerful dehydrating agent that abstracts H2O irreversibly from primary amides to form nitriles, from carboxylic acids to anhydrides, and from HNO3 to N2O5.",
+  "selectivity": {
+    "chemoselectivity": "Strong affinity for water; dehydrates amides, aldoximes, and acids.",
+    "regioselectivity": "Intramolecular dehydration of 1,4/1,5-diacids gives cyclic anhydrides.",
+    "stereoselectivity": "Achiral sp nitrile or planar anhydride."
+  },
+  "exceptions": [
+    "Can char sensitive substrates at high temperature."
+  ],
+  "commonExamTraps": [
+    "Thinking P2O5 + RCOOH gives RCOCl—it gives the anhydride (RCO)2O!"
+  ],
+  "examples": [
+    {
+      "exampleId": "p2o5-p4o10-ex-1",
+      "title": "Acetamide to Acetonitrile",
+      "question": "Predict the major product when CH3CONH2 is treated with P2O5 / Δ.",
+      "reactant": "CH3CONH2",
+      "reagent": "P2O5 / P4O10",
+      "conditions": "P2O5 / Δ",
+      "expectedProduct": "CH3CN + H2O",
+      "equation": "CH3CONH2 --(P2O5 / Δ)--> CH3CN + H2O",
+      "stepByStepSolution": [
+        "Apply P2O5 / Δ under standard conditions to CH3CONH2.",
+        "Obtain CH3CN + H2O."
+      ],
+      "explanation": "Strong dehydration of primary amide.",
+      "relevantConcept": "Acetamide to Acetonitrile",
+      "commonMistake": "Confusing selectivity or stoichiometry of P2O5 / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "p2o5-p4o10-ex-2",
+      "title": "Acetic Acid to Acetic Anhydride",
+      "question": "Predict the major product when 2 CH3COOH is treated with P2O5 / Δ.",
+      "reactant": "2 CH3COOH",
+      "reagent": "P2O5 / P4O10",
+      "conditions": "P2O5 / Δ",
+      "expectedProduct": "(CH3CO)2O",
+      "equation": "2 CH3COOH --(P2O5 / Δ)--> (CH3CO)2O",
+      "stepByStepSolution": [
+        "Apply P2O5 / Δ under standard conditions to 2 CH3COOH.",
+        "Obtain (CH3CO)2O."
+      ],
+      "explanation": "Removes water between two carboxylic acid molecules.",
+      "relevantConcept": "Acetic Acid to Acetic Anhydride",
+      "commonMistake": "Confusing selectivity or stoichiometry of P2O5 / Δ.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "p2o5-p4o10-ex-3",
+      "title": "Phthalic Acid to Phthalic Anhydride",
+      "question": "Predict the major product when Phthalic acid is treated with P2O5 / Δ.",
+      "reactant": "Phthalic acid",
+      "reagent": "P2O5 / P4O10",
+      "conditions": "P2O5 / Δ",
+      "expectedProduct": "Phthalic anhydride",
+      "equation": "Phthalic acid --(P2O5 / Δ)--> Phthalic anhydride",
+      "stepByStepSolution": [
+        "Apply P2O5 / Δ under standard conditions to Phthalic acid.",
+        "Obtain Phthalic anhydride."
+      ],
+      "explanation": "Clean cyclic anhydride formation.",
+      "relevantConcept": "Phthalic Acid to Phthalic Anhydride",
+      "commonMistake": "Confusing selectivity or stoichiometry of P2O5 / Δ.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 87,
+  "examTier": "NCERT_CORE"
+}

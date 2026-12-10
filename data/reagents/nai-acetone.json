@@ -1,0 +1,124 @@
+{
+  "reagentId": "nai-acetone",
+  "name": "Sodium Iodide in Dry Acetone (Finkelstein)",
+  "formula": "NaI / Dry Acetone",
+  "abbreviation": "NaI / Acetone",
+  "category": "Substitution Reagents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Finkelstein Halogen Exchange (SN2)"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alkyl Chloride/Bromide",
+    "2° Alkyl Chloride/Bromide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Alkyl Bromide / Chloride",
+      "startingExample": "CH3CH2Br",
+      "product": "Alkyl Iodide + NaBr↓",
+      "productExample": "CH3CH2I + NaBr↓",
+      "conditions": "Dry acetone, Δ"
+    },
+    {
+      "startingGroup": "Chiral 2° Bromide",
+      "startingExample": "(R)-2-Bromobutane",
+      "product": "(S)-2-Iodobutane (Inversion)",
+      "productExample": "(S)-2-Iodobutane",
+      "conditions": "NaI / acetone"
+    }
+  ],
+  "reactionConditions": [
+    "Dry acetone, room temp to reflux"
+  ],
+  "mechanismSummary": "Concerted SN2 displacement of Cl⁻/Br⁻ by I⁻; driven irreversibly forward because NaCl and NaBr are insoluble in acetone and precipitate out, whereas NaI is soluble.",
+  "selectivity": {
+    "chemoselectivity": "Reactivity: 1° > 2° >> 3° (3° halides and aryl/vinyl halides fail).",
+    "regioselectivity": "Halogen-bearing carbon.",
+    "stereoselectivity": "100% SN2 Inversion."
+  },
+  "exceptions": [
+    "Vicinal dibromides undergo E2-like debromination with NaI/acetone to give alkenes + I2!"
+  ],
+  "commonExamTraps": [
+    "Applying Finkelstein to aryl halides (ArBr) or 3° halides."
+  ],
+  "examples": [
+    {
+      "exampleId": "nai-acetone-ex-1",
+      "title": "Bromoethane to Iodoethane",
+      "question": "Predict the product: CH3CH2Br + NaI / dry acetone.",
+      "reactant": "Bromoethane",
+      "reagent": "NaI / Acetone",
+      "conditions": "Dry acetone",
+      "expectedProduct": "Iodoethane + NaBr↓",
+      "equation": "CH3CH2Br + NaI ──(acetone)──▶ CH3CH2I + NaBr↓",
+      "stepByStepSolution": [
+        "NaBr precipitates out, shifting equilibrium right."
+      ],
+      "explanation": "NCERT Unit 10 Finkelstein reaction.",
+      "relevantConcept": "Finkelstein reaction",
+      "commonMistake": "Writing no reaction.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nai-acetone-ex-2",
+      "title": "Stereochemical Inversion",
+      "question": "Predict configuration: (R)-2-bromobutane + NaI / acetone.",
+      "reactant": "(R)-2-Bromobutane",
+      "reagent": "NaI / Acetone",
+      "conditions": "Acetone",
+      "expectedProduct": "(S)-2-Iodobutane",
+      "equation": "(R)-RBr + I⁻ ──▶ (S)-RI + Br⁻",
+      "stepByStepSolution": [
+        "SN2 backside attack."
+      ],
+      "explanation": "100% inversion.",
+      "relevantConcept": "SN2 Finkelstein",
+      "commonMistake": "Predicting racemisation.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nai-acetone-ex-3",
+      "title": "vic-Dibromide Exception",
+      "question": "What happens when meso-2,3-dibromobutane is heated with NaI in acetone?",
+      "reactant": "meso-2,3-Dibromobutane",
+      "reagent": "NaI / Acetone",
+      "conditions": "NaI / acetone, Δ",
+      "expectedProduct": "trans-But-2-ene + I2 + 2 NaBr",
+      "equation": "meso-2,3-Dibromobutane + 2 NaI ──▶ trans-But-2-ene + I2 + 2 NaBr",
+      "stepByStepSolution": [
+        "I⁻ attacks Br⁺ triggering concerted anti-elimination!"
+      ],
+      "explanation": "Classic JEE Advanced trap.",
+      "relevantConcept": "Iodide-induced anti-elimination",
+      "commonMistake": "Writing 2,3-diiodobutane.",
+      "difficulty": "Advanced",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Haloalkanes and Haloarenes"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 10"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 129,
+  "examTier": "JEE_MAIN_ADV"
+}

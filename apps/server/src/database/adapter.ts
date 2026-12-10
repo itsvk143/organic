@@ -500,3 +500,7 @@ export class LocalJsonDatabaseAdapter implements DatabaseAdapter {
 }
 
 export const dbAdapter: DatabaseAdapter = new LocalJsonDatabaseAdapter();
+
+export async function ensureDatabaseReady(): Promise<void> {
+  // Local JSON database initializes synchronously on first read.
+}

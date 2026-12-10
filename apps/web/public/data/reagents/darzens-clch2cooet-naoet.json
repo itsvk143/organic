@@ -1,0 +1,130 @@
+{
+  "reagentId": "darzens-clch2cooet-naoet",
+  "name": "Darzens Glycidic Ester Reagent",
+  "formula": "ClCH2COOEt / NaOEt",
+  "abbreviation": "ClCH2COOEt / NaOEt",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Darzens Condensation",
+    "Epoxide Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "Aldehyde",
+    "Ketone"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "Aldehyde / Ketone",
+      "product": "α,β-Epoxy ester (glycidic ester)",
+      "productExample": "α,β-Epoxy ester (glycidic ester)",
+      "conditions": "ClCH2COOEt, NaOEt"
+    },
+    {
+      "startingGroup": "Glycidic ester",
+      "startingExample": "Glycidic ester",
+      "product": "Homologated aldehyde/ketone (+1 C)",
+      "productExample": "Homologated aldehyde/ketone (+1 C)",
+      "conditions": "1. NaOH/H2O, 2. H3O+, Δ (-CO2)"
+    }
+  ],
+  "reactionConditions": [
+    "NaOEt or t-BuOK",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Base generates an α-chloro ester enolate that adds to an aldehyde or ketone, followed by intramolecular SN2 displacement of Cl- by the alkoxide to form an α,β-epoxy ester (glycidic ester). Hydrolysis and decarboxylation yield a 1-carbon homologated aldehyde or ketone.",
+  "selectivity": {
+    "chemoselectivity": "Works cleanly with both aldehydes and ketones.",
+    "regioselectivity": "Enolate forms strictly at the α-chloro carbon.",
+    "stereoselectivity": "Often favors trans-glycidic esters."
+  },
+  "exceptions": [
+    "Do not confuse Darzens glycidic ester condensation with Darzens halogenation (SOCl2/Py)."
+  ],
+  "commonExamTraps": [
+    "Forgetting that hydrolysis + decarboxylation of the glycidic ester gives a homologated aldehyde/ketone (not an alcohol)."
+  ],
+  "examples": [
+    {
+      "exampleId": "darzens-clch2cooet-naoet-ex-1",
+      "title": "Acetophenone Glycidic Ester Formation",
+      "question": "Predict the product of PhCOCH3 + ClCH2COOEt with NaOEt.",
+      "reactant": "PhCOCH3",
+      "reagent": "ClCH2COOEt / NaOEt",
+      "conditions": "ClCH2COOEt / NaOEt",
+      "expectedProduct": "Ethyl 3-methyl-3-phenyloxirane-2-carboxylate",
+      "equation": "PhCOCH3 + ClCH2COOEt -> Ethyl 3-methyl-3-phenyloxirane-2-carboxylate + NaCl",
+      "stepByStepSolution": [
+        "NaOEt deprotonates ClCH2COOEt.",
+        "Enolate attacks PhCOCH3.",
+        "Alkoxide displaces Cl- via 3-exo-tet SN2."
+      ],
+      "explanation": "Classic Darzens glycidic ester synthesis.",
+      "relevantConcept": "Darzens condensation.",
+      "commonMistake": "Expecting Claisen condensation.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "darzens-clch2cooet-naoet-ex-2",
+      "title": "One-Carbon Homologation to Aldehyde",
+      "question": "What is the final product when ethyl 3-methyl-3-phenyloxirane-2-carboxylate is treated with (1) NaOH, (2) H3O+, Δ?",
+      "reactant": "Ethyl 3-methyl-3-phenyloxirane-2-carboxylate",
+      "reagent": "ClCH2COOEt / NaOEt",
+      "conditions": "1. NaOH, 2. H3O+, Δ",
+      "expectedProduct": "2-Phenylpropanal (PhCH(CH3)CHO) + CO2",
+      "equation": "Glycidic ester -> PhCH(CH3)CHO + CO2 + EtOH",
+      "stepByStepSolution": [
+        "Saponification + acidification gives glycidic acid.",
+        "Thermal decarboxylation + ring opening/tautomerization yields 2-phenylpropanal."
+      ],
+      "explanation": "Converts a ketone into a 1-carbon-extended aldehyde.",
+      "relevantConcept": "Darzens ketone-to-aldehyde homologation.",
+      "commonMistake": "Expecting a carboxylic acid to remain.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "darzens-clch2cooet-naoet-ex-3",
+      "title": "Cyclohexanone Darzens Condensation",
+      "question": "Predict the spiro-epoxide from cyclohexanone + ClCH2COOEt / t-BuOK.",
+      "reactant": "Cyclohexanone",
+      "reagent": "ClCH2COOEt / NaOEt",
+      "conditions": "ClCH2COOEt / t-BuOK",
+      "expectedProduct": "Ethyl 1-oxaspiro[2.5]octane-2-carboxylate",
+      "equation": "Cyclohexanone + ClCH2COOEt -> Spiro glycidic ester",
+      "stepByStepSolution": [
+        "Aldol-like addition followed by intramolecular Cl- displacement closes the spiro-oxirane."
+      ],
+      "explanation": "Efficient spiro-epoxide synthesis.",
+      "relevantConcept": "Darzens spiro-epoxidation.",
+      "commonMistake": "Expecting α-chlorination of cyclohexanone.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg",
+    "March Advanced Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 272,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

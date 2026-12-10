@@ -1,0 +1,274 @@
+{
+  "reactionId": "hell-volhard-zelinsky",
+  "name": "Hell-Volhard-Zelinsky (HVZ) Reaction",
+  "aliases": [
+    "α-Halogenation of Carboxylic Acids"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Carboxylic acid having α-hydrogen (R–CH2–COOH)"
+  ],
+  "reagents": [
+    "X2 (Cl2 or Br2) + Red Phosphorus (P4)"
+  ],
+  "catalysts": [
+    "Small amount of Red P (forms PX3)"
+  ],
+  "conditions": [
+    "Followed by H2O hydrolysis"
+  ],
+  "products": [
+    "α-Halo carboxylic acid (R–CH(X)–COOH)"
+  ],
+  "equation": "R–CH2–COOH ──(1. X2 / Red P, 2. H2O)──▶ R–CH(X)–COOH",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Carboxylic Acid",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "RCH2",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "OH",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "α-Bromo Carboxylic Acid",
+      "width": 205,
+      "height": 118,
+      "nodes": [
+        {
+          "id": "r",
+          "label": "R",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "id": "ca",
+          "label": "C",
+          "x": 66,
+          "y": 58
+        },
+        {
+          "id": "h",
+          "label": "H",
+          "x": 66,
+          "y": 18
+        },
+        {
+          "id": "br",
+          "label": "Br",
+          "x": 66,
+          "y": 98
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 118,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 118,
+          "y": 18,
+          "lonePairs": 2
+        },
+        {
+          "id": "oh",
+          "label": "OH",
+          "x": 168,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "r",
+          "to": "ca",
+          "order": 1
+        },
+        {
+          "from": "ca",
+          "to": "h",
+          "order": 1
+        },
+        {
+          "from": "ca",
+          "to": "br",
+          "order": 1
+        },
+        {
+          "from": "ca",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "oh",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Red P + X2 forms PX3, which converts a small amount of RCH2COOH to acyl halide RCH2COX. Acyl halide enolises readily (unlike the free acid), undergoes α-halogenation, and exchanges with remaining acid.",
+    "electronMovement": "RCH2COOH → RCH2COBr → Enol (RCH=C(OH)Br) → Br2 attack → RCH(Br)COBr → H2O → RCH(Br)COOH.",
+    "intermediates": [
+      "Acyl halide (RCH2COX)",
+      "Enol of acyl halide"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Acyl Halide Formation",
+        "description": "Red P + Br2 → PBr3 converts RCH2COOH to RCH2COBr.",
+        "electronMovement": "OH replaced by Br"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Enolisation & α-Bromination",
+        "description": "RCH2COBr tautomerises to enol and reacts with Br2 at α-C.",
+        "electronMovement": "Enol π → Br2"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Hydrolysis",
+        "description": "Water hydrolyses α-bromoacyl bromide to α-bromocarboxylic acid.",
+        "electronMovement": "H2O → C=O"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "hvz-ex-1",
+      "title": "Propanoic Acid to 2-Bromopropanoic Acid",
+      "question": "Predict the product when propanoic acid reacts with Br2 and Red P followed by H2O.",
+      "reactant": "CH3CH2COOH",
+      "reagent": "1. Br2 / Red P  2. H2O",
+      "conditions": "Warm",
+      "expectedProduct": "2-Bromopropanoic acid (CH3CH(Br)COOH)",
+      "equation": "CH3CH2COOH ──(Br2/Red P, H2O)──▶ CH3CH(Br)COOH",
+      "stepByStepSolution": [
+        "Substitution occurs exclusively at the α-carbon (C-2)."
+      ],
+      "explanation": "β-carbon is untouched.",
+      "relevantConcept": "Regioselective α-halogenation",
+      "commonMistake": "Substituting at C-3 (β-carbon).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hvz-ex-2",
+      "title": "Acetic Acid to Glycine",
+      "question": "How is acetic acid converted to glycine (2-aminoethanoic acid)?",
+      "reactant": "CH3COOH",
+      "reagent": "1. Cl2 / Red P, H2O  2. Excess NH3",
+      "conditions": "Two-step",
+      "expectedProduct": "Glycine (NH2CH2COOH)",
+      "equation": "CH3COOH ──(Cl2/Red P)──▶ ClCH2COOH ──(NH3 excess)──▶ NH2CH2COOH",
+      "stepByStepSolution": [
+        "HVZ gives chloroacetic acid.",
+        "SN2 with excess NH3 yields glycine."
+      ],
+      "explanation": "Classic route to α-amino acids.",
+      "relevantConcept": "HVZ + amination to α-amino acid",
+      "commonMistake": "Attempting direct amination of acetic acid.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hvz-ex-3",
+      "title": "Formic Acid & Trimethylacetic Acid",
+      "question": "Which of the following does NOT give HVZ reaction: Acetic acid, Propanoic acid, or 2,2-Dimethylpropanoic acid?",
+      "reactant": "(CH3)3CCOOH",
+      "reagent": "Br2 / Red P",
+      "conditions": "Warm",
+      "expectedProduct": "2,2-Dimethylpropanoic acid (no α-H)",
+      "equation": "(CH3)3CCOOH + Br2 / Red P ──▶ No α-bromination",
+      "stepByStepSolution": [
+        "HVZ strictly requires at least one α-hydrogen."
+      ],
+      "explanation": "HCOOH, PhCOOH, and (CH3)3CCOOH lack α-H.",
+      "relevantConcept": "α-H requirement in HVZ",
+      "commonMistake": "Brominating the methyl groups of (CH3)3CCOOH.",
+      "difficulty": "Easy",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires α-hydrogen (formic acid, benzoic acid, pivalic acid do not react)."
+  ],
+  "exceptions": [
+    "With excess X2, di- and tri-α-halogenation can occur if multiple α-Hs are present."
+  ],
+  "importantObservations": [
+    "Only catalytic Red P is needed because of acyl-halide/acid exchange."
+  ],
+  "relatedReactions": [
+    "aldol-condensation"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

@@ -1,0 +1,314 @@
+{
+  "reactionId": "hofmann-bromamide-degradation",
+  "name": "Hofmann Bromamide Degradation",
+  "aliases": [
+    "Hofmann Rearrangement"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Primary amide (R–CONH2)"
+  ],
+  "reagents": [
+    "Br2 + NaOH (or KOH, 4 eq)"
+  ],
+  "catalysts": [
+    "OH⁻"
+  ],
+  "conditions": [
+    "Warming (343 K)"
+  ],
+  "products": [
+    "Primary amine (R–NH2) with ONE CARBON LESS",
+    "Na2CO3 + 2 NaBr + 2 H2O"
+  ],
+  "equation": "R–CONH2 + Br2 + 4 NaOH  ──▶  R–NH2 + Na2CO3 + 2 NaBr + 2 H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "1° Amide",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "NH2",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "1° Amine (-1 C)",
+      "width": 136,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 34,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "NH2",
+          "x": 102,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "1° Amine (-1 C)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "NH2",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Sodium Carbonate",
+        "width": 124,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "s",
+            "label": "Na2CO3",
+            "x": 62,
+            "y": 38
+          }
+        ],
+        "bonds": []
+      },
+      {
+        "title": "Sodium Bromide (2 eq)",
+        "width": 132,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "cat",
+            "label": "Na",
+            "x": 38,
+            "y": 38,
+            "charge": "+"
+          },
+          {
+            "id": "an",
+            "label": "Br",
+            "x": 90,
+            "y": 38,
+            "charge": "−"
+          }
+        ],
+        "bonds": []
+      },
+      {
+        "title": "Water (2 eq)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "N-bromination of the primary amide followed by deprotonation triggers concerted 1,2-alkyl/aryl migration from C to N with loss of Br⁻, forming an isocyanate (R–N=C=O) that hydrolyses and decarboxylates to R–NH2.",
+    "electronMovement": "RCONH2 → RCONHBr → RCON⁻Br → R migrates to N as Br⁻ leaves → R–N=C=O → Hydrolysis → R–NH2 + CO3²⁻.",
+    "intermediates": [
+      "N-Bromoamide",
+      "Isocyanate (R–N=C=O)",
+      "Carbamic acid (R–NH–COOH)"
+    ],
+    "rateDeterminingStep": "Concerted 1,2-migration of R group with loss of Br⁻",
+    "stereochemistry": "100% RETENTION of configuration at the migrating chiral carbon.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "N-Bromination",
+        "description": "Base + Br2 converts RCONH2 to RCONHBr.",
+        "electronMovement": "NH2 → Br2"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Concerted Migration to Isocyanate",
+        "description": "Deprotonation of RCONHBr triggers 1,2-shift of R to N with Br⁻ departure.",
+        "electronMovement": "R–C bond → N; N–Br → Br⁻"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Isocyanate Hydrolysis",
+        "description": "OH⁻ hydrolyses R–N=C=O to carbamic acid, which loses CO2 (as CO3²⁻) to give R–NH2.",
+        "electronMovement": "OH⁻ → N=C=O; decarboxylation"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "hof-ex-1",
+      "title": "Propanamide to Ethanamine",
+      "question": "What amine is formed when propanamide is treated with Br2 and aqueous NaOH?",
+      "reactant": "CH3CH2CONH2",
+      "reagent": "Br2 + 4 NaOH",
+      "conditions": "Warm",
+      "expectedProduct": "Ethanamine (CH3CH2NH2)",
+      "equation": "CH3CH2CONH2 + Br2 + 4 NaOH ──▶ CH3CH2NH2 + Na2CO3 + 2 NaBr + 2 H2O",
+      "stepByStepSolution": [
+        "The carbonyl carbon is lost as Na2CO3.",
+        "The ethyl group migrates to nitrogen, giving CH3CH2NH2."
+      ],
+      "explanation": "Step-down reaction: reduces carbon chain length by 1.",
+      "relevantConcept": "Step-down synthesis of primary amines",
+      "commonMistake": "Writing propan-1-amine (keeping 3 carbons).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "hof-ex-2",
+      "title": "Stereochemistry of Migrating Chiral Group",
+      "question": "What is the configuration of the amine formed from (R)-2-phenylpropanamide via Hofmann degradation?",
+      "reactant": "(R)-PhCH(CH3)CONH2",
+      "reagent": "Br2 / NaOH",
+      "conditions": "Warm",
+      "expectedProduct": "(R)-1-Phenylethanamine (Retention)",
+      "equation": "(R)-PhCH(CH3)CONH2 ──(Br2/NaOH)──▶ (R)-PhCH(CH3)NH2",
+      "stepByStepSolution": [
+        "The 1,2-shift is concerted and intramolecular, occurring on the same face.",
+        "Configuration at the chiral centre is completely retained."
+      ],
+      "explanation": "No free carbocation or radical forms at the migrating carbon.",
+      "relevantConcept": "Retention of configuration in 1,2-shifts",
+      "commonMistake": "Predicting racemisation or inversion.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "hof-ex-3",
+      "title": "Alcoholic Solvent Variation (Carbamate)",
+      "question": "If Hofmann degradation is carried out with Br2 and NaOCH3 in CH3OH, what product is isolated?",
+      "reactant": "RCONH2",
+      "reagent": "Br2 + NaOCH3 / CH3OH",
+      "conditions": "Warm",
+      "expectedProduct": "Methyl carbamate (Urethane: R–NH–COOCH3)",
+      "equation": "RCONH2 + Br2 + 2 NaOMe ──▶ RNHCOOMe + 2 NaBr + MeOH",
+      "stepByStepSolution": [
+        "Isocyanate intermediate R–N=C=O is trapped by CH3OH instead of H2O."
+      ],
+      "explanation": "Trapping by alcohol confirms the isocyanate intermediate.",
+      "relevantConcept": "Isocyanate trapping in Hofmann rearrangement",
+      "commonMistake": "Predicting RNH2 in anhydrous methanol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "Works ONLY for primary (1°) amides (RCONH2), not 2° or 3° amides."
+  ],
+  "exceptions": [
+    "Substituents on migrating aryl group: electron-donating groups accelerate the migration."
+  ],
+  "importantObservations": [
+    "4 moles of NaOH and 1 mole of Br2 are consumed per mole of amide."
+  ],
+  "relatedReactions": [
+    "curtius-rearrangement",
+    "gabriel-phthalimide-synthesis"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 13"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z"
+}

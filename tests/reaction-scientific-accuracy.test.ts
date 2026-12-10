@@ -230,4 +230,91 @@ describe('Complete 86-Reaction Scientific & Structural Accuracy Audit', () => {
     expect(ox.structures.productDiagrams).toHaveLength(2);
     expect(ox.examples.length).toBeGreaterThanOrEqual(3);
   });
+
+  it('enforces global graph connectivity, valency, and explicit functional groups across all 295 reaction diagrams', () => {
+    const forbiddenCondensed = new Set([
+      'CH2OH', 'COCH3', 'OCOCH3', 'COOH', 'COOCH3', 'COOEt', 'COOC2H5',
+      'CONH2', 'SO2Cl', 'SO2NH2', 'CH(OH)', 'Me2C', 'CMe2', 'NCO', 'CO',
+    ]);
+
+    let checked = 0;
+    for (const rxn of NAMED_REACTIONS) {
+      const s = rxn.structures;
+      const diagrams = [
+        ...(s.reactantDiagrams || (s.reactantDiagram ? [s.reactantDiagram] : [])),
+        ...(s.intermediateDiagram ? [s.intermediateDiagram] : []),
+        ...(s.productDiagrams || (s.productDiagram ? [s.productDiagram] : [])),
+      ];
+      for (const spec of diagrams) {
+        checked++;
+        const nodeMap = new Map(spec.nodes.map((n) => [n.id, n]));
+        const deg = new Map<string, number>();
+        const bondSum = new Map<string, number>();
+        for (const n of spec.nodes) {
+          deg.set(n.id, 0);
+          bondSum.set(n.id, 0);
+          expect(forbiddenCondensed.has(n.label.trim()), `${rxn.reactionId} "${spec.title}" has condensed "${n.label}"`).toBe(false);
+        }
+        const seen = new Set<string>();
+        for (const b of spec.bonds) {
+          expect(nodeMap.has(b.from), `${rxn.reactionId} missing bond.from ${b.from}`).toBe(true);
+          expect(nodeMap.has(b.to), `${rxn.reactionId} missing bond.to ${b.to}`).toBe(true);
+          expect(b.from === b.to, `${rxn.reactionId} self-loop ${b.from}`).toBe(false);
+          const key = [b.from, b.to].sort().join('--');
+          expect(seen.has(key), `${rxn.reactionId} duplicate bond ${key}`).toBe(false);
+          seen.add(key);
+          deg.set(b.from, (deg.get(b.from) || 0) + 1);
+          deg.set(b.to, (deg.get(b.to) || 0) + 1);
+          const w = b.order === 'dashed' ? 0.5 : b.order === 'wedge' ? 1 : b.order;
+          bondSum.set(b.from, (bondSum.get(b.from) || 0) + w);
+          bondSum.set(b.to, (bondSum.get(b.to) || 0) + w);
+        }
+        if (spec.nodes.length > 1) {
+          for (const n of spec.nodes) {
+            if (!n.charge) {
+              expect(deg.get(n.id), `${rxn.reactionId} "${spec.title}" isolated node ${n.id}`).toBeGreaterThan(0);
+            }
+          }
+        }
+        for (const n of spec.nodes) {
+          if (!n.charge) {
+            const sum = bondSum.get(n.id) || 0;
+            if (n.label === 'C') expect(sum, `${rxn.reactionId} C overvalent`).toBeLessThanOrEqual(4.01);
+            if (n.label === 'O') expect(sum, `${rxn.reactionId} O overvalent`).toBeLessThanOrEqual(2.01);
+          }
+        }
+      }
+    }
+    expect(checked).toBeGreaterThanOrEqual(295);
+  });
+
+  it('verifies repaired conjugated dienes, cyclohexene, enone, but-1-ene, octalone, and explicit carbonyls', () => {
+    const da = NAMED_REACTIONS.find((r) => r.reactionId === 'diels-alder-reaction')!;
+    const butadiene = da.structures.reactantDiagrams![0];
+    expect(butadiene.bonds.filter((b) => b.order === 2)).toHaveLength(2);
+    const cyclohexene = da.structures.productDiagram!;
+    expect(cyclohexene.nodes).toHaveLength(6);
+    expect(cyclohexene.nodes.some((n) => n.label === 'O')).toBe(false);
+    expect(cyclohexene.bonds.filter((b) => b.order === 2)).toHaveLength(1);
+
+    const mich = NAMED_REACTIONS.find((r) => r.reactionId === 'michael-addition')!;
+    const enone = mich.structures.reactantDiagram!;
+    expect(enone.bonds.some((b) => b.from === 'a' && b.to === 'b' && b.order === 2)).toBe(true);
+    expect(enone.bonds.some((b) => b.from === 'b' && b.to === 'c' && b.order === 1)).toBe(true);
+    expect(enone.bonds.some((b) => b.from === 'c' && b.to === 'o' && b.order === 2)).toBe(true);
+
+    const hof = NAMED_REACTIONS.find((r) => r.reactionId === 'hofmann-elimination')!;
+    const but1ene = hof.structures.productDiagrams![0];
+    expect(but1ene.bonds.some((b) => b.from === 'a' && b.to === 'b' && b.order === 2)).toBe(true);
+    expect(but1ene.bonds.some((b) => b.from === 'b' && b.to === 'c' && b.order === 1)).toBe(true);
+
+    const rob = NAMED_REACTIONS.find((r) => r.reactionId === 'robinson-annulation')!;
+    const octalone = rob.structures.productDiagrams![0];
+    expect(octalone.nodes.filter((n) => n.label === '•')).toHaveLength(10);
+    expect(octalone.nodes.some((n) => n.label === 'O')).toBe(true);
+
+    const wm = NAMED_REACTIONS.find((r) => r.reactionId === 'wagner-meerwein-rearrangement')!;
+    const alkene = wm.structures.productDiagrams![0];
+    expect(alkene.bonds.some((b) => b.from === 'a' && b.to === 'b' && b.order === 2)).toBe(true);
+  });
 });

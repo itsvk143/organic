@@ -1,0 +1,130 @@
+{
+  "reagentId": "chichibabin-knh2",
+  "name": "Potassium Amide (Chichibabin Reaction)",
+  "formula": "KNH2 or NaNH2 / liq. NH3 or Δ",
+  "abbreviation": "NaNH2 (Chichibabin)",
+  "category": "Aromatic Substitution Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "Chichibabin Amination",
+    "Nucleophilic Aromatic Substitution"
+  ],
+  "compatibleFunctionalGroups": [
+    "Pyridine",
+    "Quinoline"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Pyridine",
+      "startingExample": "Pyridine",
+      "product": "2-Aminopyridine + H2↑",
+      "productExample": "2-Aminopyridine + H2↑",
+      "conditions": "1. NaNH2 / dimethylaniline, 110 °C, 2. H2O"
+    },
+    {
+      "startingGroup": "Quinoline",
+      "startingExample": "Quinoline",
+      "product": "2-Aminoquinoline",
+      "productExample": "2-Aminoquinoline",
+      "conditions": "1. KNH2 / liq. NH3, 2. H2O"
+    }
+  ],
+  "reactionConditions": [
+    "NaNH2 or KNH2",
+    "100–130 °C (or liq. NH3 with KMnO4 oxidant)",
+    "H2O workup"
+  ],
+  "mechanismSummary": "Pyridine is electron-deficient at C-2 and C-4 (like a nitrobenzene). Amide (NH2-) attacks C-2 via addition-elimination (SNAr/AE) to expel H- (which reacts with the newly formed -NH2 proton to evolve H2 gas), yielding 2-aminopyridine.",
+  "selectivity": {
+    "chemoselectivity": "Selective for π-deficient aza-heterocycles (pyridine, quinoline, isoquinoline).",
+    "regioselectivity": "Attacks C-2 (ortho to N) preferentially; attacks C-4 only if both C-2 and C-6 are blocked.",
+    "stereoselectivity": "Planar heteroaromatic."
+  },
+  "exceptions": [
+    "If 2,6-lutidine is used, neither C-2 nor C-6 is open, so C-4 amination is slow."
+  ],
+  "commonExamTraps": [
+    "Thinking pyridine undergoes EAS at C-2—pyridine undergoes EAS at C-3, but NUCLEOPHILIC Chichibabin amination at C-2!"
+  ],
+  "examples": [
+    {
+      "exampleId": "chichibabin-knh2-ex-1",
+      "title": "Pyridine to 2-Aminopyridine",
+      "question": "Predict the major product when Pyridine is treated with NaNH2 (Chichibabin).",
+      "reactant": "Pyridine",
+      "reagent": "NaNH2 (Chichibabin)",
+      "conditions": "NaNH2 (Chichibabin)",
+      "expectedProduct": "2-Aminopyridine + H2↑",
+      "equation": "Pyridine --(NaNH2 (Chichibabin))--> 2-Aminopyridine + H2↑",
+      "stepByStepSolution": [
+        "Apply NaNH2 (Chichibabin) under standard conditions to Pyridine.",
+        "Obtain 2-Aminopyridine + H2↑."
+      ],
+      "explanation": "Nucleophilic attack at C-2 ortho to ring N.",
+      "relevantConcept": "Pyridine to 2-Aminopyridine",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNH2 (Chichibabin).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "chichibabin-knh2-ex-2",
+      "title": "Quinoline Amination",
+      "question": "Predict the major product when Quinoline is treated with NaNH2 (Chichibabin).",
+      "reactant": "Quinoline",
+      "reagent": "NaNH2 (Chichibabin)",
+      "conditions": "NaNH2 (Chichibabin)",
+      "expectedProduct": "2-Aminoquinoline",
+      "equation": "Quinoline --(NaNH2 (Chichibabin))--> 2-Aminoquinoline",
+      "stepByStepSolution": [
+        "Apply NaNH2 (Chichibabin) under standard conditions to Quinoline.",
+        "Obtain 2-Aminoquinoline."
+      ],
+      "explanation": "C-2 is most electrophilic site.",
+      "relevantConcept": "Quinoline Amination",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNH2 (Chichibabin).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "chichibabin-knh2-ex-3",
+      "title": "Blocked C-2/C-6 Pyridine",
+      "question": "Predict the major product when 2,6-Dimethylpyridine is treated with NaNH2 (Chichibabin).",
+      "reactant": "2,6-Dimethylpyridine",
+      "reagent": "NaNH2 (Chichibabin)",
+      "conditions": "NaNH2 (Chichibabin)",
+      "expectedProduct": "4-Amino-2,6-dimethylpyridine (slow)",
+      "equation": "2,6-Dimethylpyridine --(NaNH2 (Chichibabin))--> 4-Amino-2,6-dimethylpyridine (slow)",
+      "stepByStepSolution": [
+        "Apply NaNH2 (Chichibabin) under standard conditions to 2,6-Dimethylpyridine.",
+        "Obtain 4-Amino-2,6-dimethylpyridine (slow)."
+      ],
+      "explanation": "Falls back to C-4.",
+      "relevantConcept": "Blocked C-2/C-6 Pyridine",
+      "commonMistake": "Confusing selectivity or stoichiometry of NaNH2 (Chichibabin).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Joule & Mills Heterocyclic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 282,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

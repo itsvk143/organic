@@ -1,0 +1,133 @@
+{
+  "reagentId": "cu-573k",
+  "name": "Heated Copper / Silver (573 K)",
+  "formula": "Cu / 573 K (300 °C)",
+  "abbreviation": "Cu / 573 K",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Catalytic Dehydrogenation",
+    "Dehydration (3° Alcohol)"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "3° Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alcohol",
+      "startingExample": "CH3CH2OH",
+      "product": "Aldehyde + H2",
+      "productExample": "CH3CHO + H2",
+      "conditions": "Cu, 573 K"
+    },
+    {
+      "startingGroup": "2° Alcohol",
+      "startingExample": "CH3CH(OH)CH3",
+      "product": "Ketone + H2",
+      "productExample": "CH3COCH3 + H2",
+      "conditions": "Cu, 573 K"
+    },
+    {
+      "startingGroup": "3° Alcohol",
+      "startingExample": "(CH3)3COH",
+      "product": "Alkene + H2O (DEHYDRATION)",
+      "productExample": "(CH3)2C=CH2 + H2O",
+      "conditions": "Cu, 573 K"
+    }
+  ],
+  "reactionConditions": [
+    "Vapor phase over Cu at 573 K (300 °C)"
+  ],
+  "mechanismSummary": "1° and 2° alcohols lose H2 (dehydrogenation) to give aldehydes and ketones; 3° alcohols have no α-H, so they undergo dehydration to alkenes.",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes 1°, 2°, and 3° alcohols by product class.",
+    "regioselectivity": "Zaitsev alkene for 3° alcohols.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "3° alcohols do NOT oxidise; they dehydrate!"
+  ],
+  "commonExamTraps": [
+    "Writing \"No reaction\" for 3° alcohol + Cu/573 K (it dehydrates to an alkene!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "cu-573k-ex-1",
+      "title": "tert-Butyl Alcohol with Cu/573 K",
+      "question": "Predict the product: (CH3)3COH + Cu at 573 K.",
+      "reactant": "2-Methylpropan-2-ol",
+      "reagent": "Cu / 573 K",
+      "conditions": "573 K",
+      "expectedProduct": "2-Methylpropene + H2O",
+      "equation": "(CH3)3COH ──(Cu / 573 K)──▶ (CH3)2C=CH2 + H2O",
+      "stepByStepSolution": [
+        "No α-H on carbinol carbon → dehydration instead of dehydrogenation."
+      ],
+      "explanation": "Direct NCERT Class 12 Unit 11 question!",
+      "relevantConcept": "3° alcohol dehydration on Cu",
+      "commonMistake": "Writing \"No reaction\".",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "cu-573k-ex-2",
+      "title": "Propan-1-ol to Propanal",
+      "question": "Predict the product: CH3CH2CH2OH + Cu / 573 K.",
+      "reactant": "Propan-1-ol",
+      "reagent": "Cu / 573 K",
+      "conditions": "573 K",
+      "expectedProduct": "Propanal + H2",
+      "equation": "CH3CH2CH2OH ──(Cu / 573 K)──▶ CH3CH2CHO + H2",
+      "stepByStepSolution": [
+        "1° alcohol dehydrogenates cleanly to aldehyde."
+      ],
+      "explanation": "Industrial aldehyde prep.",
+      "relevantConcept": "1° alcohol dehydrogenation",
+      "commonMistake": "Writing propanoic acid.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "cu-573k-ex-3",
+      "title": "Propan-2-ol to Propanone",
+      "question": "Predict the product: CH3CH(OH)CH3 + Cu / 573 K.",
+      "reactant": "Propan-2-ol",
+      "reagent": "Cu / 573 K",
+      "conditions": "573 K",
+      "expectedProduct": "Propanone + H2",
+      "equation": "CH3CH(OH)CH3 ──(Cu / 573 K)──▶ CH3COCH3 + H2",
+      "stepByStepSolution": [
+        "2° alcohol dehydrogenates to ketone."
+      ],
+      "explanation": "NCERT Unit 11.",
+      "relevantConcept": "2° alcohol dehydrogenation",
+      "commonMistake": "Writing propene.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Alcohols, Phenols and Ethers"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 11"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 30,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,374 @@
+{
+  "reactionId": "syn-addition-oso4",
+  "name": "Osmium Tetroxide Hydroxylation (Upjohn / Osmate)",
+  "aliases": [
+    "OsO4 Syn-Dihydroxylation"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Syn-Addition Reagents",
+  "reactants": [
+    "Alkene"
+  ],
+  "reagents": [
+    "1. OsO4 / pyridine (or cat. OsO4 / NMO)",
+    "2. NaHSO3 / H2O"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "RT, acetone/H2O or t-BuOH"
+  ],
+  "products": [
+    "cis-1,2-Diol"
+  ],
+  "equation": "Alkene + OsO4 ──▶ Cyclic osmate ester ──(NaHSO3 / H2O)──▶ cis-1,2-Diol",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Cyclohexene",
+      "width": 120,
+      "height": 95,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 60,
+          "y": 14
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 92,
+          "y": 32
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 92,
+          "y": 66
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 60,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 28,
+          "y": 66
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 28,
+          "y": 32
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 2
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Cyclic Osmate(VI) Ester",
+      "width": 145,
+      "height": 85,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "C",
+          "x": 46,
+          "y": 60
+        },
+        {
+          "id": "c2",
+          "label": "C",
+          "x": 96,
+          "y": 60
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 46,
+          "y": 30
+        },
+        {
+          "id": "o2",
+          "label": "O",
+          "x": 96,
+          "y": 30
+        },
+        {
+          "id": "os",
+          "label": "OsO2",
+          "x": 71,
+          "y": 14
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "o1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o2",
+          "order": 1
+        },
+        {
+          "from": "o1",
+          "to": "os",
+          "order": 1
+        },
+        {
+          "from": "o2",
+          "to": "os",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "cis-Cyclohexane-1,2-diol",
+      "width": 140,
+      "height": 95,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 14
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 86,
+          "y": 32
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 86,
+          "y": 66
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 84
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26,
+          "y": 66
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26,
+          "y": 32
+        },
+        {
+          "id": "o1",
+          "label": "OH",
+          "x": 118,
+          "y": 24
+        },
+        {
+          "id": "o2",
+          "label": "OH",
+          "x": 118,
+          "y": 74
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "o1",
+          "order": "wedge"
+        },
+        {
+          "from": "c3",
+          "to": "o2",
+          "order": "wedge"
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Concerted [3+2] cycloaddition of OsO4 forms a cyclic osmate(VI) ester; reductive hydrolysis with NaHSO3 (or catalytic NMO reoxidation) yields a cis-1,2-diol without over-oxidation.",
+    "electronMovement": "OsO4 adds syn across C=C → Cyclic osmate ester → NaHSO3/H2O.",
+    "intermediates": [
+      "Cyclic osmate(VI) ester"
+    ],
+    "stereochemistry": "100% stereospecific SYN-dihydroxylation (CSM / TSR applies).",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Cyclic Osmate Ester",
+        "description": "OsO4 adds syn to the alkene.",
+        "electronMovement": "OsO4 adds syn across C=C → Cyclic osmate ester → NaHSO3/H2O.",
+        "intermediate": "Cyclic osmate ester"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydrolysis",
+        "description": "NaHSO3/H2O releases cis-1,2-diol.",
+        "electronMovement": "OsO4 adds syn across C=C → Cyclic osmate ester → NaHSO3/H2O."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "syn-addition-oso4-ex-1",
+      "title": "Cyclopentene + OsO4 / NMO",
+      "question": "Predict the stereochemical and major product when Cyclopentene reacts with 1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O.",
+      "reactant": "Cyclopentene",
+      "reagent": "1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O",
+      "conditions": "RT, acetone/H2O or t-BuOH",
+      "expectedProduct": "cis-Cyclopentane-1,2-diol",
+      "equation": "Cyclopentene --(1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O)--> cis-Cyclopentane-1,2-diol",
+      "stepByStepSolution": [
+        "Treat Cyclopentene with 1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O.",
+        "Product: cis-Cyclopentane-1,2-diol."
+      ],
+      "explanation": "High-yielding syn-dihydroxylation.",
+      "relevantConcept": "Cyclopentene + OsO4 / NMO",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Osmium Tetroxide Hydroxylation (Upjohn / Osmate).",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-oso4-ex-2",
+      "title": "cis-But-2-ene (CSM)",
+      "question": "Predict the stereochemical and major product when cis-But-2-ene reacts with 1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O.",
+      "reactant": "cis-But-2-ene",
+      "reagent": "1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O",
+      "conditions": "RT, acetone/H2O or t-BuOH",
+      "expectedProduct": "meso-Butane-2,3-diol",
+      "equation": "cis-But-2-ene --(1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O)--> meso-Butane-2,3-diol",
+      "stepByStepSolution": [
+        "Treat cis-But-2-ene with 1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O.",
+        "Product: meso-Butane-2,3-diol."
+      ],
+      "explanation": "Cis + Syn = Meso.",
+      "relevantConcept": "cis-But-2-ene (CSM)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Osmium Tetroxide Hydroxylation (Upjohn / Osmate).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "syn-addition-oso4-ex-3",
+      "title": "trans-But-2-ene (TSR)",
+      "question": "Predict the stereochemical and major product when trans-But-2-ene reacts with 1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O.",
+      "reactant": "trans-But-2-ene",
+      "reagent": "1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O",
+      "conditions": "RT, acetone/H2O or t-BuOH",
+      "expectedProduct": "(±)-Butane-2,3-diol",
+      "equation": "trans-But-2-ene --(1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O)--> (±)-Butane-2,3-diol",
+      "stepByStepSolution": [
+        "Treat trans-But-2-ene with 1. OsO4 / pyridine (or cat. OsO4 / NMO), 2. NaHSO3 / H2O.",
+        "Product: (±)-Butane-2,3-diol."
+      ],
+      "explanation": "Trans + Syn = Racemic.",
+      "relevantConcept": "trans-But-2-ene (TSR)",
+      "commonMistake": "Misapplying syn/anti stereochemistry or CAR/TAM rule in Osmium Tetroxide Hydroxylation (Upjohn / Osmate).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "limitations": [
+    "OsO4 is toxic and volatile; catalytic OsO4 + NMO (Upjohn) minimizes usage."
+  ],
+  "exceptions": [
+    "Does not over-oxidize diols unlike hot KMnO4."
+  ],
+  "importantObservations": [
+    "Gold-standard syn-dihydroxylation in organic synthesis."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

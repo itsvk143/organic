@@ -1,0 +1,131 @@
+{
+  "reagentId": "lihmbs-nahmds",
+  "name": "Lithium / Sodium Hexamethyldisilazide",
+  "formula": "LiN(SiMe3)2 / NaN(SiMe3)2",
+  "abbreviation": "LiHMDS / NaHMDS",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Controlled Enolate Formation",
+    "Wittig Ylide Generation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Ketone",
+    "Ester",
+    "Lactone",
+    "Phosphonium Salt"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Ketone / Lactone",
+      "startingExample": "Ketone / Lactone",
+      "product": "Enolate (kinetic at -78 °C)",
+      "productExample": "Enolate (kinetic at -78 °C)",
+      "conditions": "LiHMDS, THF, -78 °C"
+    },
+    {
+      "startingGroup": "Ph3P+CH2R Br-",
+      "startingExample": "Ph3P+CH2R Br-",
+      "product": "Salt-free unstabilized Wittig ylide (Z-selective)",
+      "productExample": "Salt-free unstabilized Wittig ylide (Z-selective)",
+      "conditions": "NaHMDS or KHMDS, THF"
+    }
+  ],
+  "reactionConditions": [
+    "Anhydrous THF or toluene",
+    "-78 °C to 0 °C"
+  ],
+  "mechanismSummary": "Mildly weaker than LDA (pKa HN(SiMe3)2 ≈ 26) yet strongly non-nucleophilic silylamide bases; ideal for generating ester/lactone enolates and salt-free Z-selective Wittig ylides.",
+  "selectivity": {
+    "chemoselectivity": "Tolerates sensitive substrates better than n-BuLi.",
+    "regioselectivity": "Kinetic α-deprotonation at -78 °C.",
+    "stereoselectivity": "NaHMDS/KHMDS in Still-Gennari or salt-free Wittig favors (Z)-alkenes."
+  },
+  "exceptions": [
+    "Weaker than LDA (pKa 26 vs 36), so very weakly acidic C-H (pKa > 28) may not deprotonate quantitatively."
+  ],
+  "commonExamTraps": [
+    "Thinking LiHMDS is stronger than LDA—LDA (pKa 36) is 10 orders of magnitude more basic than LiHMDS (pKa 26)."
+  ],
+  "examples": [
+    {
+      "exampleId": "lihmbs-nahmds-ex-1",
+      "title": "Salt-Free Z-Wittig Olefination",
+      "question": "Predict the major product when PhCHO + Ph3P+CH2Et Br- + NaHMDS is treated with LiHMDS / NaHMDS.",
+      "reactant": "PhCHO + Ph3P+CH2Et Br- + NaHMDS",
+      "reagent": "LiHMDS / NaHMDS",
+      "conditions": "LiHMDS / NaHMDS",
+      "expectedProduct": "(Z)-1-Phenylbut-1-ene",
+      "equation": "PhCHO + Ph3P+CH2Et Br- + NaHMDS --(LiHMDS / NaHMDS)--> (Z)-1-Phenylbut-1-ene",
+      "stepByStepSolution": [
+        "Apply LiHMDS / NaHMDS under standard conditions to PhCHO + Ph3P+CH2Et Br- + NaHMDS.",
+        "Obtain (Z)-1-Phenylbut-1-ene."
+      ],
+      "explanation": "K+/Na+ HMDS gives high Z-selectivity.",
+      "relevantConcept": "Salt-Free Z-Wittig Olefination",
+      "commonMistake": "Confusing selectivity or stoichiometry of LiHMDS / NaHMDS.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lihmbs-nahmds-ex-2",
+      "title": "Lactone α-Alkylation",
+      "question": "Predict the major product when γ-Butyrolactone + 1. LiHMDS, 2. MeI is treated with LiHMDS / NaHMDS.",
+      "reactant": "γ-Butyrolactone + 1. LiHMDS, 2. MeI",
+      "reagent": "LiHMDS / NaHMDS",
+      "conditions": "LiHMDS / NaHMDS",
+      "expectedProduct": "α-Methyl-γ-butyrolactone",
+      "equation": "γ-Butyrolactone + 1. LiHMDS, 2. MeI --(LiHMDS / NaHMDS)--> α-Methyl-γ-butyrolactone",
+      "stepByStepSolution": [
+        "Apply LiHMDS / NaHMDS under standard conditions to γ-Butyrolactone + 1. LiHMDS, 2. MeI.",
+        "Obtain α-Methyl-γ-butyrolactone."
+      ],
+      "explanation": "Clean enolate without ring opening.",
+      "relevantConcept": "Lactone α-Alkylation",
+      "commonMistake": "Confusing selectivity or stoichiometry of LiHMDS / NaHMDS.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "lihmbs-nahmds-ex-3",
+      "title": "Still-Gennari Z-HWE",
+      "question": "Predict the major product when Aldehyde + (CF3CH2O)2P(O)CH2COOMe + KHMDS is treated with LiHMDS / NaHMDS.",
+      "reactant": "Aldehyde + (CF3CH2O)2P(O)CH2COOMe + KHMDS",
+      "reagent": "LiHMDS / NaHMDS",
+      "conditions": "LiHMDS / NaHMDS",
+      "expectedProduct": "(Z)-α,β-Unsaturated ester",
+      "equation": "Aldehyde + (CF3CH2O)2P(O)CH2COOMe + KHMDS --(LiHMDS / NaHMDS)--> (Z)-α,β-Unsaturated ester",
+      "stepByStepSolution": [
+        "Apply LiHMDS / NaHMDS under standard conditions to Aldehyde + (CF3CH2O)2P(O)CH2COOMe + KHMDS.",
+        "Obtain (Z)-α,β-Unsaturated ester."
+      ],
+      "explanation": "KHMDS/18-crown-6 gives Z-alkene.",
+      "relevantConcept": "Still-Gennari Z-HWE",
+      "commonMistake": "Confusing selectivity or stoichiometry of LiHMDS / NaHMDS.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 283,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

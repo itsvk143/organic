@@ -1,0 +1,132 @@
+{
+  "reagentId": "sodium-acetylide-naccr",
+  "name": "Sodium Acetylide",
+  "formula": "NaC≡CR",
+  "abbreviation": "NaC≡CR",
+  "category": "Organometallic Reagents",
+  "redoxProperty": "Nucleophilic",
+  "reactionType": [
+    "SN2 Alkylation",
+    "Carbonyl Addition"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alkyl Halide",
+    "Aldehyde",
+    "Ketone",
+    "Epoxide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Alkyl halide (R'CH2Br)",
+      "startingExample": "1° Alkyl halide (R'CH2Br)",
+      "product": "Internal/terminal alkyne (R'CH2C≡CR)",
+      "productExample": "Internal/terminal alkyne (R'CH2C≡CR)",
+      "conditions": "liq. NH3 or THF"
+    },
+    {
+      "startingGroup": "Aldehyde / Ketone",
+      "startingExample": "Aldehyde / Ketone",
+      "product": "Propargylic alcohol",
+      "productExample": "Propargylic alcohol",
+      "conditions": "1. liq. NH3, 2. H3O+"
+    }
+  ],
+  "reactionConditions": [
+    "Generated from RC≡CH + NaNH2 in liq. NH3",
+    "-33 °C to RT"
+  ],
+  "mechanismSummary": "Strong sp-carbanion nucleophile and base (conjugate acid pKa ≈ 25). Undergoes clean SN2 alkylation exclusively with unhindered 1° alkyl halides (methyl and primary) and opens epoxides or adds to carbonyls.",
+  "selectivity": {
+    "chemoselectivity": "2° and 3° alkyl halides undergo E2 elimination instead of SN2 substitution.",
+    "regioselectivity": "Opens unsymmetrical epoxides at the less hindered carbon.",
+    "stereoselectivity": "SN2 on chiral 1°/methyl-like substrates proceeds with inversion of configuration."
+  },
+  "exceptions": [
+    "Never use 2° or 3° alkyl halides with NaC≡CR—they yield alkenes via E2!"
+  ],
+  "commonExamTraps": [
+    "Trying to synthesize 3-methylbut-1-yne from HC≡CNa + (CH3)2CHBr—gives propene + acetylene via E2 instead!"
+  ],
+  "examples": [
+    {
+      "exampleId": "sodium-acetylide-naccr-ex-1",
+      "title": "But-1-yne Synthesis",
+      "question": "Predict the product of HC≡C-Na+ + CH3CH2Br in liquid NH3.",
+      "reactant": "CH3CH2Br",
+      "reagent": "NaC≡CR",
+      "conditions": "HC≡CNa / liq. NH3",
+      "expectedProduct": "But-1-yne (HC≡CCH2CH3)",
+      "equation": "HC≡CNa + CH3CH2Br -> HC≡CCH2CH3 + NaBr",
+      "stepByStepSolution": [
+        "Acetylide attacks 1° ethyl bromide via SN2.",
+        "Displaces Br- cleanly."
+      ],
+      "explanation": "Primary halides undergo clean SN2 chain extension.",
+      "relevantConcept": "Alkyne chain elongation.",
+      "commonMistake": "Writing elimination to ethene.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "sodium-acetylide-naccr-ex-2",
+      "title": "E2 Elimination Trap with 2°/3° Halides",
+      "question": "What is the major organic product of HC≡CNa + tert-butyl bromide?",
+      "reactant": "(CH3)3CBr",
+      "reagent": "NaC≡CR",
+      "conditions": "liq. NH3",
+      "expectedProduct": "2-Methylpropene (isobutylene) + HC≡CH",
+      "equation": "HC≡CNa + (CH3)3CBr -> (CH3)2C=CH2 + HC≡CH + NaBr",
+      "stepByStepSolution": [
+        "3° halide blocks backside SN2 attack.",
+        "Strong acetylide base abstracts β-proton via E2."
+      ],
+      "explanation": "Steric hindrance forces E2 over SN2.",
+      "relevantConcept": "SN2 vs E2 competition with acetylides.",
+      "commonMistake": "Drawing 3,3-dimethylbut-1-yne.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "sodium-acetylide-naccr-ex-3",
+      "title": "Propargylic Alcohol from Ketone",
+      "question": "Predict the product of acetone + HC≡CNa followed by H3O+.",
+      "reactant": "CH3COCH3",
+      "reagent": "NaC≡CR",
+      "conditions": "1. HC≡CNa / liq. NH3, 2. H3O+",
+      "expectedProduct": "2-Methylbut-3-yn-2-ol",
+      "equation": "(CH3)2C=O + HC≡CNa -> (CH3)2C(OH)C≡CH",
+      "stepByStepSolution": [
+        "Acetylide attacks ketone carbonyl.",
+        "Acid workup protonates alkoxide."
+      ],
+      "explanation": "Clean synthesis of propargylic alcohols.",
+      "relevantConcept": "Acetylide addition to carbonyls.",
+      "commonMistake": "Expecting α-deprotonation to dominate over addition.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 11 Chemistry",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 65,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,477 @@
+{
+  "reactionId": "favorskii-rearrangement",
+  "name": "Favorskii Rearrangement",
+  "aliases": [
+    "α-Haloketone Ring Contraction"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carbonyl Chemistry",
+  "reactants": [
+    "α-Halo ketone (cyclic or acyclic with α'-H)"
+  ],
+  "reagents": [
+    "NaOH or NaOR (alkoxide)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "ROH / NaOR or aq. NaOH"
+  ],
+  "products": [
+    "Carboxylic acid or Ester (ring-contracted for cyclic substrates)"
+  ],
+  "equation": "2-Chlorocyclohexanone + NaOEt ──▶ Ethyl cyclopentanecarboxylate + NaCl",
+  "structures": {
+    "reactantDiagram": {
+      "title": "2-Chlorocyclohexanone",
+      "width": 160,
+      "height": 118,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 56,
+          "y": 34
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 85.44,
+          "y": 51
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 85.44,
+          "y": 85
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 56,
+          "y": 102
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 26.56,
+          "y": 85
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 26.56,
+          "y": 51
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 56,
+          "y": 6,
+          "lonePairs": 2
+        },
+        {
+          "id": "sub",
+          "label": "Cl",
+          "x": 117.44,
+          "y": 51
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c1",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "c2",
+          "to": "sub",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Ethyl Cyclopentanecarboxylate",
+      "width": 205,
+      "height": 112,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 50,
+          "y": 32
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 78.53,
+          "y": 52.73
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 67.63,
+          "y": 86.27
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 32.37,
+          "y": 86.27
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 21.47,
+          "y": 52.73
+        },
+        {
+          "id": "carb",
+          "label": "C",
+          "x": 112.53,
+          "y": 36.73
+        },
+        {
+          "id": "o1",
+          "label": "O",
+          "x": 112.53,
+          "y": 2.729999999999997,
+          "lonePairs": 2
+        },
+        {
+          "id": "o2",
+          "label": "O",
+          "x": 146.53,
+          "y": 52.73
+        },
+        {
+          "id": "et",
+          "label": "C2H5",
+          "x": 184.53,
+          "y": 52.73
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c1",
+          "order": 1
+        },
+        {
+          "from": "c2",
+          "to": "carb",
+          "order": 1
+        },
+        {
+          "from": "carb",
+          "to": "o1",
+          "order": 2
+        },
+        {
+          "from": "carb",
+          "to": "o2",
+          "order": 1
+        },
+        {
+          "from": "o2",
+          "to": "et",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Ethyl Cyclopentanecarboxylate",
+        "width": 205,
+        "height": 112,
+        "nodes": [
+          {
+            "id": "c1",
+            "label": "•",
+            "x": 50,
+            "y": 32
+          },
+          {
+            "id": "c2",
+            "label": "•",
+            "x": 78.53,
+            "y": 52.73
+          },
+          {
+            "id": "c3",
+            "label": "•",
+            "x": 67.63,
+            "y": 86.27
+          },
+          {
+            "id": "c4",
+            "label": "•",
+            "x": 32.37,
+            "y": 86.27
+          },
+          {
+            "id": "c5",
+            "label": "•",
+            "x": 21.47,
+            "y": 52.73
+          },
+          {
+            "id": "carb",
+            "label": "C",
+            "x": 112.53,
+            "y": 36.73
+          },
+          {
+            "id": "o1",
+            "label": "O",
+            "x": 112.53,
+            "y": 2.729999999999997,
+            "lonePairs": 2
+          },
+          {
+            "id": "o2",
+            "label": "O",
+            "x": 146.53,
+            "y": 52.73
+          },
+          {
+            "id": "et",
+            "label": "C2H5",
+            "x": 184.53,
+            "y": 52.73
+          }
+        ],
+        "bonds": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "order": 1
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "order": 1
+          },
+          {
+            "from": "c4",
+            "to": "c5",
+            "order": 1
+          },
+          {
+            "from": "c5",
+            "to": "c1",
+            "order": 1
+          },
+          {
+            "from": "c2",
+            "to": "carb",
+            "order": 1
+          },
+          {
+            "from": "carb",
+            "to": "o1",
+            "order": 2
+          },
+          {
+            "from": "carb",
+            "to": "o2",
+            "order": 1
+          },
+          {
+            "from": "o2",
+            "to": "et",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Sodium Chloride",
+        "width": 132,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "cat",
+            "label": "Na",
+            "x": 38,
+            "y": 38,
+            "charge": "+"
+          },
+          {
+            "id": "an",
+            "label": "Cl",
+            "x": 90,
+            "y": 38,
+            "charge": "−"
+          }
+        ],
+        "bonds": []
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Base abstracts the α'-proton on the opposite side of the carbonyl; intramolecular SN2 displacement of X- forms a symmetrical cyclopropanone intermediate, which is opened by base to a carboxylic acid/ester.",
+    "electronMovement": "Base removes α'-H → Enolate displaces α-X⁻ → Cyclopropanone → RO⁻ opens ring.",
+    "intermediates": [
+      "Cyclopropanone intermediate"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Cyclopropanone Formation",
+        "description": "α'-Enolate displaces α-halide intramolecularly.",
+        "electronMovement": "Base removes α'-H → Enolate displaces α-X⁻ → Cyclopropanone → RO⁻ opens ring.",
+        "intermediate": "Cyclopropanone"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Ring Opening",
+        "description": "Alkoxide/OH⁻ opens cyclopropanone to give the more stable carbanion.",
+        "electronMovement": "Base removes α'-H → Enolate displaces α-X⁻ → Cyclopropanone → RO⁻ opens ring."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "favorskii-rearrangement-ex-1",
+      "title": "2-Chlorocyclohexanone Ring Contraction",
+      "question": "Predict the major product when 2-Chlorocyclohexanone undergoes Favorskii Rearrangement with NaOH or NaOR (alkoxide).",
+      "reactant": "2-Chlorocyclohexanone",
+      "reagent": "NaOH or NaOR (alkoxide)",
+      "conditions": "ROH / NaOR or aq. NaOH",
+      "expectedProduct": "Ethyl cyclopentanecarboxylate",
+      "equation": "2-Chlorocyclohexanone --(NaOH or NaOR (alkoxide))--> Ethyl cyclopentanecarboxylate",
+      "stepByStepSolution": [
+        "Treat 2-Chlorocyclohexanone with NaOH or NaOR (alkoxide).",
+        "Major product: Ethyl cyclopentanecarboxylate."
+      ],
+      "explanation": "6-membered ring contracts to 5-membered ester.",
+      "relevantConcept": "2-Chlorocyclohexanone Ring Contraction",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Favorskii Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "favorskii-rearrangement-ex-2",
+      "title": "Isotopic 14C Scrambling Proof",
+      "question": "Predict the major product when 2-Chlorocyclohexanone (14C at C-1) undergoes Favorskii Rearrangement with NaOH or NaOR (alkoxide).",
+      "reactant": "2-Chlorocyclohexanone (14C at C-1)",
+      "reagent": "NaOH or NaOR (alkoxide)",
+      "conditions": "ROH / NaOR or aq. NaOH",
+      "expectedProduct": "Equally scrambled C-1/C-2 in cyclopentane product",
+      "equation": "2-Chlorocyclohexanone (14C at C-1) --(NaOH or NaOR (alkoxide))--> Equally scrambled C-1/C-2 in cyclopentane product",
+      "stepByStepSolution": [
+        "Treat 2-Chlorocyclohexanone (14C at C-1) with NaOH or NaOR (alkoxide).",
+        "Major product: Equally scrambled C-1/C-2 in cyclopentane product."
+      ],
+      "explanation": "Symmetrical cyclopropanone intermediate.",
+      "relevantConcept": "Isotopic 14C Scrambling Proof",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Favorskii Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "favorskii-rearrangement-ex-3",
+      "title": "Acyclic α-Bromoketone",
+      "question": "Predict the major product when PhCH2COCH2Br + NaOMe undergoes Favorskii Rearrangement with NaOH or NaOR (alkoxide).",
+      "reactant": "PhCH2COCH2Br + NaOMe",
+      "reagent": "NaOH or NaOR (alkoxide)",
+      "conditions": "ROH / NaOR or aq. NaOH",
+      "expectedProduct": "Methyl 3-phenylpropanoate",
+      "equation": "PhCH2COCH2Br + NaOMe --(NaOH or NaOR (alkoxide))--> Methyl 3-phenylpropanoate",
+      "stepByStepSolution": [
+        "Treat PhCH2COCH2Br + NaOMe with NaOH or NaOR (alkoxide).",
+        "Major product: Methyl 3-phenylpropanoate."
+      ],
+      "explanation": "Opens to more stable benzylic carbanion.",
+      "relevantConcept": "Acyclic α-Bromoketone",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Favorskii Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires an α'-hydrogen (otherwise quasi-Favorskii occurs only on very hindered ketones)."
+  ],
+  "exceptions": [
+    "Quasi-Favorskii occurs without α'-H via semibenzilic mechanism."
+  ],
+  "importantObservations": [
+    "Key ring-contraction method in bridged/cage synthesis (e.g., cubane!)."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

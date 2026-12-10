@@ -1,0 +1,129 @@
+{
+  "reagentId": "h2-raney-ni",
+  "name": "Raney Nickel",
+  "formula": "H2 / Raney Ni",
+  "abbreviation": "H2 / Raney Ni",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Hydrogenation",
+    "Desulfurization"
+  ],
+  "compatibleFunctionalGroups": [
+    "Alkene",
+    "Nitrile",
+    "Carbonyl",
+    "Arene",
+    "Thioacetal"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Thioacetal / Dithiolane",
+      "startingExample": "R2C(SCH2CH2S)",
+      "product": "Alkane (C=O → CH2)",
+      "productExample": "R2CH2",
+      "conditions": "Raney Ni, EtOH, reflux"
+    },
+    {
+      "startingGroup": "Nitrile",
+      "startingExample": "R–CN",
+      "product": "Primary Amine",
+      "productExample": "RCH2NH2",
+      "conditions": "H2, Raney Ni, NH3"
+    }
+  ],
+  "reactionConditions": [
+    "EtOH reflux (desulfurization) or H2 pressure + heat (hydrogenation)"
+  ],
+  "mechanismSummary": "Porous Ni-Al alloy leached with NaOH traps H2 in its lattice; cleaves C–S bonds radically (Mozingo desulfurization) and hydrogenates π-bonds.",
+  "selectivity": {
+    "chemoselectivity": "Cleaves all C–S bonds (thiols, sulfides, thioacetals) cleanly.",
+    "regioselectivity": "C–S cleavage and π saturation.",
+    "stereoselectivity": "Syn hydrogenation; radical desulfurization can racemise chiral centres."
+  },
+  "exceptions": [
+    "NH3 is added during nitrile reduction to suppress 2° amine (dimer) formation."
+  ],
+  "commonExamTraps": [
+    "Forgetting that Raney Ni alone (with adsorbed H2) reduces thioacetals to alkanes without external H2 gas."
+  ],
+  "examples": [
+    {
+      "exampleId": "h2-raney-ni-ex-1",
+      "title": "Mozingo Desulfurization",
+      "question": "What is the product when 2,2-dimethyl-1,3-dithiolane is refluxed with Raney Ni in EtOH?",
+      "reactant": "(CH3)2C(SCH2CH2S)",
+      "reagent": "H2 / Raney Ni",
+      "conditions": "Raney Ni, EtOH",
+      "expectedProduct": "Propane (CH3CH2CH3)",
+      "equation": "(CH3)2C(SCH2CH2S) ──(Raney Ni)──▶ CH3CH2CH3",
+      "stepByStepSolution": [
+        "Both C–S bonds are cleaved and replaced by C–H."
+      ],
+      "explanation": "Neutral deoxygenation of carbonyls via thioacetals.",
+      "relevantConcept": "Desulfurization",
+      "commonMistake": "Leaving sulfur attached.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "h2-raney-ni-ex-2",
+      "title": "Nitrile to 1° Amine",
+      "question": "Predict the product: CH3CN + H2 / Raney Ni (with NH3).",
+      "reactant": "Ethanenitrile",
+      "reagent": "H2 / Raney Ni",
+      "conditions": "H2, Raney Ni, NH3",
+      "expectedProduct": "Ethanamine (CH3CH2NH2)",
+      "equation": "CH3CN + 2 H2 ──(Raney Ni)──▶ CH3CH2NH2",
+      "stepByStepSolution": [
+        "Complete hydrogenation of C≡N."
+      ],
+      "explanation": "NCERT Unit 13 amine synthesis.",
+      "relevantConcept": "Nitrile hydrogenation",
+      "commonMistake": "Writing methanamine.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "h2-raney-ni-ex-3",
+      "title": "Thiophene Desulfurization",
+      "question": "What is formed when thiophene is heated with Raney Ni?",
+      "reactant": "Thiophene (C4H4S)",
+      "reagent": "H2 / Raney Ni",
+      "conditions": "Raney Ni, EtOH",
+      "expectedProduct": "n-Butane (C4H10)",
+      "equation": "C4H4S ──(Raney Ni)──▶ CH3CH2CH2CH3 + NiS",
+      "stepByStepSolution": [
+        "C–S bonds cleave and C=C bonds saturate simultaneously."
+      ],
+      "explanation": "Classic JEE problem.",
+      "relevantConcept": "Heterocycle desulfurization",
+      "commonMistake": "Writing tetrahydrothiophene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 12 Unit 13",
+    "Clayden"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 49,
+  "examTier": "NCERT_CORE"
+}

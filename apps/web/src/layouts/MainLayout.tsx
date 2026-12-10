@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { ChevronDown, FlaskConical, LogIn, LogOut, Menu, X } from 'lucide-react';
-import { useAuth } from '../contexts/AuthContext';
+import { ChevronDown, FlaskConical, Menu, X } from 'lucide-react';
 import { webApi } from '../services/api';
 
 const OTHER_NAV_ITEMS = [
@@ -11,7 +10,6 @@ const OTHER_NAV_ITEMS = [
 ] as const;
 
 export function MainLayout() {
-  const { userEmail, logout } = useAuth();
   const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
   const [desktopReactionsOpen, setDesktopReactionsOpen] = useState(false);
@@ -175,28 +173,6 @@ export function MainLayout() {
             ))}
           </nav>
 
-          <div className="hidden items-center md:flex">
-            {userEmail ? (
-              <div className="flex items-center gap-2 text-xs">
-                <span className="text-blue-200">{userEmail}</span>
-                <button
-                  type="button"
-                  onClick={logout}
-                  className="inline-flex items-center gap-1 rounded-md border border-blue-700 px-2.5 py-1 hover:bg-blue-900"
-                >
-                  <LogOut className="h-3.5 w-3.5" /> Sign Out
-                </button>
-              </div>
-            ) : (
-              <Link
-                to="/login"
-                className="inline-flex items-center gap-1.5 rounded-md bg-blue-600 px-3 py-1.5 text-xs font-semibold hover:bg-blue-700"
-              >
-                <LogIn className="h-3.5 w-3.5" /> Sign In
-              </Link>
-            )}
-          </div>
-
           <button
             ref={menuButtonRef}
             type="button"
@@ -286,34 +262,6 @@ export function MainLayout() {
                 {item.label}
               </NavLink>
             ))}
-
-            <div className="mt-2 border-t border-blue-900/80 pt-2">
-              {userEmail ? (
-                <div className="flex items-center justify-between gap-2 px-1 py-1 text-xs">
-                  <span className="truncate text-blue-200">{userEmail}</span>
-                  <button
-                    type="button"
-                    tabIndex={menuOpen ? 0 : -1}
-                    onClick={() => {
-                      setMenuOpen(false);
-                      logout();
-                    }}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 rounded-md border border-blue-700 px-3 py-2 font-medium text-white hover:bg-blue-900"
-                  >
-                    <LogOut className="h-4 w-4" /> Sign Out
-                  </button>
-                </div>
-              ) : (
-                <Link
-                  to="/login"
-                  tabIndex={menuOpen ? 0 : -1}
-                  onClick={() => setMenuOpen(false)}
-                  className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-3 py-2 text-sm font-semibold text-white hover:bg-blue-700"
-                >
-                  <LogIn className="h-4 w-4" /> Sign In
-                </Link>
-              )}
-            </div>
           </div>
         </nav>
       </header>

@@ -1,0 +1,129 @@
+{
+  "reagentId": "cannizzaro-conc-naoh",
+  "name": "Concentrated Aqueous NaOH (Cannizzaro)",
+  "formula": "50% NaOH (aq.)",
+  "abbreviation": "Conc. NaOH (50%)",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Cannizzaro Disproportionation",
+    "Hydride Transfer"
+  ],
+  "compatibleFunctionalGroups": [
+    "Non-Enolizable Aldehyde (no α-H)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "2 PhCHO (no α-H)",
+      "startingExample": "2 PhCHO (no α-H)",
+      "product": "PhCH2OH + PhCOONa",
+      "productExample": "PhCH2OH + PhCOONa",
+      "conditions": "50% aq. NaOH, RT–Δ"
+    },
+    {
+      "startingGroup": "HCHO + PhCHO (crossed)",
+      "startingExample": "HCHO + PhCHO (crossed)",
+      "product": "HCOONa + PhCH2OH",
+      "productExample": "HCOONa + PhCH2OH",
+      "conditions": "50% aq. NaOH"
+    }
+  ],
+  "reactionConditions": [
+    "Concentrated (40–50%) NaOH or KOH",
+    "25–60 °C"
+  ],
+  "mechanismSummary": "Aldehydes lacking α-hydrogens undergo nucleophilic addition of OH- followed by rate-determining intermolecular hydride transfer to a second aldehyde, giving 1 equiv alcohol (reduced) and 1 equiv carboxylate (oxidized).",
+  "selectivity": {
+    "chemoselectivity": "In crossed Cannizzaro with HCHO + ArCHO, HCHO is always oxidized to HCOO- while ArCHO is reduced to ArCH2OH.",
+    "regioselectivity": "Intramolecular Cannizzaro on glyoxal/ketoaldehydes (e.g., PhCOCHO) yields α-hydroxy acids (PhCH(OH)COONa).",
+    "stereoselectivity": "Achiral primary alcohol."
+  },
+  "exceptions": [
+    "2-Methylpropanal (1 α-H) undergoes aldol unless forced; chloral (CCl3CHO) undergoes haloform cleavage to CHCl3 + HCOO- instead of Cannizzaro!"
+  ],
+  "commonExamTraps": [
+    "Thinking PhCOCHO gives Cannizzaro with two molecules—it undergoes intramolecular Cannizzaro to mandelic acid!",
+    "Applying Cannizzaro to CH3CHO (has α-H -> aldol)."
+  ],
+  "examples": [
+    {
+      "exampleId": "cannizzaro-conc-naoh-ex-1",
+      "title": "Benzaldehyde Cannizzaro",
+      "question": "Predict the major product when 2 PhCHO is treated with 50% NaOH.",
+      "reactant": "2 PhCHO",
+      "reagent": "Conc. NaOH (50%)",
+      "conditions": "50% NaOH",
+      "expectedProduct": "PhCH2OH + PhCOONa",
+      "equation": "2 PhCHO --(50% NaOH)--> PhCH2OH + PhCOONa",
+      "stepByStepSolution": [
+        "Apply 50% NaOH under standard conditions to 2 PhCHO.",
+        "Obtain PhCH2OH + PhCOONa."
+      ],
+      "explanation": "Disproportionation of non-enolizable aldehyde.",
+      "relevantConcept": "Benzaldehyde Cannizzaro",
+      "commonMistake": "Confusing selectivity or stoichiometry of 50% NaOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "cannizzaro-conc-naoh-ex-2",
+      "title": "Crossed Cannizzaro with HCHO",
+      "question": "Predict the major product when HCHO + p-ClC6H4CHO is treated with 50% NaOH.",
+      "reactant": "HCHO + p-ClC6H4CHO",
+      "reagent": "Conc. NaOH (50%)",
+      "conditions": "50% NaOH",
+      "expectedProduct": "HCOONa + p-ClC6H4CH2OH",
+      "equation": "HCHO + p-ClC6H4CHO --(50% NaOH)--> HCOONa + p-ClC6H4CH2OH",
+      "stepByStepSolution": [
+        "Apply 50% NaOH under standard conditions to HCHO + p-ClC6H4CHO.",
+        "Obtain HCOONa + p-ClC6H4CH2OH."
+      ],
+      "explanation": "More electrophilic HCHO forms hydrate/dianion and acts as hydride donor.",
+      "relevantConcept": "Crossed Cannizzaro with HCHO",
+      "commonMistake": "Confusing selectivity or stoichiometry of 50% NaOH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "cannizzaro-conc-naoh-ex-3",
+      "title": "Intramolecular Cannizzaro of Phenylglyoxal",
+      "question": "Predict the major product when PhCOCHO is treated with 50% NaOH.",
+      "reactant": "PhCOCHO",
+      "reagent": "Conc. NaOH (50%)",
+      "conditions": "50% NaOH",
+      "expectedProduct": "PhCH(OH)COONa (mandelate)",
+      "equation": "PhCOCHO --(50% NaOH)--> PhCH(OH)COONa (mandelate)",
+      "stepByStepSolution": [
+        "Apply 50% NaOH under standard conditions to PhCOCHO.",
+        "Obtain PhCH(OH)COONa (mandelate)."
+      ],
+      "explanation": "Hydride shifts from -CHO to adjacent ketone.",
+      "relevantConcept": "Intramolecular Cannizzaro of Phenylglyoxal",
+      "commonMistake": "Confusing selectivity or stoichiometry of 50% NaOH.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 92,
+  "examTier": "NCERT_CORE"
+}

@@ -1,0 +1,373 @@
+{
+  "reactionId": "arndt-eistert-homologation",
+  "name": "Arndt–Eistert Homologation & Wolff Rearrangement",
+  "aliases": [
+    "Wolff Rearrangement",
+    "Carboxylic Acid Homologation (+1 CH2)"
+  ],
+  "chapter": "Organic Compounds Containing Oxygen",
+  "category": "Carboxylic Acids and Derivatives",
+  "reactants": [
+    "Acyl chloride (R–COCl)"
+  ],
+  "reagents": [
+    "1. Excess CH2N2 (Diazomethane)",
+    "2. Ag2O / H2O (or Δ / hν)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Cold ether for α-diazoketone, then Ag2O/H2O Wolff rearrangement"
+  ],
+  "products": [
+    "Homologated carboxylic acid (R–CH2–COOH, +1 C) + N2↑"
+  ],
+  "equation": "R–COCl + 2 CH2N2 ──▶ R–CO–CHN2 ──(Ag2O, H2O)──▶ R–CH2–COOH + N2↑",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Acyl Chloride",
+      "width": 150,
+      "height": 80,
+      "nodes": [
+        {
+          "id": "l",
+          "label": "R",
+          "x": 26,
+          "y": 54
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 74,
+          "y": 54
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 74,
+          "y": 18
+        },
+        {
+          "id": "r",
+          "label": "Cl",
+          "x": 122,
+          "y": 54
+        }
+      ],
+      "bonds": [
+        {
+          "from": "l",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "r",
+          "order": 1
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Ketene Intermediate",
+      "width": 160,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R-CH",
+          "x": 28,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "C",
+          "x": 80,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "O",
+          "x": 132,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 2
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 2
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Homologated Acid (+1 C)",
+      "width": 205,
+      "height": 86,
+      "nodes": [
+        {
+          "id": "r",
+          "label": "R",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "id": "ch2",
+          "label": "CH2",
+          "x": 68,
+          "y": 58
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 120,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 120,
+          "y": 18
+        },
+        {
+          "id": "oh",
+          "label": "OH",
+          "x": 170,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "r",
+          "to": "ch2",
+          "order": 1
+        },
+        {
+          "from": "ch2",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "oh",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Homologated Acid (+1 C)",
+        "width": 205,
+        "height": 86,
+        "nodes": [
+          {
+            "id": "r",
+            "label": "R",
+            "x": 22,
+            "y": 58
+          },
+          {
+            "id": "ch2",
+            "label": "CH2",
+            "x": 68,
+            "y": 58
+          },
+          {
+            "id": "c",
+            "label": "C",
+            "x": 120,
+            "y": 58
+          },
+          {
+            "id": "o",
+            "label": "O",
+            "x": 120,
+            "y": 18
+          },
+          {
+            "id": "oh",
+            "label": "OH",
+            "x": 170,
+            "y": 58
+          }
+        ],
+        "bonds": [
+          {
+            "from": "r",
+            "to": "ch2",
+            "order": 1
+          },
+          {
+            "from": "ch2",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "o",
+            "order": 2
+          },
+          {
+            "from": "c",
+            "to": "oh",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Nitrogen Gas",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "N",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "N",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Acyl chloride reacts with diazomethane to form an α-diazoketone, which undergoes Wolff rearrangement (loss of N2 + 1,2-R shift with retention of configuration) to a ketene (R–CH=C=O), trapped by H2O to give R–CH2–COOH.",
+    "electronMovement": "R–CO–CHN2 → –N2 + 1,2-R shift → R–CH=C=O (ketene) + H2O → R–CH2–COOH.",
+    "intermediates": [
+      "α-Diazoketone (R–CO–CHN2)",
+      "Ketene (R–CH=C=O)"
+    ],
+    "stereochemistry": "100% retention of configuration at migrating chiral carbon.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "α-Diazoketone Formation",
+        "description": "CH2N2 acylates R–COCl (second eq scavenges HCl).",
+        "electronMovement": "R–CO–CHN2 → –N2 + 1,2-R shift → R–CH=C=O (ketene) + H2O → R–CH2–COOH.",
+        "intermediate": "R–CO–CHN2"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Wolff Rearrangement & Trapping",
+        "description": "Loss of N2 + 1,2-shift forms ketene, hydrolyzed to R–CH2–COOH.",
+        "electronMovement": "R–CO–CHN2 → –N2 + 1,2-R shift → R–CH=C=O (ketene) + H2O → R–CH2–COOH.",
+        "intermediate": "R–CH=C=O"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "arndt-eistert-homologation-ex-1",
+      "title": "Benzoic to Phenylacetic Acid",
+      "question": "Predict the major product when C6H5COCl undergoes Arndt–Eistert Homologation & Wolff Rearrangement with 1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν).",
+      "reactant": "C6H5COCl",
+      "reagent": "1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν)",
+      "conditions": "Cold ether for α-diazoketone, then Ag2O/H2O Wolff rearrangement",
+      "expectedProduct": "C6H5CH2COOH + N2↑",
+      "equation": "C6H5COCl --(1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν))--> C6H5CH2COOH + N2↑",
+      "stepByStepSolution": [
+        "Treat C6H5COCl with 1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν).",
+        "Major product: C6H5CH2COOH + N2↑."
+      ],
+      "explanation": "Extends carbon chain by exactly one CH2 unit.",
+      "relevantConcept": "Benzoic to Phenylacetic Acid",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Arndt–Eistert Homologation & Wolff Rearrangement.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "arndt-eistert-homologation-ex-2",
+      "title": "Alcoholysis Variant (ROH)",
+      "question": "Predict the major product when R–CO–CHN2 + Ag2O / MeOH undergoes Arndt–Eistert Homologation & Wolff Rearrangement with 1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν).",
+      "reactant": "R–CO–CHN2 + Ag2O / MeOH",
+      "reagent": "1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν)",
+      "conditions": "Cold ether for α-diazoketone, then Ag2O/H2O Wolff rearrangement",
+      "expectedProduct": "R–CH2–COOMe",
+      "equation": "R–CO–CHN2 + Ag2O / MeOH --(1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν))--> R–CH2–COOMe",
+      "stepByStepSolution": [
+        "Treat R–CO–CHN2 + Ag2O / MeOH with 1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν).",
+        "Major product: R–CH2–COOMe."
+      ],
+      "explanation": "Trapping the ketene intermediate with MeOH yields the homologated methyl ester.",
+      "relevantConcept": "Alcoholysis Variant (ROH)",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Arndt–Eistert Homologation & Wolff Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "arndt-eistert-homologation-ex-3",
+      "title": "Cyclic Diazoketone Ring Contraction",
+      "question": "Predict the major product when 2-Diazocyclohexanone + hν / H2O undergoes Arndt–Eistert Homologation & Wolff Rearrangement with 1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν).",
+      "reactant": "2-Diazocyclohexanone + hν / H2O",
+      "reagent": "1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν)",
+      "conditions": "Cold ether for α-diazoketone, then Ag2O/H2O Wolff rearrangement",
+      "expectedProduct": "Cyclopentanecarboxylic acid",
+      "equation": "2-Diazocyclohexanone + hν / H2O --(1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν))--> Cyclopentanecarboxylic acid",
+      "stepByStepSolution": [
+        "Treat 2-Diazocyclohexanone + hν / H2O with 1. Excess CH2N2 (Diazomethane), 2. Ag2O / H2O (or Δ / hν).",
+        "Major product: Cyclopentanecarboxylic acid."
+      ],
+      "explanation": "Wolff rearrangement contracts the 6-membered ring to a 5-membered carboxylic acid.",
+      "relevantConcept": "Cyclic Diazoketone Ring Contraction",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Arndt–Eistert Homologation & Wolff Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Diazomethane is toxic and explosive; excess CH2N2 is required to neutralize HCl."
+  ],
+  "exceptions": [
+    "Cyclic α-diazoketones undergo ring contraction via Wolff rearrangement!"
+  ],
+  "importantObservations": [
+    "Best general method to homologate RCOOH → RCH2COOH (+1 C)."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry",
+    "March"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

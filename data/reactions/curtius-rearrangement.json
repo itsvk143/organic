@@ -1,0 +1,375 @@
+{
+  "reactionId": "curtius-rearrangement",
+  "name": "Curtius Rearrangement",
+  "aliases": [
+    "Acyl Azide Rearrangement"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "Acyl azide (RCON3) from RCOCl + NaN3"
+  ],
+  "reagents": [
+    "Heat (Δ), then H2O (or R'OH)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Neutral toluene/THF, 60–80 °C"
+  ],
+  "products": [
+    "Isocyanate (RN=C=O) -> 1° Amine (RNH2, 1 C less) + CO2"
+  ],
+  "equation": "CH3CON3 ──(Δ)──▶ CH3N=C=O + N2↑ ──(H2O)──▶ CH3NH2 + CO2↑",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Acyl Azide (R-CO-N3)",
+      "width": 215,
+      "height": 92,
+      "nodes": [
+        {
+          "id": "r",
+          "label": "R",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 62,
+          "y": 58
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 62,
+          "y": 20,
+          "lonePairs": 2
+        },
+        {
+          "id": "n1",
+          "label": "N",
+          "x": 104,
+          "y": 58,
+          "charge": "−"
+        },
+        {
+          "id": "n2",
+          "label": "N",
+          "x": 146,
+          "y": 58,
+          "charge": "+"
+        },
+        {
+          "id": "n3",
+          "label": "N",
+          "x": 188,
+          "y": 58
+        }
+      ],
+      "bonds": [
+        {
+          "from": "r",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "n1",
+          "order": 1
+        },
+        {
+          "from": "n1",
+          "to": "n2",
+          "order": 1
+        },
+        {
+          "from": "n2",
+          "to": "n3",
+          "order": 3
+        }
+      ]
+    },
+    "intermediateDiagram": {
+      "title": "Isocyanate (R-N=C=O)",
+      "width": 185,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "r",
+          "label": "R",
+          "x": 24,
+          "y": 36
+        },
+        {
+          "id": "n",
+          "label": "N",
+          "x": 68,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "x": 114,
+          "y": 36
+        },
+        {
+          "id": "o",
+          "label": "O",
+          "x": 160,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "r",
+          "to": "n",
+          "order": 1
+        },
+        {
+          "from": "n",
+          "to": "c",
+          "order": 2
+        },
+        {
+          "from": "c",
+          "to": "o",
+          "order": 2
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "1° Amine (-1 C)",
+      "width": 136,
+      "height": 68,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "R",
+          "x": 34,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "NH2",
+          "x": 102,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "1° Amine (-1 C)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "R",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "NH2",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Carbon Dioxide",
+        "width": 160,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "O",
+            "x": 28,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "C",
+            "x": 80,
+            "y": 36
+          },
+          {
+            "id": "c",
+            "label": "O",
+            "x": 132,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "order": 2
+          }
+        ]
+      },
+      {
+        "title": "Nitrogen Gas",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "N",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "N",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Thermal extrusion of N2 from an acyl azide accompanied by concerted 1,2-shift of R to nitrogen yields an isocyanate, which hydrolyzes to a 1° amine (or reacts with alcohols to form carbamates).",
+    "electronMovement": "R–C(=O)–N3 → R–N=C=O + N2↑.",
+    "intermediates": [
+      "Isocyanate (RN=C=O)"
+    ],
+    "stereochemistry": "100% retention of configuration at the migrating chiral carbon.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Thermal Extrusion & Shift",
+        "description": "N2 leaves with concerted R migration to form isocyanate.",
+        "electronMovement": "R–C(=O)–N3 → R–N=C=O + N2↑.",
+        "intermediate": "RN=C=O"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hydrolysis / Alcoholysis",
+        "description": "H2O gives RNH2 + CO2; t-BuOH gives Boc-protected amine.",
+        "electronMovement": "R–C(=O)–N3 → R–N=C=O + N2↑."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "curtius-rearrangement-ex-1",
+      "title": "Acetyl Azide to Methylamine",
+      "question": "Predict the major product when CH3CON3 undergoes Curtius Rearrangement with Heat (Δ), then H2O (or R'OH).",
+      "reactant": "CH3CON3",
+      "reagent": "Heat (Δ), then H2O (or R'OH)",
+      "conditions": "Neutral toluene/THF, 60–80 °C",
+      "expectedProduct": "CH3NH2 + CO2 + N2",
+      "equation": "CH3CON3 --(Heat (Δ), then H2O (or R'OH))--> CH3NH2 + CO2 + N2",
+      "stepByStepSolution": [
+        "Treat CH3CON3 with Heat (Δ), then H2O (or R'OH).",
+        "Major product: CH3NH2 + CO2 + N2."
+      ],
+      "explanation": "Neutral step-down amination.",
+      "relevantConcept": "Acetyl Azide to Methylamine",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Curtius Rearrangement.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "curtius-rearrangement-ex-2",
+      "title": "Stereoretention",
+      "question": "Predict the major product when (R)-2-Phenylpropanoyl azide undergoes Curtius Rearrangement with Heat (Δ), then H2O (or R'OH).",
+      "reactant": "(R)-2-Phenylpropanoyl azide",
+      "reagent": "Heat (Δ), then H2O (or R'OH)",
+      "conditions": "Neutral toluene/THF, 60–80 °C",
+      "expectedProduct": "(R)-1-Phenylethan-1-amine",
+      "equation": "(R)-2-Phenylpropanoyl azide --(Heat (Δ), then H2O (or R'OH))--> (R)-1-Phenylethan-1-amine",
+      "stepByStepSolution": [
+        "Treat (R)-2-Phenylpropanoyl azide with Heat (Δ), then H2O (or R'OH).",
+        "Major product: (R)-1-Phenylethan-1-amine."
+      ],
+      "explanation": "Chiral center retains configuration.",
+      "relevantConcept": "Stereoretention",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Curtius Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "curtius-rearrangement-ex-3",
+      "title": "Boc-Amine Synthesis",
+      "question": "Predict the major product when PhCON3 + t-BuOH, Δ undergoes Curtius Rearrangement with Heat (Δ), then H2O (or R'OH).",
+      "reactant": "PhCON3 + t-BuOH, Δ",
+      "reagent": "Heat (Δ), then H2O (or R'OH)",
+      "conditions": "Neutral toluene/THF, 60–80 °C",
+      "expectedProduct": "PhNH-Boc",
+      "equation": "PhCON3 + t-BuOH, Δ --(Heat (Δ), then H2O (or R'OH))--> PhNH-Boc",
+      "stepByStepSolution": [
+        "Treat PhCON3 + t-BuOH, Δ with Heat (Δ), then H2O (or R'OH).",
+        "Major product: PhNH-Boc."
+      ],
+      "explanation": "Alcohol traps isocyanate as carbamate.",
+      "relevantConcept": "Boc-Amine Synthesis",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Curtius Rearrangement.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Dry low-MW acyl azides are explosive; handle in solution."
+  ],
+  "exceptions": [
+    "Neutral alternative to Hofmann bromamide (no strong base/Br2 needed)."
+  ],
+  "importantObservations": [
+    "Same isocyanate intermediate as Hofmann, Schmidt, and Lossen rearrangements."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

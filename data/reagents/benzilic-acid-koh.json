@@ -1,0 +1,127 @@
+{
+  "reagentId": "benzilic-acid-koh",
+  "name": "Potassium Hydroxide (Benzilic Acid Rearrangement)",
+  "formula": "KOH / EtOH-H2O, Δ",
+  "abbreviation": "KOH / Δ (Benzilic)",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Benzilic Acid Rearrangement"
+  ],
+  "compatibleFunctionalGroups": [
+    "1,2-Diketone (α-Diketone)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Benzil (PhCOCOPh)",
+      "startingExample": "Benzil (PhCOCOPh)",
+      "product": "Benzilic acid (Ph2C(OH)COOH, after H+)",
+      "productExample": "Benzilic acid (Ph2C(OH)COOH, after H+)",
+      "conditions": "1. KOH / EtOH-H2O, Δ, 2. H3O+"
+    },
+    {
+      "startingGroup": "Cyclohexane-1,2-dione",
+      "startingExample": "Cyclohexane-1,2-dione",
+      "product": "1-Hydroxycyclopentanecarboxylic acid (ring contraction)",
+      "productExample": "1-Hydroxycyclopentanecarboxylic acid (ring contraction)",
+      "conditions": "1. KOH, 2. H3O+"
+    }
+  ],
+  "reactionConditions": [
+    "Aq./ethanolic KOH",
+    "Reflux, then H3O+ acidification"
+  ],
+  "mechanismSummary": "OH- attacks one carbonyl of a non-enolizable 1,2-diketone; intramolecular 1,2-aryl/alkyl shift to the adjacent carbonyl gives an α-hydroxy carboxylate, which yields an α-hydroxy acid on acidification.",
+  "selectivity": {
+    "chemoselectivity": "Specific to 1,2-diketones (usually aromatic or cyclic lacking enolizable α-H).",
+    "regioselectivity": "In unsymmetrical Ar-CO-CO-Ar', OH- attacks the more electrophilic carbonyl (bearing EWG) and that aryl group migrates.",
+    "stereoselectivity": "Ring contraction in cyclic 1,2-diketones."
+  },
+  "exceptions": [
+    "1,2-Diketones with enolizable α-H often undergo aldol condensation instead."
+  ],
+  "commonExamTraps": [
+    "Confusing benzoin condensation (2 PhCHO + KCN -> PhCH(OH)COPh) with benzilic acid rearrangement (PhCOCOPh + KOH -> Ph2C(OH)COOH)."
+  ],
+  "examples": [
+    {
+      "exampleId": "benzilic-acid-koh-ex-1",
+      "title": "Benzil to Benzilic Acid",
+      "question": "Predict the major product when PhCOCOPh is treated with KOH / Δ (Benzilic).",
+      "reactant": "PhCOCOPh",
+      "reagent": "KOH / Δ (Benzilic)",
+      "conditions": "KOH / Δ (Benzilic)",
+      "expectedProduct": "Ph2C(OH)COOH (after H+)",
+      "equation": "PhCOCOPh --(KOH / Δ (Benzilic))--> Ph2C(OH)COOH (after H+)",
+      "stepByStepSolution": [
+        "Apply KOH / Δ (Benzilic) under standard conditions to PhCOCOPh.",
+        "Obtain Ph2C(OH)COOH (after H+)."
+      ],
+      "explanation": "1,2-Phenyl shift driven by irreversible carboxylate formation.",
+      "relevantConcept": "Benzil to Benzilic Acid",
+      "commonMistake": "Confusing selectivity or stoichiometry of KOH / Δ (Benzilic).",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "benzilic-acid-koh-ex-2",
+      "title": "Phenanthrenequinone Ring Contraction",
+      "question": "Predict the major product when 9,10-Phenanthrenequinone is treated with KOH / Δ (Benzilic).",
+      "reactant": "9,10-Phenanthrenequinone",
+      "reagent": "KOH / Δ (Benzilic)",
+      "conditions": "KOH / Δ (Benzilic)",
+      "expectedProduct": "9-Hydroxyfluorene-9-carboxylic acid",
+      "equation": "9,10-Phenanthrenequinone --(KOH / Δ (Benzilic))--> 9-Hydroxyfluorene-9-carboxylic acid",
+      "stepByStepSolution": [
+        "Apply KOH / Δ (Benzilic) under standard conditions to 9,10-Phenanthrenequinone.",
+        "Obtain 9-Hydroxyfluorene-9-carboxylic acid."
+      ],
+      "explanation": "6-membered diketone contracts to 5-membered ring.",
+      "relevantConcept": "Phenanthrenequinone Ring Contraction",
+      "commonMistake": "Confusing selectivity or stoichiometry of KOH / Δ (Benzilic).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "benzilic-acid-koh-ex-3",
+      "title": "Unsymmetrical Benzil Migration",
+      "question": "Predict the major product when p-NO2C6H4-CO-CO-Ph is treated with KOH / Δ (Benzilic).",
+      "reactant": "p-NO2C6H4-CO-CO-Ph",
+      "reagent": "KOH / Δ (Benzilic)",
+      "conditions": "KOH / Δ (Benzilic)",
+      "expectedProduct": "p-NO2C6H4-C(OH)(Ph)COOH",
+      "equation": "p-NO2C6H4-CO-CO-Ph --(KOH / Δ (Benzilic))--> p-NO2C6H4-C(OH)(Ph)COOH",
+      "stepByStepSolution": [
+        "Apply KOH / Δ (Benzilic) under standard conditions to p-NO2C6H4-CO-CO-Ph.",
+        "Obtain p-NO2C6H4-C(OH)(Ph)COOH."
+      ],
+      "explanation": "OH- attacks the more electrophilic carbonyl next to p-NO2C6H4, which migrates.",
+      "relevantConcept": "Unsymmetrical Benzil Migration",
+      "commonMistake": "Confusing selectivity or stoichiometry of KOH / Δ (Benzilic).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 207,
+  "examTier": "JEE_MAIN_ADV"
+}

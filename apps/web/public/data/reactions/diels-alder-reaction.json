@@ -1,0 +1,336 @@
+{
+  "reactionId": "diels-alder-reaction",
+  "name": "Diels–Alder Reaction ([4+2] Cycloaddition)",
+  "aliases": [
+    "[4+2] Pericyclic Cycloaddition"
+  ],
+  "chapter": "Hydrocarbons",
+  "category": "Hydrocarbons and Other Reactions",
+  "reactants": [
+    "Conjugated 1,3-diene (s-cis conformation)",
+    "Dienophile (alkene/alkyne with EWG)"
+  ],
+  "reagents": [
+    "Heat (Δ) or Lewis acid catalyst"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Thermal [4+2] concerted cycloaddition"
+  ],
+  "products": [
+    "Substituted cyclohexene (or cyclohexadiene from alkyne)"
+  ],
+  "equation": "1,3-Butadiene + Ethene ──(Δ)──▶ Cyclohexene",
+  "structures": {
+    "reactantDiagram": {
+      "title": "1,3-Butadiene",
+      "width": 190,
+      "height": 60,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH2",
+          "x": 24,
+          "y": 34
+        },
+        {
+          "id": "b",
+          "label": "CH",
+          "x": 70,
+          "y": 34
+        },
+        {
+          "id": "c",
+          "label": "CH",
+          "x": 118,
+          "y": 34
+        },
+        {
+          "id": "d",
+          "label": "CH2",
+          "x": 164,
+          "y": 34
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 2
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 2
+        }
+      ]
+    },
+    "reactantDiagrams": [
+      {
+        "title": "1,3-Butadiene",
+        "width": 190,
+        "height": 60,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "CH2",
+            "x": 24,
+            "y": 34
+          },
+          {
+            "id": "b",
+            "label": "CH",
+            "x": 70,
+            "y": 34
+          },
+          {
+            "id": "c",
+            "label": "CH",
+            "x": 118,
+            "y": 34
+          },
+          {
+            "id": "d",
+            "label": "CH2",
+            "x": 164,
+            "y": 34
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "d",
+            "order": 2
+          }
+        ]
+      },
+      {
+        "title": "Ethene (Dienophile)",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "CH2",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "CH2",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          }
+        ]
+      }
+    ],
+    "productDiagram": {
+      "title": "Cyclohexene",
+      "width": 160,
+      "height": 116,
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "•",
+          "x": 80,
+          "y": 24
+        },
+        {
+          "id": "c2",
+          "label": "•",
+          "x": 109,
+          "y": 41
+        },
+        {
+          "id": "c3",
+          "label": "•",
+          "x": 109,
+          "y": 75
+        },
+        {
+          "id": "c4",
+          "label": "•",
+          "x": 80,
+          "y": 92
+        },
+        {
+          "id": "c5",
+          "label": "•",
+          "x": 51,
+          "y": 75
+        },
+        {
+          "id": "c6",
+          "label": "•",
+          "x": 51,
+          "y": 41
+        }
+      ],
+      "bonds": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "order": 2
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "order": 1
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "order": 1
+        },
+        {
+          "from": "c4",
+          "to": "c5",
+          "order": 1
+        },
+        {
+          "from": "c5",
+          "to": "c6",
+          "order": 1
+        },
+        {
+          "from": "c6",
+          "to": "c1",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "mechanism": {
+    "summary": "Concerted, stereospecific [4π + 2π] pericyclic cycloaddition forming two new σ-bonds and shifting one π-bond in a single 6-electron aromatic transition state. Favored by EDG on diene and EWG on dienophile.",
+    "electronMovement": "6π concerted cyclic electron flow in s-cis transition state.",
+    "intermediates": [
+      "Concerted 6-electron transition state (no intermediate)"
+    ],
+    "stereochemistry": "100% syn-addition on both diene and dienophile; endo-product kinetically favored.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "s-cis Alignment",
+        "description": "Diene adopts s-cis conformation; EWG-dienophile aligns (endo rule).",
+        "electronMovement": "6π concerted cyclic electron flow in s-cis transition state."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Concerted Cycloaddition",
+        "description": "Forms cyclohexene ring in one step with complete stereoretention.",
+        "electronMovement": "6π concerted cyclic electron flow in s-cis transition state."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "diels-alder-reaction-ex-1",
+      "title": "Butadiene + Maleic Anhydride",
+      "question": "Predict the major product when 1,3-Butadiene + Maleic anhydride undergoes Diels–Alder Reaction ([4+2] Cycloaddition) with Heat (Δ) or Lewis acid catalyst.",
+      "reactant": "1,3-Butadiene + Maleic anhydride",
+      "reagent": "Heat (Δ) or Lewis acid catalyst",
+      "conditions": "Thermal [4+2] concerted cycloaddition",
+      "expectedProduct": "cis-1,2,3,6-Tetrahydrophthalic anhydride",
+      "equation": "1,3-Butadiene + Maleic anhydride --(Heat (Δ) or Lewis acid catalyst)--> cis-1,2,3,6-Tetrahydrophthalic anhydride",
+      "stepByStepSolution": [
+        "Treat 1,3-Butadiene + Maleic anhydride with Heat (Δ) or Lewis acid catalyst.",
+        "Major product: cis-1,2,3,6-Tetrahydrophthalic anhydride."
+      ],
+      "explanation": "Classic fast [4+2] cycloaddition with retention of cis-dienophile geometry.",
+      "relevantConcept": "Butadiene + Maleic Anhydride",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Diels–Alder Reaction ([4+2] Cycloaddition).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "diels-alder-reaction-ex-2",
+      "title": "Cyclopentadiene + EWG Alkene",
+      "question": "Predict the major product when Cyclopentadiene + Acrolein undergoes Diels–Alder Reaction ([4+2] Cycloaddition) with Heat (Δ) or Lewis acid catalyst.",
+      "reactant": "Cyclopentadiene + Acrolein",
+      "reagent": "Heat (Δ) or Lewis acid catalyst",
+      "conditions": "Thermal [4+2] concerted cycloaddition",
+      "expectedProduct": "Endo-bicyclo[2.2.1]heptene derivative",
+      "equation": "Cyclopentadiene + Acrolein --(Heat (Δ) or Lewis acid catalyst)--> Endo-bicyclo[2.2.1]heptene derivative",
+      "stepByStepSolution": [
+        "Treat Cyclopentadiene + Acrolein with Heat (Δ) or Lewis acid catalyst.",
+        "Major product: Endo-bicyclo[2.2.1]heptene derivative."
+      ],
+      "explanation": "Secondary orbital overlap favors the endo diastereomer.",
+      "relevantConcept": "Cyclopentadiene + EWG Alkene",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Diels–Alder Reaction ([4+2] Cycloaddition).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "diels-alder-reaction-ex-3",
+      "title": "Furan + Maleic Anhydride",
+      "question": "Predict the major product when Furan + Maleic anhydride undergoes Diels–Alder Reaction ([4+2] Cycloaddition) with Heat (Δ) or Lewis acid catalyst.",
+      "reactant": "Furan + Maleic anhydride",
+      "reagent": "Heat (Δ) or Lewis acid catalyst",
+      "conditions": "Thermal [4+2] concerted cycloaddition",
+      "expectedProduct": "Exo-oxabicyclo[2.2.1]heptene adduct (thermodynamic)",
+      "equation": "Furan + Maleic anhydride --(Heat (Δ) or Lewis acid catalyst)--> Exo-oxabicyclo[2.2.1]heptene adduct (thermodynamic)",
+      "stepByStepSolution": [
+        "Treat Furan + Maleic anhydride with Heat (Δ) or Lewis acid catalyst.",
+        "Major product: Exo-oxabicyclo[2.2.1]heptene adduct (thermodynamic)."
+      ],
+      "explanation": "Reversible Diels–Alder equilibrates to the more stable exo isomer.",
+      "relevantConcept": "Furan + Maleic Anhydride",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Diels–Alder Reaction ([4+2] Cycloaddition).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Diene locked in s-trans conformation cannot undergo Diels–Alder reaction."
+  ],
+  "exceptions": [
+    "Retro-Diels–Alder occurs on strong heating of certain cyclohexene adducts."
+  ],
+  "importantObservations": [
+    "Classic JEE Advanced pericyclic reaction; no carbocation or radical intermediate."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": false,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "11",
+    "ncertChapter": "Hydrocarbons"
+  },
+  "difficulty": "Difficult",
+  "isImportant": true,
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

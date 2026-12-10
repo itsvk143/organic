@@ -1,0 +1,131 @@
+{
+  "reagentId": "dcc-coupling",
+  "name": "Dicyclohexylcarbodiimide (DCC)",
+  "formula": "C6H11-N=C=N-C6H11",
+  "abbreviation": "DCC",
+  "category": "Dehydrating Agents",
+  "redoxProperty": "Neutral",
+  "reactionType": [
+    "Peptide Coupling",
+    "Steglich Esterification"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid",
+    "Amine",
+    "Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "RCOOH + R'NH2",
+      "startingExample": "RCOOH + R'NH2",
+      "product": "Amide / Peptide (RCONHR') + DCU↓",
+      "productExample": "Amide / Peptide (RCONHR') + DCU↓",
+      "conditions": "DCC, CH2Cl2, RT"
+    },
+    {
+      "startingGroup": "RCOOH + R'OH",
+      "startingExample": "RCOOH + R'OH",
+      "product": "Ester (RCOOR') (Steglich)",
+      "productExample": "Ester (RCOOR') (Steglich)",
+      "conditions": "DCC, cat. DMAP, CH2Cl2, RT"
+    }
+  ],
+  "reactionConditions": [
+    "CH2Cl2 or THF",
+    "Room temperature",
+    "DMAP catalyst for esters"
+  ],
+  "mechanismSummary": "Activates RCOOH by forming an O-acylisourea intermediate, which is attacked by an amine (or alcohol + DMAP) at RT, precipitating insoluble dicyclohexylurea (DCU).",
+  "selectivity": {
+    "chemoselectivity": "Forms amide/peptide bonds cleanly at RT without strong acid or heat.",
+    "regioselectivity": "Acylates amines faster than alcohols.",
+    "stereoselectivity": "HOBt is often added to suppress racemization of chiral amino acids."
+  },
+  "exceptions": [
+    "Without DMAP, alcohols react slowly and may rearrange to N-acylurea."
+  ],
+  "commonExamTraps": [
+    "Forgetting that DCU (dicyclohexylurea) is the insoluble byproduct and DMAP is needed for Steglich esterification."
+  ],
+  "examples": [
+    {
+      "exampleId": "dcc-coupling-ex-1",
+      "title": "Peptide Bond Formation",
+      "question": "Predict the major product when Boc-Gly-OH + H-Ala-OMe is treated with DCC.",
+      "reactant": "Boc-Gly-OH + H-Ala-OMe",
+      "reagent": "DCC",
+      "conditions": "DCC",
+      "expectedProduct": "Boc-Gly-Ala-OMe + DCU↓",
+      "equation": "Boc-Gly-OH + H-Ala-OMe --(DCC)--> Boc-Gly-Ala-OMe + DCU↓",
+      "stepByStepSolution": [
+        "Apply DCC under standard conditions to Boc-Gly-OH + H-Ala-OMe.",
+        "Obtain Boc-Gly-Ala-OMe + DCU↓."
+      ],
+      "explanation": "Mild room-temperature amide coupling.",
+      "relevantConcept": "Peptide Bond Formation",
+      "commonMistake": "Confusing selectivity or stoichiometry of DCC.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "dcc-coupling-ex-2",
+      "title": "Steglich Esterification",
+      "question": "Predict the major product when RCOOH + t-BuOH is treated with DCC.",
+      "reactant": "RCOOH + t-BuOH",
+      "reagent": "DCC",
+      "conditions": "DCC",
+      "expectedProduct": "RCOO-t-Bu (with cat. DMAP)",
+      "equation": "RCOOH + t-BuOH --(DCC)--> RCOO-t-Bu (with cat. DMAP)",
+      "stepByStepSolution": [
+        "Apply DCC under standard conditions to RCOOH + t-BuOH.",
+        "Obtain RCOO-t-Bu (with cat. DMAP)."
+      ],
+      "explanation": "Works even for hindered tertiary alcohols.",
+      "relevantConcept": "Steglich Esterification",
+      "commonMistake": "Confusing selectivity or stoichiometry of DCC.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "dcc-coupling-ex-3",
+      "title": "Pfitzner-Moffatt Oxidation",
+      "question": "Predict the major product when 1° Alcohol + DMSO is treated with DCC.",
+      "reactant": "1° Alcohol + DMSO",
+      "reagent": "DCC",
+      "conditions": "DCC",
+      "expectedProduct": "Aldehyde (with DCC / H+)",
+      "equation": "1° Alcohol + DMSO --(DCC)--> Aldehyde (with DCC / H+)",
+      "stepByStepSolution": [
+        "Apply DCC under standard conditions to 1° Alcohol + DMSO.",
+        "Obtain Aldehyde (with DCC / H+)."
+      ],
+      "explanation": "DCC activates DMSO for mild alcohol oxidation.",
+      "relevantConcept": "Pfitzner-Moffatt Oxidation",
+      "commonMistake": "Confusing selectivity or stoichiometry of DCC.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden Organic Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 202,
+  "examTier": "JEE_MAIN_ADV"
+}

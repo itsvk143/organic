@@ -1,0 +1,129 @@
+{
+  "reagentId": "carbylamine-chcl3-koh",
+  "name": "Chloroform + Alcoholic KOH (Carbylamine Test)",
+  "formula": "CHCl3 + KOH (alc.)",
+  "abbreviation": "CHCl3 + alc. KOH (Carbylamine)",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Carbylamine Test",
+    "Isocyanide Synthesis"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Aliphatic Amine",
+    "1° Aromatic Amine"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1° Amine (RNH2 or ArNH2)",
+      "startingExample": "1° Amine (RNH2 or ArNH2)",
+      "product": "Isocyanide / Carbylamine (RNC, foul smell)",
+      "productExample": "Isocyanide / Carbylamine (RNC, foul smell)",
+      "conditions": "CHCl3, alc. KOH, Δ"
+    },
+    {
+      "startingGroup": "2° or 3° Amine",
+      "startingExample": "2° or 3° Amine",
+      "product": "No reaction (negative test)",
+      "productExample": "No reaction (negative test)",
+      "conditions": "CHCl3, alc. KOH, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Chloroform + alcoholic KOH",
+    "Warm (Δ)"
+  ],
+  "mechanismSummary": "Dichlorocarbene (:CCl2) generated from CHCl3 + KOH is attacked by the lone pair of a 1° amine, followed by two base-induced HCl eliminations to form foul-smelling isocyanide (R–N+≡C-).",
+  "selectivity": {
+    "chemoselectivity": "Positive ONLY for 1° amines (both aliphatic and aromatic); 2° and 3° amines give NO foul smell.",
+    "regioselectivity": "Attacks -NH2 nitrogen.",
+    "stereoselectivity": "Retains chiral center on R."
+  },
+  "exceptions": [
+    "Both aliphatic and aromatic 1° amines give positive carbylamine test, so it cannot distinguish ethylamine from aniline."
+  ],
+  "commonExamTraps": [
+    "Thinking aniline fails carbylamine test or N-methylaniline passes it—ONLY 1° amines (aliphatic AND aromatic) pass!"
+  ],
+  "examples": [
+    {
+      "exampleId": "carbylamine-chcl3-koh-ex-1",
+      "title": "1° vs 2° Amine Distinction",
+      "question": "Predict the major product when Ethylamine vs Diethylamine is treated with CHCl3 + alc. KOH.",
+      "reactant": "Ethylamine vs Diethylamine",
+      "reagent": "CHCl3 + alc. KOH (Carbylamine)",
+      "conditions": "CHCl3 + alc. KOH",
+      "expectedProduct": "Ethylamine gives foul-smelling EtNC; Diethylamine gives no reaction",
+      "equation": "Ethylamine vs Diethylamine --(CHCl3 + alc. KOH)--> Ethylamine gives foul-smelling EtNC; Diethylamine gives no reaction",
+      "stepByStepSolution": [
+        "Apply CHCl3 + alc. KOH under standard conditions to Ethylamine vs Diethylamine.",
+        "Obtain Ethylamine gives foul-smelling EtNC; Diethylamine gives no reaction."
+      ],
+      "explanation": "Diagnostic NCERT test for 1° amines.",
+      "relevantConcept": "1° vs 2° Amine Distinction",
+      "commonMistake": "Confusing selectivity or stoichiometry of CHCl3 + alc. KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "carbylamine-chcl3-koh-ex-2",
+      "title": "Aniline Carbylamine Test",
+      "question": "Predict the major product when Aniline (PhNH2) is treated with CHCl3 + alc. KOH.",
+      "reactant": "Aniline (PhNH2)",
+      "reagent": "CHCl3 + alc. KOH (Carbylamine)",
+      "conditions": "CHCl3 + alc. KOH",
+      "expectedProduct": "Phenyl isocyanide (PhNC)",
+      "equation": "Aniline (PhNH2) --(CHCl3 + alc. KOH)--> Phenyl isocyanide (PhNC)",
+      "stepByStepSolution": [
+        "Apply CHCl3 + alc. KOH under standard conditions to Aniline (PhNH2).",
+        "Obtain Phenyl isocyanide (PhNC)."
+      ],
+      "explanation": "1° aromatic amines also test positive.",
+      "relevantConcept": "Aniline Carbylamine Test",
+      "commonMistake": "Confusing selectivity or stoichiometry of CHCl3 + alc. KOH.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "carbylamine-chcl3-koh-ex-3",
+      "title": "Reduction of Isocyanide",
+      "question": "Predict the major product when RNC (from carbylamine) is treated with CHCl3 + alc. KOH.",
+      "reactant": "RNC (from carbylamine)",
+      "reagent": "CHCl3 + alc. KOH (Carbylamine)",
+      "conditions": "CHCl3 + alc. KOH",
+      "expectedProduct": "RNHCH3 (2° methylamine with LiAlH4/H2)",
+      "equation": "RNC (from carbylamine) --(CHCl3 + alc. KOH)--> RNHCH3 (2° methylamine with LiAlH4/H2)",
+      "stepByStepSolution": [
+        "Apply CHCl3 + alc. KOH under standard conditions to RNC (from carbylamine).",
+        "Obtain RNHCH3 (2° methylamine with LiAlH4/H2)."
+      ],
+      "explanation": "Isocyanides reduce to N-methyl 2° amines.",
+      "relevantConcept": "Reduction of Isocyanide",
+      "commonMistake": "Confusing selectivity or stoichiometry of CHCl3 + alc. KOH.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 104,
+  "examTier": "NCERT_CORE"
+}

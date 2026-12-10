@@ -1,0 +1,127 @@
+{
+  "reagentId": "bials-reagent",
+  "name": "Bial's Reagent",
+  "formula": "Orcinol + Conc. HCl + FeCl3",
+  "abbreviation": "Bial's Reagent",
+  "category": "Special Reagents",
+  "redoxProperty": "Acidic",
+  "reactionType": [
+    "Pentose vs Hexose Identification Test"
+  ],
+  "compatibleFunctionalGroups": [
+    "Pentose (e.g., Ribose, Xylose)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Pentose (ribose/arabinose)",
+      "startingExample": "Pentose (ribose/arabinose)",
+      "product": "Blue-green color/precipitate",
+      "productExample": "Blue-green color/precipitate",
+      "conditions": "Bial's reagent, heat"
+    },
+    {
+      "startingGroup": "Hexose (glucose)",
+      "startingExample": "Hexose (glucose)",
+      "product": "Muddy brown/yellow (not blue-green)",
+      "productExample": "Muddy brown/yellow (not blue-green)",
+      "conditions": "Bial's reagent, heat"
+    }
+  ],
+  "reactionConditions": [
+    "Orcinol + conc. HCl + trace FeCl3",
+    "Heat gently"
+  ],
+  "mechanismSummary": "Pentoses dehydrate in hot HCl to furfural, which condenses with orcinol in the presence of FeCl3 to form a blue-green complex; hexoses give 5-HMF (muddy brown).",
+  "selectivity": {
+    "chemoselectivity": "Distinguishes pentoses (RNA/DNA ribose) from hexoses (glucose/fructose).",
+    "regioselectivity": "Dehydration to furfural.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "Uronic acids also decarboxylate/dehydrate to furfural and test positive."
+  ],
+  "commonExamTraps": [
+    "Confusing Bial’s (pentoses -> blue-green) with Seliwanoff’s (ketoses -> cherry-red)."
+  ],
+  "examples": [
+    {
+      "exampleId": "bials-reagent-ex-1",
+      "title": "Ribose vs Glucose",
+      "question": "Predict the outcome when D-Ribose vs D-Glucose is treated with Bial's Reagent.",
+      "reactant": "D-Ribose vs D-Glucose",
+      "reagent": "Bial's Reagent",
+      "conditions": "Bial's Reagent",
+      "expectedProduct": "Ribose gives blue-green color; Glucose gives muddy brown",
+      "equation": "D-Ribose vs D-Glucose --(Bial's Reagent)--> Ribose gives blue-green color; Glucose gives muddy brown",
+      "stepByStepSolution": [
+        "Treat D-Ribose vs D-Glucose with Bial's Reagent.",
+        "Observe Ribose gives blue-green color; Glucose gives muddy brown."
+      ],
+      "explanation": "Diagnostic test for pentoses.",
+      "relevantConcept": "Ribose vs Glucose",
+      "commonMistake": "Misidentifying product or test observation for Bial's Reagent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "bials-reagent-ex-2",
+      "title": "RNA Hydrolysate Test",
+      "question": "Predict the outcome when RNA + HCl is treated with Bial's Reagent.",
+      "reactant": "RNA + HCl",
+      "reagent": "Bial's Reagent",
+      "conditions": "Bial's Reagent",
+      "expectedProduct": "Blue-green color",
+      "equation": "RNA + HCl --(Bial's Reagent)--> Blue-green color",
+      "stepByStepSolution": [
+        "Treat RNA + HCl with Bial's Reagent.",
+        "Observe Blue-green color."
+      ],
+      "explanation": "Confirms D-ribose pentose sugar in RNA.",
+      "relevantConcept": "RNA Hydrolysate Test",
+      "commonMistake": "Misidentifying product or test observation for Bial's Reagent.",
+      "difficulty": "Moderate",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "bials-reagent-ex-3",
+      "title": "Xylose Detection",
+      "question": "Predict the outcome when D-Xylose is treated with Bial's Reagent.",
+      "reactant": "D-Xylose",
+      "reagent": "Bial's Reagent",
+      "conditions": "Bial's Reagent",
+      "expectedProduct": "Blue-green color",
+      "equation": "D-Xylose --(Bial's Reagent)--> Blue-green color",
+      "stepByStepSolution": [
+        "Treat D-Xylose with Bial's Reagent.",
+        "Observe Blue-green color."
+      ],
+      "explanation": "Aldopentoses dehydrate to furfural.",
+      "relevantConcept": "Xylose Detection",
+      "commonMistake": "Misidentifying product or test observation for Bial's Reagent.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Biomolecules"
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Biochemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 210,
+  "examTier": "JEE_MAIN_ADV"
+}

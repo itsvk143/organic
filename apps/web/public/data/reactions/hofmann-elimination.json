@@ -1,0 +1,325 @@
+{
+  "reactionId": "hofmann-elimination",
+  "name": "Hofmann Elimination",
+  "aliases": [
+    "Exhaustive Methylation Elimination"
+  ],
+  "chapter": "Organic Compounds Containing Nitrogen",
+  "category": "Amines and Nitrogen Chemistry",
+  "reactants": [
+    "1°, 2°, or 3° Amine (or Quaternary ammonium salt)"
+  ],
+  "reagents": [
+    "1. Excess CH3I",
+    "2. Moist Ag2O (AgOH)",
+    "3. Heat (Δ)"
+  ],
+  "catalysts": [],
+  "conditions": [
+    "Pyrolysis of R4N+OH-"
+  ],
+  "products": [
+    "Hofmann (less substituted) alkene + R3N + H2O"
+  ],
+  "equation": "CH3CH2CH(NMe3⁺)CH3 OH⁻ ──(Δ)──▶ CH2=CHCH2CH3 (major) + Me3N + H2O",
+  "structures": {
+    "reactantDiagram": {
+      "title": "Quat. Ammonium Salt",
+      "width": 175,
+      "height": 70,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH3",
+          "x": 24,
+          "y": 36
+        },
+        {
+          "id": "b",
+          "label": "CH2",
+          "x": 66,
+          "y": 36
+        },
+        {
+          "id": "c",
+          "label": "CH(NMe3+)",
+          "x": 108,
+          "y": 36
+        },
+        {
+          "id": "d",
+          "label": "CH3",
+          "x": 150,
+          "y": 36
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 1
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagram": {
+      "title": "Hofmann Alkene",
+      "width": 190,
+      "height": 60,
+      "nodes": [
+        {
+          "id": "a",
+          "label": "CH2",
+          "x": 24,
+          "y": 34
+        },
+        {
+          "id": "b",
+          "label": "CH",
+          "x": 70,
+          "y": 34
+        },
+        {
+          "id": "c",
+          "label": "CH2",
+          "x": 118,
+          "y": 34
+        },
+        {
+          "id": "d",
+          "label": "CH3",
+          "x": 164,
+          "y": 34
+        }
+      ],
+      "bonds": [
+        {
+          "from": "a",
+          "to": "b",
+          "order": 2
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "order": 1
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "order": 1
+        }
+      ]
+    },
+    "productDiagrams": [
+      {
+        "title": "Hofmann Alkene",
+        "width": 190,
+        "height": 60,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "CH2",
+            "x": 24,
+            "y": 34
+          },
+          {
+            "id": "b",
+            "label": "CH",
+            "x": 70,
+            "y": 34
+          },
+          {
+            "id": "c",
+            "label": "CH2",
+            "x": 118,
+            "y": 34
+          },
+          {
+            "id": "d",
+            "label": "CH3",
+            "x": 164,
+            "y": 34
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 2
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "order": 1
+          },
+          {
+            "from": "c",
+            "to": "d",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "title": "Trimethylamine",
+        "width": 124,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "s",
+            "label": "Me3N",
+            "x": 62,
+            "y": 38
+          }
+        ],
+        "bonds": []
+      },
+      {
+        "title": "Water",
+        "width": 136,
+        "height": 68,
+        "nodes": [
+          {
+            "id": "a",
+            "label": "H",
+            "x": 34,
+            "y": 36
+          },
+          {
+            "id": "b",
+            "label": "OH",
+            "x": 102,
+            "y": 36
+          }
+        ],
+        "bonds": [
+          {
+            "from": "a",
+            "to": "b",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mechanism": {
+    "summary": "Exhaustive methylation converts amine to R4N+I-, moist Ag2O exchanges I- for OH-, and heating triggers E2 with E1cb-like carbanion character, favoring abstraction of the less hindered, more acidic 1° β-H (Hofmann alkene).",
+    "electronMovement": "OH⁻ abstracts less hindered β-H → C=C forms as bulky NMe3⁺ departs anti.",
+    "intermediates": [
+      "E1cb-like E2 transition state"
+    ],
+    "stereochemistry": "Anti-periplanar E2.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Exhaustive Methylation & Hydroxide Exchange",
+        "description": "Excess MeI + moist Ag2O forms R4N+OH-.",
+        "electronMovement": "OH⁻ abstracts less hindered β-H → C=C forms as bulky NMe3⁺ departs anti.",
+        "intermediate": "R4N+OH-"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Hofmann E2 Pyrolysis",
+        "description": "Yields the least substituted alkene + Me3N.",
+        "electronMovement": "OH⁻ abstracts less hindered β-H → C=C forms as bulky NMe3⁺ departs anti."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "exampleId": "hofmann-elimination-ex-1",
+      "title": "sec-Butylamine Hofmann Elimination",
+      "question": "Predict the major product when CH3CH2CH(NH2)CH3 undergoes Hofmann Elimination with 1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ).",
+      "reactant": "CH3CH2CH(NH2)CH3",
+      "reagent": "1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ)",
+      "conditions": "Pyrolysis of R4N+OH-",
+      "expectedProduct": "But-1-ene (major)",
+      "equation": "CH3CH2CH(NH2)CH3 --(1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ))--> But-1-ene (major)",
+      "stepByStepSolution": [
+        "Treat CH3CH2CH(NH2)CH3 with 1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ).",
+        "Major product: But-1-ene (major)."
+      ],
+      "explanation": "1° β-H is more acidic and sterically accessible.",
+      "relevantConcept": "sec-Butylamine Hofmann Elimination",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Hofmann Elimination.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "hofmann-elimination-ex-2",
+      "title": "Phenyl-Substituted Exception",
+      "question": "Predict the major product when PhCH2CH(NMe3+)CH3 OH⁻ undergoes Hofmann Elimination with 1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ).",
+      "reactant": "PhCH2CH(NMe3+)CH3 OH⁻",
+      "reagent": "1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ)",
+      "conditions": "Pyrolysis of R4N+OH-",
+      "expectedProduct": "1-Phenylpropene (major)",
+      "equation": "PhCH2CH(NMe3+)CH3 OH⁻ --(1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ))--> 1-Phenylpropene (major)",
+      "stepByStepSolution": [
+        "Treat PhCH2CH(NMe3+)CH3 OH⁻ with 1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ).",
+        "Major product: 1-Phenylpropene (major)."
+      ],
+      "explanation": "Benzylic conjugation overrides Hofmann.",
+      "relevantConcept": "Phenyl-Substituted Exception",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Hofmann Elimination.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "hofmann-elimination-ex-3",
+      "title": "Cyclic Amine Ring Opening",
+      "question": "Predict the major product when N,N-Dimethylpiperidinium hydroxide undergoes Hofmann Elimination with 1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ).",
+      "reactant": "N,N-Dimethylpiperidinium hydroxide",
+      "reagent": "1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ)",
+      "conditions": "Pyrolysis of R4N+OH-",
+      "expectedProduct": "Penta-1,4-diene (after 2nd cycle)",
+      "equation": "N,N-Dimethylpiperidinium hydroxide --(1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ))--> Penta-1,4-diene (after 2nd cycle)",
+      "stepByStepSolution": [
+        "Treat N,N-Dimethylpiperidinium hydroxide with 1. Excess CH3I, 2. Moist Ag2O (AgOH), 3. Heat (Δ).",
+        "Major product: Penta-1,4-diene (after 2nd cycle)."
+      ],
+      "explanation": "Used in alkaloid structure elucidation.",
+      "relevantConcept": "Cyclic Amine Ring Opening",
+      "commonMistake": "Misapplying regioselectivity or stereochemistry in Hofmann Elimination.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "limitations": [
+    "Requires at least one β-hydrogen."
+  ],
+  "exceptions": [
+    "β-Phenyl or β-EWG shifts regioselectivity toward conjugated alkene."
+  ],
+  "importantObservations": [
+    "Classic contrast to Zaitsev elimination."
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Moderate",
+  "isImportant": true,
+  "sourceReferences": [
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z"
+}

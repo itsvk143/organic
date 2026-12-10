@@ -1,0 +1,134 @@
+{
+  "reagentId": "zn-ch3cooh",
+  "name": "Zinc in Acetic Acid",
+  "formula": "Zn / CH3COOH",
+  "abbreviation": "Zn / AcOH",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Dehalogenation",
+    "Reductive Workup"
+  ],
+  "compatibleFunctionalGroups": [
+    "α-Halo Ketone",
+    "vic-Dihalide",
+    "Ozonide"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "α-Bromo Ketone",
+      "startingExample": "RCOCH(Br)R′",
+      "product": "Parent Ketone",
+      "productExample": "RCOCH2R′",
+      "conditions": "CH3COOH, 25–60 °C"
+    },
+    {
+      "startingGroup": "vic-Dibromide",
+      "startingExample": "RCH(Br)CH(Br)R′",
+      "product": "Alkene (Anti-elimination)",
+      "productExample": "RCH=CHR′",
+      "conditions": "Zn / AcOH or EtOH"
+    },
+    {
+      "startingGroup": "Ozonide",
+      "startingExample": "Alkene + O3",
+      "product": "Aldehydes / Ketones",
+      "productExample": "RCHO + R′CHO",
+      "conditions": "Zn / AcOH or Zn / H2O"
+    }
+  ],
+  "reactionConditions": [
+    "Glacial or aqueous CH3COOH, 25–60 °C"
+  ],
+  "mechanismSummary": "Mild 2-electron transfer from Zn in weak acid cleaves C–Br or O–O bonds cleanly.",
+  "selectivity": {
+    "chemoselectivity": "Leaves ketones, esters, and isolated C=C untouched.",
+    "regioselectivity": "Cleaves α-halo or vic-dihalo bonds.",
+    "stereoselectivity": "vic-Dibromide debromination is stereospecific ANTI-elimination."
+  },
+  "exceptions": [
+    "Does NOT reduce simple unactivated ketones (needs conc. HCl + Zn-Hg for Clemmensen)."
+  ],
+  "commonExamTraps": [
+    "Reducing the ketone C=O with Zn/AcOH (it only removes the α-Br!)."
+  ],
+  "examples": [
+    {
+      "exampleId": "zn-ch3cooh-ex-1",
+      "title": "α-Bromoketone Dehalogenation",
+      "question": "Predict the product: PhCOCH(Br)CH3 + Zn / CH3COOH.",
+      "reactant": "2-Bromopropiophenone",
+      "reagent": "Zn / AcOH",
+      "conditions": "AcOH, 25 °C",
+      "expectedProduct": "Propiophenone (PhCOCH2CH3)",
+      "equation": "PhCOCH(Br)CH3 ──(Zn/AcOH)──▶ PhCOCH2CH3",
+      "stepByStepSolution": [
+        "Zn transfers 2e⁻ to C–Br; AcOH protonates the enolate."
+      ],
+      "explanation": "C=O stays intact.",
+      "relevantConcept": "α-Dehalogenation",
+      "commonMistake": "Writing propylbenzene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "zn-ch3cooh-ex-2",
+      "title": "Stereospecific Anti-Debromination",
+      "question": "What alkene forms from meso-2,3-dibromobutane + Zn / AcOH?",
+      "reactant": "meso-2,3-Dibromobutane",
+      "reagent": "Zn / AcOH",
+      "conditions": "Zn / AcOH",
+      "expectedProduct": "trans-But-2-ene",
+      "equation": "meso-2,3-Dibromobutane ──(Zn)──▶ trans-But-2-ene + ZnBr2",
+      "stepByStepSolution": [
+        "Anti-periplanar elimination of two Br atoms."
+      ],
+      "explanation": "Classic E2-like debromination.",
+      "relevantConcept": "Anti-debromination",
+      "commonMistake": "Writing cis-but-2-ene.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "zn-ch3cooh-ex-3",
+      "title": "Reductive Ozonolysis Workup",
+      "question": "What is the role of Zn/AcOH after O3 treatment of an alkene?",
+      "reactant": "Secondary ozonide",
+      "reagent": "Zn / AcOH",
+      "conditions": "Zn / AcOH",
+      "expectedProduct": "Aldehydes / Ketones",
+      "equation": "Ozonide + Zn + 2 AcOH ──▶ 2 C=O + Zn(OAc)2 + H2O",
+      "stepByStepSolution": [
+        "Reduces O–O bond without oxidising aldehydes."
+      ],
+      "explanation": "Prevents H2O2 formation.",
+      "relevantConcept": "Ozonolysis workup",
+      "commonMistake": "Forming carboxylic acids.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    }
+  ],
+  "relatedReactions": [
+    "reductive-ozonolysis"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "NCERT Class 11",
+    "Morrison & Boyd"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 211,
+  "examTier": "JEE_MAIN_ADV"
+}

@@ -1,0 +1,124 @@
+{
+  "reagentId": "na2s2o4",
+  "name": "Sodium Dithionite (Hydrosulfite)",
+  "formula": "Na2S2O4",
+  "abbreviation": "Na2S2O4",
+  "category": "Reducing Agents",
+  "redoxProperty": "Reducing",
+  "reactionType": [
+    "Quinone & Azo Reduction"
+  ],
+  "compatibleFunctionalGroups": [
+    "Quinone",
+    "Azo Dye",
+    "Nitro (aqueous)"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "p-Benzoquinone",
+      "startingExample": "O=C6H4=O",
+      "product": "Hydroquinone",
+      "productExample": "HO–C6H4–OH",
+      "conditions": "H2O, 25 °C"
+    },
+    {
+      "startingGroup": "Azo Compound",
+      "startingExample": "Ar–N=N–Ar′",
+      "product": "Two Aromatic Amines",
+      "productExample": "ArNH2 + Ar′NH2",
+      "conditions": "Na2S2O4, EtOH/H2O, Δ"
+    }
+  ],
+  "reactionConditions": [
+    "Aqueous or aq. EtOH, 25–70 °C"
+  ],
+  "mechanismSummary": "Water-soluble dithionite ion transfers electrons cleanly to quinones and cleaves N=N double bonds of azo dyes.",
+  "selectivity": {
+    "chemoselectivity": "Reduces quinones and azo groups without affecting carboxylic acids or esters.",
+    "regioselectivity": "Quinone / azo bond.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "None for simple quinones/azo dyes."
+  ],
+  "commonExamTraps": [
+    "Thinking azo cleavage stops at hydrazo with excess Na2S2O4."
+  ],
+  "examples": [
+    {
+      "exampleId": "na2s2o4-ex-1",
+      "title": "p-Benzoquinone to Hydroquinone",
+      "question": "Predict the product: p-Benzoquinone + Na2S2O4 / H2O.",
+      "reactant": "p-Benzoquinone",
+      "reagent": "Na2S2O4",
+      "conditions": "H2O, 25 °C",
+      "expectedProduct": "Hydroquinone (benzene-1,4-diol)",
+      "equation": "p-Benzoquinone + Na2S2O4 + 2 H2O ──▶ Hydroquinone + 2 NaHSO3",
+      "stepByStepSolution": [
+        "2e⁻ + 2H⁺ reduction restores aromaticity."
+      ],
+      "explanation": "Rapid aqueous reduction.",
+      "relevantConcept": "Quinone-hydroquinone redox",
+      "commonMistake": "Expecting ring saturation.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "na2s2o4-ex-2",
+      "title": "Azo Dye Cleavage (Structure Elucidation)",
+      "question": "4-Hydroxyazobenzene is heated with Na2S2O4. Identify the two amines.",
+      "reactant": "p-HO–C6H4–N=N–C6H5",
+      "reagent": "Na2S2O4",
+      "conditions": "Na2S2O4, Δ",
+      "expectedProduct": "Aniline + 4-Aminophenol",
+      "equation": "HO-C6H4-N=N-Ph ──(Na2S2O4)──▶ p-HO-C6H4-NH2 + PhNH2",
+      "stepByStepSolution": [
+        "N=N cleaves completely to two –NH2 groups."
+      ],
+      "explanation": "Used to deduce the coupling partners of azo dyes.",
+      "relevantConcept": "Reductive azo cleavage",
+      "commonMistake": "Writing hydrazobenzene.",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "na2s2o4-ex-3",
+      "title": "Ortho-Aminophenol via Azo Coupling + Na2S2O4",
+      "question": "How is 2-amino-1-naphthol prepared from 1-naphthol?",
+      "reactant": "1-Naphthol",
+      "reagent": "Na2S2O4",
+      "conditions": "1. PhN2⁺Cl⁻, 2. Na2S2O4",
+      "expectedProduct": "4-Amino-1-naphthol (major coupling is para)",
+      "equation": "1-Naphthol ──(PhN2⁺)──▶ 4-(PhN=N)-1-naphthol ──(Na2S2O4)──▶ 4-NH2-1-naphthol",
+      "stepByStepSolution": [
+        "Azo coupling at C-4, then reductive cleavage."
+      ],
+      "explanation": "Clean regioselective amination of phenols/naphthols.",
+      "relevantConcept": "Azo coupling + cleavage",
+      "commonMistake": "Coupling at meta position.",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true
+  },
+  "difficulty": "Moderate",
+  "sourceReferences": [
+    "Clayden",
+    "Vogel Textbook"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 214,
+  "examTier": "JEE_MAIN_ADV"
+}

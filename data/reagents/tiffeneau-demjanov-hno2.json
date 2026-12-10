@@ -1,0 +1,127 @@
+{
+  "reagentId": "tiffeneau-demjanov-hno2",
+  "name": "Nitrous Acid (Tiffeneau-Demjanov)",
+  "formula": "NaNO2 + AcOH / H2O",
+  "abbreviation": "HNO2 (Tiffeneau-Demjanov)",
+  "category": "Special Reagents",
+  "redoxProperty": "Electrophilic",
+  "reactionType": [
+    "Tiffeneau-Demjanov Ring Expansion"
+  ],
+  "compatibleFunctionalGroups": [
+    "β-Amino Alcohol"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "1-(Aminomethyl)cyclohexan-1-ol",
+      "startingExample": "1-(Aminomethyl)cyclohexan-1-ol",
+      "product": "Cycloheptanone + N2↑",
+      "productExample": "Cycloheptanone + N2↑",
+      "conditions": "NaNO2, AcOH / H2O, 0–25 °C"
+    },
+    {
+      "startingGroup": "1-(Aminomethyl)cyclopentan-1-ol",
+      "startingExample": "1-(Aminomethyl)cyclopentan-1-ol",
+      "product": "Cyclohexanone + N2↑",
+      "productExample": "Cyclohexanone + N2↑",
+      "conditions": "NaNO2, AcOH / H2O"
+    }
+  ],
+  "reactionConditions": [
+    "NaNO2 + aq. AcOH",
+    "0–25 °C"
+  ],
+  "mechanismSummary": "Diazotization of a cyclic 1-(aminomethyl)cycloalkanol forms an unstable -CH2N2+ diazonium ion; loss of N2 triggers pinacol-like 1,2-ring-bond migration assisted by the -OH lone pair to yield a clean ring-expanded ketone.",
+  "selectivity": {
+    "chemoselectivity": "Much cleaner than simple Demjanov (without -OH), which gives mixtures of alcohols and alkenes.",
+    "regioselectivity": "Expands ring by 1 carbon cleanly to the ketone.",
+    "stereoselectivity": "Anti-periplanar ring bond migration."
+  },
+  "exceptions": [
+    "Requires the -OH and -CH2NH2 on the SAME ring carbon (1,2-amino alcohol)."
+  ],
+  "commonExamTraps": [
+    "Stopping at the diol instead of the ring-expanded ketone."
+  ],
+  "examples": [
+    {
+      "exampleId": "tiffeneau-demjanov-hno2-ex-1",
+      "title": "6-to-7 Ring Expansion",
+      "question": "Predict the major product when 1-(Aminomethyl)cyclohexan-1-ol is treated with HNO2 (Tiffeneau-Demjanov).",
+      "reactant": "1-(Aminomethyl)cyclohexan-1-ol",
+      "reagent": "HNO2 (Tiffeneau-Demjanov)",
+      "conditions": "HNO2 (Tiffeneau-Demjanov)",
+      "expectedProduct": "Cycloheptanone + N2↑",
+      "equation": "1-(Aminomethyl)cyclohexan-1-ol --(HNO2 (Tiffeneau-Demjanov))--> Cycloheptanone + N2↑",
+      "stepByStepSolution": [
+        "Apply HNO2 (Tiffeneau-Demjanov) under standard conditions to 1-(Aminomethyl)cyclohexan-1-ol.",
+        "Obtain Cycloheptanone + N2↑."
+      ],
+      "explanation": "Clean conversion of cyclohexanone (via cyanohydrin -> LiAlH4) to cycloheptanone.",
+      "relevantConcept": "6-to-7 Ring Expansion",
+      "commonMistake": "Confusing selectivity or stoichiometry of HNO2 (Tiffeneau-Demjanov).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "tiffeneau-demjanov-hno2-ex-2",
+      "title": "5-to-6 Ring Expansion",
+      "question": "Predict the major product when 1-(Aminomethyl)cyclopentan-1-ol is treated with HNO2 (Tiffeneau-Demjanov).",
+      "reactant": "1-(Aminomethyl)cyclopentan-1-ol",
+      "reagent": "HNO2 (Tiffeneau-Demjanov)",
+      "conditions": "HNO2 (Tiffeneau-Demjanov)",
+      "expectedProduct": "Cyclohexanone + N2↑",
+      "equation": "1-(Aminomethyl)cyclopentan-1-ol --(HNO2 (Tiffeneau-Demjanov))--> Cyclohexanone + N2↑",
+      "stepByStepSolution": [
+        "Apply HNO2 (Tiffeneau-Demjanov) under standard conditions to 1-(Aminomethyl)cyclopentan-1-ol.",
+        "Obtain Cyclohexanone + N2↑."
+      ],
+      "explanation": "Strain-relieving ring expansion.",
+      "relevantConcept": "5-to-6 Ring Expansion",
+      "commonMistake": "Confusing selectivity or stoichiometry of HNO2 (Tiffeneau-Demjanov).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    },
+    {
+      "exampleId": "tiffeneau-demjanov-hno2-ex-3",
+      "title": "4-to-5 Ring Expansion",
+      "question": "Predict the major product when 1-(Aminomethyl)cyclobutan-1-ol is treated with HNO2 (Tiffeneau-Demjanov).",
+      "reactant": "1-(Aminomethyl)cyclobutan-1-ol",
+      "reagent": "HNO2 (Tiffeneau-Demjanov)",
+      "conditions": "HNO2 (Tiffeneau-Demjanov)",
+      "expectedProduct": "Cyclopentanone",
+      "equation": "1-(Aminomethyl)cyclobutan-1-ol --(HNO2 (Tiffeneau-Demjanov))--> Cyclopentanone",
+      "stepByStepSolution": [
+        "Apply HNO2 (Tiffeneau-Demjanov) under standard conditions to 1-(Aminomethyl)cyclobutan-1-ol.",
+        "Obtain Cyclopentanone."
+      ],
+      "explanation": "Rapid ring expansion.",
+      "relevantConcept": "4-to-5 Ring Expansion",
+      "commonMistake": "Confusing selectivity or stoichiometry of HNO2 (Tiffeneau-Demjanov).",
+      "difficulty": "Difficult",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": false,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": true,
+    "ncertClass": "12",
+    "ncertChapter": "Amines"
+  },
+  "difficulty": "Difficult",
+  "sourceReferences": [
+    "Carey & Sundberg"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 293,
+  "examTier": "JEE_ADV_SPECIALIZED"
+}

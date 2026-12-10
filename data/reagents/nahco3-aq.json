@@ -1,0 +1,130 @@
+{
+  "reagentId": "nahco3-aq",
+  "name": "Aqueous Sodium Bicarbonate",
+  "formula": "NaHCO3 (aq.)",
+  "abbreviation": "Aq. NaHCO3",
+  "category": "Special Reagents",
+  "redoxProperty": "Basic",
+  "reactionType": [
+    "Acid-Base Differentiation Test",
+    "Selective Deprotonation"
+  ],
+  "compatibleFunctionalGroups": [
+    "Carboxylic Acid",
+    "Sulfonic Acid",
+    "Picric Acid"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "RCOOH",
+      "startingExample": "RCOOH",
+      "product": "RCOONa + CO2↑ (brisk effervescence)",
+      "productExample": "RCOONa + CO2↑ (brisk effervescence)",
+      "conditions": "Sat. aq. NaHCO3, RT"
+    },
+    {
+      "startingGroup": "Simple phenol (PhOH)",
+      "startingExample": "Simple phenol (PhOH)",
+      "product": "No reaction (no CO2)",
+      "productExample": "No reaction (no CO2)",
+      "conditions": "Sat. aq. NaHCO3, RT"
+    }
+  ],
+  "reactionConditions": [
+    "Saturated aqueous NaHCO3",
+    "Room temperature"
+  ],
+  "mechanismSummary": "Weak base (conjugate acid H2CO3 pKa ≈ 6.35) deprotonates acids stronger than H2CO3 (carboxylic acids pKa ~4–5, sulfonic acids, 2,4,6-trinitrophenol pKa 0.4, squaric acid) with brisk CO2 effervescence, but NOT simple phenols (pKa ~10) or alcohols (pKa ~16).",
+  "selectivity": {
+    "chemoselectivity": "Classic chemical test distinguishing RCOOH from phenols and alcohols.",
+    "regioselectivity": "Proton transfer.",
+    "stereoselectivity": "N/A."
+  },
+  "exceptions": [
+    "2,4,6-Trinitrophenol (picric acid) and 2,4-dinitrophenol ARE acidic enough to evolve CO2 with NaHCO3!"
+  ],
+  "commonExamTraps": [
+    "Forgetting that picric acid (a phenol!) gives brisk CO2 effervescence with NaHCO3."
+  ],
+  "examples": [
+    {
+      "exampleId": "nahco3-aq-ex-1",
+      "title": "Carboxylic Acid vs Phenol Test",
+      "question": "Predict the major product when Acetic acid vs Phenol is treated with Aq. NaHCO3.",
+      "reactant": "Acetic acid vs Phenol",
+      "reagent": "Aq. NaHCO3",
+      "conditions": "Aq. NaHCO3",
+      "expectedProduct": "Acetic acid gives CO2↑; Phenol does not",
+      "equation": "Acetic acid vs Phenol --(Aq. NaHCO3)--> Acetic acid gives CO2↑; Phenol does not",
+      "stepByStepSolution": [
+        "Apply Aq. NaHCO3 under standard conditions to Acetic acid vs Phenol.",
+        "Obtain Acetic acid gives CO2↑; Phenol does not."
+      ],
+      "explanation": "pKa(AcOH) = 4.76 < pKa(H2CO3) = 6.35 < pKa(PhOH) = 10.",
+      "relevantConcept": "Carboxylic Acid vs Phenol Test",
+      "commonMistake": "Confusing selectivity or stoichiometry of Aq. NaHCO3.",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "nahco3-aq-ex-2",
+      "title": "Picric Acid Exception",
+      "question": "Predict the major product when 2,4,6-Trinitrophenol is treated with Aq. NaHCO3.",
+      "reactant": "2,4,6-Trinitrophenol",
+      "reagent": "Aq. NaHCO3",
+      "conditions": "Aq. NaHCO3",
+      "expectedProduct": "Sodium picrate + CO2↑",
+      "equation": "2,4,6-Trinitrophenol --(Aq. NaHCO3)--> Sodium picrate + CO2↑",
+      "stepByStepSolution": [
+        "Apply Aq. NaHCO3 under standard conditions to 2,4,6-Trinitrophenol.",
+        "Obtain Sodium picrate + CO2↑."
+      ],
+      "explanation": "Three -NO2 groups lower pKa to 0.4.",
+      "relevantConcept": "Picric Acid Exception",
+      "commonMistake": "Confusing selectivity or stoichiometry of Aq. NaHCO3.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "nahco3-aq-ex-3",
+      "title": "Separation of Benzoic Acid and Phenol",
+      "question": "Predict the major product when PhCOOH + PhOH in ether is treated with Aq. NaHCO3.",
+      "reactant": "PhCOOH + PhOH in ether",
+      "reagent": "Aq. NaHCO3",
+      "conditions": "Aq. NaHCO3",
+      "expectedProduct": "PhCOONa dissolves in aq. NaHCO3; PhOH stays in ether",
+      "equation": "PhCOOH + PhOH in ether --(Aq. NaHCO3)--> PhCOONa dissolves in aq. NaHCO3; PhOH stays in ether",
+      "stepByStepSolution": [
+        "Apply Aq. NaHCO3 under standard conditions to PhCOOH + PhOH in ether.",
+        "Obtain PhCOONa dissolves in aq. NaHCO3; PhOH stays in ether."
+      ],
+      "explanation": "Standard acid-base extraction.",
+      "relevantConcept": "Separation of Benzoic Acid and Phenol",
+      "commonMistake": "Confusing selectivity or stoichiometry of Aq. NaHCO3.",
+      "difficulty": "Easy",
+      "examType": "JEE_MAIN"
+    }
+  ],
+  "relatedReactions": [],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-12-08T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "examSequence": 78,
+  "examTier": "NCERT_CORE"
+}

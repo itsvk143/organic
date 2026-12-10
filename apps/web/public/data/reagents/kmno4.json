@@ -1,0 +1,147 @@
+{
+  "reagentId": "kmno4",
+  "name": "Potassium Permanganate",
+  "formula": "KMnO4",
+  "abbreviation": "KMnO4",
+  "category": "Oxidising Agents",
+  "redoxProperty": "Oxidising",
+  "reactionType": [
+    "Strong Oxidation",
+    "Oxidative Cleavage",
+    "Syn-Dihydroxylation (cold dil.)"
+  ],
+  "compatibleFunctionalGroups": [
+    "1° Alcohol",
+    "2° Alcohol",
+    "Aldehyde",
+    "Alkene",
+    "Alkyne",
+    "Alkylbenzene"
+  ],
+  "transformations": [
+    {
+      "startingGroup": "Primary Alcohol",
+      "startingExample": "RCH2OH",
+      "product": "Carboxylic Acid",
+      "productExample": "RCOOH",
+      "conditions": "H⁺ or OH⁻, Δ"
+    },
+    {
+      "startingGroup": "Alkene (Cold dil. alkaline - Baeyer)",
+      "startingExample": "CH2=CH2",
+      "product": "cis-1,2-Diol (Syn diol)",
+      "productExample": "HOCH2–CH2OH",
+      "conditions": "Cold, dilute aq. KMnO4 (273 K)"
+    },
+    {
+      "startingGroup": "Alkene (Hot acidic/alkaline)",
+      "startingExample": "RCH=CHR′",
+      "product": "Carboxylic acids / Ketones / CO2",
+      "productExample": "RCOOH + R′COOH",
+      "conditions": "Hot KMnO4 / H⁺"
+    },
+    {
+      "startingGroup": "Alkylbenzene (with ≥1 benzylic H)",
+      "startingExample": "C6H5CH2CH3",
+      "product": "Benzoic acid",
+      "productExample": "C6H5COOH",
+      "conditions": "Alkaline KMnO4, Δ, then H3O⁺"
+    }
+  ],
+  "reactionConditions": [
+    "Cold dilute alkaline (Baeyer test) vs Hot acidic/alkaline"
+  ],
+  "mechanismSummary": "Forms cyclic manganate(V) ester with alkenes (syn addition). Under hot conditions, cleaves C–C bonds completely.",
+  "selectivity": {
+    "chemoselectivity": "Very strong, non-selective when hot.",
+    "regioselectivity": "Oxidises any alkyl side-chain with at least one benzylic α-H to –COOH.",
+    "stereoselectivity": "Cold dilute KMnO4 gives SYN-dihydroxylation."
+  },
+  "exceptions": [
+    "tert-Butylbenzene (Ph–C(CH3)3) has NO benzylic α-H, so it is NOT oxidised by KMnO4!"
+  ],
+  "commonExamTraps": [
+    "Thinking tert-butylbenzene oxidises to benzoic acid."
+  ],
+  "examples": [
+    {
+      "exampleId": "kmn-ex-1",
+      "title": "Ethylbenzene to Benzoic Acid",
+      "question": "What is the product when ethylbenzene is refluxed with alkaline KMnO4 followed by acidification?",
+      "reactant": "C6H5CH2CH3",
+      "reagent": "1. KMnO4 / KOH, Δ  2. H3O⁺",
+      "conditions": "Reflux",
+      "expectedProduct": "Benzoic acid (C6H5COOH) + CO2",
+      "equation": "C6H5CH2CH3 ──(KMnO4/KOH, Δ, H3O⁺)──▶ C6H5COOH",
+      "stepByStepSolution": [
+        "Regardless of chain length (methyl, ethyl, propyl, isopropyl), if at least one benzylic H exists, the entire side chain oxidises to –COOH."
+      ],
+      "explanation": "NCERT rule for side-chain oxidation of alkylbenzenes.",
+      "relevantConcept": "Benzylic oxidation",
+      "commonMistake": "Writing phenylacetic acid (PhCH2COOH).",
+      "difficulty": "Easy",
+      "examType": "NEET"
+    },
+    {
+      "exampleId": "kmn-ex-2",
+      "title": "Baeyer Test Stereochemistry",
+      "question": "What stereoisomer is formed when cyclopentene reacts with cold dilute alkaline KMnO4?",
+      "reactant": "Cyclopentene",
+      "reagent": "Cold dil. KMnO4 / OH⁻",
+      "conditions": "273 K",
+      "expectedProduct": "cis-Cyclopentane-1,2-diol (meso)",
+      "equation": "Cyclopentene + KMnO4 (cold dil.) ──▶ cis-Cyclopentane-1,2-diol + MnO2 ↓",
+      "stepByStepSolution": [
+        "Cyclic manganate ester delivers both oxygens from the same face (syn)."
+      ],
+      "explanation": "Purple KMnO4 decolourises to brown MnO2 precipitate.",
+      "relevantConcept": "Syn-dihydroxylation",
+      "commonMistake": "Writing trans-diol.",
+      "difficulty": "Moderate",
+      "examType": "JEE_MAIN"
+    },
+    {
+      "exampleId": "kmn-ex-3",
+      "title": "tert-Butylbenzene Resistance",
+      "question": "Which does NOT give benzoic acid with hot alkaline KMnO4: Toluene, Cumene, or tert-Butylbenzene?",
+      "reactant": "C6H5–C(CH3)3",
+      "reagent": "KMnO4 / KOH, Δ",
+      "conditions": "Reflux",
+      "expectedProduct": "tert-Butylbenzene gives NO reaction",
+      "equation": "Ph–C(CH3)3 + KMnO4 / Δ ──▶ No reaction",
+      "stepByStepSolution": [
+        "Benzylic carbon has 0 hydrogens, so radical/H-abstraction initiation cannot occur."
+      ],
+      "explanation": "Requires at least one α-benzylic C–H bond.",
+      "relevantConcept": "Benzylic H requirement",
+      "commonMistake": "Saying cumene does not react (cumene has 1 benzylic H, so it DOES oxidise to benzoic acid).",
+      "difficulty": "Moderate",
+      "examType": "JEE_ADVANCED"
+    }
+  ],
+  "relatedReactions": [
+    "reductive-ozonolysis",
+    "oxidative-ozonolysis"
+  ],
+  "syllabusMapping": {
+    "neet": true,
+    "jeeMain": true,
+    "jeeAdvanced": true,
+    "isAdvancedEnrichment": false,
+    "ncertClass": "12",
+    "ncertChapter": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "difficulty": "Easy",
+  "sourceReferences": [
+    "NCERT Class 12 Chemistry Part II, Unit 12"
+  ],
+  "verificationStatus": "VERIFIED",
+  "verifiedBy": "curriculum-team",
+  "lastVerifiedAt": "2026-01-15T00:00:00.000Z",
+  "contentVersion": 1,
+  "isPublished": true,
+  "createdAt": "2026-01-15T00:00:00.000Z",
+  "updatedAt": "2026-01-15T00:00:00.000Z",
+  "examSequence": 23,
+  "examTier": "NCERT_CORE"
+}
