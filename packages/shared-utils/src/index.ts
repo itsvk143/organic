@@ -474,3 +474,30 @@ export const UNIFIED_MODULES: readonly UnifiedModuleSpec[] = [
     iconName: 'git-compare',
   },
 ] as const;
+
+export interface ParsedSingleArrowEquation {
+  left: string;
+  arrowLabel: string | null;
+  right: string;
+}
+
+const SINGLE_ARROW_RE = /──(?:\(([^)]*)\))?──▶|─+▶|→|--->|-->|->|⇌/g;
+
+/**
+ * Splits a single-arrow chemical equation into left side, optional arrow label, and right side
+ * so the reaction arrow can be rendered centered in the middle. Returns null for multi-step equations.
+ */
+export function splitEquationAtArrow(equation: string): ParsedSingleArrowEquation | null {
+  const matches = Array.from(equation.matchAll(SINGLE_ARROW_RE));
+  if (matches.length !== 1) return null;
+  const match = matches[0];
+  const idx = match.index ?? -1;
+  if (idx < 0) return null;
+
+  const left = equation.slice(0, idx).trim();
+  const right = equation.slice(idx + match[0].length).trim();
+  if (!left || !right) return null;
+
+  const arrowLabel = match[1]?.trim() || null;
+  return { left, arrowLabel, right };
+}

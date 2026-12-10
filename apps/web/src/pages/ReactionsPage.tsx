@@ -6,6 +6,7 @@ import { StereochemistryRuleBox } from '../components/StereochemistryRuleBox';
 import { ResponsiveReactionDiagram } from '../components/ResponsiveReactionDiagram';
 import { ReactionProgressBar } from '../components/ReactionProgressBar';
 import { ExamRelevanceBadges } from '../components/ExamRelevanceBadges';
+import { splitEquationAtArrow } from '@organic/shared-utils';
 import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe';
 import { formatChem } from '../utils/formatChem';
 
@@ -251,9 +252,34 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
           conditions={selected.conditions}
           equationFallback={selected.equation}
         />
-        <div className="overflow-x-auto rounded-xl bg-[#0F2557] p-4 font-mono text-sm text-white">
-          {formatChem(selected.equation)}
-        </div>
+        {(() => {
+          const formattedEq = formatChem(selected.equation);
+          const parsedEq = splitEquationAtArrow(formattedEq);
+          if (!parsedEq) {
+            return (
+              <div className="overflow-x-auto rounded-xl bg-[#0F2557] p-4 text-center font-mono text-sm text-white">
+                {formattedEq}
+              </div>
+            );
+          }
+          return (
+            <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 overflow-x-auto rounded-xl bg-[#0F2557] p-4 font-mono text-sm text-white">
+              <span className="text-right">{parsedEq.left}</span>
+              <span className="flex flex-col items-center justify-center px-1">
+                {parsedEq.arrowLabel && (
+                  <span className="mb-0.5 text-[11px] font-semibold text-blue-200">
+                    {parsedEq.arrowLabel}
+                  </span>
+                )}
+                <span aria-hidden="true" className="flex items-center">
+                  <span className="inline-block h-0.5 w-8 bg-white" />
+                  <span className="-ml-0.5 text-[10px] leading-none text-white">▶</span>
+                </span>
+              </span>
+              <span className="text-left">{parsedEq.right}</span>
+            </div>
+          );
+        })()}
         <div className="grid gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-xs">
             <p className="font-bold uppercase tracking-wide text-[#0F2557]">Reagents &amp; Conditions</p>

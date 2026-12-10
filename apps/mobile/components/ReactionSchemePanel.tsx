@@ -1,6 +1,7 @@
 import React from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { NamedReaction } from '@organic/shared-types';
+import { splitEquationAtArrow } from '@organic/shared-utils';
 import type { AppTheme } from '../theme/colors';
 import { ChemicalDiagramSvg } from './ChemicalDiagramSvg';
 
@@ -54,6 +55,7 @@ export const ReactionSchemePanel: React.FC<Props> = React.memo(({ reaction, them
   const reagentsText = formatChemNotation(reaction.reagents.join(' • '));
   const conditionsText = formatChemNotation(reaction.conditions.join(' • '));
   const equationText = formatChemNotation(reaction.equation);
+  const parsedEquation = splitEquationAtArrow(equationText);
 
   return (
     <View style={[styles.panel, { backgroundColor: theme.card, borderColor: theme.border }]}>
@@ -61,9 +63,29 @@ export const ReactionSchemePanel: React.FC<Props> = React.memo(({ reaction, them
         <Text style={[styles.panelLabel, { color: theme.royalBlue }]}>COMPLETE REACTION</Text>
       </View>
 
-      {/* Complete formatted equation (never truncated) */}
+      {/* Complete formatted equation with arrow centered in the middle */}
       <View style={[styles.equationBanner, { backgroundColor: theme.navy }]}>
-        <Text style={styles.equationText}>{equationText}</Text>
+        {parsedEquation ? (
+          <View style={styles.equationSplitRow}>
+            <Text style={[styles.equationText, styles.equationSideLeft]}>
+              {parsedEquation.left}
+            </Text>
+            <View style={styles.equationCenterArrow}>
+              {parsedEquation.arrowLabel ? (
+                <Text style={styles.equationArrowLabel}>{parsedEquation.arrowLabel}</Text>
+              ) : null}
+              <View style={styles.equationArrowLineRow}>
+                <View style={styles.equationArrowStem} />
+                <Text style={styles.equationArrowHead}>▶</Text>
+              </View>
+            </View>
+            <Text style={[styles.equationText, styles.equationSideRight]}>
+              {parsedEquation.right}
+            </Text>
+          </View>
+        ) : (
+          <Text style={[styles.equationText, styles.equationCentered]}>{equationText}</Text>
+        )}
       </View>
 
       {/* Structural scheme: Reactants -> [Reagents / Conditions] -> Intermediate -> Products */}
@@ -156,9 +178,54 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     lineHeight: 20,
   },
+  equationCentered: {
+    textAlign: 'center',
+  },
+  equationSplitRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    width: '100%',
+  },
+  equationSideLeft: {
+    flex: 1,
+    textAlign: 'right',
+  },
+  equationSideRight: {
+    flex: 1,
+    textAlign: 'left',
+  },
+  equationCenterArrow: {
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 8,
+    minWidth: 46,
+  },
+  equationArrowLabel: {
+    color: '#93C5FD',
+    fontSize: 10,
+    fontWeight: '700',
+    textAlign: 'center',
+    marginBottom: 2,
+  },
+  equationArrowLineRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  equationArrowStem: {
+    height: 2,
+    width: 28,
+    backgroundColor: '#FFFFFF',
+  },
+  equationArrowHead: {
+    color: '#FFFFFF',
+    fontSize: 10,
+    marginLeft: -2,
+  },
   schemeRow: {
     flexDirection: 'row',
     alignItems: 'center',
+    justifyContent: 'center',
+    flexGrow: 1,
     paddingTop: 10,
     paddingBottom: 4,
     gap: 8,

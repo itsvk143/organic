@@ -10,6 +10,7 @@ import {
   selectDiagramLayoutMode,
 } from '../apps/web/src/utils/reactionDiagramLayout';
 import { calculateReactionProgress } from '../apps/web/src/components/ReactionProgressBar';
+import { splitEquationAtArrow } from '@organic/shared-utils';
 
 describe('Global Responsive Chemical Reaction Diagram Layout Engine', () => {
   it('maps all 5 viewport breakpoints and boosts landscape readability', () => {
@@ -293,5 +294,24 @@ describe('Global Responsive Chemical Reaction Diagram Layout Engine', () => {
     expect(calculateReactionProgress(81, 82)).toBe(100);
     expect(calculateReactionProgress(100, 82)).toBe(100);
     expect(calculateReactionProgress(-5, 82)).toBe(0);
+  });
+
+  it('splits single-arrow equations at the middle arrow and preserves multistep equations', () => {
+    const cann = splitEquationAtArrow('2 HCHO + conc. NaOH  ──▶  CH₃OH + HCOONa');
+    expect(cann).toEqual({
+      left: '2 HCHO + conc. NaOH',
+      arrowLabel: null,
+      right: 'CH₃OH + HCOONa',
+    });
+
+    const fc = splitEquationAtArrow('C₆H₆ + CH₃COCl ──(anhyd. AlCl₃)──▶ C₆H₅COCH₃ + HCl');
+    expect(fc).toEqual({
+      left: 'C₆H₆ + CH₃COCl',
+      arrowLabel: 'anhyd. AlCl₃',
+      right: 'C₆H₅COCH₃ + HCl',
+    });
+
+    const multi = splitEquationAtArrow('2 CH₃CHO ──(dil. NaOH)──▶ Aldol ──(Δ)──▶ Crotonaldehyde');
+    expect(multi).toBeNull();
   });
 });
