@@ -9,6 +9,7 @@ import {
   scaleDiagramBondLength,
   selectDiagramLayoutMode,
 } from '../apps/web/src/utils/reactionDiagramLayout';
+import { calculateReactionProgress } from '../apps/web/src/components/ReactionProgressBar';
 
 describe('Global Responsive Chemical Reaction Diagram Layout Engine', () => {
   it('maps all 5 viewport breakpoints and boosts landscape readability', () => {
@@ -282,5 +283,15 @@ describe('Global Responsive Chemical Reaction Diagram Layout Engine', () => {
         }
       }
     }
+  });
+
+  it('calculates dynamic ReactionProgressBar percentages accurately and clamps bounds', () => {
+    expect(calculateReactionProgress(0, 0)).toBe(0);
+    expect(calculateReactionProgress(0, 82)).toBeCloseTo((1 / 82) * 100, 2);
+    expect(calculateReactionProgress(19, 82)).toBeCloseTo((20 / 82) * 100, 2);
+    expect(calculateReactionProgress(40, 82)).toBeCloseTo(50, 2);
+    expect(calculateReactionProgress(81, 82)).toBe(100);
+    expect(calculateReactionProgress(100, 82)).toBe(100);
+    expect(calculateReactionProgress(-5, 82)).toBe(0);
   });
 });

@@ -4,6 +4,7 @@ import type { NamedReaction } from '@organic/shared-types';
 import { webApi, type ReactionSummaryItem } from '../services/api';
 import { StereochemistryRuleBox } from '../components/StereochemistryRuleBox';
 import { ResponsiveReactionDiagram } from '../components/ResponsiveReactionDiagram';
+import { ReactionProgressBar } from '../components/ReactionProgressBar';
 import { ExamRelevanceBadges } from '../components/ExamRelevanceBadges';
 import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe';
 import { formatChem } from '../utils/formatChem';
@@ -195,8 +196,15 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
       <div
         data-testid="reaction-detail-card"
         {...detailSwipeHandlers}
-        className="touch-pan-y space-y-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+        className="touch-pan-y overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
       >
+        {detailSequence.length > 0 && currentIndex >= 0 && (
+          <ReactionProgressBar
+            currentCardIndex={currentIndex}
+            totalCards={detailSequence.length}
+          />
+        )}
+        <div className="space-y-5 p-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Link to={backUrl} className="text-xs font-semibold text-blue-600 hover:underline">
             {backLabel}
@@ -381,6 +389,7 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
             </div>
           </details>
         )}
+        </div>
       </div>
     );
   }

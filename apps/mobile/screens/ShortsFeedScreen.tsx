@@ -1,12 +1,12 @@
 import React, { useMemo } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Ionicons } from '@expo/vector-icons';
 import { LEARNING_CATEGORIES } from '@organic/chemistry-data';
 import { buildFlashcardsFromData } from '@organic/shared-utils';
-import type { ExamType, LearningCategoryId } from '@organic/shared-types';
+import type { LearningCategoryId } from '@organic/shared-types';
 import { useAppStore } from '../store/useAppStore';
 import { DARK_THEME, LIGHT_THEME } from '../theme/colors';
+import { ReactionProgressBar } from '../components/ReactionProgressBar';
 import { ShortsSwipeEngine } from '../components/ShortsSwipeEngine';
 import { ReactionCard } from '../components/cards/ReactionCard';
 import { ReagentCard } from '../components/cards/ReagentCard';
@@ -27,7 +27,6 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
   const {
     themeMode,
     examFilter,
-    setExamFilter,
     currentCategory,
     setCurrentCategory,
     currentCardByCategory,
@@ -48,7 +47,6 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
 
   const theme = themeMode === 'dark' ? DARK_THEME : LIGHT_THEME;
   const catIndex = LEARNING_CATEGORIES.findIndex((c) => c.categoryId === currentCategory);
-  const currentCatMeta = LEARNING_CATEGORIES[catIndex] ?? LEARNING_CATEGORIES[0];
 
   const matchesExam = (m: { neet: boolean; jeeMain: boolean; jeeAdvanced: boolean }) => {
     if (examFilter === 'ALL') return true;
@@ -90,12 +88,6 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
   const rawIndex = currentCardByCategory[currentCategory] ?? 0;
   const activeIndex = items.length > 0 ? Math.min(rawIndex, items.length - 1) : 0;
 
-  const cycleExamFilter = () => {
-    const order: Array<ExamType | 'ALL'> = ['ALL', 'NEET', 'JEE_MAIN', 'JEE_ADVANCED'];
-    const next = order[(order.indexOf(examFilter) + 1) % order.length];
-    setExamFilter(next);
-  };
-
   const handleNextCategory = () => {
     if (catIndex < LEARNING_CATEGORIES.length - 1) {
       setCurrentCategory(LEARNING_CATEGORIES[catIndex + 1].categoryId);
@@ -108,33 +100,9 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
     }
   };
 
-  const progressPct = items.length > 0 ? ((activeIndex + 1) / items.length) * 100 : 0;
-
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: theme.background }]}>
-      {/* Top Bar */}
-      <View style={[styles.topBar, { backgroundColor: theme.navy }]}>
-        <Pressable onPress={() => navigation.goBack()} style={styles.iconBtn}>
-          <Ionicons name="arrow-back" size={22} color="#FFFFFF" />
-        </Pressable>
-
-        <View style={styles.topCenter}>
-          <Text style={styles.catTitle}>{currentCatMeta.name}</Text>
-          <Text style={styles.counterText}>
-            Card {items.length > 0 ? activeIndex + 1 : 0} / {items.length}
-          </Text>
-        </View>
-
-        <Pressable onPress={cycleExamFilter} style={styles.examPill}>
-          <Text style={styles.examPillText}>
-            {examFilter === 'ALL' ? 'ALL EXAMS' : examFilter.replace('_', ' ')}
-          </Text>
-        </Pressable>
-
-        <Pressable onPress={() => navigation.navigate('Search')} style={styles.iconBtn}>
-          <Ionicons name="search" size={20} color="#FFFFFF" />
-        </Pressable>
-      </View>
+      <ReactionProgressBar currentCardIndex={activeIndex} totalCards={items.length} />
 
       {/* Horizontal Category Pills */}
       <View style={[styles.catStrip, { backgroundColor: theme.surface, borderBottomColor: theme.border }]}>
@@ -157,11 +125,6 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
             );
           })}
         </ScrollView>
-      </View>
-
-      {/* Vertical Progress Bar */}
-      <View style={[styles.progressTrack, { backgroundColor: theme.surfaceAlt }]}>
-        <View style={[styles.progressFill, { width: `${progressPct}%`, backgroundColor: theme.royalBlue }]} />
       </View>
 
       {/* 4-Directional Shorts Swipe Feed */}
@@ -240,30 +203,10 @@ export const ShortsFeedScreen: React.FC<Props> = ({ navigation }) => {
 
 const styles = StyleSheet.create({
   safe: { flex: 1 },
-  topBar: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    gap: 8,
-  },
-  iconBtn: { padding: 6 },
-  topCenter: { flex: 1 },
-  catTitle: { color: '#FFFFFF', fontSize: 15, fontWeight: '800' },
-  counterText: { color: '#93C5FD', fontSize: 11, fontWeight: '600' },
-  examPill: {
-    backgroundColor: '#1D4ED8',
-    borderRadius: 999,
-    paddingHorizontal: 10,
-    paddingVertical: 5,
-  },
-  examPillText: { color: '#FFFFFF', fontSize: 10, fontWeight: '800' },
   catStrip: { borderBottomWidth: 1, paddingVertical: 8 },
   catScroll: { paddingHorizontal: 12, gap: 8 },
   catPill: { borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6 },
   catPillText: { fontSize: 12, fontWeight: '700' },
-  progressTrack: { height: 3, width: '100%' },
-  progressFill: { height: 3 },
   feedWrap: { flex: 1, padding: 12 },
   hintBar: { alignItems: 'center', paddingBottom: 6 },
   hintText: { fontSize: 11, fontWeight: '600' },
