@@ -12,6 +12,7 @@ import { Ionicons } from '@expo/vector-icons';
 import type { NamedReaction } from '@organic/shared-types';
 import type { AppTheme } from '../../theme/colors';
 import { formatChemNotation, ReactionSchemePanel } from '../ReactionSchemePanel';
+import { ReactionCardHeader } from '../ReactionCardHeader';
 
 interface Props {
   reaction: NamedReaction;
@@ -55,19 +56,15 @@ export const ReactionCard: React.FC<Props> = React.memo(
           showsVerticalScrollIndicator={false}
           nestedScrollEnabled
         >
-          {/* A. Compact Header */}
-          <View style={styles.badgeRow}>
-            <View style={[styles.catBadge, { backgroundColor: theme.royalBlue }]}>
-              <Text style={styles.catBadgeText}>{reaction.category}</Text>
-            </View>
-            {reaction.verificationStatus === 'VERIFIED' && (
-              <View style={[styles.verifiedBadge, { backgroundColor: theme.successBg }]}>
-                <Ionicons name="checkmark-circle" size={11} color={theme.success} />
-                <Text style={[styles.verifiedText, { color: theme.success }]}>VERIFIED</Text>
-              </View>
-            )}
-            <Text style={[styles.diffText, { color: theme.textMuted }]}>{reaction.difficulty}</Text>
-          </View>
+          {/* A. Single-Line Header: Category + Info + Bookmark + Share */}
+          <ReactionCardHeader
+            category={reaction.category}
+            isBookmarked={isBookmarked}
+            theme={theme}
+            onDetails={() => setDetailOpen(true)}
+            onBookmark={onToggleBookmark}
+            onShare={handleShare}
+          />
 
           <Text style={[styles.title, { color: theme.textPrimary }]}>{reaction.name}</Text>
           {reaction.aliases.length > 0 && (
@@ -148,53 +145,6 @@ export const ReactionCard: React.FC<Props> = React.memo(
             )}
           </View>
         </ScrollView>
-
-        {/* F. Clean Single-Row Bottom Action Bar */}
-        <View style={[styles.actionsRow, { borderTopColor: theme.border }]}>
-          <Pressable
-            onPress={onToggleCompleted}
-            style={[
-              styles.actionBtn,
-              { backgroundColor: isCompleted ? theme.successBg : theme.background },
-            ]}
-          >
-            <Ionicons
-              name={isCompleted ? 'checkmark-done-circle' : 'checkmark-circle-outline'}
-              size={16}
-              color={isCompleted ? theme.success : theme.textSecondary}
-            />
-            <Text
-              numberOfLines={1}
-              style={[
-                styles.actionLabel,
-                { color: isCompleted ? theme.success : theme.textSecondary },
-              ]}
-            >
-              {isCompleted ? 'Learned' : 'Mark Learned'}
-            </Text>
-          </Pressable>
-
-          <Pressable
-            onPress={() => setDetailOpen(true)}
-            style={[styles.primaryBtn, { backgroundColor: theme.royalBlue }]}
-          >
-            <Text numberOfLines={1} style={styles.primaryBtnText}>
-              Full Details
-            </Text>
-          </Pressable>
-
-          <Pressable onPress={onToggleBookmark} style={styles.iconBtn} hitSlop={6}>
-            <Ionicons
-              name={isBookmarked ? 'bookmark' : 'bookmark-outline'}
-              size={19}
-              color={isBookmarked ? theme.royalBlue : theme.textSecondary}
-            />
-          </Pressable>
-
-          <Pressable onPress={handleShare} style={styles.iconBtn} hitSlop={6}>
-            <Ionicons name="share-social-outline" size={19} color={theme.textSecondary} />
-          </Pressable>
-        </View>
 
         {/* Detailed Explanation Modal */}
         <Modal visible={detailOpen} animationType="slide" onRequestClose={() => setDetailOpen(false)}>
@@ -308,40 +258,7 @@ const styles = StyleSheet.create({
   },
   cardScrollContent: {
     padding: 14,
-    paddingBottom: 10,
-  },
-  badgeRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    flexWrap: 'wrap',
-    gap: 6,
-  },
-  catBadge: {
-    borderRadius: 999,
-    paddingHorizontal: 9,
-    paddingVertical: 3,
-  },
-  catBadgeText: {
-    color: '#FFFFFF',
-    fontSize: 10.5,
-    fontWeight: '700',
-  },
-  verifiedBadge: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 3,
-    borderRadius: 999,
-    paddingHorizontal: 7,
-    paddingVertical: 2.5,
-  },
-  verifiedText: {
-    fontSize: 9.5,
-    fontWeight: '700',
-  },
-  diffText: {
-    marginLeft: 'auto',
-    fontSize: 11.5,
-    fontWeight: '600',
+    paddingBottom: 14,
   },
   title: {
     fontSize: 20,
@@ -424,26 +341,6 @@ const styles = StyleSheet.create({
     fontSize: 10.5,
     fontWeight: '700',
   },
-  actionsRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    borderTopWidth: 1,
-  },
-  actionBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 4,
-    borderRadius: 9,
-    paddingHorizontal: 10,
-    paddingVertical: 8,
-  },
-  actionLabel: {
-    fontSize: 11.5,
-    fontWeight: '700',
-  },
   primaryBtn: {
     flex: 1,
     borderRadius: 9,
@@ -456,9 +353,6 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
     fontSize: 12.5,
     fontWeight: '700',
-  },
-  iconBtn: {
-    padding: 7,
   },
   modalContainer: {
     flex: 1,
