@@ -2,9 +2,11 @@ import React, { useMemo } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
+import { LEARNING_CATEGORIES } from '@organic/chemistry-data';
 import { getReactionOfTheDay, UNIFIED_MODULES, type UnifiedModuleSpec } from '@organic/shared-utils';
 import { useAppStore } from '../store/useAppStore';
 import { DARK_THEME, LIGHT_THEME } from '../theme/colors';
+import { LearningDashboardCard } from '../components/LearningDashboardCard';
 
 interface Props {
   navigation: {
@@ -39,8 +41,9 @@ export const HomeDashboardScreen: React.FC<Props> = ({ navigation }) => {
 
   const theme = themeMode === 'dark' ? DARK_THEME : LIGHT_THEME;
   const dailyReaction = useMemo(() => getReactionOfTheDay(reactions), [reactions]);
-  const progressPct =
-    reactions.length > 0 ? Math.round((completedTopics.length / reactions.length) * 100) : 0;
+  const currentCategoryName =
+    LEARNING_CATEGORIES.find((c) => c.categoryId === currentCategory)?.name ?? 'Named Reactions';
+  const currentCardNumber = (currentCardByCategory[currentCategory] ?? 0) + 1;
 
   const openCategoryInShorts = (categoryId: typeof currentCategory) => {
     setCurrentCategory(categoryId);
@@ -93,41 +96,20 @@ export const HomeDashboardScreen: React.FC<Props> = ({ navigation }) => {
               Search reactions, reagents, mechanisms, conversions...
             </Text>
           </Pressable>
-
-          <Pressable
-            onPress={() => navigation.navigate('ShortsFeed')}
-            style={[styles.shortsCta, { backgroundColor: theme.royalBlue }]}
-          >
-            <Ionicons name="play-circle" size={24} color="#FFFFFF" />
-            <View style={{ flex: 1 }}>
-              <Text style={styles.shortsCtaTitle}>START SWIPE LEARNING</Text>
-              <Text style={styles.shortsCtaSub}>
-                Resume {currentCategory.replace('_', ' ')} • Card #{(currentCardByCategory[currentCategory] ?? 0) + 1}
-              </Text>
-            </View>
-            <Ionicons name="arrow-forward" size={20} color="#FFFFFF" />
-          </Pressable>
         </View>
 
-        {/* Progress & Bookmarks Summary */}
-        <View style={styles.statsRow}>
-          <Pressable
-            onPress={() => navigation.navigate('BookmarksProgress', { tab: 'progress' })}
-            style={[styles.statCard, { backgroundColor: theme.card, borderColor: theme.border }]}
-          >
-            <Text style={[styles.statVal, { color: theme.royalBlue }]}>{progressPct}%</Text>
-            <Text style={[styles.statLabel, { color: theme.textSecondary }]}>
-              Mastered ({completedTopics.length}/{reactions.length})
-            </Text>
-          </Pressable>
-          <Pressable
-            onPress={() => navigation.navigate('BookmarksProgress', { tab: 'bookmarks' })}
-            style={[styles.statCard, { backgroundColor: theme.card, borderColor: theme.border }]}
-          >
-            <Text style={[styles.statVal, { color: theme.success }]}>{bookmarks.length}</Text>
-            <Text style={[styles.statLabel, { color: theme.textSecondary }]}>Bookmarked</Text>
-          </Pressable>
-        </View>
+        {/* Unified Learning Dashboard (Start Swipe Learning + Mastered + Bookmarked) */}
+        <LearningDashboardCard
+          currentCard={currentCardNumber}
+          totalCards={reactions.length}
+          masteredCount={completedTopics.length}
+          bookmarkedCount={bookmarks.length}
+          categoryLabel={currentCategoryName}
+          theme={theme}
+          onStartLearning={() => navigation.navigate('ShortsFeed')}
+          onPressMastered={() => navigation.navigate('BookmarksProgress', { tab: 'progress' })}
+          onPressBookmarked={() => navigation.navigate('BookmarksProgress', { tab: 'bookmarks' })}
+        />
 
         {/* Daily Reaction */}
         {dailyReaction && (
@@ -200,20 +182,6 @@ const styles = StyleSheet.create({
     marginTop: 14,
   },
   searchPlaceholder: { color: '#64748B', fontSize: 13, flex: 1 },
-  shortsCta: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    borderRadius: 14,
-    padding: 14,
-    gap: 12,
-    marginTop: 12,
-  },
-  shortsCtaTitle: { color: '#FFFFFF', fontSize: 15, fontWeight: '800', letterSpacing: 0.4 },
-  shortsCtaSub: { color: '#DBEAFE', fontSize: 11, marginTop: 2 },
-  statsRow: { flexDirection: 'row', gap: 10, marginBottom: 14 },
-  statCard: { flex: 1, borderRadius: 14, borderWidth: 1, padding: 14 },
-  statVal: { fontSize: 22, fontWeight: '800' },
-  statLabel: { fontSize: 12, marginTop: 2 },
   dailyCard: { borderRadius: 16, borderWidth: 1, padding: 14, marginBottom: 16 },
   dailyHeader: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: 4 },
   dailyTag: { fontSize: 10, fontWeight: '800', letterSpacing: 0.8 },

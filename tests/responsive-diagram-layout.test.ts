@@ -10,7 +10,7 @@ import {
   selectDiagramLayoutMode,
 } from '../apps/web/src/utils/reactionDiagramLayout';
 import { calculateReactionProgress } from '../apps/web/src/components/ReactionProgressBar';
-import { splitEquationAtArrow } from '@organic/shared-utils';
+import { calculateMasteredProgress, splitEquationAtArrow } from '@organic/shared-utils';
 
 describe('Global Responsive Chemical Reaction Diagram Layout Engine', () => {
   it('maps all 5 viewport breakpoints and boosts landscape readability', () => {
@@ -313,5 +313,13 @@ describe('Global Responsive Chemical Reaction Diagram Layout Engine', () => {
 
     const multi = splitEquationAtArrow('2 CH₃CHO ──(dil. NaOH)──▶ Aldol ──(Δ)──▶ Crotonaldehyde');
     expect(multi).toBeNull();
+  });
+
+  it('calculates mastered progress percentage safely including zero-reaction edge cases', () => {
+    expect(calculateMasteredProgress(0, 0)).toBe(0);
+    expect(calculateMasteredProgress(0, 101)).toBe(0);
+    expect(calculateMasteredProgress(50, 101)).toBe(50);
+    expect(calculateMasteredProgress(101, 101)).toBe(100);
+    expect(calculateMasteredProgress(150, 101)).toBe(100);
   });
 });
