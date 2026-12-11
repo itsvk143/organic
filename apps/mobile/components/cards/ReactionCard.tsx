@@ -38,6 +38,7 @@ export const ReactionCard: React.FC<Props> = React.memo(
     onPracticeReaction,
   }) => {
     const [detailOpen, setDetailOpen] = useState(false);
+    const [mechanismOpen, setMechanismOpen] = useState(false);
     const [exceptionsOpen, setExceptionsOpen] = useState(false);
     const [examplesOpen, setExamplesOpen] = useState(false);
 
@@ -185,17 +186,81 @@ export const ReactionCard: React.FC<Props> = React.memo(
             </View>
           ) : null}
 
-          {/* D. Mechanism Preview */}
-          <View style={[styles.mechPreview, { borderColor: theme.border }]}>
-            <View style={styles.mechHeaderRow}>
-              <Text style={[styles.sectionLabel, { color: theme.textMuted }]}>MECHANISM PREVIEW</Text>
-              <Pressable onPress={() => setDetailOpen(true)}>
-                <Text style={[styles.mechLink, { color: theme.royalBlue }]}>View Full Mechanism →</Text>
-              </Pressable>
-            </View>
-            <Text numberOfLines={2} style={[styles.mechText, { color: theme.textSecondary }]}>
-              {formatChemNotation(reaction.mechanism.summary)}
-            </Text>
+          {/* D. Collapsible Mechanism */}
+          <View
+            style={[
+              styles.accordionBox,
+              {
+                backgroundColor: theme.mode === 'dark' ? theme.surface : '#F8FAFC',
+                borderColor: theme.border,
+              },
+            ]}
+          >
+            <Pressable
+              onPress={() => setMechanismOpen((prev) => !prev)}
+              accessibilityRole="button"
+              accessibilityState={{ expanded: mechanismOpen }}
+              style={styles.accordionHeader}
+            >
+              <Text style={[styles.accordionTitle, { color: theme.textPrimary }]}>
+                {mechanismOpen ? '▼' : '▶'} MECHANISM
+              </Text>
+            </Pressable>
+            {mechanismOpen && (
+              <View style={styles.accordionBody}>
+                <Text style={[styles.mechSummaryFull, { color: theme.textSecondary }]}>
+                  {formatChemNotation(reaction.mechanism.summary)}
+                </Text>
+                {reaction.mechanism.electronMovement ? (
+                  <Text style={[styles.accordionBullet, { color: theme.textPrimary }]}>
+                    <Text style={styles.boldLabel}>Electron Movement:</Text>{' '}
+                    {formatChemNotation(reaction.mechanism.electronMovement)}
+                  </Text>
+                ) : null}
+                {reaction.mechanism.rateDeterminingStep ? (
+                  <Text style={[styles.accordionBullet, { color: theme.textPrimary }]}>
+                    <Text style={styles.boldLabel}>Rate-Determining Step:</Text>{' '}
+                    {formatChemNotation(reaction.mechanism.rateDeterminingStep)}
+                  </Text>
+                ) : null}
+                {reaction.mechanism.intermediates.length > 0 ? (
+                  <Text style={[styles.accordionBullet, { color: theme.textSecondary }]}>
+                    <Text style={styles.boldLabel}>Key Intermediates:</Text>{' '}
+                    {formatChemNotation(reaction.mechanism.intermediates.join(' • '))}
+                  </Text>
+                ) : null}
+                {reaction.mechanism.steps.map((s) => (
+                  <View
+                    key={`mstep-${s.stepNumber}`}
+                    style={[
+                      styles.inlineExampleCard,
+                      { backgroundColor: theme.card, borderColor: theme.border },
+                    ]}
+                  >
+                    <Text style={[styles.inlineExampleTitle, { color: theme.royalBlue }]}>
+                      Step {s.stepNumber}: {s.title}
+                    </Text>
+                    <Text style={[styles.inlineExampleQ, { color: theme.textPrimary }]}>
+                      {formatChemNotation(s.description)}
+                    </Text>
+                    {s.electronMovement ? (
+                      <Text style={[styles.inlineExampleExp, { color: theme.textMuted }]}>
+                        e⁻ movement: {formatChemNotation(s.electronMovement)}
+                      </Text>
+                    ) : null}
+                  </View>
+                ))}
+                <Pressable
+                  onPress={() => setDetailOpen(true)}
+                  accessibilityRole="button"
+                  style={styles.viewFullMechBtn}
+                >
+                  <Text style={[styles.mechLink, { color: theme.royalBlue }]}>
+                    View Full Mechanism →
+                  </Text>
+                </Pressable>
+              </View>
+            )}
           </View>
 
           {/* E. Collapsible Exceptions & Limitations */}
@@ -481,30 +546,17 @@ const styles = StyleSheet.create({
     lineHeight: 22,
     marginTop: 6,
   },
-  mechPreview: {
-    marginTop: 8,
-    paddingTop: 8,
-    borderTopWidth: 1,
-  },
-  mechHeaderRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: 3,
-  },
   mechLink: {
-    fontSize: 11,
+    fontSize: 12,
     fontWeight: '700',
   },
-  sectionLabel: {
-    fontSize: 10,
-    fontWeight: '700',
-    letterSpacing: 0.7,
-    marginBottom: 2,
+  mechSummaryFull: {
+    fontSize: 13,
+    lineHeight: 19,
   },
-  mechText: {
-    fontSize: 12.5,
-    lineHeight: 17,
+  viewFullMechBtn: {
+    alignSelf: 'flex-start',
+    paddingVertical: 4,
   },
   examRow: {
     flexDirection: 'row',

@@ -498,24 +498,6 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
           </div>
         )}
 
-        <div className="border-t border-[#DCE3EC] pt-2.5">
-          <div className="mb-1 flex items-center justify-between gap-2">
-            <span className="text-[10px] font-bold uppercase tracking-[0.7px] text-[#64748B]">
-              Mechanism Preview
-            </span>
-            <button
-              type="button"
-              onClick={handleOpenDetails}
-              className="text-[11px] font-bold text-[#245BEA] hover:underline"
-            >
-              View Full Mechanism →
-            </button>
-          </div>
-          <p className="line-clamp-2 text-[12.5px] leading-[17px] text-[#64748B]">
-            {formatChem(selected.mechanism.summary)}
-          </p>
-        </div>
-
         <details
           ref={mechanismRef}
           key={`mechanism-${selected.reactionId}`}
