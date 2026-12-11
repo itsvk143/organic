@@ -37,6 +37,10 @@ export const ReactionCard: React.FC<Props> = React.memo(
     onPracticeReaction,
   }) => {
     const [detailOpen, setDetailOpen] = useState(false);
+    const [exceptionsOpen, setExceptionsOpen] = useState(false);
+    const [examplesOpen, setExamplesOpen] = useState(false);
+
+    const exceptionsTotal = reaction.exceptions.length + reaction.limitations.length;
 
     const handleShare = async () => {
       try {
@@ -126,7 +130,117 @@ export const ReactionCard: React.FC<Props> = React.memo(
             </Text>
           </View>
 
-          {/* E. Exam Relevance */}
+          {/* E. Collapsible Exceptions & Limitations */}
+          {exceptionsTotal > 0 && (
+            <View
+              style={[
+                styles.accordionBox,
+                {
+                  backgroundColor: theme.mode === 'dark' ? theme.dangerBg : '#FEF2F2',
+                  borderColor: theme.mode === 'dark' ? theme.border : '#FECACA',
+                },
+              ]}
+            >
+              <Pressable
+                onPress={() => setExceptionsOpen((prev) => !prev)}
+                accessibilityRole="button"
+                accessibilityState={{ expanded: exceptionsOpen }}
+                style={styles.accordionHeader}
+              >
+                <Text
+                  style={[
+                    styles.accordionTitle,
+                    { color: theme.mode === 'dark' ? '#FCA5A5' : '#881337' },
+                  ]}
+                >
+                  {exceptionsOpen ? '▼' : '▶'} EXCEPTIONS &amp; LIMITATIONS ({exceptionsTotal})
+                </Text>
+              </Pressable>
+              {exceptionsOpen && (
+                <View style={styles.accordionBody}>
+                  {reaction.exceptions.map((exc, idx) => (
+                    <Text
+                      key={`exc-${idx}`}
+                      style={[
+                        styles.accordionBullet,
+                        { color: theme.mode === 'dark' ? theme.textPrimary : '#881337' },
+                      ]}
+                    >
+                      • <Text style={styles.boldLabel}>Exception:</Text> {formatChemNotation(exc)}
+                    </Text>
+                  ))}
+                  {reaction.limitations.map((lim, idx) => (
+                    <Text
+                      key={`lim-${idx}`}
+                      style={[
+                        styles.accordionBullet,
+                        { color: theme.mode === 'dark' ? theme.textPrimary : '#881337' },
+                      ]}
+                    >
+                      • <Text style={styles.boldLabel}>Limitation:</Text> {formatChemNotation(lim)}
+                    </Text>
+                  ))}
+                </View>
+              )}
+            </View>
+          )}
+
+          {/* F. Collapsible Solved Examples */}
+          {reaction.examples.length > 0 && (
+            <View
+              style={[
+                styles.accordionBox,
+                {
+                  backgroundColor: theme.mode === 'dark' ? theme.surface : '#F8FAFC',
+                  borderColor: theme.border,
+                },
+              ]}
+            >
+              <Pressable
+                onPress={() => setExamplesOpen((prev) => !prev)}
+                accessibilityRole="button"
+                accessibilityState={{ expanded: examplesOpen }}
+                style={styles.accordionHeader}
+              >
+                <Text style={[styles.accordionTitle, { color: theme.textPrimary }]}>
+                  {examplesOpen ? '▼' : '▶'} SOLVED EXAMPLES ({reaction.examples.length})
+                </Text>
+              </Pressable>
+              {examplesOpen && (
+                <View style={styles.accordionBody}>
+                  {reaction.examples.map((ex) => (
+                    <View
+                      key={ex.exampleId}
+                      style={[
+                        styles.inlineExampleCard,
+                        { backgroundColor: theme.card, borderColor: theme.border },
+                      ]}
+                    >
+                      <Text style={[styles.inlineExampleTitle, { color: theme.textPrimary }]}>
+                        {ex.title} ({ex.examType})
+                      </Text>
+                      <Text style={[styles.inlineExampleQ, { color: theme.textSecondary }]}>
+                        {formatChemNotation(ex.question)}
+                      </Text>
+                      <Text style={[styles.inlineExampleEq, { color: theme.royalBlue }]}>
+                        {formatChemNotation(ex.equation)}
+                      </Text>
+                      <Text style={[styles.inlineExampleAns, { color: theme.success }]}>
+                        Product: {formatChemNotation(ex.expectedProduct)}
+                      </Text>
+                      {ex.explanation ? (
+                        <Text style={[styles.inlineExampleExp, { color: theme.textMuted }]}>
+                          {formatChemNotation(ex.explanation)}
+                        </Text>
+                      ) : null}
+                    </View>
+                  ))}
+                </View>
+              )}
+            </View>
+          )}
+
+          {/* G. Exam Relevance */}
           <View style={styles.examRow}>
             {reaction.syllabusMapping.neet && (
               <View style={[styles.examChip, { borderColor: theme.success }]}>
@@ -340,6 +454,58 @@ const styles = StyleSheet.create({
   examChipText: {
     fontSize: 10.5,
     fontWeight: '700',
+  },
+  accordionBox: {
+    borderRadius: 12,
+    borderWidth: 1,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    marginTop: 8,
+  },
+  accordionHeader: {
+    paddingVertical: 2,
+  },
+  accordionTitle: {
+    fontSize: 11,
+    fontWeight: '800',
+    letterSpacing: 0.5,
+  },
+  accordionBody: {
+    marginTop: 8,
+    gap: 6,
+  },
+  accordionBullet: {
+    fontSize: 12,
+    lineHeight: 17,
+  },
+  boldLabel: {
+    fontWeight: '700',
+  },
+  inlineExampleCard: {
+    borderRadius: 10,
+    borderWidth: 1,
+    padding: 10,
+    gap: 3,
+  },
+  inlineExampleTitle: {
+    fontSize: 12.5,
+    fontWeight: '700',
+  },
+  inlineExampleQ: {
+    fontSize: 12,
+    lineHeight: 17,
+  },
+  inlineExampleEq: {
+    fontSize: 11.5,
+    fontWeight: '700',
+  },
+  inlineExampleAns: {
+    fontSize: 12,
+    fontWeight: '700',
+  },
+  inlineExampleExp: {
+    fontSize: 11.5,
+    lineHeight: 16,
   },
   primaryBtn: {
     flex: 1,
