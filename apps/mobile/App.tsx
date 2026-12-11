@@ -6,6 +6,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { StatusBar } from 'expo-status-bar';
 import { useAppStore } from './store/useAppStore';
+import { AppLogo } from './components/AppLogo';
 import { OnboardingScreen } from './screens/OnboardingScreen';
 import { HomeDashboardScreen } from './screens/HomeDashboardScreen';
 import { ShortsFeedScreen } from './screens/ShortsFeedScreen';
@@ -43,8 +44,9 @@ export default function App() {
 
   if (!isHydrated) {
     return (
-      <View style={{ flex: 1, backgroundColor: '#0F2557', justifyContent: 'center', alignItems: 'center' }}>
-        <ActivityIndicator size="large" color="#FFFFFF" />
+      <View style={{ flex: 1, backgroundColor: '#071B3D', justifyContent: 'center', alignItems: 'center', gap: 16 }}>
+        <AppLogo size={72} />
+        <ActivityIndicator size="large" color="#00D9FF" />
       </View>
     );
   }

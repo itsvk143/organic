@@ -6,6 +6,7 @@ import { LEARNING_CATEGORIES } from '@organic/chemistry-data';
 import { getReactionOfTheDay, UNIFIED_MODULES, type UnifiedModuleSpec } from '@organic/shared-utils';
 import { useAppStore } from '../store/useAppStore';
 import { DARK_THEME, LIGHT_THEME } from '../theme/colors';
+import { AppLogo } from '../components/AppLogo';
 import { LearningDashboardCard } from '../components/LearningDashboardCard';
 
 interface Props {
@@ -74,7 +75,7 @@ export const HomeDashboardScreen: React.FC<Props> = ({ navigation }) => {
         <View style={[styles.headerCard, { backgroundColor: theme.navy }]}>
           <View style={styles.headerTop}>
             <View style={styles.brandRow}>
-              <Ionicons name="flask" size={24} color="#93C5FD" />
+              <AppLogo size={34} />
               <View style={styles.brandTextWrap}>
                 <View style={styles.titleBadgeRow}>
                   <Text style={styles.appTitle}>Organic Chemistry</Text>

@@ -4,6 +4,7 @@
     "slug": "organic-chemistry-app",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
@@ -12,15 +13,19 @@
     "android": {
       "package": "com.organicchem.reactions",
       "adaptiveIcon": {
-        "backgroundColor": "#0F2557"
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#071B3D"
       }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
     },
     "plugins": [
       "expo-sqlite",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#0F2557",
+          "backgroundColor": "#071B3D",
           "image": "./assets/splash-icon.png",
           "resizeMode": "contain"
         }

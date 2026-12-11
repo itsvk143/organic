@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { ChevronDown, FlaskConical, Menu, Monitor, Smartphone, X } from 'lucide-react';
+import { ChevronDown, Menu, Monitor, Smartphone, X } from 'lucide-react';
 import { webApi } from '../services/api';
+import { AppLogo } from '../components/AppLogo';
 import { BottomCategoryNavigation } from '../components/BottomCategoryNavigation';
 
 const OTHER_NAV_ITEMS = [
@@ -110,7 +111,7 @@ export function MainLayout() {
       <header ref={headerRef} className="relative z-30 bg-[#122957] text-white shadow-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3 md:px-6 md:py-3.5">
           <Link to="/" className="flex min-w-0 items-center gap-2 sm:gap-2.5">
-            <FlaskConical className="h-6 w-6 shrink-0 text-blue-300" />
+            <AppLogo size={32} />
             <div className="min-w-0">
               <div className="flex items-center gap-1.5 sm:gap-2">
                 <span className="truncate text-sm font-bold tracking-tight sm:text-base">
