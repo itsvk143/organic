@@ -362,35 +362,69 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
             structures={selected.structures}
             reagents={selected.reagents}
             conditions={selected.conditions}
+            compact
             equationFallback={selected.equation}
           />
         </div>
 
-        <div className="grid gap-2.5 lg:grid-cols-2">
-          <div className="rounded-xl border border-[#DCE3EC] bg-[#F3F6FC] p-3 text-xs">
+        <div className="grid gap-1.5 lg:grid-cols-2">
+          <div className="rounded-[10px] border border-[#DCE3EC] bg-[#F3F6FC] px-2.5 py-2 text-[12px] leading-[17px]">
             <p className="font-bold text-[#17233D]">Reactants</p>
             <p className="mt-0.5 text-[#17233D]">{formatChem(selected.reactants.join(' + '))}</p>
           </div>
-          <div className="rounded-xl border border-[#DCE3EC] bg-[#F3F6FC] p-3 text-xs">
-            <p className="font-bold text-[#2563EB]">Reagents</p>
-            <p className="mt-0.5 text-[#2563EB]">{formatChem(selected.reagents.join(', '))}</p>
+          <div className="rounded-[10px] border border-[#DCE3EC] bg-[#F3F6FC] px-2.5 py-2 text-[12px] leading-[17px]">
+            <p className="font-bold text-[#245BEA]">Reagents</p>
+            <p className="mt-0.5 text-[#245BEA]">{formatChem(selected.reagents.join(', '))}</p>
           </div>
-          <div className="rounded-xl border border-[#DCE3EC] bg-[#F3F6FC] p-3 text-xs">
+          <div className="rounded-[10px] border border-[#DCE3EC] bg-[#F3F6FC] px-2.5 py-2 text-[12px] leading-[17px]">
             <p className="font-bold text-[#7C3AED]">Conditions</p>
             <p className="mt-0.5 text-[#7C3AED]">{formatChem(selected.conditions.join(' • '))}</p>
           </div>
-          <div className="rounded-xl border border-[#DCE3EC] bg-[#F3F6FC] p-3 text-xs">
+          <div className="rounded-[10px] border border-[#DCE3EC] bg-[#F3F6FC] px-2.5 py-2 text-[12px] leading-[17px]">
             <p className="font-bold text-[#15956B]">Products</p>
             <p className="mt-0.5 text-[#15956B]">{formatChem(selected.products.join(', '))}</p>
           </div>
         </div>
 
-        {selected.mechanism.stereochemistry && (
-          <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-xs">
-            <p className="font-bold uppercase tracking-wide text-emerald-900">Stereochemistry</p>
-            <p className="mt-1 text-emerald-800">{selected.mechanism.stereochemistry}</p>
+        {selected.importantObservations.length > 0 && (
+          <div className="rounded-[10px] border border-[#FDE68A] bg-[#FFFBEB] p-2.5 text-[12px] text-[#17233D]">
+            <p className="mb-1 text-[10px] font-bold uppercase tracking-[0.7px] text-[#D97706]">
+              Important Observations
+            </p>
+            <ul className="list-disc space-y-0.5 pl-4 leading-[17px]">
+              {selected.importantObservations.map((obs, idx) => (
+                <li key={idx}>{formatChem(obs)}</li>
+              ))}
+            </ul>
           </div>
         )}
+
+        {selected.mechanism.stereochemistry && (
+          <div className="rounded-[10px] border border-emerald-200 bg-[#ECFDF5] p-2.5 text-[12px]">
+            <p className="text-[10px] font-bold uppercase tracking-[0.7px] text-[#15956B]">
+              Stereochemistry
+            </p>
+            <p className="mt-0.5 text-emerald-900">{selected.mechanism.stereochemistry}</p>
+          </div>
+        )}
+
+        <div className="border-t border-[#DCE3EC] pt-2.5">
+          <div className="mb-1 flex items-center justify-between gap-2">
+            <span className="text-[10px] font-bold uppercase tracking-[0.7px] text-[#64748B]">
+              Mechanism Preview
+            </span>
+            <button
+              type="button"
+              onClick={handleOpenDetails}
+              className="text-[11px] font-bold text-[#245BEA] hover:underline"
+            >
+              View Full Mechanism →
+            </button>
+          </div>
+          <p className="line-clamp-2 text-[12.5px] leading-[17px] text-[#64748B]">
+            {formatChem(selected.mechanism.summary)}
+          </p>
+        </div>
 
         <details
           ref={mechanismRef}
@@ -456,16 +490,6 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
             )}
           </div>
         </details>
-        {selected.importantObservations.length > 0 && (
-          <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs text-amber-950">
-            <p className="font-bold uppercase tracking-wide">Key Examination Notes</p>
-            <ul className="mt-1 list-disc space-y-1 pl-4">
-              {selected.importantObservations.map((obs, idx) => (
-                <li key={idx}>{formatChem(obs)}</li>
-              ))}
-            </ul>
-          </div>
-        )}
         {(selected.exceptions.length > 0 || selected.limitations.length > 0) && (
           <details className="rounded-xl border border-rose-200 bg-rose-50/70 p-4 text-xs text-rose-950">
             <summary className="cursor-pointer font-bold uppercase tracking-wide">
