@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { ChevronDown, FlaskConical, Menu, Monitor, Smartphone, X } from 'lucide-react';
 import { webApi } from '../services/api';
+import { BottomCategoryNavigation } from '../components/BottomCategoryNavigation';
 
 const OTHER_NAV_ITEMS = [
   { to: '/reagents', label: 'Reagents (300)' },
@@ -290,7 +291,7 @@ export function MainLayout() {
         </nav>
       </header>
 
-      <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
+      <main className="mx-auto max-w-7xl px-4 py-6 pb-24 sm:px-6 md:pb-8">
         {mobilePreviewOpen && !isInsideMobilePreview ? (
           <div className="flex flex-col items-center py-2">
             <div className="mb-4 flex items-center gap-3 rounded-full border border-slate-200 bg-white px-4 py-2 shadow-sm">
@@ -319,6 +320,7 @@ export function MainLayout() {
           <Outlet />
         )}
       </main>
+      <BottomCategoryNavigation />
     </div>
   );
 }

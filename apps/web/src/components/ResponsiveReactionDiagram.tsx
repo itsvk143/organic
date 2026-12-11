@@ -235,18 +235,25 @@ export const ResponsiveReactionDiagram = React.memo(function ResponsiveReactionD
 
   const hasMultipleSpecies = reactantsList.length > 1 || productsList.length > 1;
   const isPortraitNarrow = !metrics.isLandscape && dims.containerWidth <= 430;
+  const isMobileOrTablet = dims.viewportWidth < 1024;
 
-  const layoutMode = useMemo(
-    () =>
-      selectDiagramLayoutMode(
-        estimatedWidth,
-        dims.containerWidth,
-        hasIntermediate,
-        hasMultipleSpecies,
-        isPortraitNarrow
-      ),
-    [estimatedWidth, dims.containerWidth, hasIntermediate, hasMultipleSpecies, isPortraitNarrow]
-  );
+  const layoutMode = useMemo(() => {
+    if (isMobileOrTablet) return 'stacked';
+    return selectDiagramLayoutMode(
+      estimatedWidth,
+      dims.containerWidth,
+      hasIntermediate,
+      hasMultipleSpecies,
+      isPortraitNarrow
+    );
+  }, [
+    isMobileOrTablet,
+    estimatedWidth,
+    dims.containerWidth,
+    hasIntermediate,
+    hasMultipleSpecies,
+    isPortraitNarrow,
+  ]);
 
   const effectiveScale =
     layoutMode === 'scaled' && estimatedWidth > 0

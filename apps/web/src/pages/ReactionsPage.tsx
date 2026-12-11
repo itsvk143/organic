@@ -1,10 +1,11 @@
-import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import type { NamedReaction } from '@organic/shared-types';
 import { webApi, type ReactionSummaryItem } from '../services/api';
 import { StereochemistryRuleBox } from '../components/StereochemistryRuleBox';
 import { ResponsiveReactionDiagram } from '../components/ResponsiveReactionDiagram';
 import { ReactionProgressBar } from '../components/ReactionProgressBar';
+import { ReactionCardHeader } from '../components/reactions/ReactionCardHeader';
 import { ExamRelevanceBadges } from '../components/ExamRelevanceBadges';
 import { splitEquationAtArrow } from '@organic/shared-utils';
 import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe';
@@ -35,6 +36,17 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
   const [selected, setSelected] = useState<NamedReaction | null>(() =>
     id ? webApi.getCachedReactionById(id) ?? null : null
   );
+  const [bookmarks, setBookmarks] = useState<string[]>(() => {
+    try {
+      const raw = localStorage.getItem('organic_web_bookmarks');
+      return raw ? (JSON.parse(raw) as string[]) : [];
+    } catch {
+      return [];
+    }
+  });
+  const [shareFeedback, setShareFeedback] = useState<string | null>(null);
+  const [mechanismOpen, setMechanismOpen] = useState(false);
+  const mechanismRef = useRef<HTMLDetailsElement>(null);
   const [search, setSearch] = useState('');
   const [examFilter, setExamFilter] = useState<ExamFilter>('ALL');
   const deferredSearch = useDeferredValue(search);
@@ -140,6 +152,53 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
     [navigate, detailCategory]
   );
 
+  useEffect(() => {
+    setMechanismOpen(false);
+    setShareFeedback(null);
+  }, [id]);
+
+  const toggleBookmark = useCallback((reactionId: string) => {
+    setBookmarks((prev) => {
+      const next = prev.includes(reactionId)
+        ? prev.filter((item) => item !== reactionId)
+        : [...prev, reactionId];
+      try {
+        localStorage.setItem('organic_web_bookmarks', JSON.stringify(next));
+      } catch {
+        // Ignore storage quota errors
+      }
+      return next;
+    });
+  }, []);
+
+  const handleShare = useCallback(async (rxn: NamedReaction) => {
+    const shareText = `${rxn.name}\n${rxn.equation}\nReagents: ${rxn.reagents.join(', ')}\nConditions: ${rxn.conditions.join(', ')}`;
+    try {
+      if (navigator.share) {
+        await navigator.share({
+          title: rxn.name,
+          text: shareText,
+          url: window.location.href,
+        });
+        return;
+      }
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(`${shareText}\n${window.location.href}`);
+        setShareFeedback('Copied!');
+        window.setTimeout(() => setShareFeedback(null), 1800);
+      }
+    } catch {
+      // Ignore share cancellation
+    }
+  }, []);
+
+  const handleOpenDetails = useCallback(() => {
+    setMechanismOpen(true);
+    window.setTimeout(() => {
+      mechanismRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 40);
+  }, []);
+
   const detailSwipeHandlers = useHorizontalSwipe({
     enabled: Boolean(id && selected),
     onSwipeLeft: () => goToDetail(nextReaction),
@@ -237,65 +296,107 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
             </div>
           )}
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="rounded bg-blue-100 px-2.5 py-0.5 text-xs font-bold text-blue-800">
-            {selected.category}
-          </span>
-          <span className="rounded bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
-            {selected.difficulty}
-          </span>
-          <ExamRelevanceBadges syllabusMapping={selected.syllabusMapping} />
-        </div>
-        <h1 className="text-2xl font-extrabold text-[#0F2557]">{selected.name}</h1>
-        <ResponsiveReactionDiagram
-          structures={selected.structures}
-          reagents={selected.reagents}
-          conditions={selected.conditions}
-          equationFallback={selected.equation}
+        <ReactionCardHeader
+          category={selected.category}
+          isBookmarked={bookmarks.includes(selected.reactionId)}
+          onDetails={handleOpenDetails}
+          onBookmark={() => toggleBookmark(selected.reactionId)}
+          onShare={() => void handleShare(selected)}
         />
-        {(() => {
-          const formattedEq = formatChem(selected.equation);
-          const parsedEq = splitEquationAtArrow(formattedEq);
-          if (!parsedEq) {
-            return (
-              <div className="overflow-x-auto rounded-xl bg-[#0F2557] p-4 text-center font-mono text-sm text-white">
-                {formattedEq}
-              </div>
-            );
-          }
-          return (
-            <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 overflow-x-auto rounded-xl bg-[#0F2557] p-4 font-mono text-sm text-white">
-              <span className="text-right">{parsedEq.left}</span>
-              <span className="flex flex-col items-center justify-center px-1">
-                {parsedEq.arrowLabel && (
-                  <span className="mb-0.5 text-[11px] font-semibold text-blue-200">
-                    {parsedEq.arrowLabel}
-                  </span>
-                )}
-                <span aria-hidden="true" className="flex items-center">
-                  <span className="inline-block h-0.5 w-8 bg-white" />
-                  <span className="-ml-0.5 text-[10px] leading-none text-white">▶</span>
-                </span>
-              </span>
-              <span className="text-left">{parsedEq.right}</span>
-            </div>
-          );
-        })()}
-        <div className="grid gap-3 sm:grid-cols-2">
-          <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-xs">
-            <p className="font-bold uppercase tracking-wide text-[#0F2557]">Reagents &amp; Conditions</p>
-            <p className="mt-1 text-slate-700">{formatChem(selected.reagents.join(' • '))}</p>
-            <p className="mt-0.5 text-slate-500">{formatChem(selected.conditions.join(' • '))}</p>
-          </div>
-          {selected.mechanism.stereochemistry && (
-            <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-xs">
-              <p className="font-bold uppercase tracking-wide text-emerald-900">Stereochemistry</p>
-              <p className="mt-1 text-emerald-800">{selected.mechanism.stereochemistry}</p>
-            </div>
+        {shareFeedback && (
+          <p className="text-right text-[11px] font-semibold text-blue-600">{shareFeedback}</p>
+        )}
+
+        <div className="flex flex-wrap items-center gap-2">
+          <ExamRelevanceBadges syllabusMapping={selected.syllabusMapping} />
+          {selected.syllabusMapping.ncertClass && (
+            <span className="rounded bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
+              Class {selected.syllabusMapping.ncertClass}
+              {selected.syllabusMapping.ncertChapter ? ` • ${selected.syllabusMapping.ncertChapter}` : ''}
+            </span>
           )}
         </div>
+
+        <div>
+          <h1 className="text-xl font-extrabold text-[#17233D] sm:text-2xl">{selected.name}</h1>
+          {selected.aliases.length > 0 && (
+            <p className="mt-0.5 text-xs text-slate-500">
+              Also: {selected.aliases.join(', ')}
+            </p>
+          )}
+        </div>
+
+        <div className="space-y-2 rounded-2xl border border-[#DCE3EC] bg-white p-3">
+          <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#2563EB]">
+            Complete Reaction
+          </p>
+          {(() => {
+            const formattedEq = formatChem(selected.equation);
+            const parsedEq = splitEquationAtArrow(formattedEq);
+            if (!parsedEq) {
+              return (
+                <div className="overflow-x-auto rounded-xl bg-[#122957] p-3.5 text-center font-mono text-xs text-white sm:text-sm">
+                  {formattedEq}
+                </div>
+              );
+            }
+            return (
+              <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 overflow-x-auto rounded-xl bg-[#122957] p-3.5 font-mono text-xs text-white sm:gap-3 sm:text-sm">
+                <span className="text-right">{parsedEq.left}</span>
+                <span className="flex flex-col items-center justify-center px-1">
+                  {parsedEq.arrowLabel && (
+                    <span className="mb-0.5 text-[10px] font-semibold text-blue-200 sm:text-[11px]">
+                      {parsedEq.arrowLabel}
+                    </span>
+                  )}
+                  <span aria-hidden="true" className="flex items-center">
+                    <span className="inline-block h-0.5 w-7 bg-white sm:w-8" />
+                    <span className="-ml-0.5 text-[10px] leading-none text-white">▶</span>
+                  </span>
+                </span>
+                <span className="text-left">{parsedEq.right}</span>
+              </div>
+            );
+          })()}
+          <ResponsiveReactionDiagram
+            structures={selected.structures}
+            reagents={selected.reagents}
+            conditions={selected.conditions}
+            equationFallback={selected.equation}
+          />
+        </div>
+
+        <div className="grid gap-2.5 lg:grid-cols-2">
+          <div className="rounded-xl border border-[#DCE3EC] bg-[#F3F6FC] p-3 text-xs">
+            <p className="font-bold text-[#17233D]">Reactants</p>
+            <p className="mt-0.5 text-[#17233D]">{formatChem(selected.reactants.join(' + '))}</p>
+          </div>
+          <div className="rounded-xl border border-[#DCE3EC] bg-[#F3F6FC] p-3 text-xs">
+            <p className="font-bold text-[#2563EB]">Reagents</p>
+            <p className="mt-0.5 text-[#2563EB]">{formatChem(selected.reagents.join(', '))}</p>
+          </div>
+          <div className="rounded-xl border border-[#DCE3EC] bg-[#F3F6FC] p-3 text-xs">
+            <p className="font-bold text-[#7C3AED]">Conditions</p>
+            <p className="mt-0.5 text-[#7C3AED]">{formatChem(selected.conditions.join(' • '))}</p>
+          </div>
+          <div className="rounded-xl border border-[#DCE3EC] bg-[#F3F6FC] p-3 text-xs">
+            <p className="font-bold text-[#15956B]">Products</p>
+            <p className="mt-0.5 text-[#15956B]">{formatChem(selected.products.join(', '))}</p>
+          </div>
+        </div>
+
+        {selected.mechanism.stereochemistry && (
+          <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-xs">
+            <p className="font-bold uppercase tracking-wide text-emerald-900">Stereochemistry</p>
+            <p className="mt-1 text-emerald-800">{selected.mechanism.stereochemistry}</p>
+          </div>
+        )}
+
         <details
+          ref={mechanismRef}
           key={`mechanism-${selected.reactionId}`}
+          open={mechanismOpen}
+          onToggle={(e) => setMechanismOpen((e.currentTarget as HTMLDetailsElement).open)}
           className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-xs text-slate-900"
         >
           <summary
