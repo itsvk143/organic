@@ -195,9 +195,10 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
 
     return (
       <div
+        key={selected.reactionId}
         data-testid="reaction-detail-card"
         {...detailSwipeHandlers}
-        className="touch-pan-y overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
+        className="reaction-card-animate touch-pan-y overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
       >
         {detailSequence.length > 0 && currentIndex >= 0 && (
           <ReactionProgressBar

@@ -1,8 +1,17 @@
-import React, { useCallback, useEffect, useRef } from 'react';
-import { Animated, Dimensions, PanResponder, StyleSheet, View } from 'react-native';
-import { resolveSwipeDirection } from '../utils/gestureMath';
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import {
+  Animated,
+  Easing,
+  PanResponder,
+  StyleSheet,
+  useWindowDimensions,
+  View,
+} from 'react-native';
+import { evaluateHorizontalPageSwipe } from '../utils/gestureMath';
 
-const { width: SCREEN_WIDTH } = Dimensions.get('window');
+const TRANSITION_EASING = Easing.bezier(0.22, 1, 0.36, 1);
+const TRANSITION_DURATION_MS = 300;
+const CARD_GAP = 16;
 
 interface ShortsSwipeEngineProps<T> {
   items: T[];
@@ -23,77 +32,121 @@ export function ShortsSwipeEngine<T>({
   disabled = false,
   renderCard,
 }: ShortsSwipeEngineProps<T>) {
-  const translateX = useRef(new Animated.Value(0)).current;
+  const { width: windowWidth } = useWindowDimensions();
+  const [measuredWidth, setMeasuredWidth] = useState(windowWidth - 24);
+  const cardWidth = measuredWidth > 0 ? measuredWidth : Math.max(280, windowWidth - 24);
+  const slideDistance = cardWidth + CARD_GAP;
 
-  // Reset horizontal offset when index or items change
+  const dragX = useRef(new Animated.Value(0)).current;
+  const isAnimating = useRef(false);
+
+  // Reset dragX synchronously before paint whenever currentIndex or items list changes
+  useLayoutEffect(() => {
+    dragX.setValue(0);
+    isAnimating.current = false;
+  }, [currentIndex, items, dragX]);
+
   useEffect(() => {
-    translateX.setValue(0);
-  }, [currentIndex, items, translateX]);
+    return () => {
+      dragX.stopAnimation();
+    };
+  }, [dragX]);
 
-  const handleSwipeResult = useCallback(
-    (dir: 'UP' | 'DOWN' | 'LEFT' | 'RIGHT' | 'NONE') => {
-      if (dir === 'LEFT' && currentIndex < items.length - 1) {
-        onIndexChange(currentIndex + 1);
-      } else if (dir === 'RIGHT' && currentIndex > 0) {
-        onIndexChange(currentIndex - 1);
-      }
-      // UP and DOWN intentionally do nothing
+  const commitIndex = useCallback(
+    (nextIndex: number) => {
+      onIndexChange(nextIndex);
     },
-    [currentIndex, items.length, onIndexChange]
+    [onIndexChange]
   );
 
   const latestRef = useRef({
     disabled,
     currentIndex,
     itemsLength: items.length,
-    handleSwipeResult,
+    cardWidth,
+    slideDistance,
+    commitIndex,
   });
   latestRef.current = {
     disabled,
     currentIndex,
     itemsLength: items.length,
-    handleSwipeResult,
+    cardWidth,
+    slideDistance,
+    commitIndex,
   };
 
   const panResponder = useRef(
     PanResponder.create({
       onMoveShouldSetPanResponder: (_evt, g) => {
-        if (latestRef.current.disabled) return false;
-        // Only capture clear horizontal swipes; let vertical scrolling pass through and do nothing on top/bottom
-        return Math.abs(g.dx) > 14 && Math.abs(g.dx) > Math.abs(g.dy) * 1.25;
+        if (latestRef.current.disabled || isAnimating.current) return false;
+        // Capture clear horizontal drags only; top/bottom swipes do nothing & pass through to ScrollView
+        return Math.abs(g.dx) > 12 && Math.abs(g.dx) > Math.abs(g.dy) * 1.25;
       },
       onPanResponderMove: (_evt, g) => {
+        if (isAnimating.current) return;
         const state = latestRef.current;
         const atFirst = state.currentIndex === 0 && g.dx > 0;
         const atLast = state.currentIndex >= state.itemsLength - 1 && g.dx < 0;
-        translateX.setValue(atFirst || atLast ? g.dx * 0.25 : g.dx);
+        dragX.setValue(atFirst || atLast ? g.dx * 0.22 : g.dx);
       },
       onPanResponderRelease: (_evt, g) => {
+        if (isAnimating.current) return;
         const state = latestRef.current;
-        const dir = resolveSwipeDirection(g.dx, g.dy, g.vx * 1000, g.vy * 1000);
+        const action = evaluateHorizontalPageSwipe({
+          dx: g.dx,
+          dy: g.dy,
+          vxPxPerSec: g.vx * 1000,
+          containerWidth: state.cardWidth,
+          currentIndex: state.currentIndex,
+          totalItems: state.itemsLength,
+        });
 
-        if (dir === 'LEFT' && state.currentIndex < state.itemsLength - 1) {
-          Animated.timing(translateX, {
-            toValue: -SCREEN_WIDTH * 0.35,
-            duration: 150,
+        if (action === 'NEXT') {
+          isAnimating.current = true;
+          Animated.timing(dragX, {
+            toValue: -state.slideDistance,
+            duration: TRANSITION_DURATION_MS,
+            easing: TRANSITION_EASING,
             useNativeDriver: true,
           }).start(({ finished }) => {
-            if (finished) state.handleSwipeResult('LEFT');
+            if (finished) {
+              state.commitIndex(state.currentIndex + 1);
+            } else {
+              isAnimating.current = false;
+            }
           });
-        } else if (dir === 'RIGHT' && state.currentIndex > 0) {
-          Animated.timing(translateX, {
-            toValue: SCREEN_WIDTH * 0.35,
-            duration: 150,
+        } else if (action === 'PREV') {
+          isAnimating.current = true;
+          Animated.timing(dragX, {
+            toValue: state.slideDistance,
+            duration: TRANSITION_DURATION_MS,
+            easing: TRANSITION_EASING,
             useNativeDriver: true,
           }).start(({ finished }) => {
-            if (finished) state.handleSwipeResult('RIGHT');
+            if (finished) {
+              state.commitIndex(state.currentIndex - 1);
+            } else {
+              isAnimating.current = false;
+            }
           });
         } else {
-          Animated.spring(translateX, { toValue: 0, useNativeDriver: true }).start();
+          Animated.timing(dragX, {
+            toValue: 0,
+            duration: 240,
+            easing: TRANSITION_EASING,
+            useNativeDriver: true,
+          }).start();
         }
       },
       onPanResponderTerminate: () => {
-        Animated.spring(translateX, { toValue: 0, useNativeDriver: true }).start();
+        if (isAnimating.current) return;
+        Animated.timing(dragX, {
+          toValue: 0,
+          duration: 240,
+          easing: TRANSITION_EASING,
+          useNativeDriver: true,
+        }).start();
       },
     })
   ).current;
@@ -103,25 +156,113 @@ export function ShortsSwipeEngine<T>({
   }
 
   const currentItem = items[currentIndex];
+  const prevItem = currentIndex > 0 ? items[currentIndex - 1] : undefined;
+  const nextItem = currentIndex < items.length - 1 ? items[currentIndex + 1] : undefined;
+
+  const currentRotate = dragX.interpolate({
+    inputRange: [-slideDistance, 0, slideDistance],
+    outputRange: ['-2deg', '0deg', '2deg'],
+    extrapolate: 'clamp',
+  });
+  const currentScale = dragX.interpolate({
+    inputRange: [-slideDistance, 0, slideDistance],
+    outputRange: [0.98, 1, 0.98],
+    extrapolate: 'clamp',
+  });
+  const currentOpacity = dragX.interpolate({
+    inputRange: [-slideDistance, 0, slideDistance],
+    outputRange: [0.85, 1, 0.85],
+    extrapolate: 'clamp',
+  });
+
+  const nextTranslateX = Animated.add(dragX, slideDistance);
+  const nextOpacity = dragX.interpolate({
+    inputRange: [-slideDistance, -slideDistance * 0.25, 0],
+    outputRange: [1, 0.92, 0.85],
+    extrapolate: 'clamp',
+  });
+  const nextScale = dragX.interpolate({
+    inputRange: [-slideDistance, 0],
+    outputRange: [1, 0.98],
+    extrapolate: 'clamp',
+  });
+
+  const prevTranslateX = Animated.add(dragX, -slideDistance);
+  const prevOpacity = dragX.interpolate({
+    inputRange: [0, slideDistance * 0.25, slideDistance],
+    outputRange: [0.85, 0.92, 1],
+    extrapolate: 'clamp',
+  });
+  const prevScale = dragX.interpolate({
+    inputRange: [0, slideDistance],
+    outputRange: [0.98, 1],
+    extrapolate: 'clamp',
+  });
 
   return (
-    <Animated.View
+    <View
       {...panResponder.panHandlers}
-      style={[
-        styles.container,
-        {
-          transform: [{ translateX }],
-        },
-      ]}
+      onLayout={(e) => {
+        const w = e.nativeEvent.layout.width;
+        if (w > 0 && Math.abs(w - measuredWidth) > 1) {
+          setMeasuredWidth(w);
+        }
+      }}
+      style={styles.viewport}
     >
-      {currentItem ? renderCard(currentItem, currentIndex, true) : null}
-    </Animated.View>
+      {prevItem !== undefined && (
+        <Animated.View
+          pointerEvents="none"
+          style={[
+            StyleSheet.absoluteFill,
+            {
+              opacity: prevOpacity,
+              transform: [{ translateX: prevTranslateX }, { scale: prevScale }],
+            },
+          ]}
+        >
+          {renderCard(prevItem, currentIndex - 1, false)}
+        </Animated.View>
+      )}
+
+      {nextItem !== undefined && (
+        <Animated.View
+          pointerEvents="none"
+          style={[
+            StyleSheet.absoluteFill,
+            {
+              opacity: nextOpacity,
+              transform: [{ translateX: nextTranslateX }, { scale: nextScale }],
+            },
+          ]}
+        >
+          {renderCard(nextItem, currentIndex + 1, false)}
+        </Animated.View>
+      )}
+
+      <Animated.View
+        style={[
+          StyleSheet.absoluteFill,
+          {
+            opacity: currentOpacity,
+            transform: [
+              { translateX: dragX },
+              { rotate: currentRotate },
+              { scale: currentScale },
+            ],
+          },
+        ]}
+      >
+        {currentItem ? renderCard(currentItem, currentIndex, true) : null}
+      </Animated.View>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+  viewport: {
     flex: 1,
+    overflow: 'hidden',
   },
   empty: {
     flex: 1,

@@ -24,7 +24,10 @@ import {
   scoreQuizAttempt,
   searchChemistryData,
 } from '@organic/shared-utils';
-import { resolveSwipeDirection } from '../apps/mobile/utils/gestureMath';
+import {
+  evaluateHorizontalPageSwipe,
+  resolveSwipeDirection,
+} from '../apps/mobile/utils/gestureMath';
 import { LocalJsonDatabaseAdapter } from '../apps/server/src/database/adapter';
 import { app } from '../apps/server/src/app';
 
@@ -145,6 +148,87 @@ describe('4-Directional Shorts Gesture Recognition', () => {
     expect(resolveSwipeDirection(5, -8, 10, -20)).toBe('NONE');
     expect(resolveSwipeDirection(80, -78, 300, -300)).toBe('NONE');
     expect(resolveSwipeDirection(0, -25, 0, -100)).toBe('NONE');
+  });
+
+  it('evaluates horizontal page swipe thresholds, velocity, and boundaries', () => {
+    expect(
+      evaluateHorizontalPageSwipe({
+        dx: -100,
+        dy: 5,
+        vxPxPerSec: -200,
+        containerWidth: 360,
+        currentIndex: 0,
+        totalItems: 10,
+      })
+    ).toBe('NEXT');
+
+    expect(
+      evaluateHorizontalPageSwipe({
+        dx: -30,
+        dy: 0,
+        vxPxPerSec: -600,
+        containerWidth: 360,
+        currentIndex: 2,
+        totalItems: 10,
+      })
+    ).toBe('NEXT');
+
+    expect(
+      evaluateHorizontalPageSwipe({
+        dx: 100,
+        dy: 0,
+        vxPxPerSec: 150,
+        containerWidth: 360,
+        currentIndex: 2,
+        totalItems: 10,
+      })
+    ).toBe('PREV');
+
+    // Short slow swipe cancels
+    expect(
+      evaluateHorizontalPageSwipe({
+        dx: -40,
+        dy: 0,
+        vxPxPerSec: -100,
+        containerWidth: 360,
+        currentIndex: 2,
+        totalItems: 10,
+      })
+    ).toBe('CANCEL');
+
+    // Boundary checks
+    expect(
+      evaluateHorizontalPageSwipe({
+        dx: 150,
+        dy: 0,
+        vxPxPerSec: 800,
+        containerWidth: 360,
+        currentIndex: 0,
+        totalItems: 10,
+      })
+    ).toBe('CANCEL');
+    expect(
+      evaluateHorizontalPageSwipe({
+        dx: -150,
+        dy: 0,
+        vxPxPerSec: -800,
+        containerWidth: 360,
+        currentIndex: 9,
+        totalItems: 10,
+      })
+    ).toBe('CANCEL');
+
+    // Vertical swipe cancels
+    expect(
+      evaluateHorizontalPageSwipe({
+        dx: 10,
+        dy: -160,
+        vxPxPerSec: 0,
+        containerWidth: 360,
+        currentIndex: 2,
+        totalItems: 10,
+      })
+    ).toBe('CANCEL');
   });
 });
 

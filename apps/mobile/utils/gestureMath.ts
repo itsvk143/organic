@@ -48,3 +48,35 @@ export function resolveSwipeDirection(
 
   return 'NONE';
 }
+
+export interface HorizontalPageSwipeInput {
+  dx: number;
+  dy: number;
+  vxPxPerSec: number;
+  containerWidth: number;
+  currentIndex: number;
+  totalItems: number;
+}
+
+export function evaluateHorizontalPageSwipe({
+  dx,
+  dy,
+  vxPxPerSec,
+  containerWidth,
+  currentIndex,
+  totalItems,
+}: HorizontalPageSwipeInput): 'NEXT' | 'PREV' | 'CANCEL' {
+  if (totalItems <= 1 || containerWidth <= 0) return 'CANCEL';
+  const absX = Math.abs(dx);
+  const absY = Math.abs(dy);
+  if (absX < 14 || absX <= absY * 1.15) return 'CANCEL';
+
+  const distanceThreshold = containerWidth * 0.22;
+  const velocityThreshold = 500;
+  const passed = absX >= distanceThreshold || Math.abs(vxPxPerSec) >= velocityThreshold;
+  if (!passed) return 'CANCEL';
+
+  if (dx < 0 && currentIndex < totalItems - 1) return 'NEXT';
+  if (dx > 0 && currentIndex > 0) return 'PREV';
+  return 'CANCEL';
+}
