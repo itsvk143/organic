@@ -10,6 +10,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { NamedReaction } from '@organic/shared-types';
+import { REACTION_INFO_CARD_TOKENS } from '@organic/shared-utils';
 import type { AppTheme } from '../../theme/colors';
 import { formatChemNotation, ReactionSchemePanel } from '../ReactionSchemePanel';
 import { ReactionCardHeader } from '../ReactionCardHeader';
@@ -41,6 +42,7 @@ export const ReactionCard: React.FC<Props> = React.memo(
     const [examplesOpen, setExamplesOpen] = useState(false);
 
     const exceptionsTotal = reaction.exceptions.length + reaction.limitations.length;
+    const cardTokens = REACTION_INFO_CARD_TOKENS[theme.mode];
 
     const handleShare = async () => {
       try {
@@ -80,42 +82,108 @@ export const ReactionCard: React.FC<Props> = React.memo(
           {/* B. Main Reaction Panel (Largest, Prominent Complete Reaction) */}
           <ReactionSchemePanel reaction={reaction} theme={theme} />
 
-          {/* C. Compact Colour-Coded Reaction Information */}
+          {/* C. Colour-Coded Reaction Information */}
           <View style={styles.infoGrid}>
-            <View style={[styles.infoRow, { borderColor: theme.border, backgroundColor: theme.background }]}>
-              <Text style={[styles.infoKey, { color: theme.textPrimary }]}>Reactants</Text>
-              <Text style={[styles.infoVal, { color: theme.textPrimary }]}>
+            <View
+              style={[
+                styles.infoRow,
+                {
+                  backgroundColor: cardTokens.reactants.background,
+                  borderColor: cardTokens.reactants.border,
+                },
+              ]}
+            >
+              <Text style={[styles.infoKey, { color: cardTokens.reactants.heading }]}>Reactants</Text>
+              <Text style={[styles.infoVal, { color: cardTokens.reactants.text }]}>
                 {formatChemNotation(reaction.reactants.join(' + '))}
               </Text>
             </View>
-            <View style={[styles.infoRow, { borderColor: theme.border, backgroundColor: theme.background }]}>
-              <Text style={[styles.infoKey, { color: theme.royalBlue }]}>Reagents</Text>
-              <Text style={[styles.infoVal, { color: theme.royalBlue }]}>
+            <View
+              style={[
+                styles.infoRow,
+                {
+                  backgroundColor: cardTokens.reagents.background,
+                  borderColor: cardTokens.reagents.border,
+                },
+              ]}
+            >
+              <Text style={[styles.infoKey, { color: cardTokens.reagents.heading }]}>Reagents</Text>
+              <Text style={[styles.infoVal, { color: cardTokens.reagents.text }]}>
                 {formatChemNotation(reaction.reagents.join(', '))}
               </Text>
             </View>
-            <View style={[styles.infoRow, { borderColor: theme.border, backgroundColor: theme.background }]}>
-              <Text style={[styles.infoKey, { color: '#7C3AED' }]}>Conditions</Text>
-              <Text style={[styles.infoVal, { color: '#7C3AED' }]}>
+            <View
+              style={[
+                styles.infoRow,
+                {
+                  backgroundColor: cardTokens.conditions.background,
+                  borderColor: cardTokens.conditions.border,
+                },
+              ]}
+            >
+              <Text style={[styles.infoKey, { color: cardTokens.conditions.heading }]}>Conditions</Text>
+              <Text style={[styles.infoVal, { color: cardTokens.conditions.text }]}>
                 {formatChemNotation(reaction.conditions.join(' • '))}
               </Text>
             </View>
-            <View style={[styles.infoRow, { borderColor: theme.border, backgroundColor: theme.background }]}>
-              <Text style={[styles.infoKey, { color: theme.success }]}>Products</Text>
-              <Text style={[styles.infoVal, { color: theme.success }]}>
+            <View
+              style={[
+                styles.infoRow,
+                {
+                  backgroundColor: cardTokens.products.background,
+                  borderColor: cardTokens.products.border,
+                },
+              ]}
+            >
+              <Text style={[styles.infoKey, { color: cardTokens.products.heading }]}>Products</Text>
+              <Text style={[styles.infoVal, { color: cardTokens.products.text }]}>
                 {formatChemNotation(reaction.products.join(', '))}
               </Text>
             </View>
           </View>
 
           {reaction.importantObservations.length > 0 && (
-            <View style={[styles.obsBox, { backgroundColor: theme.warningBg, borderColor: '#FDE68A' }]}>
-              <Text style={[styles.sectionLabel, { color: theme.warning }]}>IMPORTANT OBSERVATIONS</Text>
-              <Text style={[styles.obsText, { color: theme.textPrimary }]}>
-                • {formatChemNotation(reaction.importantObservations[0])}
+            <View
+              style={[
+                styles.obsBox,
+                {
+                  backgroundColor: cardTokens.observations.background,
+                  borderColor: cardTokens.observations.border,
+                },
+              ]}
+            >
+              <Text style={[styles.infoKey, { color: cardTokens.observations.heading }]}>
+                Important Observations
               </Text>
+              {reaction.importantObservations.map((obs, idx) => (
+                <Text
+                  key={`obs-${idx}`}
+                  style={[styles.obsText, { color: cardTokens.observations.text }]}
+                >
+                  • {formatChemNotation(obs)}
+                </Text>
+              ))}
             </View>
           )}
+
+          {reaction.mechanism.stereochemistry ? (
+            <View
+              style={[
+                styles.obsBox,
+                {
+                  backgroundColor: cardTokens.stereochemistry.background,
+                  borderColor: cardTokens.stereochemistry.border,
+                },
+              ]}
+            >
+              <Text style={[styles.infoKey, { color: cardTokens.stereochemistry.heading }]}>
+                Stereochemistry
+              </Text>
+              <Text style={[styles.obsText, { color: cardTokens.stereochemistry.text }]}>
+                {formatChemNotation(reaction.mechanism.stereochemistry)}
+              </Text>
+            </View>
+          ) : null}
 
           {/* D. Mechanism Preview */}
           <View style={[styles.mechPreview, { borderColor: theme.border }]}>
@@ -384,36 +452,34 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   infoGrid: {
-    gap: 5,
-    marginTop: 2,
+    gap: 10,
+    marginTop: 4,
   },
   infoRow: {
-    borderRadius: 10,
+    borderRadius: 14,
     borderWidth: 1,
-    paddingHorizontal: 10,
-    paddingVertical: 7,
+    padding: 16,
   },
   infoKey: {
-    fontSize: 10,
-    fontWeight: '800',
-    textTransform: 'uppercase',
-    letterSpacing: 0.5,
+    fontSize: 16,
+    fontWeight: '700',
   },
   infoVal: {
-    fontSize: 12.5,
-    fontWeight: '600',
-    marginTop: 1,
-    lineHeight: 17,
+    fontSize: 15,
+    fontWeight: '500',
+    marginTop: 6,
+    lineHeight: 22,
   },
   obsBox: {
-    borderRadius: 10,
+    borderRadius: 14,
     borderWidth: 1,
-    padding: 9,
-    marginTop: 6,
+    padding: 16,
+    marginTop: 10,
   },
   obsText: {
-    fontSize: 12,
-    lineHeight: 17,
+    fontSize: 15,
+    lineHeight: 22,
+    marginTop: 6,
   },
   mechPreview: {
     marginTop: 8,

@@ -506,3 +506,99 @@ export function calculateMasteredProgress(masteredCount: number, totalCards: num
   if (totalCards <= 0) return 0;
   return Math.min(100, Math.max(0, Math.round((masteredCount / totalCards) * 100)));
 }
+
+export interface InfoCardPalette {
+  background: string;
+  heading: string;
+  border: string;
+  text: string;
+}
+
+export const REACTION_INFO_CARD_TOKENS: Record<
+  'light' | 'dark',
+  {
+    reactants: InfoCardPalette;
+    reagents: InfoCardPalette;
+    conditions: InfoCardPalette;
+    products: InfoCardPalette;
+    observations: InfoCardPalette;
+    stereochemistry: InfoCardPalette;
+  }
+> = {
+  light: {
+    reactants: {
+      background: '#EFF6FF',
+      heading: '#1D4ED8',
+      border: '#BFDBFE',
+      text: '#1E3A8A',
+    },
+    reagents: {
+      background: '#FEF2F2',
+      heading: '#DC2626',
+      border: '#FECACA',
+      text: '#B91C1C',
+    },
+    conditions: {
+      background: '#F5F3FF',
+      heading: '#7C3AED',
+      border: '#DDD6FE',
+      text: '#5B21B6',
+    },
+    products: {
+      background: '#ECFDF5',
+      heading: '#047857',
+      border: '#A7F3D0',
+      text: '#065F46',
+    },
+    observations: {
+      background: '#FFFBEB',
+      heading: '#B45309',
+      border: '#FDE68A',
+      text: '#78350F',
+    },
+    stereochemistry: {
+      background: '#ECFDF5',
+      heading: '#047857',
+      border: '#A7F3D0',
+      text: '#065F46',
+    },
+  },
+  dark: {
+    reactants: {
+      background: '#172554',
+      heading: '#93C5FD',
+      border: '#1E40AF',
+      text: '#DBEAFE',
+    },
+    reagents: {
+      background: '#450A0A',
+      heading: '#FCA5A5',
+      border: '#991B1B',
+      text: '#FECACA',
+    },
+    conditions: {
+      background: '#2E1065',
+      heading: '#C4B5FD',
+      border: '#5B21B6',
+      text: '#EDE9FE',
+    },
+    products: {
+      background: '#064E3B',
+      heading: '#6EE7B7',
+      border: '#047857',
+      text: '#D1FAE5',
+    },
+    observations: {
+      background: '#451A03',
+      heading: '#FCD34D',
+      border: '#92400E',
+      text: '#FEF3C7',
+    },
+    stereochemistry: {
+      background: '#064E3B',
+      heading: '#6EE7B7',
+      border: '#047857',
+      text: '#D1FAE5',
+    },
+  },
+};

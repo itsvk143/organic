@@ -7,7 +7,7 @@ import { ResponsiveReactionDiagram } from '../components/ResponsiveReactionDiagr
 import { ReactionProgressBar } from '../components/ReactionProgressBar';
 import { ReactionCardHeader } from '../components/reactions/ReactionCardHeader';
 import { ExamRelevanceBadges } from '../components/ExamRelevanceBadges';
-import { splitEquationAtArrow } from '@organic/shared-utils';
+import { REACTION_INFO_CARD_TOKENS, splitEquationAtArrow } from '@organic/shared-utils';
 import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe';
 import { formatChem } from '../utils/formatChem';
 
@@ -367,31 +367,107 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
           />
         </div>
 
-        <div className="grid gap-1.5 lg:grid-cols-2">
-          <div className="rounded-[10px] border border-[#DCE3EC] bg-[#F3F6FC] px-2.5 py-2 text-[12px] leading-[17px]">
-            <p className="font-bold text-[#17233D]">Reactants</p>
-            <p className="mt-0.5 text-[#17233D]">{formatChem(selected.reactants.join(' + '))}</p>
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+          <div
+            className="rounded-[14px] border p-4"
+            style={{
+              backgroundColor: REACTION_INFO_CARD_TOKENS.light.reactants.background,
+              borderColor: REACTION_INFO_CARD_TOKENS.light.reactants.border,
+            }}
+          >
+            <p
+              className="text-[16px] font-bold leading-snug"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.reactants.heading }}
+            >
+              Reactants
+            </p>
+            <p
+              className="mt-1.5 text-[15px] leading-relaxed"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.reactants.text }}
+            >
+              {formatChem(selected.reactants.join(' + '))}
+            </p>
           </div>
-          <div className="rounded-[10px] border border-[#DCE3EC] bg-[#F3F6FC] px-2.5 py-2 text-[12px] leading-[17px]">
-            <p className="font-bold text-[#245BEA]">Reagents</p>
-            <p className="mt-0.5 text-[#245BEA]">{formatChem(selected.reagents.join(', '))}</p>
+          <div
+            className="rounded-[14px] border p-4"
+            style={{
+              backgroundColor: REACTION_INFO_CARD_TOKENS.light.reagents.background,
+              borderColor: REACTION_INFO_CARD_TOKENS.light.reagents.border,
+            }}
+          >
+            <p
+              className="text-[16px] font-bold leading-snug"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.reagents.heading }}
+            >
+              Reagents
+            </p>
+            <p
+              className="mt-1.5 text-[15px] leading-relaxed"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.reagents.text }}
+            >
+              {formatChem(selected.reagents.join(', '))}
+            </p>
           </div>
-          <div className="rounded-[10px] border border-[#DCE3EC] bg-[#F3F6FC] px-2.5 py-2 text-[12px] leading-[17px]">
-            <p className="font-bold text-[#7C3AED]">Conditions</p>
-            <p className="mt-0.5 text-[#7C3AED]">{formatChem(selected.conditions.join(' • '))}</p>
+          <div
+            className="rounded-[14px] border p-4"
+            style={{
+              backgroundColor: REACTION_INFO_CARD_TOKENS.light.conditions.background,
+              borderColor: REACTION_INFO_CARD_TOKENS.light.conditions.border,
+            }}
+          >
+            <p
+              className="text-[16px] font-bold leading-snug"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.conditions.heading }}
+            >
+              Conditions
+            </p>
+            <p
+              className="mt-1.5 text-[15px] leading-relaxed"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.conditions.text }}
+            >
+              {formatChem(selected.conditions.join(' • '))}
+            </p>
           </div>
-          <div className="rounded-[10px] border border-[#DCE3EC] bg-[#F3F6FC] px-2.5 py-2 text-[12px] leading-[17px]">
-            <p className="font-bold text-[#15956B]">Products</p>
-            <p className="mt-0.5 text-[#15956B]">{formatChem(selected.products.join(', '))}</p>
+          <div
+            className="rounded-[14px] border p-4"
+            style={{
+              backgroundColor: REACTION_INFO_CARD_TOKENS.light.products.background,
+              borderColor: REACTION_INFO_CARD_TOKENS.light.products.border,
+            }}
+          >
+            <p
+              className="text-[16px] font-bold leading-snug"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.products.heading }}
+            >
+              Products
+            </p>
+            <p
+              className="mt-1.5 text-[15px] leading-relaxed"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.products.text }}
+            >
+              {formatChem(selected.products.join(', '))}
+            </p>
           </div>
         </div>
 
         {selected.importantObservations.length > 0 && (
-          <div className="rounded-[10px] border border-[#FDE68A] bg-[#FFFBEB] p-2.5 text-[12px] text-[#17233D]">
-            <p className="mb-1 text-[10px] font-bold uppercase tracking-[0.7px] text-[#D97706]">
+          <div
+            className="rounded-[14px] border p-4"
+            style={{
+              backgroundColor: REACTION_INFO_CARD_TOKENS.light.observations.background,
+              borderColor: REACTION_INFO_CARD_TOKENS.light.observations.border,
+            }}
+          >
+            <p
+              className="text-[16px] font-bold leading-snug"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.observations.heading }}
+            >
               Important Observations
             </p>
-            <ul className="list-disc space-y-0.5 pl-4 leading-[17px]">
+            <ul
+              className="mt-1.5 list-disc space-y-1 pl-5 text-[15px] leading-relaxed"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.observations.text }}
+            >
               {selected.importantObservations.map((obs, idx) => (
                 <li key={idx}>{formatChem(obs)}</li>
               ))}
@@ -400,11 +476,25 @@ export default function ReactionsPage({ presetCategory }: { presetCategory?: Cat
         )}
 
         {selected.mechanism.stereochemistry && (
-          <div className="rounded-[10px] border border-emerald-200 bg-[#ECFDF5] p-2.5 text-[12px]">
-            <p className="text-[10px] font-bold uppercase tracking-[0.7px] text-[#15956B]">
+          <div
+            className="rounded-[14px] border p-4"
+            style={{
+              backgroundColor: REACTION_INFO_CARD_TOKENS.light.stereochemistry.background,
+              borderColor: REACTION_INFO_CARD_TOKENS.light.stereochemistry.border,
+            }}
+          >
+            <p
+              className="text-[16px] font-bold leading-snug"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.stereochemistry.heading }}
+            >
               Stereochemistry
             </p>
-            <p className="mt-0.5 text-emerald-900">{selected.mechanism.stereochemistry}</p>
+            <p
+              className="mt-1.5 text-[15px] leading-relaxed"
+              style={{ color: REACTION_INFO_CARD_TOKENS.light.stereochemistry.text }}
+            >
+              {selected.mechanism.stereochemistry}
+            </p>
           </div>
         )}
 
